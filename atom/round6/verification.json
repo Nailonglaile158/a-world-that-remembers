@@ -1,0 +1,36 @@
+{
+  "status": "passed",
+  "independent_reviewer": false,
+  "design_sha256": "8b8a1f58857cb96f468d45dd1cd827693c4a7aadc4fc96a526b8c89895304cf3",
+  "inputs": 66,
+  "runs": 528,
+  "frames": 270864,
+  "cases": 792,
+  "readout_bits": 101376,
+  "round5_matching_frames": 127224,
+  "probe_contact_traces": 792,
+  "shams": 792,
+  "damage_runs": 90,
+  "block_cases": 403,
+  "protected_files": 414,
+  "protected_unchanged": true,
+  "protected_sha256": "b02b2b67596d2a0463d769abd67a2552489e3e05b5fe713ab07ec0ebffa01478",
+  "hashes": {
+    "inputs.json": "df8e18ec1ef081f9d7314f84a0148f1ffbf144403c44847ef2234a36744585a1",
+    "cases.csv": "4773101d636dc799cd87415d8cedd2adbc72a1fec116546fc26fd5f2790fb2c6",
+    "readings.csv": "e5696137084b3fc192e144dd0dbbe5248fe9290201a58203805c8f9132b7e3bf",
+    "trajectory.csv": "3c2c535bd6e146389f22cd6f3151a4f83fa16d004e87220f20cfc654cd4f43f0",
+    "summary.json": "afdcea4db335d16e89b673c3ef08707794bb2a35baa240884425926b535e9135",
+    "diagnostics.json": "750e441a530f9b7a26785ce220d13d326c11efcfdefe40d47049eadecfea2927",
+    "experiment.py": "76a986baf1a0485dd1a89ef4db564ba83fa341ce1589c87fc27c3b432fd0314d",
+    "diagnostics.py": "7ee1f2af6b2eac903a6aaf2bc55460878d46f5691dc5931a4c56dd509ebe5501",
+    "verify.py": "cb483c71cd96b7c809541c8d25cea105ba70e0569a2c1b14e76dbcfcd681f210"
+  },
+  "blind_archive_sha256": "3147a46de67874915176c6e54b644050c2bb2fda92ee8de73bfc0c4df0ebc60c",
+  "blind_files": [
+    "DESIGN.md",
+    "REVIEW.md",
+    "cases.csv",
+    "inputs.json"
+  ]
+}

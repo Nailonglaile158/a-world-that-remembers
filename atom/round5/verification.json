@@ -1,0 +1,34 @@
+{
+  "status": "passed",
+  "independent_reviewer": false,
+  "design_sha256": "e596a577d5b002ad20f81ad783715896338cfa291e333c2ab6af75be06578780",
+  "inputs": 66,
+  "runs": 528,
+  "frames": 270864,
+  "cases": 792,
+  "readout_bits": 202752,
+  "shams": 792,
+  "damage_runs": 45,
+  "block_cases": 216,
+  "protected_files": 387,
+  "protected_unchanged": true,
+  "protected_sha256": "248b84cbed5d05c798df098dee43322874fb10dc024794465821f9068795e3f0",
+  "hashes": {
+    "inputs.json": "0329c9a26ecabdccc63739f88e93ef5ed6e0562c938ab03f05e29fc9f5c320b0",
+    "cases.csv": "c0fe87a4534a76d5707387e448940aa9365d79eaab0fe6c9096615610e01fc32",
+    "readings.csv": "3e1ecb00b2ea45bbcba6bb1292a314eda4a5a2601c3bd7c764b93ba19d330ee4",
+    "trajectory.csv": "accc7cd365dd67898ef250909d2442971e8364966bfdac453103256eb4b1ba00",
+    "summary.json": "434b79a2c332467cdc89f86a858f2bf3488e6d3ee1c7b53408071f80e5e3e972",
+    "diagnostics.json": "ee8f94beb9ff41e4a82555cfd236debeaffd8e0ee275078639ff2662547f203c",
+    "experiment.py": "037c281718ef7ab3fa88d57b5bd9395afe9dc9e97797475e13052fa53fad0e79",
+    "diagnostics.py": "0c1e6e812b143622324c426c4fd74b2bb920d317c042f724203dac616f18d12a",
+    "verify.py": "0032e8886d7119e2e1afba0fcd38426dc894f6c1bd3b3ef78224f44d1790aee8"
+  },
+  "blind_archive_sha256": "88b1fccedee02857c3655df3e050ae3fc96cf6c12dab297c2527a8f48dd80485",
+  "blind_files": [
+    "DESIGN.md",
+    "REVIEW.md",
+    "cases.csv",
+    "inputs.json"
+  ]
+}

@@ -1,0 +1,9 @@
+locked design 479324cfbf53a7f77d3915c90ac06ffe2763193a12cf31abee2ef139333aaa43 bases 126 histories 720
+{'G2a': {'long_term': 'PASS', 'multi_bit': 'PASS', 'post_damage': 'PARTIAL', 'vs_rule110': 'FAIL'}, 'G2b': {'long_term': 'PARTIAL', 'multi_bit': 'PASS', 'post_damage': 'PARTIAL', 'vs_rule110': 'PARTIAL'}, 'overall': {'long_term': 'PARTIAL', 'multi_bit': 'PASS', 'post_damage': 'PARTIAL', 'vs_rule110': 'PARTIAL'}}
+{'G2a': {'long_term': 'PASS', 'multi_bit': 'PASS', 'post_damage': 'PARTIAL', 'vs_rule110': 'FAIL'}, 'G2b': {'long_term': 'PARTIAL', 'multi_bit': 'PASS', 'post_damage': 'PARTIAL', 'vs_rule110': 'PARTIAL'}, 'overall': {'long_term': 'PARTIAL', 'multi_bit': 'PASS', 'post_damage': 'PARTIAL', 'vs_rule110': 'PARTIAL'}}
+Same-design replay 3.9.6 (default, Oct 19 2026, 19:18:13) 
+[Clang 21.0.0 (clang-2100.4.1.1)]
+locked design 479324cfbf53a7f77d3915c90ac06ffe2763193a12cf31abee2ef139333aaa43 bases 126 histories 720
+{'G2a': {'long_term': 'PASS', 'multi_bit': 'PASS', 'post_damage': 'PARTIAL', 'vs_rule110': 'FAIL'}, 'G2b': {'long_term': 'PARTIAL', 'multi_bit': 'PASS', 'post_damage': 'PARTIAL', 'vs_rule110': 'PARTIAL'}, 'overall': {'long_term': 'PARTIAL', 'multi_bit': 'PASS', 'post_damage': 'PARTIAL', 'vs_rule110': 'PARTIAL'}}
+Replay identical {'inputs.json': 'c880b26ee9145cc3bfef612ddbea839f433b625b2ff554973e975f4b30598a91', 'cases.csv': '22a10ded75bfb6bfac737e7935295c003be63066fd9e2e72a0a36b3e07e4af9a', 'readings.csv': 'f91d080891ec7eb685d7ca772b31d73648081708cd7b9475c6b9a85c19508515', 'trajectories.json': 'c8c8d58ec9868db5b1c739a5030cd932bfbf6c85de6e8678f03337d50bf1ab54', 'summary.json': 'f2d9bb05f8eb937175c6812df4f56dc082217dad205b6333c795178d99964b1a', 'diagnostics.json': '9275f4a6c4e95baf241fe383c94194708b9557867997559d90bcd7b17db06116'}
+Local cross-check passed 3600 readings, 444 protected files
