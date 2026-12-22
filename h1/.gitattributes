@@ -1,0 +1,2 @@
+# Preserve the original CRLF records written by AGY's CSV writers.
+agy/**/*.csv -text whitespace=cr-at-eol

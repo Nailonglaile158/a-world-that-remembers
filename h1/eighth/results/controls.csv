@@ -1,0 +1,45 @@
+mode,sites,input,d,action,site,start_count,written,read_at,delivered,echoes,decoded,final,finish,escaping,removed,added
+copy,ON,A,128,no_send,,14,AS,288,AS,44 48,AS,AS,832,6,,
+copy,ON,A,128,no_read,,16,AS,288,AA,missing missing,??,AA,832,8,,
+copy,ON,A,128,swap_source,,18,BS,288,BB,52 52,BB,BB,832,10,"(1,-4) (1,-3) (4,-4) (4,-3)","(-3,0) (-3,1) (0,0) (0,1)"
+copy,ON,A,128,block,N,18,AS,288,AS,44 48,AS,AS,832,8,"(-31,-35) (-27,-35)",
+copy,ON,A,128,swap_signal,N,18,AS,288,AB,44 52,AB,AB,832,10,"(-31,-35) (-27,-35)","(-35,-35) (-35,-31)"
+copy,ON,B,128,no_send,,14,BS,288,BS,52 48,BS,BS,832,6,,
+copy,ON,B,128,no_read,,16,BS,288,BB,missing missing,??,BB,832,8,,
+copy,ON,B,128,swap_source,,18,AS,288,AA,44 44,AA,AA,832,10,"(-3,0) (-3,1) (0,0) (0,1)","(1,-4) (1,-3) (4,-4) (4,-3)"
+copy,ON,B,128,block,N,18,BS,288,BS,52 48,BS,BS,832,8,"(-35,-35) (-35,-31)",
+copy,ON,B,128,swap_signal,N,18,BS,288,BA,52 44,BA,BA,832,10,"(-35,-35) (-35,-31)","(-31,-35) (-27,-35)"
+fan,ONE,A,128,no_send,,19,ASS,288,ASS,44 48 48,ASS,ASS,832,7,,
+fan,ONE,A,128,no_read,,20,ASS,288,AAA,missing missing missing,???,AAA,832,8,,
+fan,ONE,A,128,swap_source,,23,BSS,288,BBB,52 52 52,BBB,BBB,832,11,"(1,-4) (1,-3) (4,-4) (4,-3)","(-3,0) (-3,1) (0,0) (0,1)"
+fan,ONE,A,128,no_diversion,,21,ASS,288,A--,missing - missing,???,---,832,,,
+fan,ONE,A,128,block,N,23,ASS,288,ASA,44 48 44,ASA,ASA,832,9,"(-31,-35) (-27,-35)",
+fan,ONE,A,128,swap_signal,N,23,ASS,288,ABA,44 52 44,ABA,ABA,832,11,"(-31,-35) (-27,-35)","(-35,-35) (-35,-31)"
+fan,ONE,A,128,block,E,23,ASS,288,AAS,44 44 48,AAS,AAS,832,9,"(28,32) (32,32)",
+fan,ONE,A,128,swap_signal,E,23,ASS,288,AAB,44 44 52,AAB,AAB,832,11,"(28,32) (32,32)","(32,24) (32,28)"
+fan,ONE,B,128,no_send,,19,BSS,288,BSS,52 48 48,BSS,BSS,832,7,,
+fan,ONE,B,128,no_read,,20,BSS,288,BBB,missing missing missing,???,BBB,832,8,,
+fan,ONE,B,128,swap_source,,23,ASS,288,AAA,44 44 44,AAA,AAA,832,11,"(-3,0) (-3,1) (0,0) (0,1)","(1,-4) (1,-3) (4,-4) (4,-3)"
+fan,ONE,B,128,no_diversion,,21,BSS,288,BSS,52 48 48,BSS,BSS,832,,,
+fan,ONE,B,128,block,N,23,BSS,288,BSB,52 48 52,BSB,BSB,832,9,"(-35,-35) (-35,-31)",
+fan,ONE,B,128,swap_signal,N,23,BSS,288,BAB,52 44 52,BAB,BAB,832,11,"(-35,-35) (-35,-31)","(-31,-35) (-27,-35)"
+fan,ONE,B,128,block,E,23,BSS,288,BBS,52 52 48,BBS,BBS,832,9,"(32,24) (32,28)",
+fan,ONE,B,128,swap_signal,E,23,BSS,288,BBA,52 52 44,BBA,BBA,832,11,"(32,24) (32,28)","(28,32) (32,32)"
+move,OT,A,128,no_send,,14,AS,288,AS,44 48,AS,AS,832,6,,
+move,OT,A,128,no_read,,19,AS,288,SA,missing missing,??,SA,832,11,,
+move,OT,A,128,swap_source,,21,BS,288,SB,48 52,SB,SB,832,13,"(1,-4) (1,-3) (4,-4) (4,-3)","(-3,0) (-3,1) (0,0) (0,1)"
+move,OT,A,128,no_diversion,,19,AS,288,AS,44 48,AS,AS,832,,,
+move,OT,A,128,block,T,21,AS,288,SS,48 48,SS,SS,832,6,"(26,18) (26,22) (28,32) (30,22) (30,34) (32,32) (32,36)",
+move,OT,A,128,swap_signal,T,21,AS,288,SB,48 52,SB,SB,832,10,"(26,18) (26,22) (28,32) (30,22) (30,34) (32,32) (32,36)","(22,26) (26,18) (26,26) (26,30)"
+move,OT,B,128,no_send,,14,BS,288,BS,52 48,BS,BS,832,6,,
+move,OT,B,128,no_read,,19,BS,288,SB,missing missing,??,SB,832,11,,
+move,OT,B,128,swap_source,,21,AS,288,SA,48 44,SA,SA,832,13,"(-3,0) (-3,1) (0,0) (0,1)","(1,-4) (1,-3) (4,-4) (4,-3)"
+move,OT,B,128,no_diversion,,19,BS,288,BS,52 48,BS,BS,832,,,
+move,OT,B,128,block,T,21,BS,288,SS,48 48,SS,SS,832,9,"(22,26) (26,18) (26,26) (26,30)",
+move,OT,B,128,swap_signal,T,21,BS,288,SA,48 44,SA,SA,832,16,"(22,26) (26,18) (26,26) (26,30)","(26,18) (26,22) (28,32) (30,22) (30,34) (32,32) (32,36)"
+copy,ON,S,128,bare_pulse,,14,SS,288,S-,48 -,S?,--,832,,,
+copy,ON,-,128,bare_pulse,,10,-S,288,-S,- 48,?S,-S,832,,,
+fan,ONE,S,128,bare_pulse,,19,SSS,288,S-S,48 - 48,S?S,--S,832,,,
+fan,ONE,-,128,bare_pulse,,15,-SS,288,-SA,- 48 44,?SA,-SA,832,,,
+move,OT,S,128,bare_pulse,,17,SS,288,--,missing -,??,--,832,,,
+move,OT,-,128,bare_pulse,,13,-S,288,--,- missing,??,--,832,,,

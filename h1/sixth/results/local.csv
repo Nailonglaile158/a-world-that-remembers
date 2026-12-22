@@ -1,0 +1,13 @@
+history,experiment,step,target,response
+feedback,full,720,,T
+feedback,swap,720,"96,97 96,100 97,97 97,100",R
+feedback,crop,720,,T
+feedback,crop_swap,720,"96,97 96,100 97,97 97,100",R
+feedback,no_probe_period_4,720,,-
+cut,full,720,"96,97 96,100 97,97 97,100",R
+cut,swap,720,,T
+cut,crop,720,"96,97 96,100 97,97 97,100",R
+cut,crop_swap,720,,T
+cut,no_probe_period_4,720,"96,97 96,100 97,97 97,100",-
+redirect,shift_y_12,720,"96,97 96,100 97,97 97,100",R
+redirect,shift_y_16,720,"96,97 96,100 97,97 97,100",R
