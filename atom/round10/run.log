@@ -1,0 +1,22 @@
+G2b {'seed': 'FAIL', 'stability': 'PARTIAL', 'memory': 'PASS', 'ablation': 'PASS'} Counter({'B/natural': 5})
+G4a {'seed': 'FAIL', 'stability': 'FAIL', 'memory': 'FAIL', 'ablation': 'FAIL'} Counter({'B/natural': 119, 'A/natural': 33})
+G4b {'seed': 'FAIL', 'stability': 'PARTIAL', 'memory': 'FAIL', 'ablation': 'FAIL'} Counter({'B/natural': 1})
+G4c {'seed': 'PARTIAL', 'stability': 'FAIL', 'memory': 'FAIL', 'ablation': 'FAIL'} Counter({'B/natural': 115, 'A/natural': 25, 'C/damage': 2, 'A/damage': 1})
+a96ee334da05b6b373cbb35a0412f7a2e707dbbcec6c360c7131c493378956b2 hand checks passed, protected files unchanged
+G2b independent bracket replay and verdicts passed
+G4a independent bracket replay and verdicts passed
+G4b independent bracket replay and verdicts passed
+G4c independent bracket replay and verdicts passed
+Counter({'damage_frames': 47064, 'readings': 2280, 'traces': 864, 'natural_edit_ledgers': 624}) matched round 9, protected files 530
+Repeat after report annotations
+G2b {'seed': 'FAIL', 'stability': 'PARTIAL', 'memory': 'PASS', 'ablation': 'PASS'} Counter({'B/natural': 5})
+G4a {'seed': 'FAIL', 'stability': 'FAIL', 'memory': 'FAIL', 'ablation': 'FAIL'} Counter({'B/natural': 119, 'A/natural': 33})
+G4b {'seed': 'FAIL', 'stability': 'PARTIAL', 'memory': 'FAIL', 'ablation': 'FAIL'} Counter({'B/natural': 1})
+G4c {'seed': 'PARTIAL', 'stability': 'FAIL', 'memory': 'FAIL', 'ablation': 'FAIL'} Counter({'B/natural': 115, 'A/natural': 25, 'C/damage': 2, 'A/damage': 1})
+a96ee334da05b6b373cbb35a0412f7a2e707dbbcec6c360c7131c493378956b2 hand checks passed, protected files unchanged
+Identical inputs, measurements, diagnostics, design, blind package and verdicts
+G2b independent bracket replay and verdicts passed
+G4a independent bracket replay and verdicts passed
+G4b independent bracket replay and verdicts passed
+G4c independent bracket replay and verdicts passed
+Counter({'damage_frames': 47064, 'readings': 2280, 'traces': 864, 'natural_edit_ledgers': 624}) matched round 9, protected files 530

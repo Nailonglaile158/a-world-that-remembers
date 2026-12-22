@@ -1,0 +1,16 @@
+G2b {'seed': 'FAIL', 'stability': 'PARTIAL', 'memory': 'PASS', 'ablation': 'PASS'} Counter({'B/natural': 5})
+G2c {'seed': 'FAIL', 'stability': 'FAIL', 'memory': 'PASS', 'ablation': 'PASS'} Counter({'B/natural': 2, 'B/P0@1024': 1, 'B/P1@1024': 1, 'A/natural': 1})
+G2d {'seed': 'FAIL', 'stability': 'FAIL', 'memory': 'FAIL', 'ablation': 'FAIL'} Counter({'B/natural': 120, 'A/natural': 33})
+G2e {'seed': 'FAIL', 'stability': 'FAIL', 'memory': 'FAIL', 'ablation': 'FAIL'} Counter({'B/natural': 120, 'A/natural': 36})
+78483cef4ecf769534c1457a9846b18fd2db608c2c283cdc644d59ba1013f6e3 hand checks passed, protected files unchanged
+G2b {'seed': 'FAIL', 'stability': 'PARTIAL', 'memory': 'PASS', 'ablation': 'PASS'} Counter({'B/natural': 5})
+G2c {'seed': 'FAIL', 'stability': 'FAIL', 'memory': 'PASS', 'ablation': 'PASS'} Counter({'B/natural': 2, 'B/P0@1024': 1, 'B/P1@1024': 1, 'A/natural': 1})
+G2d {'seed': 'FAIL', 'stability': 'FAIL', 'memory': 'FAIL', 'ablation': 'FAIL'} Counter({'B/natural': 120, 'A/natural': 33})
+G2e {'seed': 'FAIL', 'stability': 'FAIL', 'memory': 'FAIL', 'ablation': 'FAIL'} Counter({'B/natural': 120, 'A/natural': 36})
+78483cef4ecf769534c1457a9846b18fd2db608c2c283cdc644d59ba1013f6e3 hand checks passed, protected files unchanged
+Original trajectories, inputs, cases, readings and verdicts unchanged on replay.
+G2b independent bracket replay and verdicts passed
+G2c independent bracket replay and verdicts passed
+G2d independent bracket replay and verdicts passed
+G2e independent bracket replay and verdicts passed
+Counter({'damage_frames': 46470, 'readings': 2280, 'traces': 864}) matched round 7, protected files 472

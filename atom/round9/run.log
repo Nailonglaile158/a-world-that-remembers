@@ -1,0 +1,22 @@
+G2b {'seed': 'FAIL', 'stability': 'PARTIAL', 'memory': 'PASS', 'ablation': 'PASS'} Counter({'B/natural': 5})
+G3a {'seed': 'PARTIAL', 'stability': 'FAIL', 'memory': 'FAIL', 'ablation': 'FAIL'} Counter({'B/natural': 102, 'A/natural': 15})
+G3b {'seed': 'FAIL', 'stability': 'PARTIAL', 'memory': 'FAIL', 'ablation': 'FAIL'} Counter()
+G3c {'seed': 'FAIL', 'stability': 'FAIL', 'memory': 'FAIL', 'ablation': 'FAIL'} Counter({'B/natural': 118, 'A/natural': 33})
+1083e5cfd504021b2230cc32c95969fea297fc3ce4a6fbeb13aa232906c9bd59 hand checks passed, protected files unchanged
+G2b independent bracket replay and verdicts passed
+G3a independent bracket replay and verdicts passed
+G3b independent bracket replay and verdicts passed
+G3c independent bracket replay and verdicts passed
+Counter({'damage_frames': 48404, 'readings': 2280, 'traces': 864}) matched round 8, protected files 501
+Repeat with expanded reporting, compare all original data
+G2b {'seed': 'FAIL', 'stability': 'PARTIAL', 'memory': 'PASS', 'ablation': 'PASS'} Counter({'B/natural': 5})
+G3a {'seed': 'PARTIAL', 'stability': 'FAIL', 'memory': 'FAIL', 'ablation': 'FAIL'} Counter({'B/natural': 102, 'A/natural': 15})
+G3b {'seed': 'FAIL', 'stability': 'PARTIAL', 'memory': 'FAIL', 'ablation': 'FAIL'} Counter()
+G3c {'seed': 'FAIL', 'stability': 'FAIL', 'memory': 'FAIL', 'ablation': 'FAIL'} Counter({'B/natural': 118, 'A/natural': 33})
+1083e5cfd504021b2230cc32c95969fea297fc3ce4a6fbeb13aa232906c9bd59 hand checks passed, protected files unchanged
+Identical outputs for all measured data and verdicts
+G2b independent bracket replay and verdicts passed
+G3a independent bracket replay and verdicts passed
+G3b independent bracket replay and verdicts passed
+G3c independent bracket replay and verdicts passed
+Counter({'damage_frames': 48404, 'readings': 2280, 'traces': 864}) matched round 8, protected files 501

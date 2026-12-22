@@ -1,0 +1,127 @@
+{
+  "status": "passed",
+  "independent_reviewer": false,
+  "design_sha256": "1aa1eb0804fb8af81bd7f23d35a3dc20f899c141719fd56fa40776ab627fa81e",
+  "implementation": "bracket strings, path-indexed simultaneous substitutions",
+  "cases": 2424,
+  "events": 146,
+  "natural_edit_ledgers": 624,
+  "traces": 864,
+  "damage_frames": 72460,
+  "readings": 2280,
+  "preflight": {
+    "pivots": {
+      "O": 216,
+      "M2": 216,
+      "M3": 216
+    },
+    "bijective": [
+      "M2",
+      "M3"
+    ],
+    "single_atom_frames": 24,
+    "isolated_B2B": 24,
+    "root_bud": true,
+    "delta_NKU_each_step": true
+  },
+  "round11_S1b": {
+    "equal": true,
+    "checks": {
+      "inputs": true,
+      "cases.csv": true,
+      "readings.csv": true,
+      "trajectories_A": true,
+      "trajectories_B": true,
+      "trajectories_D": true,
+      "trajectories_full": true,
+      "details_A_damage": true,
+      "details_groups": true,
+      "details_D_pairs": true,
+      "details_full": true,
+      "followup": true,
+      "events": true,
+      "summary_verdicts": true,
+      "summary_A": true,
+      "summary_B": true,
+      "summary_C": true,
+      "summary_D": true,
+      "summary_events": true,
+      "summary_full": true,
+      "diagnostics_summary": true,
+      "edits": true
+    },
+    "cases": 606,
+    "readings": 570,
+    "events": [],
+    "identity": {
+      "N": {
+        "strict": 60,
+        "strict_rate": 0.5,
+        "ideal": false,
+        "fractional_rate": 0.6583333333333333,
+        "same": 105,
+        "clean_unique": 66,
+        "valid": 118,
+        "preserved": true,
+        "pass_line": false
+      },
+      "J": {
+        "strict": 73,
+        "strict_rate": 0.6083333333333333,
+        "ideal": false,
+        "fractional_rate": 0.7583333333333333,
+        "same": 109,
+        "clean_unique": 78,
+        "valid": 118,
+        "preserved": true,
+        "pass_line": true
+      }
+    },
+    "unrepeated": [
+      "r27"
+    ],
+    "verdicts": {
+      "seed": "FAIL",
+      "stability": "PARTIAL",
+      "memory": "PARTIAL",
+      "ablation": "PASS"
+    }
+  },
+  "mechanism_checks": true,
+  "zero_initial_bits": true,
+  "damage_includes_bits": true,
+  "nonempty_invariant": true,
+  "disjoint_stage2": true,
+  "edit_ledgers_match": true,
+  "protected_unchanged": true,
+  "protected_files": 655,
+  "protected_rounds": 13,
+  "protected_blind_rounds": 13,
+  "analysis_protected": true,
+  "opportunity_counts_match": true,
+  "blind_files": [
+    "DESIGN.md",
+    "REVIEW.md",
+    "cases.csv",
+    "inputs.json"
+  ],
+  "blind_sha256": "e7bf0edbf8dbca32976d680a29bc15a55370377a4099a0504ecfba95974ad785",
+  "hashes": {
+    "AGY-blind.zip": "e7bf0edbf8dbca32976d680a29bc15a55370377a4099a0504ecfba95974ad785",
+    "DESIGN.md": "1aa1eb0804fb8af81bd7f23d35a3dc20f899c141719fd56fa40776ab627fa81e",
+    "README.md": "35efb65eb26133b6823b6471f9545c992228ed2975a1d43e09138055099c9e19",
+    "REVIEW.md": "3684cc1d5f06220c720b86553c690f128dbaf1dcc9a8477e6bf0723549bdedc5",
+    "cases.csv": "f22c2709151844850913910f4ba68502d1bc44c44cc827f6208ad450026c7ac4",
+    "design.sha256": "69076841f831ee22b84592fd22bb0634191bb8508f5c82ef5133e1ee7f56ae48",
+    "diagnostics.json": "7708fa4a71ceeee9608cb4de926a08d265eec48ece477d52b4241319d482ee66",
+    "experiment.py": "b49267aa52c6cfe81568d84f8f7b0f801db2c5cdba64a000c9ac558d7435dc2b",
+    "inputs.json": "8ed275d2b5b979b04b18dfd00945604a94d861c3a566f41af09fc4087c811abd",
+    "protected-after.json": "73975c0c1485242b907f57a2d472b56a9dc7ac25756dc0bc1bce6f0359f6ae79",
+    "protected-before.json": "73975c0c1485242b907f57a2d472b56a9dc7ac25756dc0bc1bce6f0359f6ae79",
+    "readings.csv": "c3f97880087527b46927cdab46bf03fffb529f924eb86be3a0651e8316835fb8",
+    "run.log": "9dfa15bdd2318430610af6f3f221f2ae8918e6b4a715b4b43b2c73404a457a79",
+    "summary.json": "a8bec3f2562428c361f088fda28bf1cbddb8a57c6d789ab4ebd35b45f9943654",
+    "trajectories_summary.json": "754a9088153697a8393dd1ce6e0d62f49b3373ea342b149f4db2c62e90b275d5",
+    "verify.py": "8fbc5524b3b4c0c3d211b26d31334b28669e64a704a501f66a43ea3723740b02"
+  }
+}

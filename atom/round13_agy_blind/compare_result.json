@@ -1,0 +1,326 @@
+{
+  "ref_verification": {
+    "cases": 2424,
+    "events": 126,
+    "natural_edit_ledgers": 624,
+    "traces": 864,
+    "damage_frames": 83080,
+    "readings": 2280,
+    "design_sha256": "164635faff5d4bb774ec456effb07a93e8a1eabf3a780c1337af81abb6910cd3"
+  },
+  "readings": {
+    "blind_rows": 2280,
+    "ref_rows": 2280,
+    "header_match": true,
+    "blind_cols": [
+      "rule",
+      "queue",
+      "input_id",
+      "variant",
+      "history",
+      "delay",
+      "duration",
+      "status",
+      "state",
+      "N",
+      "P0",
+      "P1"
+    ],
+    "ref_cols": [
+      "rule",
+      "queue",
+      "input_id",
+      "variant",
+      "history",
+      "delay",
+      "duration",
+      "status",
+      "state",
+      "N",
+      "P0",
+      "P1"
+    ],
+    "diff_count": 0,
+    "first_diffs": []
+  },
+  "events": {
+    "blind_count": 126,
+    "ref_count": 126,
+    "exact_match": true,
+    "only_blind_count": 0,
+    "only_ref_count": 0,
+    "only_blind_sample": [],
+    "only_ref_sample": []
+  },
+  "trajectories": {
+    "blind_runs": 864,
+    "ref_runs": 864,
+    "total_A_cutoffs": 576,
+    "field_diff_count": 0,
+    "cutoff_diff_count": 0,
+    "witness_diff_count": 0,
+    "first_field_diffs": [],
+    "first_cutoff_diffs": [],
+    "first_witness_diffs": []
+  },
+  "edits": {
+    "blind_ledgers": 624,
+    "ref_ledgers": 624,
+    "total_ints": 3744,
+    "diff_count": 0,
+    "first_diffs": []
+  },
+  "apoptosis": {
+    "total_entries": 624,
+    "summary_diff_count": 0,
+    "summary_diffs": [],
+    "entry_diff_count": 0,
+    "first_entry_diffs": []
+  },
+  "tail_K": {
+    "diff_count": 0,
+    "diffs": []
+  },
+  "damage": {
+    "total_trials": 540,
+    "total_frames_ref": 75280,
+    "total_frames_blind": 75280,
+    "total_frames_compared": 75280,
+    "scalar_diff_count": 20,
+    "first_scalar_diffs": [
+      [
+        "S1b",
+        "A",
+        "r23",
+        "class_64",
+        "no_target",
+        null
+      ],
+      [
+        "S1b",
+        "A",
+        "r23",
+        "class_128",
+        "no_target",
+        null
+      ],
+      [
+        "S1b",
+        "A",
+        "r23",
+        "class_256",
+        "no_target",
+        null
+      ],
+      [
+        "S1b",
+        "C:r23",
+        "000",
+        "class_128",
+        "no_target",
+        null
+      ],
+      [
+        "S1b",
+        "C:r23",
+        "010",
+        "class_128",
+        "no_target",
+        null
+      ],
+      [
+        "S1f",
+        "A",
+        "r23",
+        "class_64",
+        "no_target",
+        null
+      ],
+      [
+        "S1f",
+        "A",
+        "r23",
+        "class_128",
+        "no_target",
+        null
+      ],
+      [
+        "S1f",
+        "A",
+        "r23",
+        "class_256",
+        "no_target",
+        null
+      ],
+      [
+        "S1f",
+        "C:r23",
+        "000",
+        "class_128",
+        "no_target",
+        null
+      ],
+      [
+        "S1f",
+        "C:r23",
+        "010",
+        "class_128",
+        "no_target",
+        null
+      ],
+      [
+        "S1h",
+        "A",
+        "r23",
+        "class_64",
+        "no_target",
+        null
+      ],
+      [
+        "S1h",
+        "A",
+        "r23",
+        "class_128",
+        "no_target",
+        null
+      ],
+      [
+        "S1h",
+        "A",
+        "r23",
+        "class_256",
+        "no_target",
+        null
+      ],
+      [
+        "S1h",
+        "C:r23",
+        "000",
+        "class_128",
+        "no_target",
+        null
+      ],
+      [
+        "S1h",
+        "C:r23",
+        "010",
+        "class_128",
+        "no_target",
+        null
+      ],
+      [
+        "S1g",
+        "A",
+        "r23",
+        "class_64",
+        "no_target",
+        null
+      ],
+      [
+        "S1g",
+        "A",
+        "r23",
+        "class_128",
+        "no_target",
+        null
+      ],
+      [
+        "S1g",
+        "A",
+        "r23",
+        "class_256",
+        "no_target",
+        null
+      ],
+      [
+        "S1g",
+        "C:r23",
+        "000",
+        "class_128",
+        "no_target",
+        null
+      ],
+      [
+        "S1g",
+        "C:r23",
+        "010",
+        "class_128",
+        "no_target",
+        null
+      ]
+    ],
+    "frame_diff_count": 0,
+    "first_frame_diffs": [],
+    "status_label_diff_count": 0,
+    "status_label_diffs": []
+  },
+  "identity_and_verdicts": {
+    "verdict_table": {
+      "S1b": {
+        "blind": {
+          "minimal": "FAIL",
+          "long_safety": "PARTIAL",
+          "memory": "PARTIAL",
+          "ablation": "PASS"
+        },
+        "ref": {
+          "seed": "FAIL",
+          "stability": "PARTIAL",
+          "memory": "PARTIAL",
+          "ablation": "PASS"
+        }
+      },
+      "S1f": {
+        "blind": {
+          "minimal": "FAIL",
+          "long_safety": "PARTIAL",
+          "memory": "PARTIAL",
+          "ablation": "PASS"
+        },
+        "ref": {
+          "seed": "FAIL",
+          "stability": "PARTIAL",
+          "memory": "PARTIAL",
+          "ablation": "PASS"
+        }
+      },
+      "S1h": {
+        "blind": {
+          "minimal": "FAIL",
+          "long_safety": "FAIL",
+          "memory": "PARTIAL",
+          "ablation": "PASS"
+        },
+        "ref": {
+          "seed": "FAIL",
+          "stability": "FAIL",
+          "memory": "PARTIAL",
+          "ablation": "PASS"
+        }
+      },
+      "S1g": {
+        "blind": {
+          "minimal": "FAIL",
+          "long_safety": "FAIL",
+          "memory": "PARTIAL",
+          "ablation": "PASS"
+        },
+        "ref": {
+          "seed": "FAIL",
+          "stability": "FAIL",
+          "memory": "PARTIAL",
+          "ablation": "PASS"
+        }
+      }
+    },
+    "verdict_diff_count": 0,
+    "verdict_diffs": [],
+    "identity_groups": 60,
+    "identity_diff_count": 0,
+    "identity_diffs": [],
+    "injured_summary_diff_count": 0,
+    "injured_summary_diffs": [],
+    "D_ablation_diff_count": 0,
+    "D_ablation_diffs": []
+  }
+}

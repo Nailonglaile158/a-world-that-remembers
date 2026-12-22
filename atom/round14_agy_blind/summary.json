@@ -1,0 +1,1374 @@
+{
+  "candidates": {
+    "S1b": {
+      "verdicts": {
+        "seed": "FAIL",
+        "stability": "PARTIAL",
+        "memory": "PARTIAL",
+        "ablation": "PASS"
+      },
+      "A": {
+        "natural_explosions": 0,
+        "unrepeated_30": 1,
+        "unrepeated_12": 1,
+        "classes_2048": {
+          "short_cycle": 22,
+          "living_folded": 14
+        }
+      },
+      "B": {
+        "natural_explosions": 0
+      },
+      "C": {
+        "identity": {
+          "N": {
+            "strict": 60,
+            "strict_rate": 0.5,
+            "fractional_rate": 0.6583333333333333,
+            "same": 105,
+            "clean_unique": 66,
+            "valid": 118
+          },
+          "P0": {
+            "strict": 67,
+            "strict_rate": 0.5583333333333333,
+            "fractional_rate": 0.725,
+            "same": 110,
+            "clean_unique": 73,
+            "valid": 118
+          },
+          "P1": {
+            "strict": 45,
+            "strict_rate": 0.375,
+            "fractional_rate": 0.5708333333333333,
+            "same": 109,
+            "clean_unique": 51,
+            "valid": 118
+          },
+          "J": {
+            "strict": 73,
+            "strict_rate": 0.6083333333333333,
+            "fractional_rate": 0.7583333333333333,
+            "same": 109,
+            "clean_unique": 78,
+            "valid": 118
+          }
+        },
+        "clean_mean_distinct": {
+          "N": 5.8,
+          "J": 6.533333333333333
+        },
+        "damaged_mean_distinct": {
+          "N": 5.333333333333333,
+          "J": 6.066666666666666
+        },
+        "amnesic_any": false
+      },
+      "D": {
+        "C_hit": {
+          "counts": {
+            "main": 11,
+            "freeze_inner": 1,
+            "no_growth": 11
+          },
+          "margin": 0
+        },
+        "living": {
+          "counts": {
+            "main": 11,
+            "freeze_inner": 0,
+            "no_growth": 0
+          },
+          "margin": 11
+        },
+        "live_local": {
+          "counts": {
+            "main": 1,
+            "freeze_inner": 0,
+            "no_growth": 0
+          },
+          "margin": 1
+        }
+      }
+    },
+    "P-M2": {
+      "verdicts": {
+        "seed": "FAIL",
+        "stability": "FAIL",
+        "memory": "FAIL",
+        "ablation": "FAIL"
+      },
+      "A": {
+        "natural_explosions": 13,
+        "unrepeated_30": 0,
+        "unrepeated_12": 0,
+        "classes_2048": {
+          "short_cycle": 22,
+          "runaway_explosion": 13,
+          "living_folded": 1
+        }
+      },
+      "B": {
+        "natural_explosions": 66
+      },
+      "C": {
+        "identity": {
+          "N": {
+            "strict": 0,
+            "strict_rate": 0.0,
+            "fractional_rate": 0.016666666666666666,
+            "same": 8,
+            "clean_unique": 0,
+            "valid": 8
+          },
+          "P0": {
+            "strict": 2,
+            "strict_rate": 0.016666666666666666,
+            "fractional_rate": 0.041666666666666664,
+            "same": 8,
+            "clean_unique": 2,
+            "valid": 8
+          },
+          "P1": {
+            "strict": 0,
+            "strict_rate": 0.0,
+            "fractional_rate": 0.008333333333333333,
+            "same": 8,
+            "clean_unique": 0,
+            "valid": 8
+          },
+          "J": {
+            "strict": 2,
+            "strict_rate": 0.016666666666666666,
+            "fractional_rate": 0.041666666666666664,
+            "same": 8,
+            "clean_unique": 2,
+            "valid": 8
+          }
+        },
+        "clean_mean_distinct": {
+          "N": 0.13333333333333333,
+          "J": 0.3333333333333333
+        },
+        "damaged_mean_distinct": {
+          "N": 0.13333333333333333,
+          "J": 0.3333333333333333
+        },
+        "amnesic_any": false
+      },
+      "D": {
+        "C_hit": {
+          "counts": {
+            "main": 0,
+            "freeze_inner": 5,
+            "no_growth": 14
+          },
+          "margin": -14
+        },
+        "living": {
+          "counts": {
+            "main": 2,
+            "freeze_inner": 0,
+            "no_growth": 14
+          },
+          "margin": -12
+        },
+        "live_local": {
+          "counts": {
+            "main": 0,
+            "freeze_inner": 0,
+            "no_growth": 0
+          },
+          "margin": 0
+        }
+      }
+    },
+    "P-M3": {
+      "verdicts": {
+        "seed": "FAIL",
+        "stability": "FAIL",
+        "memory": "FAIL",
+        "ablation": "FAIL"
+      },
+      "A": {
+        "natural_explosions": 5,
+        "unrepeated_30": 2,
+        "unrepeated_12": 2,
+        "classes_2048": {
+          "short_cycle": 17,
+          "living_folded": 14,
+          "runaway_explosion": 5
+        }
+      },
+      "B": {
+        "natural_explosions": 32
+      },
+      "C": {
+        "identity": {
+          "N": {
+            "strict": 26,
+            "strict_rate": 0.21666666666666667,
+            "fractional_rate": 0.35833333333333334,
+            "same": 72,
+            "clean_unique": 26,
+            "valid": 72
+          },
+          "P0": {
+            "strict": 39,
+            "strict_rate": 0.325,
+            "fractional_rate": 0.4583333333333333,
+            "same": 69,
+            "clean_unique": 39,
+            "valid": 72
+          },
+          "P1": {
+            "strict": 26,
+            "strict_rate": 0.21666666666666667,
+            "fractional_rate": 0.35833333333333334,
+            "same": 62,
+            "clean_unique": 26,
+            "valid": 64
+          },
+          "J": {
+            "strict": 34,
+            "strict_rate": 0.2833333333333333,
+            "fractional_rate": 0.4083333333333333,
+            "same": 61,
+            "clean_unique": 34,
+            "valid": 64
+          }
+        },
+        "clean_mean_distinct": {
+          "N": 2.8666666666666667,
+          "J": 3.2666666666666666
+        },
+        "damaged_mean_distinct": {
+          "N": 2.8666666666666667,
+          "J": 3.3333333333333335
+        },
+        "amnesic_any": false
+      },
+      "D": {
+        "C_hit": {
+          "counts": {
+            "main": 11,
+            "freeze_inner": 4,
+            "no_growth": 13
+          },
+          "margin": -2
+        },
+        "living": {
+          "counts": {
+            "main": 10,
+            "freeze_inner": 0,
+            "no_growth": 14
+          },
+          "margin": -4
+        },
+        "live_local": {
+          "counts": {
+            "main": 0,
+            "freeze_inner": 0,
+            "no_growth": 0
+          },
+          "margin": 0
+        }
+      }
+    },
+    "B-2B": {
+      "verdicts": {
+        "seed": "FAIL",
+        "stability": "PARTIAL",
+        "memory": "FAIL",
+        "ablation": "PARTIAL"
+      },
+      "A": {
+        "natural_explosions": 0,
+        "unrepeated_30": 0,
+        "unrepeated_12": 0,
+        "classes_2048": {
+          "short_cycle": 36
+        }
+      },
+      "B": {
+        "natural_explosions": 3
+      },
+      "C": {
+        "identity": {
+          "N": {
+            "strict": 36,
+            "strict_rate": 0.3,
+            "fractional_rate": 0.47777777777777775,
+            "same": 91,
+            "clean_unique": 42,
+            "valid": 100
+          },
+          "P0": {
+            "strict": 65,
+            "strict_rate": 0.5416666666666666,
+            "fractional_rate": 0.6583333333333333,
+            "same": 90,
+            "clean_unique": 77,
+            "valid": 100
+          },
+          "P1": {
+            "strict": 23,
+            "strict_rate": 0.19166666666666668,
+            "fractional_rate": 0.3423611111111111,
+            "same": 97,
+            "clean_unique": 29,
+            "valid": 100
+          },
+          "J": {
+            "strict": 66,
+            "strict_rate": 0.55,
+            "fractional_rate": 0.6666666666666666,
+            "same": 88,
+            "clean_unique": 77,
+            "valid": 100
+          }
+        },
+        "clean_mean_distinct": {
+          "N": 4.4,
+          "J": 6.2
+        },
+        "damaged_mean_distinct": {
+          "N": 1.7333333333333334,
+          "J": 3.0
+        },
+        "amnesic_any": false
+      },
+      "D": {
+        "C_hit": {
+          "counts": {
+            "main": 11,
+            "freeze_inner": 1,
+            "no_growth": 11
+          },
+          "margin": 0
+        },
+        "living": {
+          "counts": {
+            "main": 1,
+            "freeze_inner": 0,
+            "no_growth": 0
+          },
+          "margin": 1
+        },
+        "live_local": {
+          "counts": {
+            "main": 0,
+            "freeze_inner": 0,
+            "no_growth": 0
+          },
+          "margin": 0
+        }
+      }
+    }
+  },
+  "tail_NKU": {
+    "S1b": {
+      "count": 30,
+      "N_mean": 12.058072916666667,
+      "K_mean": 2.55390625,
+      "U_mean": 7.950260416666667
+    },
+    "P-M2": {
+      "count": 17,
+      "N_mean": 7.175091911764706,
+      "K_mean": 1.71875,
+      "U_mean": 4.737591911764706
+    },
+    "P-M3": {
+      "count": 25,
+      "N_mean": 16.59125,
+      "K_mean": 3.0340625,
+      "U_mean": 11.523125
+    },
+    "B-2B": {
+      "count": 30,
+      "N_mean": 14.325,
+      "K_mean": 2.566666666666667,
+      "U_mean": 10.191666666666666
+    }
+  },
+  "cycles_2048": {
+    "S1b": {
+      "living_folded_count": 14,
+      "distinct_cycles": 2,
+      "unrepeated_living": [
+        "r27"
+      ],
+      "cycles": [
+        {
+          "sha256": "dee13d63594f26fd825fb9d1864ba697fd80e2cf41f27325c4784eff1d0f593d",
+          "period": 169,
+          "members": [
+            "r11",
+            "r12",
+            "r18",
+            "r22",
+            "r25",
+            "r28",
+            "r30",
+            "r31",
+            "r32"
+          ]
+        },
+        {
+          "sha256": "14c326cc4ddad092d7d3e1c251d68d933315d84adc893c41e9000620b26943d0",
+          "period": 69,
+          "members": [
+            "r03",
+            "r19",
+            "r20",
+            "r24"
+          ]
+        }
+      ]
+    },
+    "P-M2": {
+      "living_folded_count": 1,
+      "distinct_cycles": 1,
+      "unrepeated_living": [],
+      "cycles": [
+        {
+          "sha256": "caf1b2ae76c702b63d5eff9471cbc8624e6502ac4ea449c009b0be9aa93375ec",
+          "period": 36,
+          "members": [
+            "r13"
+          ]
+        }
+      ]
+    },
+    "P-M3": {
+      "living_folded_count": 14,
+      "distinct_cycles": 1,
+      "unrepeated_living": [
+        "r28",
+        "r31"
+      ],
+      "cycles": [
+        {
+          "sha256": "07141cc714643a5a53e0504093fdda9f7675cbf551765257507fd69c06c569e4",
+          "period": 70,
+          "members": [
+            "r07",
+            "r08",
+            "r10",
+            "r11",
+            "r12",
+            "r13",
+            "r16",
+            "r17",
+            "r18",
+            "r21",
+            "r22",
+            "r23"
+          ]
+        }
+      ]
+    },
+    "B-2B": {
+      "living_folded_count": 0,
+      "distinct_cycles": 0,
+      "unrepeated_living": [],
+      "cycles": []
+    }
+  },
+  "b512_split": {
+    "S1b": {
+      "N": {
+        "unique": 66,
+        "collision": 22,
+        "merged": 32
+      },
+      "J": {
+        "unique": 78,
+        "collision": 10,
+        "merged": 32
+      },
+      "incomplete_groups": [],
+      "collision_members_N": [
+        [
+          "r18",
+          "100"
+        ],
+        [
+          "r18",
+          "101"
+        ],
+        [
+          "r18",
+          "110"
+        ],
+        [
+          "r18",
+          "111"
+        ],
+        [
+          "r27",
+          "100"
+        ],
+        [
+          "r27",
+          "101"
+        ],
+        [
+          "r27",
+          "110"
+        ],
+        [
+          "r27",
+          "111"
+        ],
+        [
+          "r29",
+          "000"
+        ],
+        [
+          "r29",
+          "001"
+        ],
+        [
+          "r29",
+          "010"
+        ],
+        [
+          "r29",
+          "011"
+        ],
+        [
+          "r29",
+          "100"
+        ],
+        [
+          "r29",
+          "101"
+        ],
+        [
+          "r29",
+          "110"
+        ],
+        [
+          "r29",
+          "111"
+        ],
+        [
+          "r30",
+          "100"
+        ],
+        [
+          "r30",
+          "101"
+        ],
+        [
+          "r30",
+          "110"
+        ],
+        [
+          "r30",
+          "111"
+        ],
+        [
+          "r31",
+          "110"
+        ],
+        [
+          "r31",
+          "111"
+        ]
+      ],
+      "collision_members_J": [
+        [
+          "r18",
+          "100"
+        ],
+        [
+          "r18",
+          "101"
+        ],
+        [
+          "r27",
+          "101"
+        ],
+        [
+          "r27",
+          "110"
+        ],
+        [
+          "r29",
+          "000"
+        ],
+        [
+          "r29",
+          "001"
+        ],
+        [
+          "r30",
+          "110"
+        ],
+        [
+          "r30",
+          "111"
+        ],
+        [
+          "r31",
+          "110"
+        ],
+        [
+          "r31",
+          "111"
+        ]
+      ],
+      "fate_of_s1b_N_collision": {
+        "collision": 22
+      },
+      "fate_of_fixed_24": {
+        "collision": 22,
+        "merged": 2
+      }
+    },
+    "P-M2": {
+      "N": {
+        "missing_state": 58,
+        "collision": 25,
+        "unique": 12,
+        "merged": 25
+      },
+      "J": {
+        "missing_state": 58,
+        "collision": 15,
+        "unique": 22,
+        "merged": 25
+      },
+      "incomplete_groups": [
+        "r18",
+        "r19",
+        "r20",
+        "r21",
+        "r22",
+        "r23",
+        "r24",
+        "r25",
+        "r26",
+        "r27",
+        "r28",
+        "r30",
+        "r31",
+        "r32"
+      ],
+      "collision_members_N": [
+        [
+          "r18",
+          "100"
+        ],
+        [
+          "r18",
+          "101"
+        ],
+        [
+          "r18",
+          "110"
+        ],
+        [
+          "r22",
+          "001"
+        ],
+        [
+          "r24",
+          "000"
+        ],
+        [
+          "r24",
+          "110"
+        ],
+        [
+          "r26",
+          "111"
+        ],
+        [
+          "r27",
+          "110"
+        ],
+        [
+          "r27",
+          "111"
+        ],
+        [
+          "r28",
+          "100"
+        ],
+        [
+          "r28",
+          "110"
+        ],
+        [
+          "r29",
+          "000"
+        ],
+        [
+          "r29",
+          "001"
+        ],
+        [
+          "r29",
+          "010"
+        ],
+        [
+          "r29",
+          "011"
+        ],
+        [
+          "r29",
+          "100"
+        ],
+        [
+          "r29",
+          "101"
+        ],
+        [
+          "r29",
+          "110"
+        ],
+        [
+          "r29",
+          "111"
+        ],
+        [
+          "r30",
+          "100"
+        ],
+        [
+          "r30",
+          "101"
+        ],
+        [
+          "r30",
+          "110"
+        ],
+        [
+          "r30",
+          "111"
+        ],
+        [
+          "r31",
+          "110"
+        ],
+        [
+          "r31",
+          "111"
+        ]
+      ],
+      "collision_members_J": [
+        [
+          "r18",
+          "100"
+        ],
+        [
+          "r18",
+          "101"
+        ],
+        [
+          "r22",
+          "001"
+        ],
+        [
+          "r27",
+          "110"
+        ],
+        [
+          "r27",
+          "111"
+        ],
+        [
+          "r28",
+          "100"
+        ],
+        [
+          "r28",
+          "110"
+        ],
+        [
+          "r29",
+          "000"
+        ],
+        [
+          "r29",
+          "001"
+        ],
+        [
+          "r29",
+          "010"
+        ],
+        [
+          "r29",
+          "011"
+        ],
+        [
+          "r29",
+          "110"
+        ],
+        [
+          "r29",
+          "111"
+        ],
+        [
+          "r31",
+          "110"
+        ],
+        [
+          "r31",
+          "111"
+        ]
+      ],
+      "fate_of_s1b_N_collision": {
+        "collision": 19,
+        "missing_state": 1,
+        "merged": 2
+      },
+      "fate_of_fixed_24": {
+        "collision": 19,
+        "missing_state": 1,
+        "merged": 4
+      }
+    },
+    "P-M3": {
+      "N": {
+        "unique": 50,
+        "missing_state": 8,
+        "collision": 34,
+        "merged": 26,
+        "missing_read": 2
+      },
+      "J": {
+        "unique": 67,
+        "missing_state": 8,
+        "collision": 16,
+        "missing_read": 3,
+        "merged": 26
+      },
+      "incomplete_groups": [
+        "r18",
+        "r19",
+        "r20",
+        "r21",
+        "r23",
+        "r24",
+        "r28"
+      ],
+      "collision_members_N": [
+        [
+          "r18",
+          "100"
+        ],
+        [
+          "r18",
+          "101"
+        ],
+        [
+          "r18",
+          "110"
+        ],
+        [
+          "r18",
+          "111"
+        ],
+        [
+          "r21",
+          "011"
+        ],
+        [
+          "r21",
+          "101"
+        ],
+        [
+          "r22",
+          "001"
+        ],
+        [
+          "r22",
+          "100"
+        ],
+        [
+          "r22",
+          "110"
+        ],
+        [
+          "r23",
+          "001"
+        ],
+        [
+          "r23",
+          "111"
+        ],
+        [
+          "r25",
+          "001"
+        ],
+        [
+          "r25",
+          "010"
+        ],
+        [
+          "r25",
+          "011"
+        ],
+        [
+          "r27",
+          "100"
+        ],
+        [
+          "r27",
+          "101"
+        ],
+        [
+          "r27",
+          "110"
+        ],
+        [
+          "r27",
+          "111"
+        ],
+        [
+          "r29",
+          "000"
+        ],
+        [
+          "r29",
+          "001"
+        ],
+        [
+          "r29",
+          "010"
+        ],
+        [
+          "r29",
+          "011"
+        ],
+        [
+          "r29",
+          "100"
+        ],
+        [
+          "r29",
+          "101"
+        ],
+        [
+          "r29",
+          "110"
+        ],
+        [
+          "r29",
+          "111"
+        ],
+        [
+          "r30",
+          "100"
+        ],
+        [
+          "r30",
+          "101"
+        ],
+        [
+          "r30",
+          "110"
+        ],
+        [
+          "r30",
+          "111"
+        ],
+        [
+          "r31",
+          "100"
+        ],
+        [
+          "r31",
+          "101"
+        ],
+        [
+          "r31",
+          "110"
+        ],
+        [
+          "r31",
+          "111"
+        ]
+      ],
+      "collision_members_J": [
+        [
+          "r18",
+          "110"
+        ],
+        [
+          "r18",
+          "111"
+        ],
+        [
+          "r21",
+          "011"
+        ],
+        [
+          "r21",
+          "101"
+        ],
+        [
+          "r22",
+          "100"
+        ],
+        [
+          "r22",
+          "110"
+        ],
+        [
+          "r23",
+          "001"
+        ],
+        [
+          "r23",
+          "111"
+        ],
+        [
+          "r25",
+          "010"
+        ],
+        [
+          "r25",
+          "011"
+        ],
+        [
+          "r27",
+          "100"
+        ],
+        [
+          "r27",
+          "101"
+        ],
+        [
+          "r27",
+          "110"
+        ],
+        [
+          "r27",
+          "111"
+        ],
+        [
+          "r29",
+          "110"
+        ],
+        [
+          "r29",
+          "111"
+        ]
+      ],
+      "fate_of_s1b_N_collision": {
+        "collision": 22
+      },
+      "fate_of_fixed_24": {
+        "collision": 24
+      }
+    },
+    "B-2B": {
+      "N": {
+        "unique": 45,
+        "collision": 52,
+        "merged": 22,
+        "missing_state": 1
+      },
+      "J": {
+        "unique": 82,
+        "collision": 15,
+        "merged": 22,
+        "missing_state": 1
+      },
+      "incomplete_groups": [
+        "r21"
+      ],
+      "collision_members_N": [
+        [
+          "r18",
+          "010"
+        ],
+        [
+          "r18",
+          "011"
+        ],
+        [
+          "r18",
+          "100"
+        ],
+        [
+          "r18",
+          "101"
+        ],
+        [
+          "r18",
+          "110"
+        ],
+        [
+          "r18",
+          "111"
+        ],
+        [
+          "r19",
+          "001"
+        ],
+        [
+          "r19",
+          "011"
+        ],
+        [
+          "r19",
+          "100"
+        ],
+        [
+          "r19",
+          "101"
+        ],
+        [
+          "r20",
+          "000"
+        ],
+        [
+          "r20",
+          "010"
+        ],
+        [
+          "r20",
+          "100"
+        ],
+        [
+          "r20",
+          "110"
+        ],
+        [
+          "r21",
+          "110"
+        ],
+        [
+          "r21",
+          "111"
+        ],
+        [
+          "r22",
+          "001"
+        ],
+        [
+          "r22",
+          "111"
+        ],
+        [
+          "r23",
+          "011"
+        ],
+        [
+          "r23",
+          "101"
+        ],
+        [
+          "r23",
+          "110"
+        ],
+        [
+          "r27",
+          "000"
+        ],
+        [
+          "r27",
+          "001"
+        ],
+        [
+          "r27",
+          "010"
+        ],
+        [
+          "r27",
+          "011"
+        ],
+        [
+          "r27",
+          "100"
+        ],
+        [
+          "r27",
+          "101"
+        ],
+        [
+          "r27",
+          "110"
+        ],
+        [
+          "r27",
+          "111"
+        ],
+        [
+          "r28",
+          "001"
+        ],
+        [
+          "r28",
+          "011"
+        ],
+        [
+          "r28",
+          "101"
+        ],
+        [
+          "r28",
+          "110"
+        ],
+        [
+          "r29",
+          "000"
+        ],
+        [
+          "r29",
+          "001"
+        ],
+        [
+          "r29",
+          "010"
+        ],
+        [
+          "r29",
+          "011"
+        ],
+        [
+          "r29",
+          "100"
+        ],
+        [
+          "r29",
+          "101"
+        ],
+        [
+          "r29",
+          "110"
+        ],
+        [
+          "r29",
+          "111"
+        ],
+        [
+          "r30",
+          "011"
+        ],
+        [
+          "r30",
+          "100"
+        ],
+        [
+          "r30",
+          "101"
+        ],
+        [
+          "r30",
+          "110"
+        ],
+        [
+          "r30",
+          "111"
+        ],
+        [
+          "r31",
+          "100"
+        ],
+        [
+          "r31",
+          "101"
+        ],
+        [
+          "r31",
+          "110"
+        ],
+        [
+          "r31",
+          "111"
+        ],
+        [
+          "r32",
+          "100"
+        ],
+        [
+          "r32",
+          "101"
+        ]
+      ],
+      "collision_members_J": [
+        [
+          "r18",
+          "010"
+        ],
+        [
+          "r18",
+          "011"
+        ],
+        [
+          "r18",
+          "100"
+        ],
+        [
+          "r18",
+          "101"
+        ],
+        [
+          "r20",
+          "010"
+        ],
+        [
+          "r20",
+          "110"
+        ],
+        [
+          "r29",
+          "000"
+        ],
+        [
+          "r29",
+          "001"
+        ],
+        [
+          "r30",
+          "110"
+        ],
+        [
+          "r30",
+          "111"
+        ],
+        [
+          "r31",
+          "100"
+        ],
+        [
+          "r31",
+          "101"
+        ],
+        [
+          "r31",
+          "110"
+        ],
+        [
+          "r31",
+          "111"
+        ],
+        [
+          "r32",
+          "101"
+        ]
+      ],
+      "fate_of_s1b_N_collision": {
+        "collision": 22
+      },
+      "fate_of_fixed_24": {
+        "collision": 24
+      }
+    }
+  },
+  "counts": {
+    "readings": 2280,
+    "events": 146,
+    "traces": 744,
+    "natural_edit_ledgers": 624,
+    "damage_frames_AC": 64660
+  }
+}

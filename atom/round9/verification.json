@@ -1,0 +1,161 @@
+{
+  "status": "passed",
+  "independent_reviewer": false,
+  "design_sha256": "1083e5cfd504021b2230cc32c95969fea297fc3ce4a6fbeb13aa232906c9bd59",
+  "implementation": "bracket strings, path-indexed simultaneous substitutions",
+  "cases": 2424,
+  "events": 273,
+  "traces": 864,
+  "damage_frames": 48404,
+  "readings": 2280,
+  "round8_G2b": {
+    "equal": true,
+    "checks": {
+      "inputs": true,
+      "cases.csv": true,
+      "readings.csv": true,
+      "trajectories_A": true,
+      "trajectories_B": true,
+      "trajectories_D": true,
+      "trajectories_full": true,
+      "details_A_damage": true,
+      "details_groups": true,
+      "details_D_pairs": true,
+      "details_full": true,
+      "events": true,
+      "summary_verdicts": true,
+      "summary_A": true,
+      "summary_B": true,
+      "summary_C": true,
+      "summary_D": true,
+      "summary_events": true,
+      "summary_full": true,
+      "diagnostics_summary": true
+    },
+    "cases": 606,
+    "readings": 570,
+    "events": [
+      {
+        "rule": "G2b",
+        "queue": "B",
+        "input_id": "r23",
+        "variant": "main",
+        "history": "001",
+        "route": "natural",
+        "time": 994,
+        "N": 128,
+        "K": 4,
+        "reason": "runaway_explosion"
+      },
+      {
+        "rule": "G2b",
+        "queue": "B",
+        "input_id": "r23",
+        "variant": "main",
+        "history": "011",
+        "route": "natural",
+        "time": 994,
+        "N": 128,
+        "K": 4,
+        "reason": "runaway_explosion"
+      },
+      {
+        "rule": "G2b",
+        "queue": "B",
+        "input_id": "r24",
+        "variant": "main",
+        "history": "110",
+        "route": "natural",
+        "time": 994,
+        "N": 128,
+        "K": 4,
+        "reason": "runaway_explosion"
+      },
+      {
+        "rule": "G2b",
+        "queue": "B",
+        "input_id": "r32",
+        "variant": "main",
+        "history": "110",
+        "route": "natural",
+        "time": 997,
+        "N": 129,
+        "K": 5,
+        "reason": "runaway_explosion"
+      },
+      {
+        "rule": "G2b",
+        "queue": "B",
+        "input_id": "r32",
+        "variant": "main",
+        "history": "111",
+        "route": "natural",
+        "time": 997,
+        "N": 129,
+        "K": 5,
+        "reason": "runaway_explosion"
+      }
+    ],
+    "identity": {
+      "N": {
+        "strict": 75,
+        "strict_rate": 0.625,
+        "ideal": false,
+        "fractional_rate": 0.7666666666666667,
+        "same": 118,
+        "clean_unique": 77,
+        "valid": 120,
+        "preserved": true,
+        "pass_line": true
+      },
+      "J": {
+        "strict": 82,
+        "strict_rate": 0.6833333333333333,
+        "ideal": false,
+        "fractional_rate": 0.8333333333333334,
+        "same": 118,
+        "clean_unique": 83,
+        "valid": 120,
+        "preserved": true,
+        "pass_line": true
+      }
+    },
+    "unrepeated": [
+      "r21",
+      "r22",
+      "r30"
+    ],
+    "verdicts": {
+      "seed": "FAIL",
+      "stability": "PARTIAL",
+      "memory": "PASS",
+      "ablation": "PASS"
+    }
+  },
+  "protected_unchanged": true,
+  "protected_files": 501,
+  "blind_files": [
+    "DESIGN.md",
+    "REVIEW.md",
+    "cases.csv",
+    "inputs.json"
+  ],
+  "blind_sha256": "37c970249505d069375ee8f42b8c7a32f8e7c61be27dd9b3feb3e634263c0316",
+  "hashes": {
+    "AGY-blind.zip": "37c970249505d069375ee8f42b8c7a32f8e7c61be27dd9b3feb3e634263c0316",
+    "DESIGN.md": "1083e5cfd504021b2230cc32c95969fea297fc3ce4a6fbeb13aa232906c9bd59",
+    "README.md": "d5b4dc1cb2a9e09e938ddebb8dcd978271477a04b2526db2715409812136111f",
+    "REVIEW.md": "50fecb051efeb05b1a5ab3b5e2041ee2068bd940b3c5d7f1288fed400eb9cab3",
+    "cases.csv": "9f8357f6d627157228b7aefa334b476bd38890370c0f77e42e9ec1a140203265",
+    "design.sha256": "95e46c4d5b4c058d5ac905a9150dcb5e10afff4efad1812bd07d00575bb31e32",
+    "diagnostics.json": "492c2766ffa68c847a0c61dab844a3c872662f1b22111e775a5bd1d0528ab2b1",
+    "experiment.py": "b64e535f08c0b4d719ae189171bb3584300bd63fb5c42482c1f390041adfa09f",
+    "inputs.json": "625017988b0abbc2df737415c4cd782f067b73a9d34deb54fa8cb2a59df98704",
+    "protected-after.json": "8199c14381e242fb5060a39601996d57a3f7402e7587c0296c651042a5f8cdc0",
+    "protected-before.json": "8199c14381e242fb5060a39601996d57a3f7402e7587c0296c651042a5f8cdc0",
+    "readings.csv": "bdca32108cf1b9087b85f8448f3c24212d5aa80b988ad7ceb7830fb3b6050a4c",
+    "summary.json": "013c29bb7c743e83b23f53dd3b8d779415e6fc19b9adcf68b1b5a69cf9820dfa",
+    "trajectories_summary.json": "95f485665428c5bedbdd8d4542c35193aecec6dbfe75373cda35c41ce1c05b48",
+    "verify.py": "539aad7cfd8d0bbcfe0c073820ace6449857d728ce3e8237a5be81229c33af0c"
+  }
+}

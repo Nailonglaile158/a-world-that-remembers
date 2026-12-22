@@ -1,0 +1,13 @@
+216 pivot cases, 20 mid/end pairs, 32 isolated death/pause tests passed
+S1b {'seed': 'FAIL', 'stability': 'PARTIAL', 'memory': 'PARTIAL', 'ablation': 'PASS'} Counter()
+S1f {'seed': 'FAIL', 'stability': 'PARTIAL', 'memory': 'PARTIAL', 'ablation': 'PASS'} Counter()
+S1h {'seed': 'FAIL', 'stability': 'FAIL', 'memory': 'PARTIAL', 'ablation': 'PASS'} Counter({'B/natural': 35, 'A/natural': 16, 'B/P0@1024': 6, 'B/P1@1024': 6})
+S1g {'seed': 'FAIL', 'stability': 'FAIL', 'memory': 'PARTIAL', 'ablation': 'PASS'} Counter({'B/natural': 35, 'A/natural': 16, 'B/P0@1024': 6, 'B/P1@1024': 6})
+164635faff5d4bb774ec456effb07a93e8a1eabf3a780c1337af81abb6910cd3 hand checks passed, protected files unchanged
+S1b independent bracket replay and verdicts passed
+S1f independent bracket replay and verdicts passed
+S1h independent bracket replay and verdicts passed
+Cross-check of both implementations: all labelled trees of 1..5 forks, 4 rules, main/skip/no_growth/no_growth+skip/freeze_inner matched 32360
+S1g independent bracket replay and verdicts passed
+Counter({'damage_frames': 83080, 'readings': 2280, 'traces': 864, 'natural_edit_ledgers': 624, 'pivot_checks': 216, 'isolated_checks': 32, 'hand_steps': 20}) matched round 11, protected files 606
+Repeat in memory matched all trajectories, readings, edits, death opportunities, events and details.

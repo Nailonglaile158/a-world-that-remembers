@@ -1,0 +1,117 @@
+{
+  "status": "passed",
+  "independent_reviewer": false,
+  "design_sha256": "164635faff5d4bb774ec456effb07a93e8a1eabf3a780c1337af81abb6910cd3",
+  "implementation": "bracket strings, path-indexed simultaneous substitutions",
+  "cases": 2424,
+  "events": 126,
+  "pivot_checks": 216,
+  "hand_steps": 20,
+  "isolated_checks": 32,
+  "natural_edit_ledgers": 624,
+  "traces": 864,
+  "damage_frames": 83080,
+  "readings": 2280,
+  "preflight": {
+    "first_stage_conservation": true,
+    "hand_table": true,
+    "death_and_pause": true
+  },
+  "round11_S1b": {
+    "equal": true,
+    "checks": {
+      "inputs": true,
+      "cases.csv": true,
+      "readings.csv": true,
+      "trajectories_A": true,
+      "trajectories_B": true,
+      "trajectories_D": true,
+      "trajectories_full": true,
+      "details_A_damage": true,
+      "details_groups": true,
+      "details_D_pairs": true,
+      "details_full": true,
+      "followup": true,
+      "events": true,
+      "summary_verdicts": true,
+      "summary_A": true,
+      "summary_B": true,
+      "summary_C": true,
+      "summary_D": true,
+      "summary_events": true,
+      "summary_full": true,
+      "diagnostics_summary": true,
+      "edits": true
+    },
+    "cases": 606,
+    "readings": 570,
+    "events": [],
+    "identity": {
+      "N": {
+        "strict": 60,
+        "strict_rate": 0.5,
+        "ideal": false,
+        "fractional_rate": 0.6583333333333333,
+        "same": 105,
+        "clean_unique": 66,
+        "valid": 118,
+        "preserved": true,
+        "pass_line": false
+      },
+      "J": {
+        "strict": 73,
+        "strict_rate": 0.6083333333333333,
+        "ideal": false,
+        "fractional_rate": 0.7583333333333333,
+        "same": 109,
+        "clean_unique": 78,
+        "valid": 118,
+        "preserved": true,
+        "pass_line": true
+      }
+    },
+    "unrepeated": [
+      "r27"
+    ],
+    "verdicts": {
+      "seed": "FAIL",
+      "stability": "PARTIAL",
+      "memory": "PARTIAL",
+      "ablation": "PASS"
+    }
+  },
+  "zero_initial_bits": true,
+  "damage_includes_bits": true,
+  "nonempty_invariant": true,
+  "disjoint_stage2": true,
+  "edit_ledgers_match": true,
+  "protected_unchanged": true,
+  "protected_files": 606,
+  "protected_rounds": 12,
+  "protected_blind_rounds": 11,
+  "opportunity_counts_match": true,
+  "blind_files": [
+    "DESIGN.md",
+    "REVIEW.md",
+    "cases.csv",
+    "inputs.json"
+  ],
+  "blind_sha256": "6c5c128b6ed364eaaf60f415e9c0140429f5e2aae9045eb1c60427184bca0821",
+  "hashes": {
+    "AGY-blind.zip": "6c5c128b6ed364eaaf60f415e9c0140429f5e2aae9045eb1c60427184bca0821",
+    "DESIGN.md": "164635faff5d4bb774ec456effb07a93e8a1eabf3a780c1337af81abb6910cd3",
+    "README.md": "4315d293ee1e9b06f86f206c620137d502a137833d26b3a0f46649c053be338b",
+    "REVIEW.md": "6340d99a8a862388da9337ba9db1e3098426efc52ee7e67036f61a58deaf575b",
+    "cases.csv": "8cb85b29918e459bb4f033dbe0cede514f5a5f6e9b13201abb4904245faa3e54",
+    "design.sha256": "662d03a6f15720dfdaa3954b98ced50aaf0dd9dad790db53b0571592f2edaa0b",
+    "diagnostics.json": "c0c0fa8118ed61f4d5732e32d5e2fbb356dbc6f4532ffaf7e3a80231bdf96175",
+    "experiment.py": "9ad82034bf60812899609be15385b3b2560a6617490d2412b9c1055da902003a",
+    "inputs.json": "8ed275d2b5b979b04b18dfd00945604a94d861c3a566f41af09fc4087c811abd",
+    "protected-after.json": "f4f63c996eada05097705a499390be6fce3def59e96c080dd4a687450f3ebf44",
+    "protected-before.json": "f4f63c996eada05097705a499390be6fce3def59e96c080dd4a687450f3ebf44",
+    "readings.csv": "d4ff6abb7bcfe9e0f184250f73e6d97bf93390597320431c20a1b84c7f569d15",
+    "summary.json": "fa9e86b528206d5bb617351d3bb238427429fe957816faf9186ab121a8e89d96",
+    "trajectories_summary.json": "e8503ab5bf8da09d2c2695789de5fc62726703d477d11dfdcf053e2bd2d43604",
+    "verify.py": "dd191551a3349529f63729853461713912a5ba80dbfebcadfb931eb387e59d48"
+  }
+}

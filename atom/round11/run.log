@@ -1,0 +1,25 @@
+64 pivot cases, ten mid/end pairs and both death foldbacks passed
+G2b {'seed': 'FAIL', 'stability': 'PARTIAL', 'memory': 'PASS', 'ablation': 'PASS'} Counter({'B/natural': 5})
+G4b {'seed': 'FAIL', 'stability': 'PARTIAL', 'memory': 'FAIL', 'ablation': 'FAIL'} Counter({'B/natural': 1})
+S1a {'seed': 'FAIL', 'stability': 'FAIL', 'memory': 'FAIL', 'ablation': 'FAIL'} Counter({'B/natural': 115, 'A/natural': 28})
+S1b {'seed': 'FAIL', 'stability': 'PARTIAL', 'memory': 'PARTIAL', 'ablation': 'PASS'} Counter()
+a999a97a3be70e130bdb2ac43f7c38edcf62d6cb063898d11a75dd39ea09faf6 hand checks passed, protected files unchanged
+G2b independent bracket replay and verdicts passed
+G4b independent bracket replay and verdicts passed
+S1a independent bracket replay and verdicts passed
+S1b independent bracket replay and verdicts passed
+Counter({'damage_frames': 65935, 'readings': 2280, 'traces': 864, 'natural_edit_ledgers': 624}) matched round 10, protected files 559
+Repeat after report annotations
+64 pivot cases, ten mid/end pairs and both death foldbacks passed
+G2b {'seed': 'FAIL', 'stability': 'PARTIAL', 'memory': 'PASS', 'ablation': 'PASS'} Counter({'B/natural': 5})
+G4b {'seed': 'FAIL', 'stability': 'PARTIAL', 'memory': 'FAIL', 'ablation': 'FAIL'} Counter({'B/natural': 1})
+S1a {'seed': 'FAIL', 'stability': 'FAIL', 'memory': 'FAIL', 'ablation': 'FAIL'} Counter({'B/natural': 115, 'A/natural': 28})
+S1b {'seed': 'FAIL', 'stability': 'PARTIAL', 'memory': 'PARTIAL', 'ablation': 'PASS'} Counter()
+a999a97a3be70e130bdb2ac43f7c38edcf62d6cb063898d11a75dd39ea09faf6 hand checks passed, protected files unchanged
+Identical input, measurement, diagnostic, design and package hashes
+All labelled ordered trees with 1..5 forks, both S1 rules, main/skip/no_growth/no_growth+skip/freeze_inner. Matched full outputs, counts and ledgers: 16180
+G2b independent bracket replay and verdicts passed
+G4b independent bracket replay and verdicts passed
+S1a independent bracket replay and verdicts passed
+S1b independent bracket replay and verdicts passed
+Counter({'damage_frames': 65935, 'readings': 2280, 'traces': 864, 'natural_edit_ledgers': 624}) matched round 10, protected files 559

@@ -1,0 +1,245 @@
+{
+  "input_failures": [],
+  "readings_rows": 2280,
+  "trajectories_count": 864,
+  "total_explosions": 319,
+  "verdicts": {
+    "G2b": {
+      "minimal": "FAIL",
+      "long_safety": "PARTIAL",
+      "memory": "PASS",
+      "ablation": "PASS"
+    },
+    "G2c": {
+      "minimal": "FAIL",
+      "long_safety": "FAIL",
+      "memory": "PASS",
+      "ablation": "PASS"
+    },
+    "G2d": {
+      "minimal": "FAIL",
+      "long_safety": "FAIL",
+      "memory": "FAIL",
+      "ablation": "FAIL"
+    },
+    "G2e": {
+      "minimal": "FAIL",
+      "long_safety": "FAIL",
+      "memory": "FAIL",
+      "ablation": "FAIL"
+    }
+  },
+  "rules": {
+    "G2b": {
+      "a_natural_explosions": 0,
+      "b_natural_explosions": 5,
+      "unrepeated_30": 3,
+      "unrepeated_12": 3,
+      "classes_2048": {
+        "short_cycle": 18,
+        "living_folded": 17,
+        "unresolved": 1
+      },
+      "injured": {
+        "N": {
+          "strict_hits": 75,
+          "shared_hits": 92.0,
+          "clean_mean_distinct": 6.266666666666667,
+          "damaged_mean_distinct": 6.266666666666667,
+          "amnesic_self_heal_groups": 0,
+          "ref_complete_groups": 15,
+          "inj_complete_groups": 15
+        },
+        "J": {
+          "strict_hits": 82,
+          "shared_hits": 100.0,
+          "clean_mean_distinct": 6.733333333333333,
+          "damaged_mean_distinct": 6.733333333333333,
+          "amnesic_self_heal_groups": 0,
+          "ref_complete_groups": 15,
+          "inj_complete_groups": 15
+        }
+      },
+      "ablation": {
+        "main": {
+          "C_hit": 11,
+          "living_512": 14,
+          "loc_64": 0
+        },
+        "freeze_inner": {
+          "C_hit": 1,
+          "living_512": 0,
+          "loc_64": 0
+        },
+        "no_growth": {
+          "C_hit": 13,
+          "living_512": 10,
+          "loc_64": 0
+        }
+      },
+      "ablation_diffs": {
+        "C_hit": -2,
+        "living_512": 4,
+        "loc_64": 0
+      }
+    },
+    "G2c": {
+      "a_natural_explosions": 1,
+      "b_natural_explosions": 2,
+      "unrepeated_30": 2,
+      "unrepeated_12": 2,
+      "classes_2048": {
+        "short_cycle": 17,
+        "frozen": 1,
+        "living_folded": 16,
+        "unresolved": 1,
+        "runaway_explosion": 1
+      },
+      "injured": {
+        "N": {
+          "strict_hits": 76,
+          "shared_hits": 94.0,
+          "clean_mean_distinct": 6.266666666666667,
+          "damaged_mean_distinct": 6.266666666666667,
+          "amnesic_self_heal_groups": 0,
+          "ref_complete_groups": 15,
+          "inj_complete_groups": 15
+        },
+        "J": {
+          "strict_hits": 80,
+          "shared_hits": 100.0,
+          "clean_mean_distinct": 6.666666666666667,
+          "damaged_mean_distinct": 6.666666666666667,
+          "amnesic_self_heal_groups": 0,
+          "ref_complete_groups": 15,
+          "inj_complete_groups": 15
+        }
+      },
+      "ablation": {
+        "main": {
+          "C_hit": 13,
+          "living_512": 14,
+          "loc_64": 0
+        },
+        "freeze_inner": {
+          "C_hit": 1,
+          "living_512": 0,
+          "loc_64": 0
+        },
+        "no_growth": {
+          "C_hit": 13,
+          "living_512": 10,
+          "loc_64": 0
+        }
+      },
+      "ablation_diffs": {
+        "C_hit": 0,
+        "living_512": 4,
+        "loc_64": 0
+      }
+    },
+    "G2d": {
+      "a_natural_explosions": 33,
+      "b_natural_explosions": 120,
+      "unrepeated_30": 0,
+      "unrepeated_12": 0,
+      "classes_2048": {
+        "runaway_explosion": 33,
+        "short_cycle": 3
+      },
+      "injured": {
+        "N": {
+          "strict_hits": 0,
+          "shared_hits": 0,
+          "clean_mean_distinct": 0.0,
+          "damaged_mean_distinct": 0.0,
+          "amnesic_self_heal_groups": 0,
+          "ref_complete_groups": 0,
+          "inj_complete_groups": 0
+        },
+        "J": {
+          "strict_hits": 0,
+          "shared_hits": 0,
+          "clean_mean_distinct": 0.0,
+          "damaged_mean_distinct": 0.0,
+          "amnesic_self_heal_groups": 0,
+          "ref_complete_groups": 0,
+          "inj_complete_groups": 0
+        }
+      },
+      "ablation": {
+        "main": {
+          "C_hit": 0,
+          "living_512": 0,
+          "loc_64": 0
+        },
+        "freeze_inner": {
+          "C_hit": 1,
+          "living_512": 0,
+          "loc_64": 0
+        },
+        "no_growth": {
+          "C_hit": 13,
+          "living_512": 10,
+          "loc_64": 0
+        }
+      },
+      "ablation_diffs": {
+        "C_hit": -13,
+        "living_512": -10,
+        "loc_64": 0
+      }
+    },
+    "G2e": {
+      "a_natural_explosions": 36,
+      "b_natural_explosions": 120,
+      "unrepeated_30": 0,
+      "unrepeated_12": 0,
+      "classes_2048": {
+        "runaway_explosion": 36
+      },
+      "injured": {
+        "N": {
+          "strict_hits": 0,
+          "shared_hits": 0,
+          "clean_mean_distinct": 0.0,
+          "damaged_mean_distinct": 0.0,
+          "amnesic_self_heal_groups": 0,
+          "ref_complete_groups": 0,
+          "inj_complete_groups": 0
+        },
+        "J": {
+          "strict_hits": 0,
+          "shared_hits": 0,
+          "clean_mean_distinct": 0.0,
+          "damaged_mean_distinct": 0.0,
+          "amnesic_self_heal_groups": 0,
+          "ref_complete_groups": 0,
+          "inj_complete_groups": 0
+        }
+      },
+      "ablation": {
+        "main": {
+          "C_hit": 0,
+          "living_512": 0,
+          "loc_64": 0
+        },
+        "freeze_inner": {
+          "C_hit": 8,
+          "living_512": 0,
+          "loc_64": 0
+        },
+        "no_growth": {
+          "C_hit": 14,
+          "living_512": 15,
+          "loc_64": 0
+        }
+      },
+      "ablation_diffs": {
+        "C_hit": -14,
+        "living_512": -15,
+        "loc_64": 0
+      }
+    }
+  }
+}

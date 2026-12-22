@@ -1,0 +1,6 @@
+3 x 216 pivots, 24 hand frames and 24 isolated checks passed
+S1b {'seed': 'FAIL', 'stability': 'PARTIAL', 'memory': 'PARTIAL', 'ablation': 'PASS'} Counter()
+P-M2 {'seed': 'FAIL', 'stability': 'FAIL', 'memory': 'FAIL', 'ablation': 'FAIL'} Counter({'B/natural': 66, 'A/natural': 13, 'C/damage': 5, 'A/damage': 1})
+P-M3 {'seed': 'FAIL', 'stability': 'FAIL', 'memory': 'FAIL', 'ablation': 'FAIL'} Counter({'B/natural': 32, 'C/damage': 8, 'A/natural': 5, 'B/P0@512': 2, 'C/natural_read': 2, 'C/P0@512': 2, 'A/damage': 2, 'B/P1@512': 1, 'C/P1@512': 1})
+B-2B {'seed': 'FAIL', 'stability': 'PARTIAL', 'memory': 'FAIL', 'ablation': 'PARTIAL'} Counter({'B/natural': 3, 'C/natural_read': 1, 'C/P0@512': 1, 'C/P1@512': 1})
+1aa1eb0804fb8af81bd7f23d35a3dc20f899c141719fd56fa40776ab627fa81e hand checks passed, protected files unchanged

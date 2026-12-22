@@ -1,0 +1,1370 @@
+{
+  "readings": {
+    "blind_rows": 2280,
+    "ref_rows": 2280,
+    "header_match": true,
+    "diff_count": 293,
+    "first_diffs": [
+      [
+        570,
+        "P-M2",
+        "B",
+        "r18",
+        "main",
+        "000",
+        "status",
+        "runaway_explosion",
+        "exploded_before_delay"
+      ],
+      [
+        571,
+        "P-M2",
+        "B",
+        "r18",
+        "main",
+        "000",
+        "status",
+        "runaway_explosion",
+        "exploded_before_delay"
+      ],
+      [
+        572,
+        "P-M2",
+        "B",
+        "r18",
+        "main",
+        "000",
+        "status",
+        "runaway_explosion",
+        "exploded_before_delay"
+      ],
+      [
+        573,
+        "P-M2",
+        "C",
+        "r18",
+        "main",
+        "000",
+        "status",
+        "exploded_before_damage",
+        "exploded_before_delay"
+      ],
+      [
+        574,
+        "P-M2",
+        "B",
+        "r18",
+        "main",
+        "001",
+        "status",
+        "runaway_explosion",
+        "exploded_before_delay"
+      ],
+      [
+        575,
+        "P-M2",
+        "B",
+        "r18",
+        "main",
+        "001",
+        "status",
+        "runaway_explosion",
+        "exploded_before_delay"
+      ],
+      [
+        576,
+        "P-M2",
+        "B",
+        "r18",
+        "main",
+        "001",
+        "status",
+        "runaway_explosion",
+        "exploded_before_delay"
+      ],
+      [
+        577,
+        "P-M2",
+        "C",
+        "r18",
+        "main",
+        "001",
+        "status",
+        "exploded_before_damage",
+        "exploded_before_delay"
+      ],
+      [
+        579,
+        "P-M2",
+        "B",
+        "r18",
+        "main",
+        "010",
+        "status",
+        "runaway_explosion",
+        "exploded_before_delay"
+      ],
+      [
+        580,
+        "P-M2",
+        "B",
+        "r18",
+        "main",
+        "010",
+        "status",
+        "runaway_explosion",
+        "exploded_before_delay"
+      ],
+      [
+        581,
+        "P-M2",
+        "C",
+        "r18",
+        "main",
+        "010",
+        "status",
+        "runaway_explosion",
+        "exploded_before_delay"
+      ],
+      [
+        583,
+        "P-M2",
+        "B",
+        "r18",
+        "main",
+        "011",
+        "status",
+        "runaway_explosion",
+        "exploded_before_delay"
+      ],
+      [
+        584,
+        "P-M2",
+        "B",
+        "r18",
+        "main",
+        "011",
+        "status",
+        "runaway_explosion",
+        "exploded_before_delay"
+      ],
+      [
+        585,
+        "P-M2",
+        "C",
+        "r18",
+        "main",
+        "011",
+        "status",
+        "runaway_explosion",
+        "exploded_before_delay"
+      ],
+      [
+        598,
+        "P-M2",
+        "B",
+        "r18",
+        "main",
+        "111",
+        "status",
+        "runaway_explosion",
+        "exploded_before_delay"
+      ],
+      [
+        599,
+        "P-M2",
+        "B",
+        "r18",
+        "main",
+        "111",
+        "status",
+        "runaway_explosion",
+        "exploded_before_delay"
+      ],
+      [
+        600,
+        "P-M2",
+        "B",
+        "r18",
+        "main",
+        "111",
+        "status",
+        "runaway_explosion",
+        "exploded_before_delay"
+      ],
+      [
+        601,
+        "P-M2",
+        "C",
+        "r18",
+        "main",
+        "111",
+        "status",
+        "exploded_before_damage",
+        "exploded_before_delay"
+      ],
+      [
+        602,
+        "P-M2",
+        "D",
+        "r18",
+        "main",
+        "000",
+        "status",
+        "runaway_explosion",
+        "exploded_before_delay"
+      ],
+      [
+        603,
+        "P-M2",
+        "D",
+        "r18",
+        "main",
+        "001",
+        "status",
+        "runaway_explosion",
+        "exploded_before_delay"
+      ]
+    ]
+  },
+  "events": {
+    "blind_count": 146,
+    "ref_count": 146,
+    "exact_match": false,
+    "only_blind_count": 3,
+    "only_ref_count": 3,
+    "only_blind_sample": [
+      [
+        "P-M3",
+        "C",
+        "r21",
+        "main",
+        "110",
+        "N@512",
+        535,
+        128,
+        4,
+        "runaway_explosion"
+      ],
+      [
+        "P-M3",
+        "C",
+        "r23",
+        "main",
+        "100",
+        "N@512",
+        535,
+        128,
+        4,
+        "runaway_explosion"
+      ],
+      [
+        "B-2B",
+        "C",
+        "r21",
+        "main",
+        "001",
+        "N@512",
+        516,
+        129,
+        21,
+        "runaway_explosion"
+      ]
+    ],
+    "only_ref_sample": [
+      [
+        "P-M3",
+        "C",
+        "r21",
+        "main",
+        "110",
+        "natural_read",
+        535,
+        128,
+        4,
+        "runaway_explosion"
+      ],
+      [
+        "P-M3",
+        "C",
+        "r23",
+        "main",
+        "100",
+        "natural_read",
+        535,
+        128,
+        4,
+        "runaway_explosion"
+      ],
+      [
+        "B-2B",
+        "C",
+        "r21",
+        "main",
+        "001",
+        "natural_read",
+        516,
+        129,
+        21,
+        "runaway_explosion"
+      ]
+    ]
+  },
+  "trajectories": {
+    "total_runs": 744,
+    "total_A_cutoffs": 576,
+    "field_diff_count": 2442,
+    "cutoff_diff_count": 0,
+    "witness_diff_count": 0,
+    "first_field_diffs": [
+      [
+        "S1b",
+        "A",
+        "s00",
+        "base",
+        "exploded",
+        null,
+        false
+      ],
+      [
+        "S1b",
+        "A",
+        "s00",
+        "base",
+        "N_series",
+        "len=2049",
+        "len=36"
+      ],
+      [
+        "S1b",
+        "A",
+        "s00",
+        "base",
+        "K_series",
+        "len=2049",
+        "len=32"
+      ],
+      [
+        "S1b",
+        "A",
+        "s01",
+        "base",
+        "exploded",
+        null,
+        false
+      ],
+      [
+        "S1b",
+        "A",
+        "s01",
+        "base",
+        "N_series",
+        "len=2049",
+        "len=32"
+      ],
+      [
+        "S1b",
+        "A",
+        "s01",
+        "base",
+        "K_series",
+        "len=2049",
+        "len=32"
+      ],
+      [
+        "S1b",
+        "A",
+        "s02",
+        "base",
+        "exploded",
+        null,
+        false
+      ],
+      [
+        "S1b",
+        "A",
+        "s02",
+        "base",
+        "N_series",
+        "len=2049",
+        "len=32"
+      ],
+      [
+        "S1b",
+        "A",
+        "s02",
+        "base",
+        "K_series",
+        "len=2049",
+        "len=32"
+      ],
+      [
+        "S1b",
+        "A",
+        "s03",
+        "base",
+        "exploded",
+        null,
+        false
+      ],
+      [
+        "S1b",
+        "A",
+        "s03",
+        "base",
+        "N_series",
+        "len=2049",
+        "len=44"
+      ],
+      [
+        "S1b",
+        "A",
+        "s03",
+        "base",
+        "K_series",
+        "len=2049",
+        "len=32"
+      ],
+      [
+        "S1b",
+        "A",
+        "s04",
+        "base",
+        "exploded",
+        null,
+        false
+      ],
+      [
+        "S1b",
+        "A",
+        "s04",
+        "base",
+        "N_series",
+        "len=2049",
+        "len=32"
+      ],
+      [
+        "S1b",
+        "A",
+        "s04",
+        "base",
+        "K_series",
+        "len=2049",
+        "len=32"
+      ]
+    ],
+    "first_cutoff_diffs": [],
+    "first_witness_diffs": []
+  },
+  "edits": {
+    "total_ledgers": 624,
+    "total_ints": 3744,
+    "diff_count": 0,
+    "first_diffs": []
+  },
+  "damage": {
+    "total_trials": 540,
+    "total_frames_blind": 64660,
+    "total_frames_ref": 64660,
+    "scalar_diff_count": 204,
+    "first_scalar_diffs": [
+      [
+        "S1b",
+        "A",
+        "r18",
+        "target",
+        [
+          "00101",
+          1,
+          5
+        ],
+        [
+          "00101",
+          1,
+          5,
+          0
+        ]
+      ],
+      [
+        "S1b",
+        "A",
+        "r19",
+        "target",
+        [
+          "1011",
+          1,
+          4
+        ],
+        [
+          "1011",
+          1,
+          4,
+          0
+        ]
+      ],
+      [
+        "S1b",
+        "A",
+        "r20",
+        "target",
+        [
+          "10111",
+          1,
+          5
+        ],
+        [
+          "10111",
+          1,
+          5,
+          0
+        ]
+      ],
+      [
+        "S1b",
+        "A",
+        "r21",
+        "target",
+        [
+          "1001",
+          1,
+          4
+        ],
+        [
+          "1001",
+          1,
+          4,
+          0
+        ]
+      ],
+      [
+        "S1b",
+        "A",
+        "r22",
+        "target",
+        [
+          "0101",
+          1,
+          4
+        ],
+        [
+          "0101",
+          1,
+          4,
+          0
+        ]
+      ],
+      [
+        "S1b",
+        "A",
+        "r23",
+        "collapse",
+        false,
+        null
+      ],
+      [
+        "S1b",
+        "A",
+        "r23",
+        "surface_steps",
+        0,
+        null
+      ],
+      [
+        "S1b",
+        "A",
+        "r24",
+        "target",
+        [
+          "0001",
+          1,
+          4
+        ],
+        [
+          "0001",
+          1,
+          4,
+          0
+        ]
+      ],
+      [
+        "S1b",
+        "A",
+        "r25",
+        "target",
+        [
+          "01001",
+          1,
+          5
+        ],
+        [
+          "01001",
+          1,
+          5,
+          0
+        ]
+      ],
+      [
+        "S1b",
+        "A",
+        "r26",
+        "target",
+        [
+          "0001",
+          1,
+          4
+        ],
+        [
+          "0001",
+          1,
+          4,
+          0
+        ]
+      ],
+      [
+        "S1b",
+        "A",
+        "r27",
+        "target",
+        [
+          "0000111111101",
+          1,
+          13
+        ],
+        [
+          "0000111111101",
+          1,
+          13,
+          0
+        ]
+      ],
+      [
+        "S1b",
+        "A",
+        "r28",
+        "target",
+        [
+          "110001",
+          1,
+          6
+        ],
+        [
+          "110001",
+          1,
+          6,
+          0
+        ]
+      ],
+      [
+        "S1b",
+        "A",
+        "r29",
+        "target",
+        [
+          "11001",
+          1,
+          5
+        ],
+        [
+          "11001",
+          1,
+          5,
+          0
+        ]
+      ],
+      [
+        "S1b",
+        "A",
+        "r30",
+        "target",
+        [
+          "10011",
+          1,
+          5
+        ],
+        [
+          "10011",
+          1,
+          5,
+          0
+        ]
+      ],
+      [
+        "S1b",
+        "A",
+        "r31",
+        "target",
+        [
+          "0001",
+          0,
+          4
+        ],
+        [
+          "0001",
+          0,
+          4,
+          0
+        ]
+      ]
+    ],
+    "frame_diff_count": 0,
+    "first_frame_diffs": [],
+    "status_label_diff_count": 17,
+    "status_label_diffs": [
+      [
+        "P-M2",
+        "A",
+        "r30",
+        "ok",
+        "runaway_explosion"
+      ],
+      [
+        "P-M2",
+        "C:r18",
+        "010",
+        "ok",
+        "runaway_explosion"
+      ],
+      [
+        "P-M2",
+        "C:r18",
+        "011",
+        "ok",
+        "runaway_explosion"
+      ],
+      [
+        "P-M2",
+        "C:r20",
+        "100",
+        "ok",
+        "runaway_explosion"
+      ],
+      [
+        "P-M2",
+        "C:r25",
+        "111",
+        "ok",
+        "runaway_explosion"
+      ],
+      [
+        "P-M2",
+        "C:r30",
+        "000",
+        "ok",
+        "runaway_explosion"
+      ],
+      [
+        "P-M3",
+        "A",
+        "r24",
+        "ok",
+        "runaway_explosion"
+      ],
+      [
+        "P-M3",
+        "A",
+        "r27",
+        "ok",
+        "runaway_explosion"
+      ],
+      [
+        "P-M3",
+        "C:r18",
+        "011",
+        "ok",
+        "runaway_explosion"
+      ],
+      [
+        "P-M3",
+        "C:r20",
+        "101",
+        "ok",
+        "runaway_explosion"
+      ]
+    ]
+  },
+  "identity_D_verdicts": {
+    "verdict_diff_count": 0,
+    "verdict_diffs": [],
+    "identity_groups": 60,
+    "identity_diff_count": 86,
+    "identity_diffs": [
+      [
+        "P-M2",
+        "r18",
+        "N",
+        [
+          0,
+          0.0,
+          0
+        ],
+        [
+          0,
+          0.0,
+          3
+        ]
+      ],
+      [
+        "P-M2",
+        "r18",
+        "P0",
+        [
+          0,
+          0.0,
+          0
+        ],
+        [
+          0,
+          0.0,
+          3
+        ]
+      ],
+      [
+        "P-M2",
+        "r18",
+        "P1",
+        [
+          0,
+          0.0,
+          0
+        ],
+        [
+          0,
+          0.0,
+          3
+        ]
+      ],
+      [
+        "P-M2",
+        "r18",
+        "J",
+        [
+          0,
+          0.0,
+          0
+        ],
+        [
+          0,
+          0.0,
+          3
+        ]
+      ],
+      [
+        "P-M2",
+        "r19",
+        "N",
+        [
+          0,
+          0.0,
+          0
+        ],
+        [
+          0,
+          0.0,
+          3
+        ]
+      ],
+      [
+        "P-M2",
+        "r19",
+        "P0",
+        [
+          0,
+          0.0,
+          0
+        ],
+        [
+          0,
+          0.0,
+          3
+        ]
+      ],
+      [
+        "P-M2",
+        "r19",
+        "P1",
+        [
+          0,
+          0.0,
+          0
+        ],
+        [
+          0,
+          0.0,
+          3
+        ]
+      ],
+      [
+        "P-M2",
+        "r19",
+        "J",
+        [
+          0,
+          0.0,
+          0
+        ],
+        [
+          0,
+          0.0,
+          3
+        ]
+      ],
+      [
+        "P-M2",
+        "r20",
+        "N",
+        [
+          0,
+          0.0,
+          0
+        ],
+        [
+          0,
+          0.0,
+          3
+        ]
+      ],
+      [
+        "P-M2",
+        "r20",
+        "P0",
+        [
+          0,
+          0.0,
+          0
+        ],
+        [
+          0,
+          0.0,
+          3
+        ]
+      ],
+      [
+        "P-M2",
+        "r20",
+        "P1",
+        [
+          0,
+          0.0,
+          0
+        ],
+        [
+          0,
+          0.0,
+          3
+        ]
+      ],
+      [
+        "P-M2",
+        "r20",
+        "J",
+        [
+          0,
+          0.0,
+          0
+        ],
+        [
+          0,
+          0.0,
+          3
+        ]
+      ],
+      [
+        "P-M2",
+        "r21",
+        "N",
+        [
+          0,
+          0.0,
+          0
+        ],
+        [
+          0,
+          0.0,
+          4
+        ]
+      ],
+      [
+        "P-M2",
+        "r21",
+        "P0",
+        [
+          0,
+          0.0,
+          0
+        ],
+        [
+          0,
+          0.0,
+          4
+        ]
+      ],
+      [
+        "P-M2",
+        "r21",
+        "P1",
+        [
+          0,
+          0.0,
+          0
+        ],
+        [
+          0,
+          0.0,
+          4
+        ]
+      ]
+    ],
+    "D_diff_count": 16,
+    "D_diffs": [
+      [
+        "S1b",
+        "D_pairs:r23/main",
+        {
+          "C": 18,
+          "C_hit": true,
+          "living": false,
+          "live_local": false,
+          "damage_class": null,
+          "spread_64": null
+        },
+        {
+          "C": 18,
+          "C_hit": true,
+          "living": false,
+          "live_local": false,
+          "damage_class": "no_target",
+          "spread_64": null
+        }
+      ],
+      [
+        "P-M2",
+        "D_pairs:r18/main",
+        {
+          "C": 0,
+          "C_hit": false,
+          "living": false,
+          "live_local": false,
+          "damage_class": null,
+          "spread_64": null
+        },
+        {
+          "C": null,
+          "C_hit": false,
+          "living": false,
+          "live_local": false,
+          "damage_class": "exploded_before_damage",
+          "spread_64": null
+        }
+      ],
+      [
+        "P-M2",
+        "D_pairs:r19/main",
+        {
+          "C": 0,
+          "C_hit": false,
+          "living": false,
+          "live_local": false,
+          "damage_class": null,
+          "spread_64": null
+        },
+        {
+          "C": null,
+          "C_hit": false,
+          "living": false,
+          "live_local": false,
+          "damage_class": "exploded_before_damage",
+          "spread_64": null
+        }
+      ],
+      [
+        "P-M2",
+        "D_pairs:r20/main",
+        {
+          "C": 0,
+          "C_hit": false,
+          "living": true,
+          "live_local": false,
+          "damage_class": "self_healed_64",
+          "spread_64": 0.0
+        },
+        {
+          "C": null,
+          "C_hit": false,
+          "living": true,
+          "live_local": false,
+          "damage_class": "self_healed_64",
+          "spread_64": 0.0
+        }
+      ],
+      [
+        "P-M2",
+        "D_pairs:r24/main",
+        {
+          "C": 0,
+          "C_hit": false,
+          "living": false,
+          "live_local": false,
+          "damage_class": "chaotic_blender_64",
+          "spread_64": 0.9090909090909091
+        },
+        {
+          "C": null,
+          "C_hit": false,
+          "living": false,
+          "live_local": false,
+          "damage_class": "chaotic_blender_64",
+          "spread_64": 0.9090909090909091
+        }
+      ],
+      [
+        "P-M2",
+        "D_pairs:r25/main",
+        {
+          "C": 0,
+          "C_hit": false,
+          "living": false,
+          "live_local": false,
+          "damage_class": null,
+          "spread_64": null
+        },
+        {
+          "C": null,
+          "C_hit": false,
+          "living": false,
+          "live_local": false,
+          "damage_class": "exploded_before_damage",
+          "spread_64": null
+        }
+      ],
+      [
+        "P-M2",
+        "D_pairs:r26/main",
+        {
+          "C": 0,
+          "C_hit": false,
+          "living": false,
+          "live_local": false,
+          "damage_class": null,
+          "spread_64": null
+        },
+        {
+          "C": null,
+          "C_hit": false,
+          "living": false,
+          "live_local": false,
+          "damage_class": "exploded_before_damage",
+          "spread_64": null
+        }
+      ],
+      [
+        "P-M2",
+        "D_pairs:r28/main",
+        {
+          "C": 0,
+          "C_hit": false,
+          "living": false,
+          "live_local": false,
+          "damage_class": null,
+          "spread_64": null
+        },
+        {
+          "C": null,
+          "C_hit": false,
+          "living": false,
+          "live_local": false,
+          "damage_class": "exploded_before_damage",
+          "spread_64": null
+        }
+      ],
+      [
+        "P-M2",
+        "D_pairs:r30/main",
+        {
+          "C": 0,
+          "C_hit": false,
+          "living": false,
+          "live_local": false,
+          "damage_class": "chaotic_blender_64",
+          "spread_64": null
+        },
+        {
+          "C": null,
+          "C_hit": false,
+          "living": false,
+          "live_local": false,
+          "damage_class": "chaotic_blender_64",
+          "spread_64": null
+        }
+      ],
+      [
+        "P-M2",
+        "D_pairs:r31/main",
+        {
+          "C": 0,
+          "C_hit": false,
+          "living": false,
+          "live_local": false,
+          "damage_class": null,
+          "spread_64": null
+        },
+        {
+          "C": null,
+          "C_hit": false,
+          "living": false,
+          "live_local": false,
+          "damage_class": "exploded_before_damage",
+          "spread_64": null
+        }
+      ]
+    ],
+    "cycles_2048_diff_count": 3,
+    "cycles_2048_diffs": [
+      [
+        "S1b",
+        [
+          [
+            "14c326cc4ddad092d7d3e1c251d68d933315d84adc893c41e9000620b26943d0",
+            69,
+            [
+              "r03",
+              "r19",
+              "r20",
+              "r24"
+            ]
+          ],
+          [
+            "dee13d63594f26fd825fb9d1864ba697fd80e2cf41f27325c4784eff1d0f593d",
+            169,
+            [
+              "r11",
+              "r12",
+              "r18",
+              "r22",
+              "r25",
+              "r28",
+              "r30",
+              "r31",
+              "r32"
+            ]
+          ]
+        ],
+        [
+          [
+            "40a826603ca92bc010a60e1b154b5027d1a9eae0d5ecdc41ca5acad2316a9d02",
+            69,
+            [
+              "r03",
+              "r19",
+              "r20",
+              "r24"
+            ]
+          ],
+          [
+            "bde02533b5638458c20c2ae42a98e27c672f108bbc502dd72acc507a8bc50c12",
+            169,
+            [
+              "r11",
+              "r12",
+              "r18",
+              "r22",
+              "r25",
+              "r28",
+              "r30",
+              "r31",
+              "r32"
+            ]
+          ]
+        ],
+        [
+          "r27"
+        ],
+        [
+          "r27"
+        ]
+      ],
+      [
+        "P-M2",
+        [
+          [
+            "caf1b2ae76c702b63d5eff9471cbc8624e6502ac4ea449c009b0be9aa93375ec",
+            36,
+            [
+              "r13"
+            ]
+          ]
+        ],
+        [
+          [
+            "83e948beb11c7038b20298357e081763dc2932c8253c2ef0129c8dad6549b955",
+            36,
+            [
+              "r13"
+            ]
+          ]
+        ],
+        [],
+        []
+      ],
+      [
+        "P-M3",
+        [
+          [
+            "07141cc714643a5a53e0504093fdda9f7675cbf551765257507fd69c06c569e4",
+            70,
+            [
+              "r07",
+              "r08",
+              "r10",
+              "r11",
+              "r12",
+              "r13",
+              "r16",
+              "r17",
+              "r18",
+              "r21",
+              "r22",
+              "r23"
+            ]
+          ]
+        ],
+        [
+          [
+            "a43d272087b1825f490b8d0aee1fef76976907b20366e54dcfb199a858760266",
+            70,
+            [
+              "r07",
+              "r08",
+              "r10",
+              "r11",
+              "r12",
+              "r13",
+              "r16",
+              "r17",
+              "r18",
+              "r21",
+              "r22",
+              "r23"
+            ]
+          ]
+        ],
+        [
+          "r28",
+          "r31"
+        ],
+        [
+          "r28",
+          "r31"
+        ]
+      ]
+    ],
+    "b512_split_diff_count": 0,
+    "b512_split_diffs": [],
+    "ref_mechanisms_keys": [
+      "cycles",
+      "open",
+      "tail_NKU",
+      "mean_NKU",
+      "loss"
+    ]
+  }
+}

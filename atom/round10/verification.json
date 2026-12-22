@@ -1,0 +1,166 @@
+{
+  "status": "passed",
+  "independent_reviewer": false,
+  "design_sha256": "a96ee334da05b6b373cbb35a0412f7a2e707dbbcec6c360c7131c493378956b2",
+  "implementation": "bracket strings, path-indexed simultaneous substitutions",
+  "cases": 2424,
+  "events": 301,
+  "natural_edit_ledgers": 624,
+  "traces": 864,
+  "damage_frames": 47064,
+  "readings": 2280,
+  "round9_G2b": {
+    "equal": true,
+    "checks": {
+      "inputs": true,
+      "cases.csv": true,
+      "readings.csv": true,
+      "trajectories_A": true,
+      "trajectories_B": true,
+      "trajectories_D": true,
+      "trajectories_full": true,
+      "details_A_damage": true,
+      "details_groups": true,
+      "details_D_pairs": true,
+      "details_full": true,
+      "followup": true,
+      "events": true,
+      "summary_verdicts": true,
+      "summary_A": true,
+      "summary_B": true,
+      "summary_C": true,
+      "summary_D": true,
+      "summary_events": true,
+      "summary_full": true,
+      "diagnostics_summary": true
+    },
+    "cases": 606,
+    "readings": 570,
+    "events": [
+      {
+        "rule": "G2b",
+        "queue": "B",
+        "input_id": "r23",
+        "variant": "main",
+        "history": "001",
+        "route": "natural",
+        "time": 994,
+        "N": 128,
+        "K": 4,
+        "reason": "runaway_explosion"
+      },
+      {
+        "rule": "G2b",
+        "queue": "B",
+        "input_id": "r23",
+        "variant": "main",
+        "history": "011",
+        "route": "natural",
+        "time": 994,
+        "N": 128,
+        "K": 4,
+        "reason": "runaway_explosion"
+      },
+      {
+        "rule": "G2b",
+        "queue": "B",
+        "input_id": "r24",
+        "variant": "main",
+        "history": "110",
+        "route": "natural",
+        "time": 994,
+        "N": 128,
+        "K": 4,
+        "reason": "runaway_explosion"
+      },
+      {
+        "rule": "G2b",
+        "queue": "B",
+        "input_id": "r32",
+        "variant": "main",
+        "history": "110",
+        "route": "natural",
+        "time": 997,
+        "N": 129,
+        "K": 5,
+        "reason": "runaway_explosion"
+      },
+      {
+        "rule": "G2b",
+        "queue": "B",
+        "input_id": "r32",
+        "variant": "main",
+        "history": "111",
+        "route": "natural",
+        "time": 997,
+        "N": 129,
+        "K": 5,
+        "reason": "runaway_explosion"
+      }
+    ],
+    "identity": {
+      "N": {
+        "strict": 75,
+        "strict_rate": 0.625,
+        "ideal": false,
+        "fractional_rate": 0.7666666666666667,
+        "same": 118,
+        "clean_unique": 77,
+        "valid": 120,
+        "preserved": true,
+        "pass_line": true
+      },
+      "J": {
+        "strict": 82,
+        "strict_rate": 0.6833333333333333,
+        "ideal": false,
+        "fractional_rate": 0.8333333333333334,
+        "same": 118,
+        "clean_unique": 83,
+        "valid": 120,
+        "preserved": true,
+        "pass_line": true
+      }
+    },
+    "unrepeated": [
+      "r21",
+      "r22",
+      "r30"
+    ],
+    "verdicts": {
+      "seed": "FAIL",
+      "stability": "PARTIAL",
+      "memory": "PASS",
+      "ablation": "PASS"
+    }
+  },
+  "nonempty_invariant": true,
+  "disjoint_stage2": true,
+  "edit_ledgers_match": true,
+  "protected_unchanged": true,
+  "protected_files": 530,
+  "blind_files": [
+    "DESIGN.md",
+    "REVIEW.md",
+    "cases.csv",
+    "inputs.json"
+  ],
+  "blind_sha256": "0af436f3e4e3acec94dd321765e1ea6be719a28c792a252b64434fb1b0816c1b",
+  "hashes": {
+    "AGY-blind.zip": "0af436f3e4e3acec94dd321765e1ea6be719a28c792a252b64434fb1b0816c1b",
+    "DESIGN.md": "a96ee334da05b6b373cbb35a0412f7a2e707dbbcec6c360c7131c493378956b2",
+    "README.md": "8cacc5c8e446093d52c0e48a2e124f68bcbff43656218737609de53bea5d654c",
+    "REVIEW.md": "85f4e02da5939e0e4e3ebf7455c7da7eed9b9891ba5e45856634017fc63fde29",
+    "cases.csv": "44b98150cc72faef4b2e57ab32e19c924ef43318d7dc979caa3358806bbddd53",
+    "design.sha256": "1830dde123117edb7cc3118c6d3a29ec92b02d9169504dd5567eb37416b0c0bb",
+    "diagnostics.json": "0afcf11af41159fb835f71639a18326868993a924b95e3565c7aec8822180079",
+    "experiment.py": "a571cc6a1cd96fec122fa12e22bd01a4fc8082ba68a3b17b9a873395594ed84e",
+    "inputs.json": "625017988b0abbc2df737415c4cd782f067b73a9d34deb54fa8cb2a59df98704",
+    "protected-after.json": "43dddad092350488018f6748df695410badacac22283cb2c3054c7faea553c91",
+    "protected-before.json": "43dddad092350488018f6748df695410badacac22283cb2c3054c7faea553c91",
+    "readings.csv": "a6162031a654a4067ffd7a354fe196d1c7d0dab93dfa6a2396ec8dc8d6ac97b1",
+    "summary.json": "6304dfff02fca1e22aee0a871b4e371f0950a5872aa41aae6fd8edd5d19d0745",
+    "trajectories_summary.json": "08720aa304b6646b75e49b1f85234ad0b9ac77c41aca9e95177d351b5e825812",
+    "verify.py": "9701be05995794d9e67d43ad400d8c86e6cac7dd90a1b827e801cba8617a2000"
+  }
+}

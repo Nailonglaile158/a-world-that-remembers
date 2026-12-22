@@ -1,0 +1,243 @@
+{
+  "status": "passed",
+  "independent_reviewer": false,
+  "design_sha256": "a999a97a3be70e130bdb2ac43f7c38edcf62d6cb063898d11a75dd39ea09faf6",
+  "implementation": "bracket strings, path-indexed simultaneous substitutions",
+  "cases": 2424,
+  "events": 149,
+  "natural_edit_ledgers": 624,
+  "traces": 864,
+  "damage_frames": 65935,
+  "readings": 2280,
+  "round10_G2b": {
+    "equal": true,
+    "checks": {
+      "inputs": true,
+      "cases.csv": true,
+      "readings.csv": true,
+      "trajectories_A": true,
+      "trajectories_B": true,
+      "trajectories_D": true,
+      "trajectories_full": true,
+      "details_A_damage": true,
+      "details_groups": true,
+      "details_D_pairs": true,
+      "details_full": true,
+      "followup": true,
+      "events": true,
+      "summary_verdicts": true,
+      "summary_A": true,
+      "summary_B": true,
+      "summary_C": true,
+      "summary_D": true,
+      "summary_events": true,
+      "summary_full": true,
+      "diagnostics_summary": true,
+      "edits": true
+    },
+    "cases": 606,
+    "readings": 570,
+    "events": [
+      {
+        "rule": "G2b",
+        "queue": "B",
+        "input_id": "r23",
+        "variant": "main",
+        "history": "001",
+        "route": "natural",
+        "time": 994,
+        "N": 128,
+        "K": 4,
+        "reason": "runaway_explosion"
+      },
+      {
+        "rule": "G2b",
+        "queue": "B",
+        "input_id": "r23",
+        "variant": "main",
+        "history": "011",
+        "route": "natural",
+        "time": 994,
+        "N": 128,
+        "K": 4,
+        "reason": "runaway_explosion"
+      },
+      {
+        "rule": "G2b",
+        "queue": "B",
+        "input_id": "r24",
+        "variant": "main",
+        "history": "110",
+        "route": "natural",
+        "time": 994,
+        "N": 128,
+        "K": 4,
+        "reason": "runaway_explosion"
+      },
+      {
+        "rule": "G2b",
+        "queue": "B",
+        "input_id": "r32",
+        "variant": "main",
+        "history": "110",
+        "route": "natural",
+        "time": 997,
+        "N": 129,
+        "K": 5,
+        "reason": "runaway_explosion"
+      },
+      {
+        "rule": "G2b",
+        "queue": "B",
+        "input_id": "r32",
+        "variant": "main",
+        "history": "111",
+        "route": "natural",
+        "time": 997,
+        "N": 129,
+        "K": 5,
+        "reason": "runaway_explosion"
+      }
+    ],
+    "identity": {
+      "N": {
+        "strict": 75,
+        "strict_rate": 0.625,
+        "ideal": false,
+        "fractional_rate": 0.7666666666666667,
+        "same": 118,
+        "clean_unique": 77,
+        "valid": 120,
+        "preserved": true,
+        "pass_line": true
+      },
+      "J": {
+        "strict": 82,
+        "strict_rate": 0.6833333333333333,
+        "ideal": false,
+        "fractional_rate": 0.8333333333333334,
+        "same": 118,
+        "clean_unique": 83,
+        "valid": 120,
+        "preserved": true,
+        "pass_line": true
+      }
+    },
+    "unrepeated": [
+      "r21",
+      "r22",
+      "r30"
+    ],
+    "verdicts": {
+      "seed": "FAIL",
+      "stability": "PARTIAL",
+      "memory": "PASS",
+      "ablation": "PASS"
+    }
+  },
+  "round10_G4b": {
+    "equal": true,
+    "checks": {
+      "inputs": true,
+      "cases.csv": true,
+      "readings.csv": true,
+      "trajectories_A": true,
+      "trajectories_B": true,
+      "trajectories_D": true,
+      "trajectories_full": true,
+      "details_A_damage": true,
+      "details_groups": true,
+      "details_D_pairs": true,
+      "details_full": true,
+      "followup": true,
+      "events": true,
+      "summary_verdicts": true,
+      "summary_A": true,
+      "summary_B": true,
+      "summary_C": true,
+      "summary_D": true,
+      "summary_events": true,
+      "summary_full": true,
+      "diagnostics_summary": true,
+      "edits": true
+    },
+    "cases": 606,
+    "readings": 570,
+    "events": [
+      {
+        "rule": "G4b",
+        "queue": "B",
+        "input_id": "r28",
+        "variant": "main",
+        "history": "110",
+        "route": "natural",
+        "time": 762,
+        "N": 129,
+        "K": 5,
+        "reason": "runaway_explosion"
+      }
+    ],
+    "identity": {
+      "N": {
+        "strict": 47,
+        "strict_rate": 0.39166666666666666,
+        "ideal": false,
+        "fractional_rate": 0.6083333333333333,
+        "same": 119,
+        "clean_unique": 48,
+        "valid": 120,
+        "preserved": true,
+        "pass_line": false
+      },
+      "J": {
+        "strict": 52,
+        "strict_rate": 0.43333333333333335,
+        "ideal": false,
+        "fractional_rate": 0.6708333333333333,
+        "same": 119,
+        "clean_unique": 52,
+        "valid": 120,
+        "preserved": true,
+        "pass_line": false
+      }
+    },
+    "unrepeated": [],
+    "verdicts": {
+      "seed": "FAIL",
+      "stability": "PARTIAL",
+      "memory": "FAIL",
+      "ablation": "FAIL"
+    }
+  },
+  "zero_initial_bits": true,
+  "damage_includes_bits": true,
+  "nonempty_invariant": true,
+  "disjoint_stage2": true,
+  "edit_ledgers_match": true,
+  "protected_unchanged": true,
+  "protected_files": 559,
+  "blind_files": [
+    "DESIGN.md",
+    "REVIEW.md",
+    "cases.csv",
+    "inputs.json"
+  ],
+  "blind_sha256": "cb880473d65f02465062d3190f078c1a23439d0ab38b142b1f2a3c69b0c7e8e0",
+  "hashes": {
+    "AGY-blind.zip": "cb880473d65f02465062d3190f078c1a23439d0ab38b142b1f2a3c69b0c7e8e0",
+    "DESIGN.md": "a999a97a3be70e130bdb2ac43f7c38edcf62d6cb063898d11a75dd39ea09faf6",
+    "README.md": "052a7897e3e77ff462d80d2cf926ea77538cd8edf0505681ba958c9204d1f525",
+    "REVIEW.md": "468a84216deeb8624e04783ba36927c04120c0cd85c22791df8b013560656507",
+    "cases.csv": "8346daf4a386fd832e65aeaf9e2ecd4129b49f702fc708983baab9fba967d875",
+    "design.sha256": "8d80ad6ce3b7f361ba29f1861599e7c4483aa45f13dc2eb94e5cff50ea818de6",
+    "diagnostics.json": "0b4132796495afa04b1ba2cd2de123ec221db8613ae8f96d28bae786c306f563",
+    "experiment.py": "420b3cc023a6b33dc915d043ad5c2dec78c724b236fb1704f8543f94ccb210e1",
+    "inputs.json": "8ed275d2b5b979b04b18dfd00945604a94d861c3a566f41af09fc4087c811abd",
+    "protected-after.json": "de3ba9225b2c9ec8e8638c8a8b0e0da3da04a220f95d122dcbdf68b3ced995b2",
+    "protected-before.json": "de3ba9225b2c9ec8e8638c8a8b0e0da3da04a220f95d122dcbdf68b3ced995b2",
+    "readings.csv": "488e0cc92b89f9c10851dcceccc608f94e490c11cf6ff83547e21e8d70825644",
+    "summary.json": "cb2af4475a7c2b561fd75276abf70e534b38f03fb985082e7f82049344af7323",
+    "trajectories_summary.json": "267bc16f88cf8f3547d890cec487d5c9d8d22c5e4c6e23fd577e0a2bb2b39885",
+    "verify.py": "b2d1f4ced025a882c007a0514987c1acaa6bfd120af3ed409c4ef641dcabb7c4"
+  }
+}
