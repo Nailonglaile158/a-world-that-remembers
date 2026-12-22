@@ -1,0 +1,16 @@
+{
+  "core": "0,1 0,2 1,1 1,2",
+  "entrance": "-16,-14",
+  "ports0": "38,40 40,42",
+  "ports1": "-41,-39 -39,-37",
+  "window": [
+    64,
+    112
+  ],
+  "save_times": [
+    112,
+    116,
+    120
+  ],
+  "selection": "fewest points then nominal bbox area then coordinates"
+}

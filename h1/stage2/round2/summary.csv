@@ -1,0 +1,13 @@
+group,bit,cases,read_fail,save_fail,both_fail
+baseline,0,61,36,0,36
+baseline,1,61,48,27,48
+no_probe,0,1,1,0,1
+no_probe,1,1,1,0,1
+repeat16,0,8,0,0,0
+repeat16,1,8,8,0,8
+repeat2,0,25,0,0,0
+repeat2,1,25,25,0,25
+repeat3,0,125,0,0,0
+repeat3,1,125,125,0,125
+static,0,61,35,0,35
+static,1,61,35,0,35

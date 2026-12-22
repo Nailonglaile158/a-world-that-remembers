@@ -1,0 +1,258 @@
+[
+  {
+    "group": "clean",
+    "bit": 0,
+    "cases": 1,
+    "read_fail": 0,
+    "save_fail": 0,
+    "invalid": 0
+  },
+  {
+    "group": "clean",
+    "bit": 1,
+    "cases": 1,
+    "read_fail": 0,
+    "save_fail": 0,
+    "invalid": 0
+  },
+  {
+    "group": "common_time_200",
+    "bit": 0,
+    "cases": 8,
+    "read_fail": 8,
+    "save_fail": 0,
+    "invalid": 8
+  },
+  {
+    "group": "common_time_200",
+    "bit": 1,
+    "cases": 8,
+    "read_fail": 8,
+    "save_fail": 2,
+    "invalid": 8
+  },
+  {
+    "group": "common_time_64",
+    "bit": 0,
+    "cases": 8,
+    "read_fail": 8,
+    "save_fail": 0,
+    "invalid": 8
+  },
+  {
+    "group": "common_time_64",
+    "bit": 1,
+    "cases": 8,
+    "read_fail": 8,
+    "save_fail": 2,
+    "invalid": 8
+  },
+  {
+    "group": "holdout_200",
+    "bit": 0,
+    "cases": 256,
+    "read_fail": 0,
+    "save_fail": 0,
+    "invalid": 0
+  },
+  {
+    "group": "holdout_200",
+    "bit": 1,
+    "cases": 256,
+    "read_fail": 0,
+    "save_fail": 0,
+    "invalid": 0
+  },
+  {
+    "group": "holdout_64",
+    "bit": 0,
+    "cases": 256,
+    "read_fail": 0,
+    "save_fail": 0,
+    "invalid": 0
+  },
+  {
+    "group": "holdout_64",
+    "bit": 1,
+    "cases": 256,
+    "read_fail": 0,
+    "save_fail": 0,
+    "invalid": 0
+  },
+  {
+    "group": "junk",
+    "bit": 0,
+    "cases": 192,
+    "read_fail": 0,
+    "save_fail": 0,
+    "invalid": 0
+  },
+  {
+    "group": "junk",
+    "bit": 1,
+    "cases": 192,
+    "read_fail": 4,
+    "save_fail": 3,
+    "invalid": 3
+  },
+  {
+    "group": "position",
+    "bit": 0,
+    "cases": 24,
+    "read_fail": 24,
+    "save_fail": 0,
+    "invalid": 24
+  },
+  {
+    "group": "position",
+    "bit": 1,
+    "cases": 24,
+    "read_fail": 23,
+    "save_fail": 5,
+    "invalid": 23
+  },
+  {
+    "group": "tight_16_read",
+    "bit": 0,
+    "cases": 0,
+    "read_fail": 0,
+    "save_fail": 0,
+    "invalid": 0
+  },
+  {
+    "group": "tight_16_read",
+    "bit": 1,
+    "cases": 1,
+    "read_fail": 1,
+    "save_fail": 0,
+    "invalid": 1
+  },
+  {
+    "group": "tight_16_save",
+    "bit": 0,
+    "cases": 0,
+    "read_fail": 0,
+    "save_fail": 0,
+    "invalid": 0
+  },
+  {
+    "group": "tight_16_save",
+    "bit": 1,
+    "cases": 1,
+    "read_fail": 0,
+    "save_fail": 1,
+    "invalid": 0
+  },
+  {
+    "group": "tight_24_read",
+    "bit": 0,
+    "cases": 0,
+    "read_fail": 0,
+    "save_fail": 0,
+    "invalid": 0
+  },
+  {
+    "group": "tight_24_read",
+    "bit": 1,
+    "cases": 1,
+    "read_fail": 1,
+    "save_fail": 1,
+    "invalid": 1
+  },
+  {
+    "group": "tight_24_save",
+    "bit": 0,
+    "cases": 0,
+    "read_fail": 0,
+    "save_fail": 0,
+    "invalid": 0
+  },
+  {
+    "group": "tight_24_save",
+    "bit": 1,
+    "cases": 1,
+    "read_fail": 0,
+    "save_fail": 1,
+    "invalid": 0
+  },
+  {
+    "group": "tight_32_save",
+    "bit": 0,
+    "cases": 0,
+    "read_fail": 0,
+    "save_fail": 0,
+    "invalid": 0
+  },
+  {
+    "group": "tight_32_save",
+    "bit": 1,
+    "cases": 1,
+    "read_fail": 0,
+    "save_fail": 1,
+    "invalid": 0
+  },
+  {
+    "group": "tight_48_save",
+    "bit": 0,
+    "cases": 0,
+    "read_fail": 0,
+    "save_fail": 0,
+    "invalid": 0
+  },
+  {
+    "group": "tight_48_save",
+    "bit": 1,
+    "cases": 1,
+    "read_fail": 0,
+    "save_fail": 1,
+    "invalid": 0
+  },
+  {
+    "group": "time",
+    "bit": 0,
+    "cases": 8,
+    "read_fail": 8,
+    "save_fail": 0,
+    "invalid": 8
+  },
+  {
+    "group": "time",
+    "bit": 1,
+    "cases": 8,
+    "read_fail": 8,
+    "save_fail": 2,
+    "invalid": 8
+  },
+  {
+    "group": "triple_200",
+    "bit": 0,
+    "cases": 577,
+    "read_fail": 0,
+    "save_fail": 0,
+    "invalid": 0
+  },
+  {
+    "group": "triple_200",
+    "bit": 1,
+    "cases": 577,
+    "read_fail": 0,
+    "save_fail": 0,
+    "invalid": 0
+  },
+  {
+    "group": "triple_64",
+    "bit": 0,
+    "cases": 577,
+    "read_fail": 0,
+    "save_fail": 0,
+    "invalid": 0
+  },
+  {
+    "group": "triple_64",
+    "bit": 1,
+    "cases": 577,
+    "read_fail": 0,
+    "save_fail": 0,
+    "invalid": 0
+  }
+]

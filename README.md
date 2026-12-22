@@ -4,9 +4,9 @@
 
 如果一个世界能倒放，身在其中的人就一定读得到过去吗？
 
-[**阅读全文**](PAPER.md)　·　[**H1 第一阶段总览**](h1/STAGE1-SUMMARY.md)　·　[**原始实验协议**](EXPERIMENT.md)　·　[**不做实验也能讨论的问题**](QUESTIONS.md)　·　[**GitHub Issues**](https://github.com/Nailonglaile158/a-world-that-remembers/issues)
+[**阅读全文**](PAPER.md)　·　[**H1 第一阶段总览**](h1/STAGE1-SUMMARY.md)　·　[**H1 第二阶段总览**](h1/STAGE2-SUMMARY.md)　·　[**原始实验协议**](EXPERIMENT.md)　·　[**不做实验也能讨论的问题**](QUESTIONS.md)　·　[**GitHub Issues**](https://github.com/Nailonglaile158/a-world-that-remembers/issues)
 
-> 思想论文 v0.1（固定版）　｜　H1 第一阶段 15 轮已封存　｜　H2 尚未运行　｜　[CC BY 4.0](LICENSE.md)
+> 思想论文 v0.1（固定版）　｜　H1 第一阶段15轮、第二阶段4轮已封存　｜　第二阶段第5轮暂停，H2尚未运行　｜　[CC BY 4.0](LICENSE.md)
 
 最早的问题很小。昨天 AI 已经读过的文件，今天能不能少读一点？我们从熟人之间的省略、一次误会和一篇背不出的课文出发，最后走到一个没有预装记忆、语言和智慧的数字世界。
 
@@ -18,7 +18,9 @@
 
 我们把四点循环用作部件，逐步摆出了能读写、接力和按过去经历选位读取的结构。到第十五轮，一台接收器在收到 0、收到 1 和约定时间内没收到信号时，分别让两个点合向左、右、上运动。向上那一路还能折回来，改变下一次探测的结果。把改道点挪两格，写回就失败了。
 
-这些结果说明特定布置能做到什么。布局和时机经过人工选择，尚未展示自发形成或容错。[阶段总览](h1/STAGE1-SUMMARY.md)列出各轮证据、失败对照、复现命令和独立复核范围。关于文件压缩能否节省总开销的 H2 仍待检验。
+这些结果说明特定布置能做到什么。第一阶段的布局和时机经过人工选择，尚未展示自发形成或容错。[第一阶段总览](h1/STAGE1-SUMMARY.md)列出各轮证据、失败对照、复现命令和独立复核范围。
+
+[H1第二阶段总览](h1/STAGE2-SUMMARY.md)记录了“容错与抗干扰”的四步推进：有限时限的空间冗余、承受偶数错时的只读方块、规则内物理多数投票，以及78点的端到端纠错联调。**四轮均已通过独立盲审，呈现了容错存在性与空间／单点故障代价天花板。** 最终原型占用约4457万格初态包围盒，读头慢4步仍会静默反相；尚无持续自修复、任意位置抗噪或自发形成的证明。第二阶段封存为 `h1-stage2`，第5轮暂停。关于文件压缩能否节省总开销的H2仍待检验。
 
 ## 邀请接手
 
@@ -33,11 +35,13 @@
 
 ## A World That Remembers
 
-*The v0.1 paper is preserved. [H1 Stage 1](h1/STAGE1-SUMMARY.md) covers 15 rounds of experiments. H2 has yet to run.*
+*The v0.1 paper is preserved. [H1 Stage 1](h1/STAGE1-SUMMARY.md) covers 15 rounds; [H1 Stage 2 overview](h1/STAGE2-SUMMARY.md) covers four independently blind-reviewed rounds on fault tolerance. Both stages are archived. Stage 2 Round 5 is paused; H2 has yet to run.*
 
 Why does an AI need to read the same file again? Starting from the cost of shared context, we distinguish global reversibility, local access to a trace, and the influence of that trace on a later interaction. A twelve-cell counterexample separates the first two. In a reversible block cellular automaton, a carefully arranged receiver produced three distinct responses to 0, 1, and no signal within a fixed window. One response changed how the receiver reacted to a later probe. These experiments rely on precise placement and timing. H2 asks whether a compressed document saves work once verification and handover costs are included.
 
-[Read the paper in Chinese](PAPER.md) · [Replication proposal](EXPERIMENT.md) · [Contribute in English or Chinese](https://github.com/Nailonglaile158/a-world-that-remembers/issues)
+Stage 2 progressed from spatial redundancy and a read-only timing-tolerant block to a physical majority voter and a 78-particle end-to-end correction circuit. **All four rounds passed independent blind review with zero discrepancies. They demonstrate fault-tolerance existence results and expose a ceiling set by these prototypes’ space costs and unprotected single points of failure.** The final layout spans about 44.57 million cells in its initial bounding box; a four-step delay of the readout clock can silently invert the result. The archive, tagged `h1-stage2`, includes these counterexamples. It does not establish continuous self-repair or protection against arbitrary noise locations.
+
+[Read the paper in Chinese](PAPER.md) · [H1 Stage 2 overview](h1/STAGE2-SUMMARY.md) · [Replication proposal](EXPERIMENT.md) · [Contribute in English or Chinese](https://github.com/Nailonglaile158/a-world-that-remembers/issues)
 
 ## 引用与版本
 

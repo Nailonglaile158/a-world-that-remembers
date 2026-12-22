@@ -1,0 +1,10 @@
+group,cases,incorrect,invalid,silent
+clean,8,0,0,0
+double_fault,9,9,0,9
+merge_junk,4,2,0,2
+no_probe,3,0,0,0
+no_read_clock,2,2,2,0
+no_split,7,4,0,4
+no_split_zero,1,0,0,0
+single_fault,6,0,0,0
+split_junk,4,1,0,1

@@ -1,0 +1,7 @@
+group,cases,specified,invalid,incorrect,silent
+binary,8,8,0,0,0
+missing_more,7,0,0,0,0
+missing_one,12,6,0,0,0
+no_read_clock,8,8,8,8,0
+partial_packet,48,48,0,6,6
+voter_junk,154,154,1,17,16
