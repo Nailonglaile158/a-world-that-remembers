@@ -1,0 +1,1404 @@
+{
+  "status": "post_hoc_descriptive_only",
+  "rows": [
+    {
+      "input_id": "i000",
+      "rule": "H",
+      "family": "single",
+      "deep_flip_first_surface_time": 254,
+      "scan": {
+        "first": 32,
+        "last": 496,
+        "D0": 53,
+        "D1": 53,
+        "C": 0
+      }
+    },
+    {
+      "input_id": "i001",
+      "rule": "H",
+      "family": "random8",
+      "deep_flip_first_surface_time": 268,
+      "scan": {
+        "first": 32,
+        "last": 496,
+        "D0": 102,
+        "D1": 102,
+        "C": 0
+      }
+    },
+    {
+      "input_id": "i002",
+      "rule": "H",
+      "family": "random8",
+      "deep_flip_first_surface_time": 268,
+      "scan": {
+        "first": 32,
+        "last": 496,
+        "D0": 102,
+        "D1": 102,
+        "C": 0
+      }
+    },
+    {
+      "input_id": "i003",
+      "rule": "H",
+      "family": "random8",
+      "deep_flip_first_surface_time": 268,
+      "scan": {
+        "first": 32,
+        "last": 496,
+        "D0": 102,
+        "D1": 102,
+        "C": 0
+      }
+    },
+    {
+      "input_id": "i004",
+      "rule": "H",
+      "family": "random8",
+      "deep_flip_first_surface_time": 268,
+      "scan": {
+        "first": 32,
+        "last": 496,
+        "D0": 102,
+        "D1": 102,
+        "C": 0
+      }
+    },
+    {
+      "input_id": "i005",
+      "rule": "H",
+      "family": "random8",
+      "deep_flip_first_surface_time": 268,
+      "scan": {
+        "first": 32,
+        "last": 496,
+        "D0": 102,
+        "D1": 102,
+        "C": 0
+      }
+    },
+    {
+      "input_id": "i006",
+      "rule": "H",
+      "family": "random8",
+      "deep_flip_first_surface_time": 268,
+      "scan": {
+        "first": 32,
+        "last": 496,
+        "D0": 102,
+        "D1": 102,
+        "C": 0
+      }
+    },
+    {
+      "input_id": "i007",
+      "rule": "H",
+      "family": "random8",
+      "deep_flip_first_surface_time": 268,
+      "scan": {
+        "first": 32,
+        "last": 496,
+        "D0": 102,
+        "D1": 102,
+        "C": 0
+      }
+    },
+    {
+      "input_id": "i008",
+      "rule": "H",
+      "family": "random8",
+      "deep_flip_first_surface_time": 268,
+      "scan": {
+        "first": 32,
+        "last": 496,
+        "D0": 102,
+        "D1": 102,
+        "C": 0
+      }
+    },
+    {
+      "input_id": "i009",
+      "rule": "H",
+      "family": "random8",
+      "deep_flip_first_surface_time": 268,
+      "scan": {
+        "first": 32,
+        "last": 496,
+        "D0": 102,
+        "D1": 102,
+        "C": 0
+      }
+    },
+    {
+      "input_id": "i010",
+      "rule": "H",
+      "family": "random8",
+      "deep_flip_first_surface_time": 268,
+      "scan": {
+        "first": 32,
+        "last": 496,
+        "D0": 102,
+        "D1": 102,
+        "C": 0
+      }
+    },
+    {
+      "input_id": "i011",
+      "rule": "H",
+      "family": "random8",
+      "deep_flip_first_surface_time": 268,
+      "scan": {
+        "first": 32,
+        "last": 496,
+        "D0": 102,
+        "D1": 102,
+        "C": 0
+      }
+    },
+    {
+      "input_id": "i012",
+      "rule": "H",
+      "family": "random8",
+      "deep_flip_first_surface_time": 268,
+      "scan": {
+        "first": 32,
+        "last": 496,
+        "D0": 102,
+        "D1": 102,
+        "C": 0
+      }
+    },
+    {
+      "input_id": "i013",
+      "rule": "H",
+      "family": "random8",
+      "deep_flip_first_surface_time": 268,
+      "scan": {
+        "first": 32,
+        "last": 496,
+        "D0": 102,
+        "D1": 102,
+        "C": 0
+      }
+    },
+    {
+      "input_id": "i014",
+      "rule": "H",
+      "family": "random8",
+      "deep_flip_first_surface_time": 268,
+      "scan": {
+        "first": 32,
+        "last": 496,
+        "D0": 102,
+        "D1": 102,
+        "C": 0
+      }
+    },
+    {
+      "input_id": "i015",
+      "rule": "H",
+      "family": "random8",
+      "deep_flip_first_surface_time": 268,
+      "scan": {
+        "first": 32,
+        "last": 496,
+        "D0": 102,
+        "D1": 102,
+        "C": 0
+      }
+    },
+    {
+      "input_id": "i016",
+      "rule": "H",
+      "family": "random8",
+      "deep_flip_first_surface_time": 268,
+      "scan": {
+        "first": 32,
+        "last": 496,
+        "D0": 102,
+        "D1": 102,
+        "C": 0
+      }
+    },
+    {
+      "input_id": "i017",
+      "rule": "R",
+      "family": "single_L64_bg0",
+      "lesion_hits": 0,
+      "damage_survives": false,
+      "damaged_final_active": 0,
+      "late_translation_per_tick": [],
+      "active_min": 0,
+      "active_max": 0,
+      "winding_values": [
+        0
+      ],
+      "perturbed_winding_values": [
+        0
+      ],
+      "scan": {
+        "first": 256,
+        "last": 383,
+        "D0": 0,
+        "D1": 0,
+        "C": 0
+      }
+    },
+    {
+      "input_id": "i018",
+      "rule": "R",
+      "family": "single_L64_bg1",
+      "lesion_hits": 0,
+      "damage_survives": false,
+      "damaged_final_active": 0,
+      "late_translation_per_tick": [],
+      "active_min": 0,
+      "active_max": 0,
+      "winding_values": [
+        0
+      ],
+      "perturbed_winding_values": [
+        0
+      ],
+      "scan": {
+        "first": 256,
+        "last": 383,
+        "D0": 0,
+        "D1": 0,
+        "C": 0
+      }
+    },
+    {
+      "input_id": "i019",
+      "rule": "R",
+      "family": "random_L64",
+      "lesion_hits": 0,
+      "damage_survives": false,
+      "damaged_final_active": 0,
+      "late_translation_per_tick": [],
+      "active_min": 0,
+      "active_max": 0,
+      "winding_values": [
+        0
+      ],
+      "perturbed_winding_values": [
+        0
+      ],
+      "scan": {
+        "first": 256,
+        "last": 383,
+        "D0": 0,
+        "D1": 0,
+        "C": 0
+      }
+    },
+    {
+      "input_id": "i020",
+      "rule": "R",
+      "family": "random_L64",
+      "lesion_hits": 0,
+      "damage_survives": true,
+      "damaged_final_active": 1,
+      "late_translation_per_tick": [
+        -1
+      ],
+      "active_min": 1,
+      "active_max": 1,
+      "winding_values": [
+        1
+      ],
+      "perturbed_winding_values": [
+        1
+      ],
+      "scan": {
+        "first": 256,
+        "last": 383,
+        "D0": 68,
+        "D1": 0,
+        "C": 68
+      }
+    },
+    {
+      "input_id": "i021",
+      "rule": "R",
+      "family": "random_L64",
+      "lesion_hits": 0,
+      "damage_survives": false,
+      "damaged_final_active": 0,
+      "late_translation_per_tick": [],
+      "active_min": 0,
+      "active_max": 0,
+      "winding_values": [
+        0
+      ],
+      "perturbed_winding_values": [
+        1
+      ],
+      "scan": {
+        "first": 256,
+        "last": 383,
+        "D0": 34,
+        "D1": 0,
+        "C": 34
+      }
+    },
+    {
+      "input_id": "i022",
+      "rule": "R",
+      "family": "random_L64",
+      "lesion_hits": 0,
+      "damage_survives": true,
+      "damaged_final_active": 1,
+      "late_translation_per_tick": [
+        1
+      ],
+      "active_min": 1,
+      "active_max": 1,
+      "winding_values": [
+        -1
+      ],
+      "perturbed_winding_values": [
+        -1
+      ],
+      "scan": {
+        "first": 256,
+        "last": 383,
+        "D0": 46,
+        "D1": 0,
+        "C": 46
+      }
+    },
+    {
+      "input_id": "i023",
+      "rule": "R",
+      "family": "random_L64",
+      "lesion_hits": 0,
+      "damage_survives": true,
+      "damaged_final_active": 4,
+      "late_translation_per_tick": [
+        1
+      ],
+      "active_min": 4,
+      "active_max": 4,
+      "winding_values": [
+        -4
+      ],
+      "perturbed_winding_values": [
+        -3
+      ],
+      "scan": {
+        "first": 256,
+        "last": 383,
+        "D0": 34,
+        "D1": 24,
+        "C": 34
+      }
+    },
+    {
+      "input_id": "i024",
+      "rule": "R",
+      "family": "random_L64",
+      "lesion_hits": 0,
+      "damage_survives": true,
+      "damaged_final_active": 2,
+      "late_translation_per_tick": [
+        1
+      ],
+      "active_min": 2,
+      "active_max": 2,
+      "winding_values": [
+        -2
+      ],
+      "perturbed_winding_values": [
+        -2
+      ],
+      "scan": {
+        "first": 256,
+        "last": 383,
+        "D0": 0,
+        "D1": 0,
+        "C": 0
+      }
+    },
+    {
+      "input_id": "i025",
+      "rule": "R",
+      "family": "random_L64",
+      "lesion_hits": 0,
+      "damage_survives": true,
+      "damaged_final_active": 1,
+      "late_translation_per_tick": [
+        1
+      ],
+      "active_min": 1,
+      "active_max": 1,
+      "winding_values": [
+        -1
+      ],
+      "perturbed_winding_values": [
+        -2
+      ],
+      "scan": {
+        "first": 256,
+        "last": 383,
+        "D0": 34,
+        "D1": 0,
+        "C": 34
+      }
+    },
+    {
+      "input_id": "i026",
+      "rule": "R",
+      "family": "random_L64",
+      "lesion_hits": 0,
+      "damage_survives": false,
+      "damaged_final_active": 0,
+      "late_translation_per_tick": [],
+      "active_min": 0,
+      "active_max": 0,
+      "winding_values": [
+        0
+      ],
+      "perturbed_winding_values": [
+        1
+      ],
+      "scan": {
+        "first": 256,
+        "last": 383,
+        "D0": 34,
+        "D1": 0,
+        "C": 34
+      }
+    },
+    {
+      "input_id": "i027",
+      "rule": "R",
+      "family": "random_L64",
+      "lesion_hits": 0,
+      "damage_survives": true,
+      "damaged_final_active": 3,
+      "late_translation_per_tick": [
+        1
+      ],
+      "active_min": 3,
+      "active_max": 3,
+      "winding_values": [
+        -3
+      ],
+      "perturbed_winding_values": [
+        -3
+      ],
+      "scan": {
+        "first": 256,
+        "last": 383,
+        "D0": 0,
+        "D1": 0,
+        "C": 0
+      }
+    },
+    {
+      "input_id": "i028",
+      "rule": "R",
+      "family": "random_L64",
+      "lesion_hits": 1,
+      "damage_survives": false,
+      "damaged_final_active": 0,
+      "late_translation_per_tick": [
+        -1
+      ],
+      "active_min": 1,
+      "active_max": 1,
+      "winding_values": [
+        1
+      ],
+      "perturbed_winding_values": [
+        2
+      ],
+      "scan": {
+        "first": 256,
+        "last": 383,
+        "D0": 34,
+        "D1": 0,
+        "C": 34
+      }
+    },
+    {
+      "input_id": "i029",
+      "rule": "R",
+      "family": "random_L64",
+      "lesion_hits": 0,
+      "damage_survives": true,
+      "damaged_final_active": 1,
+      "late_translation_per_tick": [
+        -1
+      ],
+      "active_min": 1,
+      "active_max": 1,
+      "winding_values": [
+        1
+      ],
+      "perturbed_winding_values": [
+        2
+      ],
+      "scan": {
+        "first": 256,
+        "last": 383,
+        "D0": 34,
+        "D1": 0,
+        "C": 34
+      }
+    },
+    {
+      "input_id": "i030",
+      "rule": "R",
+      "family": "random_L64",
+      "lesion_hits": 0,
+      "damage_survives": true,
+      "damaged_final_active": 4,
+      "late_translation_per_tick": [
+        1
+      ],
+      "active_min": 4,
+      "active_max": 4,
+      "winding_values": [
+        -4
+      ],
+      "perturbed_winding_values": [
+        -4
+      ],
+      "scan": {
+        "first": 256,
+        "last": 383,
+        "D0": 0,
+        "D1": 0,
+        "C": 0
+      }
+    },
+    {
+      "input_id": "i031",
+      "rule": "R",
+      "family": "random_L64",
+      "lesion_hits": 0,
+      "damage_survives": true,
+      "damaged_final_active": 1,
+      "late_translation_per_tick": [
+        1
+      ],
+      "active_min": 1,
+      "active_max": 1,
+      "winding_values": [
+        -1
+      ],
+      "perturbed_winding_values": [
+        -1
+      ],
+      "scan": {
+        "first": 256,
+        "last": 383,
+        "D0": 66,
+        "D1": 0,
+        "C": 66
+      }
+    },
+    {
+      "input_id": "i032",
+      "rule": "R",
+      "family": "random_L64",
+      "lesion_hits": 1,
+      "damage_survives": true,
+      "damaged_final_active": 1,
+      "late_translation_per_tick": [
+        -1
+      ],
+      "active_min": 2,
+      "active_max": 2,
+      "winding_values": [
+        2
+      ],
+      "perturbed_winding_values": [
+        1
+      ],
+      "scan": {
+        "first": 256,
+        "last": 383,
+        "D0": 34,
+        "D1": 0,
+        "C": 34
+      }
+    },
+    {
+      "input_id": "i033",
+      "rule": "R",
+      "family": "random_L64",
+      "lesion_hits": 0,
+      "damage_survives": true,
+      "damaged_final_active": 1,
+      "late_translation_per_tick": [
+        -1
+      ],
+      "active_min": 1,
+      "active_max": 1,
+      "winding_values": [
+        1
+      ],
+      "perturbed_winding_values": [
+        0
+      ],
+      "scan": {
+        "first": 256,
+        "last": 383,
+        "D0": 34,
+        "D1": 0,
+        "C": 34
+      }
+    },
+    {
+      "input_id": "i034",
+      "rule": "R",
+      "family": "random_L64",
+      "lesion_hits": 0,
+      "damage_survives": false,
+      "damaged_final_active": 0,
+      "late_translation_per_tick": [],
+      "active_min": 0,
+      "active_max": 0,
+      "winding_values": [
+        0
+      ],
+      "perturbed_winding_values": [
+        0
+      ],
+      "scan": {
+        "first": 256,
+        "last": 383,
+        "D0": 0,
+        "D1": 0,
+        "C": 0
+      }
+    },
+    {
+      "input_id": "i035",
+      "rule": "R",
+      "family": "single_L128_bg0",
+      "lesion_hits": 0,
+      "damage_survives": false,
+      "damaged_final_active": 0,
+      "late_translation_per_tick": [],
+      "active_min": 0,
+      "active_max": 0,
+      "winding_values": [
+        0
+      ],
+      "perturbed_winding_values": [
+        0
+      ],
+      "scan": {
+        "first": 256,
+        "last": 383,
+        "D0": 0,
+        "D1": 0,
+        "C": 0
+      }
+    },
+    {
+      "input_id": "i036",
+      "rule": "R",
+      "family": "single_L128_bg1",
+      "lesion_hits": 0,
+      "damage_survives": false,
+      "damaged_final_active": 0,
+      "late_translation_per_tick": [],
+      "active_min": 0,
+      "active_max": 0,
+      "winding_values": [
+        0
+      ],
+      "perturbed_winding_values": [
+        0
+      ],
+      "scan": {
+        "first": 256,
+        "last": 383,
+        "D0": 0,
+        "D1": 0,
+        "C": 0
+      }
+    },
+    {
+      "input_id": "i037",
+      "rule": "R",
+      "family": "random_L128",
+      "lesion_hits": 0,
+      "damage_survives": false,
+      "damaged_final_active": 0,
+      "late_translation_per_tick": [],
+      "active_min": 0,
+      "active_max": 0,
+      "winding_values": [
+        0
+      ],
+      "perturbed_winding_values": [
+        -1
+      ],
+      "scan": {
+        "first": 256,
+        "last": 383,
+        "D0": 17,
+        "D1": 0,
+        "C": 17
+      }
+    },
+    {
+      "input_id": "i038",
+      "rule": "R",
+      "family": "random_L128",
+      "lesion_hits": 0,
+      "damage_survives": true,
+      "damaged_final_active": 2,
+      "late_translation_per_tick": [
+        -1
+      ],
+      "active_min": 2,
+      "active_max": 2,
+      "winding_values": [
+        2
+      ],
+      "perturbed_winding_values": [
+        1
+      ],
+      "scan": {
+        "first": 256,
+        "last": 383,
+        "D0": 17,
+        "D1": 0,
+        "C": 17
+      }
+    },
+    {
+      "input_id": "i039",
+      "rule": "R",
+      "family": "random_L128",
+      "lesion_hits": 0,
+      "damage_survives": true,
+      "damaged_final_active": 1,
+      "late_translation_per_tick": [
+        -1
+      ],
+      "active_min": 1,
+      "active_max": 1,
+      "winding_values": [
+        1
+      ],
+      "perturbed_winding_values": [
+        1
+      ],
+      "scan": {
+        "first": 256,
+        "last": 383,
+        "D0": 0,
+        "D1": 0,
+        "C": 0
+      }
+    },
+    {
+      "input_id": "i040",
+      "rule": "R",
+      "family": "random_L128",
+      "lesion_hits": 0,
+      "damage_survives": true,
+      "damaged_final_active": 1,
+      "late_translation_per_tick": [
+        1
+      ],
+      "active_min": 1,
+      "active_max": 1,
+      "winding_values": [
+        -1
+      ],
+      "perturbed_winding_values": [
+        -2
+      ],
+      "scan": {
+        "first": 256,
+        "last": 383,
+        "D0": 17,
+        "D1": 10,
+        "C": 17
+      }
+    },
+    {
+      "input_id": "i041",
+      "rule": "R",
+      "family": "random_L128",
+      "lesion_hits": 0,
+      "damage_survives": true,
+      "damaged_final_active": 5,
+      "late_translation_per_tick": [
+        1
+      ],
+      "active_min": 5,
+      "active_max": 5,
+      "winding_values": [
+        -5
+      ],
+      "perturbed_winding_values": [
+        -4
+      ],
+      "scan": {
+        "first": 256,
+        "last": 383,
+        "D0": 16,
+        "D1": 0,
+        "C": 16
+      }
+    },
+    {
+      "input_id": "i042",
+      "rule": "R",
+      "family": "random_L128",
+      "lesion_hits": 0,
+      "damage_survives": true,
+      "damaged_final_active": 1,
+      "late_translation_per_tick": [
+        1
+      ],
+      "active_min": 1,
+      "active_max": 1,
+      "winding_values": [
+        -1
+      ],
+      "perturbed_winding_values": [
+        -1
+      ],
+      "scan": {
+        "first": 256,
+        "last": 383,
+        "D0": 0,
+        "D1": 0,
+        "C": 0
+      }
+    },
+    {
+      "input_id": "i043",
+      "rule": "R",
+      "family": "random_L128",
+      "lesion_hits": 0,
+      "damage_survives": false,
+      "damaged_final_active": 0,
+      "late_translation_per_tick": [],
+      "active_min": 0,
+      "active_max": 0,
+      "winding_values": [
+        0
+      ],
+      "perturbed_winding_values": [
+        -1
+      ],
+      "scan": {
+        "first": 256,
+        "last": 383,
+        "D0": 17,
+        "D1": 0,
+        "C": 17
+      }
+    },
+    {
+      "input_id": "i044",
+      "rule": "R",
+      "family": "random_L128",
+      "lesion_hits": 0,
+      "damage_survives": true,
+      "damaged_final_active": 1,
+      "late_translation_per_tick": [
+        -1
+      ],
+      "active_min": 1,
+      "active_max": 1,
+      "winding_values": [
+        1
+      ],
+      "perturbed_winding_values": [
+        1
+      ],
+      "scan": {
+        "first": 256,
+        "last": 383,
+        "D0": 0,
+        "D1": 0,
+        "C": 0
+      }
+    },
+    {
+      "input_id": "i045",
+      "rule": "R",
+      "family": "random_L128",
+      "lesion_hits": 0,
+      "damage_survives": true,
+      "damaged_final_active": 2,
+      "late_translation_per_tick": [
+        1
+      ],
+      "active_min": 2,
+      "active_max": 2,
+      "winding_values": [
+        -2
+      ],
+      "perturbed_winding_values": [
+        -2
+      ],
+      "scan": {
+        "first": 256,
+        "last": 383,
+        "D0": 0,
+        "D1": 0,
+        "C": 0
+      }
+    },
+    {
+      "input_id": "i046",
+      "rule": "R",
+      "family": "random_L128",
+      "lesion_hits": 0,
+      "damage_survives": true,
+      "damaged_final_active": 1,
+      "late_translation_per_tick": [
+        -1
+      ],
+      "active_min": 1,
+      "active_max": 1,
+      "winding_values": [
+        1
+      ],
+      "perturbed_winding_values": [
+        1
+      ],
+      "scan": {
+        "first": 256,
+        "last": 383,
+        "D0": 0,
+        "D1": 0,
+        "C": 0
+      }
+    },
+    {
+      "input_id": "i047",
+      "rule": "R",
+      "family": "random_L128",
+      "lesion_hits": 0,
+      "damage_survives": true,
+      "damaged_final_active": 2,
+      "late_translation_per_tick": [
+        -1
+      ],
+      "active_min": 2,
+      "active_max": 2,
+      "winding_values": [
+        2
+      ],
+      "perturbed_winding_values": [
+        3
+      ],
+      "scan": {
+        "first": 256,
+        "last": 383,
+        "D0": 17,
+        "D1": 0,
+        "C": 17
+      }
+    },
+    {
+      "input_id": "i048",
+      "rule": "R",
+      "family": "random_L128",
+      "lesion_hits": 0,
+      "damage_survives": true,
+      "damaged_final_active": 6,
+      "late_translation_per_tick": [
+        1
+      ],
+      "active_min": 6,
+      "active_max": 6,
+      "winding_values": [
+        -6
+      ],
+      "perturbed_winding_values": [
+        -7
+      ],
+      "scan": {
+        "first": 256,
+        "last": 383,
+        "D0": 16,
+        "D1": 4,
+        "C": 15
+      }
+    },
+    {
+      "input_id": "i049",
+      "rule": "R",
+      "family": "random_L128",
+      "lesion_hits": 0,
+      "damage_survives": true,
+      "damaged_final_active": 1,
+      "late_translation_per_tick": [
+        1
+      ],
+      "active_min": 1,
+      "active_max": 1,
+      "winding_values": [
+        -1
+      ],
+      "perturbed_winding_values": [
+        -1
+      ],
+      "scan": {
+        "first": 256,
+        "last": 383,
+        "D0": 0,
+        "D1": 0,
+        "C": 0
+      }
+    },
+    {
+      "input_id": "i050",
+      "rule": "R",
+      "family": "random_L128",
+      "lesion_hits": 0,
+      "damage_survives": true,
+      "damaged_final_active": 1,
+      "late_translation_per_tick": [
+        -1
+      ],
+      "active_min": 1,
+      "active_max": 1,
+      "winding_values": [
+        1
+      ],
+      "perturbed_winding_values": [
+        0
+      ],
+      "scan": {
+        "first": 256,
+        "last": 383,
+        "D0": 17,
+        "D1": 0,
+        "C": 17
+      }
+    },
+    {
+      "input_id": "i051",
+      "rule": "R",
+      "family": "random_L128",
+      "lesion_hits": 0,
+      "damage_survives": true,
+      "damaged_final_active": 1,
+      "late_translation_per_tick": [
+        -1
+      ],
+      "active_min": 1,
+      "active_max": 1,
+      "winding_values": [
+        1
+      ],
+      "perturbed_winding_values": [
+        1
+      ],
+      "scan": {
+        "first": 256,
+        "last": 383,
+        "D0": 0,
+        "D1": 0,
+        "C": 0
+      }
+    },
+    {
+      "input_id": "i052",
+      "rule": "R",
+      "family": "random_L128",
+      "lesion_hits": 0,
+      "damage_survives": false,
+      "damaged_final_active": 0,
+      "late_translation_per_tick": [],
+      "active_min": 0,
+      "active_max": 0,
+      "winding_values": [
+        0
+      ],
+      "perturbed_winding_values": [
+        0
+      ],
+      "scan": {
+        "first": 256,
+        "last": 383,
+        "D0": 0,
+        "D1": 0,
+        "C": 0
+      }
+    },
+    {
+      "input_id": "i053",
+      "rule": "B",
+      "family": "single",
+      "late_always_occupied_sites": 0,
+      "initial_central": 1,
+      "final_central": 0
+    },
+    {
+      "input_id": "i054",
+      "rule": "B",
+      "family": "random_p0.1",
+      "late_always_occupied_sites": 4,
+      "initial_central": 4,
+      "final_central": 4
+    },
+    {
+      "input_id": "i055",
+      "rule": "B",
+      "family": "random_p0.1",
+      "late_always_occupied_sites": 0,
+      "initial_central": 1,
+      "final_central": 0
+    },
+    {
+      "input_id": "i056",
+      "rule": "B",
+      "family": "random_p0.1",
+      "late_always_occupied_sites": 0,
+      "initial_central": 2,
+      "final_central": 0
+    },
+    {
+      "input_id": "i057",
+      "rule": "B",
+      "family": "random_p0.1",
+      "late_always_occupied_sites": 0,
+      "initial_central": 3,
+      "final_central": 0
+    },
+    {
+      "input_id": "i058",
+      "rule": "B",
+      "family": "random_p0.1",
+      "late_always_occupied_sites": 0,
+      "initial_central": 3,
+      "final_central": 0
+    },
+    {
+      "input_id": "i059",
+      "rule": "B",
+      "family": "random_p0.1",
+      "late_always_occupied_sites": 0,
+      "initial_central": 6,
+      "final_central": 0
+    },
+    {
+      "input_id": "i060",
+      "rule": "B",
+      "family": "random_p0.1",
+      "late_always_occupied_sites": 0,
+      "initial_central": 0,
+      "final_central": 0
+    },
+    {
+      "input_id": "i061",
+      "rule": "B",
+      "family": "random_p0.1",
+      "late_always_occupied_sites": 0,
+      "initial_central": 2,
+      "final_central": 0
+    },
+    {
+      "input_id": "i062",
+      "rule": "B",
+      "family": "random_p0.1",
+      "late_always_occupied_sites": 0,
+      "initial_central": 0,
+      "final_central": 0
+    },
+    {
+      "input_id": "i063",
+      "rule": "B",
+      "family": "random_p0.1",
+      "late_always_occupied_sites": 0,
+      "initial_central": 5,
+      "final_central": 0
+    },
+    {
+      "input_id": "i064",
+      "rule": "B",
+      "family": "random_p0.1",
+      "late_always_occupied_sites": 0,
+      "initial_central": 3,
+      "final_central": 0
+    },
+    {
+      "input_id": "i065",
+      "rule": "B",
+      "family": "random_p0.1",
+      "late_always_occupied_sites": 0,
+      "initial_central": 2,
+      "final_central": 0
+    },
+    {
+      "input_id": "i066",
+      "rule": "B",
+      "family": "random_p0.1",
+      "late_always_occupied_sites": 0,
+      "initial_central": 3,
+      "final_central": 0
+    },
+    {
+      "input_id": "i067",
+      "rule": "B",
+      "family": "random_p0.1",
+      "late_always_occupied_sites": 0,
+      "initial_central": 1,
+      "final_central": 0
+    },
+    {
+      "input_id": "i068",
+      "rule": "B",
+      "family": "random_p0.1",
+      "late_always_occupied_sites": 0,
+      "initial_central": 2,
+      "final_central": 0
+    },
+    {
+      "input_id": "i069",
+      "rule": "B",
+      "family": "random_p0.1",
+      "late_always_occupied_sites": 0,
+      "initial_central": 1,
+      "final_central": 0
+    },
+    {
+      "input_id": "i070",
+      "rule": "B",
+      "family": "random_p0.3",
+      "late_always_occupied_sites": 16,
+      "initial_central": 7,
+      "final_central": 4
+    },
+    {
+      "input_id": "i071",
+      "rule": "B",
+      "family": "random_p0.3",
+      "late_always_occupied_sites": 12,
+      "initial_central": 9,
+      "final_central": 0
+    },
+    {
+      "input_id": "i072",
+      "rule": "B",
+      "family": "random_p0.3",
+      "late_always_occupied_sites": 4,
+      "initial_central": 7,
+      "final_central": 0
+    },
+    {
+      "input_id": "i073",
+      "rule": "B",
+      "family": "random_p0.3",
+      "late_always_occupied_sites": 20,
+      "initial_central": 10,
+      "final_central": 0
+    },
+    {
+      "input_id": "i074",
+      "rule": "B",
+      "family": "random_p0.3",
+      "late_always_occupied_sites": 16,
+      "initial_central": 7,
+      "final_central": 0
+    },
+    {
+      "input_id": "i075",
+      "rule": "B",
+      "family": "random_p0.3",
+      "late_always_occupied_sites": 12,
+      "initial_central": 10,
+      "final_central": 0
+    },
+    {
+      "input_id": "i076",
+      "rule": "B",
+      "family": "random_p0.3",
+      "late_always_occupied_sites": 12,
+      "initial_central": 3,
+      "final_central": 0
+    },
+    {
+      "input_id": "i077",
+      "rule": "B",
+      "family": "random_p0.3",
+      "late_always_occupied_sites": 34,
+      "initial_central": 9,
+      "final_central": 5
+    },
+    {
+      "input_id": "i078",
+      "rule": "B",
+      "family": "random_p0.3",
+      "late_always_occupied_sites": 17,
+      "initial_central": 4,
+      "final_central": 0
+    },
+    {
+      "input_id": "i079",
+      "rule": "B",
+      "family": "random_p0.3",
+      "late_always_occupied_sites": 8,
+      "initial_central": 8,
+      "final_central": 0
+    },
+    {
+      "input_id": "i080",
+      "rule": "B",
+      "family": "random_p0.3",
+      "late_always_occupied_sites": 4,
+      "initial_central": 6,
+      "final_central": 0
+    },
+    {
+      "input_id": "i081",
+      "rule": "B",
+      "family": "random_p0.3",
+      "late_always_occupied_sites": 12,
+      "initial_central": 4,
+      "final_central": 0
+    },
+    {
+      "input_id": "i082",
+      "rule": "B",
+      "family": "random_p0.3",
+      "late_always_occupied_sites": 21,
+      "initial_central": 7,
+      "final_central": 0
+    },
+    {
+      "input_id": "i083",
+      "rule": "B",
+      "family": "random_p0.3",
+      "late_always_occupied_sites": 4,
+      "initial_central": 5,
+      "final_central": 0
+    },
+    {
+      "input_id": "i084",
+      "rule": "B",
+      "family": "random_p0.3",
+      "late_always_occupied_sites": 20,
+      "initial_central": 8,
+      "final_central": 0
+    },
+    {
+      "input_id": "i085",
+      "rule": "B",
+      "family": "random_p0.3",
+      "late_always_occupied_sites": 12,
+      "initial_central": 5,
+      "final_central": 0
+    }
+  ]
+}

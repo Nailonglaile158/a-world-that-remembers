@@ -1,0 +1,7 @@
+C1 main completed 33 pairs; cumulative cases 99
+C1 no_bond completed 33 pairs; cumulative cases 198
+C1 freeze_core completed 33 pairs; cumulative cases 297
+C2 main completed 33 pairs; cumulative cases 396
+C2 no_bond completed 33 pairs; cumulative cases 495
+C2 freeze_core completed 33 pairs; cumulative cases 594
+design e4f4db0a4a8adec30fc0c7951d7bb119cc24914e260a3111bbc781c73d271cc3 natural trajectories 396 cases 594 sham passed 594

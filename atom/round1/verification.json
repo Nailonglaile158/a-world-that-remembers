@@ -1,0 +1,13 @@
+{
+  "status": "passed",
+  "inputs": 86,
+  "runs": 192,
+  "cases": 576,
+  "snapshot_rows": 1152,
+  "readout_bits": 354816,
+  "design_sha256": "a040ffce42b7e22e5e32fe05f10c64812157d20035cf9fabf774d2f2fe369cc6",
+  "protected_before_sha256": "55ac95337b9e8cd985e959d93055e55739f2299897558a279e2ca7f4075eaaa7",
+  "protected_after_sha256": "55ac95337b9e8cd985e959d93055e55739f2299897558a279e2ca7f4075eaaa7",
+  "protected_files": 277,
+  "independent_reviewer": false
+}
