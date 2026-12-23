@@ -1,0 +1,262 @@
+{
+  "seed": 20261223,
+  "total_tests": 20,
+  "passed": 20,
+  "failed": 0,
+  "counterexamples": 0,
+  "tests": [
+    {
+      "id": "RT01",
+      "name": "Empty state stability (all 4 models, 20 steps)",
+      "status": "PASS",
+      "counterexample": false,
+      "detail": {
+        "steps_per_model": 20
+      },
+      "orbit_digest": "0639b952ac00de7982f5f0e652864f83ce4a01900dae0629b6c8850989138480"
+    },
+    {
+      "id": "RT02",
+      "name": "Single vertex star in H.a (v9, 40 steps)",
+      "status": "PASS",
+      "counterexample": false,
+      "detail": {
+        "odd_events": 0,
+        "rt_fail": 0,
+        "dense_fail": 0
+      },
+      "orbit_digest": "84af9e2c1fc47bc5e975009f74cf01d445c483107c73f0ebb0e25a488d8fb7d8"
+    },
+    {
+      "id": "RT03",
+      "name": "Single vertex star in H.b (v9c vs v9 projection, 40 steps)",
+      "status": "PASS",
+      "counterexample": false,
+      "detail": {
+        "proj_mismatch": 0,
+        "abc_fail": 0
+      },
+      "orbit_digest": "fe6d8d2a3db15d989baaf22bbf238990b92af83d7dffd55daf58b578f382d750"
+    },
+    {
+      "id": "RT04",
+      "name": "Translation invariance shift (+137,-251) (v10c, 25 steps)",
+      "status": "PASS",
+      "counterexample": false,
+      "detail": {
+        "shift": [
+          137,
+          -251
+        ],
+        "mismatches": 0
+      },
+      "orbit_digest": "5ea3529d3e096fe76e4625ded6cfbb9a4da7bc5fd3490b313c3a89dc5c4547f1"
+    },
+    {
+      "id": "RT05",
+      "name": "Negative coords (-100000,-99999) canonical encoding (v10c)",
+      "status": "PASS",
+      "counterexample": false,
+      "detail": {
+        "line_count": 32,
+        "sorted_ok": true
+      },
+      "orbit_digest": "27e4a2c47e3c5276d14961bedd1d810a4381b72fa8b0f4ee90bd5cb3c13ff097"
+    },
+    {
+      "id": "RT06",
+      "name": "Sparse vs dense evaluator equivalence (all 4 models, 4 steps each)",
+      "status": "PASS",
+      "counterexample": false,
+      "detail": {
+        "mismatches": 0
+      },
+      "orbit_digest": "d041b29e926c7ba23669e859ccb502dbb440f39d0d262c9f867ef6ba2d691820"
+    },
+    {
+      "id": "RT07",
+      "name": "v9 single-edge bit flip in H.a (majority repair + reversibility)",
+      "status": "PASS",
+      "counterexample": false,
+      "detail": {
+        "q_repaired": true,
+        "roundtrip_ok": true,
+        "odd_faces_init": 2
+      },
+      "orbit_digest": "09170835e9008f470db1b6c3b0d24a23fd3112a715dae9227d73ef177b0d3d25"
+    },
+    {
+      "id": "RT08",
+      "name": "v9 dual-edge flip on same face (boundary behavior + reversibility)",
+      "status": "PASS",
+      "counterexample": false,
+      "detail": {
+        "q_size": 2,
+        "q_matches_clean": false,
+        "dense_ok": true,
+        "roundtrip_ok": true
+      },
+      "orbit_digest": "ee131cedf09f27b3c589837fe4af7240ee0eba41352ec5abd4188ed4ed6b588b"
+    },
+    {
+      "id": "RT09",
+      "name": "v9c single-edge flip ONLY in H.a (6-vote majority repair)",
+      "status": "PASS",
+      "counterexample": false,
+      "detail": {
+        "q_matches_clean": true,
+        "q_size": 4,
+        "dense_ok": true,
+        "roundtrip_ok": true
+      },
+      "orbit_digest": "6834b6d2b0b022fbb54d0b180122b5845e569ecc72ec70048e54967e2a78819a"
+    },
+    {
+      "id": "RT10",
+      "name": "v9c single-edge flip ONLY in H.b (6-vote majority repair)",
+      "status": "PASS",
+      "counterexample": false,
+      "detail": {
+        "q_matches_clean": true,
+        "q_size": 4,
+        "dense_ok": true,
+        "roundtrip_ok": true
+      },
+      "orbit_digest": "a14270f17b6f0867bbfd052f34af4bd74a343fb4c8ca301cd0bf4b878568e351"
+    },
+    {
+      "id": "RT11",
+      "name": "v9c single-edge flip ONLY in H.c (6-vote majority repair)",
+      "status": "PASS",
+      "counterexample": false,
+      "detail": {
+        "q_matches_clean": true,
+        "q_size": 4,
+        "dense_ok": true,
+        "roundtrip_ok": true
+      },
+      "orbit_digest": "80a0605a010422d236cf598ce1ccf782ab3e1a99296d0a121361b9c6aea0d0e0"
+    },
+    {
+      "id": "RT12",
+      "name": "v9c 3-3 tie witness (sum(V_a)=3, sum(V_d)=0 -> q[f]=0)",
+      "status": "PASS",
+      "counterexample": false,
+      "detail": {
+        "target_edge": [
+          0,
+          0,
+          "h"
+        ],
+        "V_a": [
+          1,
+          1,
+          1
+        ],
+        "V_d": [
+          0,
+          0,
+          0
+        ],
+        "q_contains_target": false,
+        "q_size": 0
+      },
+      "orbit_digest": "c779d83c692778e9fa0f0b13139c8a319e493a00ddd04722bc6db90ca487d2e3"
+    },
+    {
+      "id": "RT13",
+      "name": "v9c 2-bit perturbation (same edge in a and c, 15 steps)",
+      "status": "PASS",
+      "counterexample": false,
+      "detail": {
+        "q_matches_clean": true,
+        "init_abc_diff_size": 0,
+        "abc_diff_invariant": true
+      },
+      "orbit_digest": "b4d85ce67ddadd183cccccbf5a6fc93fcb60910105b8989b54bae8bc6d9762a8"
+    },
+    {
+      "id": "RT14",
+      "name": "v10 cross-field coupling active witness (I_H & I_V)",
+      "status": "PASS",
+      "counterexample": false,
+      "detail": {
+        "coupling_active": true,
+        "dense_ok": true,
+        "roundtrip_ok": true,
+        "H_a_diff_edges": 6
+      },
+      "orbit_digest": "4c040a7a0e50f452df77fe03969fc631becc7b5e3061c96a553fddd31f53eda0"
+    },
+    {
+      "id": "RT15",
+      "name": "v10c single-bit flip on coupling edge m(0,0)",
+      "status": "PASS",
+      "counterexample": false,
+      "detail": {
+        "q_masked_clean": true,
+        "dense_ok": true,
+        "roundtrip_ok": true
+      },
+      "orbit_digest": "b3802729bcc1069da26745c94a40ba4893a1ac18c38c7565e306c0f53799d911"
+    },
+    {
+      "id": "RT16",
+      "name": "v10 adjacent C(v)/C(v-e) + cross-field (8 steps)",
+      "status": "PASS",
+      "counterexample": false,
+      "detail": {
+        "dense_mm": 0,
+        "rt_fail": 0
+      },
+      "orbit_digest": "d0248a4d1d04a034c2140af0e026f052b5ed4200456ea267a55b55c52d35d55d"
+    },
+    {
+      "id": "RT17",
+      "name": "Checkerboard touching vertex stars (v9c, 30 steps)",
+      "status": "PASS",
+      "counterexample": false,
+      "detail": {
+        "odd": 0,
+        "rt_fail": 0,
+        "abc_fail": 0,
+        "max_active_edges": 272
+      },
+      "orbit_digest": "5c806bd872733d970cd70992e76f5a9c98536083b11374455da80daddd741b82"
+    },
+    {
+      "id": "RT18",
+      "name": "Long-horizon random closed loop (v9c, 120 steps)",
+      "status": "PASS",
+      "counterexample": false,
+      "detail": {
+        "odd": 0,
+        "rt_fail": 0,
+        "abc_fail": 0,
+        "cycle": null
+      },
+      "orbit_digest": "5fc41f0902e354d5d0fbe8314249baa0ffb6249f6963664e85c98a5f384b9f47"
+    },
+    {
+      "id": "RT19",
+      "name": "Reversibility on arbitrary non-closed, a^b^c!=0 states (v9c, v10c)",
+      "status": "PASS",
+      "counterexample": false,
+      "detail": {
+        "rt_fail": 0
+      },
+      "orbit_digest": "4c28c8d8fee7b0dbbb5777f4bb20e4004d6d20a589ea608dd54661f478ee5c74"
+    },
+    {
+      "id": "RT20",
+      "name": "Canonical byte encoding exact match (sorting, negative ints, empty layers)",
+      "status": "PASS",
+      "counterexample": false,
+      "detail": {
+        "byte_len": 160,
+        "exact_match": true
+      },
+      "orbit_digest": "65f606db4ab436d34dbb9d267b9ae8cc6bb7fb44f7ffd4525f9b2e3451807313"
+    }
+  ]
+}

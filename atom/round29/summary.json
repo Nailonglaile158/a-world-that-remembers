@@ -1,0 +1,3817 @@
+{
+  "conditions": 31,
+  "runs": {
+    "D01/phase5_full": {
+      "actions": 265838,
+      "attempts": 265838,
+      "bits_per_cell": 18,
+      "blocked": 1806,
+      "completed": true,
+      "curr_d": 0,
+      "event": "none",
+      "flip_actions": 0,
+      "flipped_bits": 0,
+      "group": "A",
+      "model": "v9",
+      "observation": {
+        "h_xy_layer": [
+          [
+            7,
+            0,
+            0
+          ],
+          [
+            7,
+            0,
+            1
+          ]
+        ],
+        "inner_decoded_ab_d": 0,
+        "inner_points": 810,
+        "raw": [
+          1,
+          0
+        ],
+        "raw_d": 0,
+        "reference": [
+          1,
+          0
+        ],
+        "voted": [
+          1,
+          0
+        ]
+      },
+      "order_descents": 118499,
+      "phase_d": 0,
+      "physical": 0,
+      "prev_d": 0,
+      "protocol": "phase5_full",
+      "r28": "R110",
+      "retry_success": 1806,
+      "snapshots": 5,
+      "success": 264032,
+      "tape": "P",
+      "unexpected_register_bits": 0,
+      "wrong_slots": 0
+    },
+    "D01/phase5_zero_prev": {
+      "actions": 265838,
+      "attempts": 265838,
+      "bits_per_cell": 14,
+      "blocked": 1806,
+      "completed": true,
+      "curr_d": 0,
+      "event": "none",
+      "flip_actions": 0,
+      "flipped_bits": 0,
+      "group": "A",
+      "model": "v9",
+      "observation": {
+        "h_xy_layer": [
+          [
+            7,
+            0,
+            0
+          ],
+          [
+            7,
+            0,
+            1
+          ]
+        ],
+        "inner_decoded_ab_d": 0,
+        "inner_points": 810,
+        "raw": [
+          1,
+          0
+        ],
+        "raw_d": 0,
+        "reference": [
+          1,
+          0
+        ],
+        "voted": [
+          1,
+          0
+        ]
+      },
+      "order_descents": 118499,
+      "phase_d": 0,
+      "physical": 0,
+      "prev_d": 0,
+      "protocol": "phase5_zero_prev",
+      "r28": "R110",
+      "retry_success": 1806,
+      "snapshots": 5,
+      "success": 264032,
+      "tape": "P",
+      "unexpected_register_bits": 0,
+      "wrong_slots": 0
+    },
+    "D02/phase5_full": {
+      "actions": 265838,
+      "attempts": 265838,
+      "bits_per_cell": 22,
+      "blocked": 1806,
+      "completed": true,
+      "curr_d": 0,
+      "event": "none",
+      "flip_actions": 0,
+      "flipped_bits": 0,
+      "group": "A",
+      "model": "v9c",
+      "observation": {
+        "h_xy_layer": [
+          [
+            7,
+            0,
+            0
+          ],
+          [
+            7,
+            0,
+            1
+          ]
+        ],
+        "inner_decoded_ab_d": 0,
+        "inner_points": 810,
+        "raw": [
+          1,
+          0
+        ],
+        "raw_d": 0,
+        "reference": [
+          1,
+          0
+        ],
+        "voted": [
+          1,
+          0
+        ]
+      },
+      "order_descents": 118499,
+      "phase_d": 0,
+      "physical": 0,
+      "prev_d": 0,
+      "protocol": "phase5_full",
+      "r28": "R308",
+      "retry_success": 1806,
+      "snapshots": 5,
+      "success": 264032,
+      "tape": "P",
+      "unexpected_register_bits": 0,
+      "wrong_slots": 0
+    },
+    "D02/phase5_zero_prev": {
+      "actions": 265838,
+      "attempts": 265838,
+      "bits_per_cell": 16,
+      "blocked": 1806,
+      "completed": true,
+      "curr_d": 0,
+      "event": "none",
+      "flip_actions": 0,
+      "flipped_bits": 0,
+      "group": "A",
+      "model": "v9c",
+      "observation": {
+        "h_xy_layer": [
+          [
+            7,
+            0,
+            0
+          ],
+          [
+            7,
+            0,
+            1
+          ]
+        ],
+        "inner_decoded_ab_d": 0,
+        "inner_points": 810,
+        "raw": [
+          1,
+          0
+        ],
+        "raw_d": 0,
+        "reference": [
+          1,
+          0
+        ],
+        "voted": [
+          1,
+          0
+        ]
+      },
+      "order_descents": 118499,
+      "phase_d": 0,
+      "physical": 0,
+      "prev_d": 0,
+      "protocol": "phase5_zero_prev",
+      "r28": "R308",
+      "retry_success": 1806,
+      "snapshots": 5,
+      "success": 264032,
+      "tape": "P",
+      "unexpected_register_bits": 0,
+      "wrong_slots": 0
+    },
+    "D03/phase5_full": {
+      "actions": 265838,
+      "attempts": 265838,
+      "bits_per_cell": 18,
+      "blocked": 1806,
+      "completed": true,
+      "curr_d": 0,
+      "event": "none",
+      "flip_actions": 0,
+      "flipped_bits": 0,
+      "group": "A",
+      "model": "v9",
+      "observation": {
+        "h_xy_layer": [
+          [
+            7,
+            0,
+            0
+          ],
+          [
+            7,
+            0,
+            1
+          ]
+        ],
+        "inner_decoded_ab_d": 0,
+        "inner_points": 810,
+        "raw": [
+          0,
+          0
+        ],
+        "raw_d": 0,
+        "reference": [
+          0,
+          0
+        ],
+        "voted": [
+          0,
+          0
+        ]
+      },
+      "order_descents": 118499,
+      "phase_d": 0,
+      "physical": 0,
+      "prev_d": 0,
+      "protocol": "phase5_full",
+      "r28": "R113",
+      "retry_success": 1806,
+      "snapshots": 5,
+      "success": 264032,
+      "tape": "P",
+      "unexpected_register_bits": 0,
+      "wrong_slots": 0
+    },
+    "D03/phase5_zero_prev": {
+      "actions": 265838,
+      "attempts": 265838,
+      "bits_per_cell": 14,
+      "blocked": 1806,
+      "completed": true,
+      "curr_d": 0,
+      "event": "none",
+      "flip_actions": 0,
+      "flipped_bits": 0,
+      "group": "A",
+      "model": "v9",
+      "observation": {
+        "h_xy_layer": [
+          [
+            7,
+            0,
+            0
+          ],
+          [
+            7,
+            0,
+            1
+          ]
+        ],
+        "inner_decoded_ab_d": 0,
+        "inner_points": 810,
+        "raw": [
+          0,
+          0
+        ],
+        "raw_d": 0,
+        "reference": [
+          0,
+          0
+        ],
+        "voted": [
+          0,
+          0
+        ]
+      },
+      "order_descents": 118499,
+      "phase_d": 0,
+      "physical": 0,
+      "prev_d": 0,
+      "protocol": "phase5_zero_prev",
+      "r28": "R113",
+      "retry_success": 1806,
+      "snapshots": 5,
+      "success": 264032,
+      "tape": "P",
+      "unexpected_register_bits": 0,
+      "wrong_slots": 0
+    },
+    "D04/phase5_full": {
+      "actions": 265838,
+      "attempts": 265838,
+      "bits_per_cell": 22,
+      "blocked": 1806,
+      "completed": true,
+      "curr_d": 0,
+      "event": "none",
+      "flip_actions": 0,
+      "flipped_bits": 0,
+      "group": "A",
+      "model": "v9c",
+      "observation": {
+        "h_xy_layer": [
+          [
+            7,
+            0,
+            0
+          ],
+          [
+            7,
+            0,
+            1
+          ]
+        ],
+        "inner_decoded_ab_d": 0,
+        "inner_points": 810,
+        "raw": [
+          0,
+          0
+        ],
+        "raw_d": 0,
+        "reference": [
+          0,
+          0
+        ],
+        "voted": [
+          0,
+          0
+        ]
+      },
+      "order_descents": 118499,
+      "phase_d": 0,
+      "physical": 0,
+      "prev_d": 0,
+      "protocol": "phase5_full",
+      "r28": "R311",
+      "retry_success": 1806,
+      "snapshots": 5,
+      "success": 264032,
+      "tape": "P",
+      "unexpected_register_bits": 0,
+      "wrong_slots": 0
+    },
+    "D04/phase5_zero_prev": {
+      "actions": 265838,
+      "attempts": 265838,
+      "bits_per_cell": 16,
+      "blocked": 1806,
+      "completed": true,
+      "curr_d": 0,
+      "event": "none",
+      "flip_actions": 0,
+      "flipped_bits": 0,
+      "group": "A",
+      "model": "v9c",
+      "observation": {
+        "h_xy_layer": [
+          [
+            7,
+            0,
+            0
+          ],
+          [
+            7,
+            0,
+            1
+          ]
+        ],
+        "inner_decoded_ab_d": 0,
+        "inner_points": 810,
+        "raw": [
+          0,
+          0
+        ],
+        "raw_d": 0,
+        "reference": [
+          0,
+          0
+        ],
+        "voted": [
+          0,
+          0
+        ]
+      },
+      "order_descents": 118499,
+      "phase_d": 0,
+      "physical": 0,
+      "prev_d": 0,
+      "protocol": "phase5_zero_prev",
+      "r28": "R311",
+      "retry_success": 1806,
+      "snapshots": 5,
+      "success": 264032,
+      "tape": "P",
+      "unexpected_register_bits": 0,
+      "wrong_slots": 0
+    },
+    "D05/phase5_full": {
+      "actions": 265838,
+      "attempts": 265838,
+      "bits_per_cell": 18,
+      "blocked": 1806,
+      "completed": true,
+      "curr_d": 0,
+      "event": "none",
+      "flip_actions": 0,
+      "flipped_bits": 0,
+      "group": "A",
+      "model": "v9",
+      "observation": {
+        "h_xy_layer": [
+          [
+            18,
+            0,
+            0
+          ],
+          [
+            -8,
+            0,
+            0
+          ]
+        ],
+        "inner_decoded_ab_d": 0,
+        "inner_points": 810,
+        "raw": [
+          0,
+          0
+        ],
+        "raw_d": 0,
+        "reference": [
+          0,
+          0
+        ],
+        "voted": [
+          0,
+          0
+        ]
+      },
+      "order_descents": 118499,
+      "phase_d": 0,
+      "physical": 0,
+      "prev_d": 0,
+      "protocol": "phase5_full",
+      "r28": "R139",
+      "retry_success": 1806,
+      "snapshots": 5,
+      "success": 264032,
+      "tape": "P",
+      "unexpected_register_bits": 0,
+      "wrong_slots": 0
+    },
+    "D05/phase5_zero_prev": {
+      "actions": 265838,
+      "attempts": 265838,
+      "bits_per_cell": 14,
+      "blocked": 1806,
+      "completed": true,
+      "curr_d": 0,
+      "event": "none",
+      "flip_actions": 0,
+      "flipped_bits": 0,
+      "group": "A",
+      "model": "v9",
+      "observation": {
+        "h_xy_layer": [
+          [
+            18,
+            0,
+            0
+          ],
+          [
+            -8,
+            0,
+            0
+          ]
+        ],
+        "inner_decoded_ab_d": 0,
+        "inner_points": 810,
+        "raw": [
+          0,
+          0
+        ],
+        "raw_d": 0,
+        "reference": [
+          0,
+          0
+        ],
+        "voted": [
+          0,
+          0
+        ]
+      },
+      "order_descents": 118499,
+      "phase_d": 0,
+      "physical": 0,
+      "prev_d": 0,
+      "protocol": "phase5_zero_prev",
+      "r28": "R139",
+      "retry_success": 1806,
+      "snapshots": 5,
+      "success": 264032,
+      "tape": "P",
+      "unexpected_register_bits": 0,
+      "wrong_slots": 0
+    },
+    "D06/phase5_full": {
+      "actions": 265838,
+      "attempts": 265838,
+      "bits_per_cell": 22,
+      "blocked": 1806,
+      "completed": true,
+      "curr_d": 0,
+      "event": "none",
+      "flip_actions": 0,
+      "flipped_bits": 0,
+      "group": "A",
+      "model": "v9c",
+      "observation": {
+        "h_xy_layer": [
+          [
+            18,
+            0,
+            0
+          ],
+          [
+            -8,
+            0,
+            0
+          ]
+        ],
+        "inner_decoded_ab_d": 0,
+        "inner_points": 810,
+        "raw": [
+          0,
+          0
+        ],
+        "raw_d": 0,
+        "reference": [
+          0,
+          0
+        ],
+        "voted": [
+          0,
+          0
+        ]
+      },
+      "order_descents": 118499,
+      "phase_d": 0,
+      "physical": 0,
+      "prev_d": 0,
+      "protocol": "phase5_full",
+      "r28": "R337",
+      "retry_success": 1806,
+      "snapshots": 5,
+      "success": 264032,
+      "tape": "P",
+      "unexpected_register_bits": 0,
+      "wrong_slots": 0
+    },
+    "D06/phase5_zero_prev": {
+      "actions": 265838,
+      "attempts": 265838,
+      "bits_per_cell": 16,
+      "blocked": 1806,
+      "completed": true,
+      "curr_d": 0,
+      "event": "none",
+      "flip_actions": 0,
+      "flipped_bits": 0,
+      "group": "A",
+      "model": "v9c",
+      "observation": {
+        "h_xy_layer": [
+          [
+            18,
+            0,
+            0
+          ],
+          [
+            -8,
+            0,
+            0
+          ]
+        ],
+        "inner_decoded_ab_d": 0,
+        "inner_points": 810,
+        "raw": [
+          0,
+          0
+        ],
+        "raw_d": 0,
+        "reference": [
+          0,
+          0
+        ],
+        "voted": [
+          0,
+          0
+        ]
+      },
+      "order_descents": 118499,
+      "phase_d": 0,
+      "physical": 0,
+      "prev_d": 0,
+      "protocol": "phase5_zero_prev",
+      "r28": "R337",
+      "retry_success": 1806,
+      "snapshots": 5,
+      "success": 264032,
+      "tape": "P",
+      "unexpected_register_bits": 0,
+      "wrong_slots": 0
+    },
+    "D07/phase5_full": {
+      "actions": 265838,
+      "attempts": 265838,
+      "bits_per_cell": 18,
+      "blocked": 1806,
+      "completed": true,
+      "curr_d": 0,
+      "event": "none",
+      "flip_actions": 0,
+      "flipped_bits": 0,
+      "group": "A",
+      "model": "v9",
+      "observation": {
+        "h_xy_layer": [
+          [
+            18,
+            0,
+            0
+          ],
+          [
+            -8,
+            0,
+            0
+          ]
+        ],
+        "inner_decoded_ab_d": 0,
+        "inner_points": 810,
+        "raw": [
+          1,
+          1
+        ],
+        "raw_d": 0,
+        "reference": [
+          1,
+          1
+        ],
+        "voted": [
+          1,
+          1
+        ]
+      },
+      "order_descents": 118499,
+      "phase_d": 0,
+      "physical": 0,
+      "prev_d": 0,
+      "protocol": "phase5_full",
+      "r28": "R140",
+      "retry_success": 1806,
+      "snapshots": 5,
+      "success": 264032,
+      "tape": "P",
+      "unexpected_register_bits": 0,
+      "wrong_slots": 0
+    },
+    "D07/phase5_zero_prev": {
+      "actions": 265838,
+      "attempts": 265838,
+      "bits_per_cell": 14,
+      "blocked": 1806,
+      "completed": true,
+      "curr_d": 0,
+      "event": "none",
+      "flip_actions": 0,
+      "flipped_bits": 0,
+      "group": "A",
+      "model": "v9",
+      "observation": {
+        "h_xy_layer": [
+          [
+            18,
+            0,
+            0
+          ],
+          [
+            -8,
+            0,
+            0
+          ]
+        ],
+        "inner_decoded_ab_d": 0,
+        "inner_points": 810,
+        "raw": [
+          1,
+          1
+        ],
+        "raw_d": 0,
+        "reference": [
+          1,
+          1
+        ],
+        "voted": [
+          1,
+          1
+        ]
+      },
+      "order_descents": 118499,
+      "phase_d": 0,
+      "physical": 0,
+      "prev_d": 0,
+      "protocol": "phase5_zero_prev",
+      "r28": "R140",
+      "retry_success": 1806,
+      "snapshots": 5,
+      "success": 264032,
+      "tape": "P",
+      "unexpected_register_bits": 0,
+      "wrong_slots": 0
+    },
+    "D08/phase5_full": {
+      "actions": 265838,
+      "attempts": 265838,
+      "bits_per_cell": 22,
+      "blocked": 1806,
+      "completed": true,
+      "curr_d": 0,
+      "event": "none",
+      "flip_actions": 0,
+      "flipped_bits": 0,
+      "group": "A",
+      "model": "v9c",
+      "observation": {
+        "h_xy_layer": [
+          [
+            18,
+            0,
+            0
+          ],
+          [
+            -8,
+            0,
+            0
+          ]
+        ],
+        "inner_decoded_ab_d": 0,
+        "inner_points": 810,
+        "raw": [
+          1,
+          1
+        ],
+        "raw_d": 0,
+        "reference": [
+          1,
+          1
+        ],
+        "voted": [
+          1,
+          1
+        ]
+      },
+      "order_descents": 118499,
+      "phase_d": 0,
+      "physical": 0,
+      "prev_d": 0,
+      "protocol": "phase5_full",
+      "r28": "R338",
+      "retry_success": 1806,
+      "snapshots": 5,
+      "success": 264032,
+      "tape": "P",
+      "unexpected_register_bits": 0,
+      "wrong_slots": 0
+    },
+    "D08/phase5_zero_prev": {
+      "actions": 265838,
+      "attempts": 265838,
+      "bits_per_cell": 16,
+      "blocked": 1806,
+      "completed": true,
+      "curr_d": 0,
+      "event": "none",
+      "flip_actions": 0,
+      "flipped_bits": 0,
+      "group": "A",
+      "model": "v9c",
+      "observation": {
+        "h_xy_layer": [
+          [
+            18,
+            0,
+            0
+          ],
+          [
+            -8,
+            0,
+            0
+          ]
+        ],
+        "inner_decoded_ab_d": 0,
+        "inner_points": 810,
+        "raw": [
+          1,
+          1
+        ],
+        "raw_d": 0,
+        "reference": [
+          1,
+          1
+        ],
+        "voted": [
+          1,
+          1
+        ]
+      },
+      "order_descents": 118499,
+      "phase_d": 0,
+      "physical": 0,
+      "prev_d": 0,
+      "protocol": "phase5_zero_prev",
+      "r28": "R338",
+      "retry_success": 1806,
+      "snapshots": 5,
+      "success": 264032,
+      "tape": "P",
+      "unexpected_register_bits": 0,
+      "wrong_slots": 0
+    },
+    "D09/phase5_full": {
+      "actions": 2851082,
+      "attempts": 2851082,
+      "bits_per_cell": 18,
+      "blocked": 20672,
+      "completed": true,
+      "curr_d": 0,
+      "event": "none",
+      "flip_actions": 0,
+      "flipped_bits": 0,
+      "group": "A",
+      "model": "v9",
+      "observation": {
+        "h_xy_layer": [
+          [
+            25,
+            2,
+            0
+          ],
+          [
+            24,
+            2,
+            1
+          ]
+        ],
+        "inner_decoded_ab_d": 0,
+        "inner_points": 1962,
+        "raw": [
+          1,
+          1
+        ],
+        "raw_d": 0,
+        "reference": [
+          1,
+          1
+        ],
+        "voted": [
+          1,
+          1
+        ]
+      },
+      "order_descents": 1351281,
+      "phase_d": 0,
+      "physical": 0,
+      "prev_d": 0,
+      "protocol": "phase5_full",
+      "r28": "R189",
+      "retry_success": 20672,
+      "snapshots": 5,
+      "success": 2830410,
+      "tape": "Q",
+      "unexpected_register_bits": 0,
+      "wrong_slots": 0
+    },
+    "D09/phase5_zero_prev": {
+      "actions": 2851082,
+      "attempts": 2851082,
+      "bits_per_cell": 14,
+      "blocked": 20672,
+      "completed": true,
+      "curr_d": 0,
+      "event": "none",
+      "flip_actions": 0,
+      "flipped_bits": 0,
+      "group": "A",
+      "model": "v9",
+      "observation": {
+        "h_xy_layer": [
+          [
+            25,
+            2,
+            0
+          ],
+          [
+            24,
+            2,
+            1
+          ]
+        ],
+        "inner_decoded_ab_d": 0,
+        "inner_points": 1962,
+        "raw": [
+          1,
+          1
+        ],
+        "raw_d": 0,
+        "reference": [
+          1,
+          1
+        ],
+        "voted": [
+          1,
+          1
+        ]
+      },
+      "order_descents": 1351281,
+      "phase_d": 0,
+      "physical": 0,
+      "prev_d": 0,
+      "protocol": "phase5_zero_prev",
+      "r28": "R189",
+      "retry_success": 20672,
+      "snapshots": 5,
+      "success": 2830410,
+      "tape": "Q",
+      "unexpected_register_bits": 0,
+      "wrong_slots": 0
+    },
+    "D10/phase5_full": {
+      "actions": 2851082,
+      "attempts": 2851082,
+      "bits_per_cell": 22,
+      "blocked": 20672,
+      "completed": true,
+      "curr_d": 0,
+      "event": "none",
+      "flip_actions": 0,
+      "flipped_bits": 0,
+      "group": "A",
+      "model": "v9c",
+      "observation": {
+        "h_xy_layer": [
+          [
+            25,
+            2,
+            0
+          ],
+          [
+            24,
+            2,
+            1
+          ]
+        ],
+        "inner_decoded_ab_d": 0,
+        "inner_points": 1962,
+        "raw": [
+          1,
+          1
+        ],
+        "raw_d": 0,
+        "reference": [
+          1,
+          1
+        ],
+        "voted": [
+          1,
+          1
+        ]
+      },
+      "order_descents": 1351281,
+      "phase_d": 0,
+      "physical": 0,
+      "prev_d": 0,
+      "protocol": "phase5_full",
+      "r28": "R387",
+      "retry_success": 20672,
+      "snapshots": 5,
+      "success": 2830410,
+      "tape": "Q",
+      "unexpected_register_bits": 0,
+      "wrong_slots": 0
+    },
+    "D10/phase5_zero_prev": {
+      "actions": 2851082,
+      "attempts": 2851082,
+      "bits_per_cell": 16,
+      "blocked": 20672,
+      "completed": true,
+      "curr_d": 0,
+      "event": "none",
+      "flip_actions": 0,
+      "flipped_bits": 0,
+      "group": "A",
+      "model": "v9c",
+      "observation": {
+        "h_xy_layer": [
+          [
+            25,
+            2,
+            0
+          ],
+          [
+            24,
+            2,
+            1
+          ]
+        ],
+        "inner_decoded_ab_d": 0,
+        "inner_points": 1962,
+        "raw": [
+          1,
+          1
+        ],
+        "raw_d": 0,
+        "reference": [
+          1,
+          1
+        ],
+        "voted": [
+          1,
+          1
+        ]
+      },
+      "order_descents": 1351281,
+      "phase_d": 0,
+      "physical": 0,
+      "prev_d": 0,
+      "protocol": "phase5_zero_prev",
+      "r28": "R387",
+      "retry_success": 20672,
+      "snapshots": 5,
+      "success": 2830410,
+      "tape": "Q",
+      "unexpected_register_bits": 0,
+      "wrong_slots": 0
+    },
+    "D11/phase5_full": {
+      "actions": 2851082,
+      "attempts": 2851082,
+      "bits_per_cell": 18,
+      "blocked": 20672,
+      "completed": true,
+      "curr_d": 0,
+      "event": "none",
+      "flip_actions": 0,
+      "flipped_bits": 0,
+      "group": "A",
+      "model": "v9",
+      "observation": {
+        "h_xy_layer": [
+          [
+            25,
+            2,
+            0
+          ],
+          [
+            24,
+            2,
+            1
+          ]
+        ],
+        "inner_decoded_ab_d": 0,
+        "inner_points": 1962,
+        "raw": [
+          0,
+          0
+        ],
+        "raw_d": 0,
+        "reference": [
+          0,
+          0
+        ],
+        "voted": [
+          0,
+          0
+        ]
+      },
+      "order_descents": 1351281,
+      "phase_d": 0,
+      "physical": 0,
+      "prev_d": 0,
+      "protocol": "phase5_full",
+      "r28": "R190",
+      "retry_success": 20672,
+      "snapshots": 5,
+      "success": 2830410,
+      "tape": "Q",
+      "unexpected_register_bits": 0,
+      "wrong_slots": 0
+    },
+    "D11/phase5_zero_prev": {
+      "actions": 2851082,
+      "attempts": 2851082,
+      "bits_per_cell": 14,
+      "blocked": 20672,
+      "completed": true,
+      "curr_d": 0,
+      "event": "none",
+      "flip_actions": 0,
+      "flipped_bits": 0,
+      "group": "A",
+      "model": "v9",
+      "observation": {
+        "h_xy_layer": [
+          [
+            25,
+            2,
+            0
+          ],
+          [
+            24,
+            2,
+            1
+          ]
+        ],
+        "inner_decoded_ab_d": 0,
+        "inner_points": 1962,
+        "raw": [
+          0,
+          0
+        ],
+        "raw_d": 0,
+        "reference": [
+          0,
+          0
+        ],
+        "voted": [
+          0,
+          0
+        ]
+      },
+      "order_descents": 1351281,
+      "phase_d": 0,
+      "physical": 0,
+      "prev_d": 0,
+      "protocol": "phase5_zero_prev",
+      "r28": "R190",
+      "retry_success": 20672,
+      "snapshots": 5,
+      "success": 2830410,
+      "tape": "Q",
+      "unexpected_register_bits": 0,
+      "wrong_slots": 0
+    },
+    "D12/phase5_full": {
+      "actions": 2851082,
+      "attempts": 2851082,
+      "bits_per_cell": 22,
+      "blocked": 20672,
+      "completed": true,
+      "curr_d": 0,
+      "event": "none",
+      "flip_actions": 0,
+      "flipped_bits": 0,
+      "group": "A",
+      "model": "v9c",
+      "observation": {
+        "h_xy_layer": [
+          [
+            25,
+            2,
+            0
+          ],
+          [
+            24,
+            2,
+            1
+          ]
+        ],
+        "inner_decoded_ab_d": 0,
+        "inner_points": 1962,
+        "raw": [
+          0,
+          0
+        ],
+        "raw_d": 0,
+        "reference": [
+          0,
+          0
+        ],
+        "voted": [
+          0,
+          0
+        ]
+      },
+      "order_descents": 1351281,
+      "phase_d": 0,
+      "physical": 0,
+      "prev_d": 0,
+      "protocol": "phase5_full",
+      "r28": "R388",
+      "retry_success": 20672,
+      "snapshots": 5,
+      "success": 2830410,
+      "tape": "Q",
+      "unexpected_register_bits": 0,
+      "wrong_slots": 0
+    },
+    "D12/phase5_zero_prev": {
+      "actions": 2851082,
+      "attempts": 2851082,
+      "bits_per_cell": 16,
+      "blocked": 20672,
+      "completed": true,
+      "curr_d": 0,
+      "event": "none",
+      "flip_actions": 0,
+      "flipped_bits": 0,
+      "group": "A",
+      "model": "v9c",
+      "observation": {
+        "h_xy_layer": [
+          [
+            25,
+            2,
+            0
+          ],
+          [
+            24,
+            2,
+            1
+          ]
+        ],
+        "inner_decoded_ab_d": 0,
+        "inner_points": 1962,
+        "raw": [
+          0,
+          0
+        ],
+        "raw_d": 0,
+        "reference": [
+          0,
+          0
+        ],
+        "voted": [
+          0,
+          0
+        ]
+      },
+      "order_descents": 1351281,
+      "phase_d": 0,
+      "physical": 0,
+      "prev_d": 0,
+      "protocol": "phase5_zero_prev",
+      "r28": "R388",
+      "retry_success": 20672,
+      "snapshots": 5,
+      "success": 2830410,
+      "tape": "Q",
+      "unexpected_register_bits": 0,
+      "wrong_slots": 0
+    },
+    "D13/phase5_full": {
+      "actions": 2851082,
+      "attempts": 2851082,
+      "bits_per_cell": 18,
+      "blocked": 20672,
+      "completed": true,
+      "curr_d": 0,
+      "event": "none",
+      "flip_actions": 0,
+      "flipped_bits": 0,
+      "group": "A",
+      "model": "v9",
+      "observation": {
+        "h_xy_layer": [
+          [
+            25,
+            2,
+            0
+          ],
+          [
+            24,
+            2,
+            1
+          ]
+        ],
+        "inner_decoded_ab_d": 0,
+        "inner_points": 1962,
+        "raw": [
+          1,
+          1
+        ],
+        "raw_d": 0,
+        "reference": [
+          1,
+          1
+        ],
+        "voted": [
+          1,
+          1
+        ]
+      },
+      "order_descents": 1351281,
+      "phase_d": 0,
+      "physical": 0,
+      "prev_d": 0,
+      "protocol": "phase5_full",
+      "r28": "R195",
+      "retry_success": 20672,
+      "snapshots": 5,
+      "success": 2830410,
+      "tape": "Q",
+      "unexpected_register_bits": 0,
+      "wrong_slots": 0
+    },
+    "D13/phase5_zero_prev": {
+      "actions": 2851082,
+      "attempts": 2851082,
+      "bits_per_cell": 14,
+      "blocked": 20672,
+      "completed": true,
+      "curr_d": 0,
+      "event": "none",
+      "flip_actions": 0,
+      "flipped_bits": 0,
+      "group": "A",
+      "model": "v9",
+      "observation": {
+        "h_xy_layer": [
+          [
+            25,
+            2,
+            0
+          ],
+          [
+            24,
+            2,
+            1
+          ]
+        ],
+        "inner_decoded_ab_d": 0,
+        "inner_points": 1962,
+        "raw": [
+          1,
+          1
+        ],
+        "raw_d": 0,
+        "reference": [
+          1,
+          1
+        ],
+        "voted": [
+          1,
+          1
+        ]
+      },
+      "order_descents": 1351281,
+      "phase_d": 0,
+      "physical": 0,
+      "prev_d": 0,
+      "protocol": "phase5_zero_prev",
+      "r28": "R195",
+      "retry_success": 20672,
+      "snapshots": 5,
+      "success": 2830410,
+      "tape": "Q",
+      "unexpected_register_bits": 0,
+      "wrong_slots": 0
+    },
+    "D14/phase5_full": {
+      "actions": 2851082,
+      "attempts": 2851082,
+      "bits_per_cell": 22,
+      "blocked": 20672,
+      "completed": true,
+      "curr_d": 0,
+      "event": "none",
+      "flip_actions": 0,
+      "flipped_bits": 0,
+      "group": "A",
+      "model": "v9c",
+      "observation": {
+        "h_xy_layer": [
+          [
+            25,
+            2,
+            0
+          ],
+          [
+            24,
+            2,
+            1
+          ]
+        ],
+        "inner_decoded_ab_d": 0,
+        "inner_points": 1962,
+        "raw": [
+          1,
+          1
+        ],
+        "raw_d": 0,
+        "reference": [
+          1,
+          1
+        ],
+        "voted": [
+          1,
+          1
+        ]
+      },
+      "order_descents": 1351281,
+      "phase_d": 0,
+      "physical": 0,
+      "prev_d": 0,
+      "protocol": "phase5_full",
+      "r28": "R393",
+      "retry_success": 20672,
+      "snapshots": 5,
+      "success": 2830410,
+      "tape": "Q",
+      "unexpected_register_bits": 0,
+      "wrong_slots": 0
+    },
+    "D14/phase5_zero_prev": {
+      "actions": 2851082,
+      "attempts": 2851082,
+      "bits_per_cell": 16,
+      "blocked": 20672,
+      "completed": true,
+      "curr_d": 0,
+      "event": "none",
+      "flip_actions": 0,
+      "flipped_bits": 0,
+      "group": "A",
+      "model": "v9c",
+      "observation": {
+        "h_xy_layer": [
+          [
+            25,
+            2,
+            0
+          ],
+          [
+            24,
+            2,
+            1
+          ]
+        ],
+        "inner_decoded_ab_d": 0,
+        "inner_points": 1962,
+        "raw": [
+          1,
+          1
+        ],
+        "raw_d": 0,
+        "reference": [
+          1,
+          1
+        ],
+        "voted": [
+          1,
+          1
+        ]
+      },
+      "order_descents": 1351281,
+      "phase_d": 0,
+      "physical": 0,
+      "prev_d": 0,
+      "protocol": "phase5_zero_prev",
+      "r28": "R393",
+      "retry_success": 20672,
+      "snapshots": 5,
+      "success": 2830410,
+      "tape": "Q",
+      "unexpected_register_bits": 0,
+      "wrong_slots": 0
+    },
+    "D15/phase5_full": {
+      "actions": 2851082,
+      "attempts": 2851082,
+      "bits_per_cell": 18,
+      "blocked": 20672,
+      "completed": true,
+      "curr_d": 0,
+      "event": "none",
+      "flip_actions": 0,
+      "flipped_bits": 0,
+      "group": "A",
+      "model": "v9",
+      "observation": {
+        "h_xy_layer": [
+          [
+            25,
+            2,
+            0
+          ],
+          [
+            24,
+            2,
+            1
+          ]
+        ],
+        "inner_decoded_ab_d": 0,
+        "inner_points": 1962,
+        "raw": [
+          1,
+          1
+        ],
+        "raw_d": 0,
+        "reference": [
+          1,
+          1
+        ],
+        "voted": [
+          1,
+          1
+        ]
+      },
+      "order_descents": 1351281,
+      "phase_d": 0,
+      "physical": 0,
+      "prev_d": 0,
+      "protocol": "phase5_full",
+      "r28": "R196",
+      "retry_success": 20672,
+      "snapshots": 5,
+      "success": 2830410,
+      "tape": "Q",
+      "unexpected_register_bits": 0,
+      "wrong_slots": 0
+    },
+    "D15/phase5_zero_prev": {
+      "actions": 2851082,
+      "attempts": 2851082,
+      "bits_per_cell": 14,
+      "blocked": 20672,
+      "completed": true,
+      "curr_d": 0,
+      "event": "none",
+      "flip_actions": 0,
+      "flipped_bits": 0,
+      "group": "A",
+      "model": "v9",
+      "observation": {
+        "h_xy_layer": [
+          [
+            25,
+            2,
+            0
+          ],
+          [
+            24,
+            2,
+            1
+          ]
+        ],
+        "inner_decoded_ab_d": 0,
+        "inner_points": 1962,
+        "raw": [
+          1,
+          1
+        ],
+        "raw_d": 0,
+        "reference": [
+          1,
+          1
+        ],
+        "voted": [
+          1,
+          1
+        ]
+      },
+      "order_descents": 1351281,
+      "phase_d": 0,
+      "physical": 0,
+      "prev_d": 0,
+      "protocol": "phase5_zero_prev",
+      "r28": "R196",
+      "retry_success": 20672,
+      "snapshots": 5,
+      "success": 2830410,
+      "tape": "Q",
+      "unexpected_register_bits": 0,
+      "wrong_slots": 0
+    },
+    "D16/phase5_full": {
+      "actions": 2851082,
+      "attempts": 2851082,
+      "bits_per_cell": 22,
+      "blocked": 20672,
+      "completed": true,
+      "curr_d": 0,
+      "event": "none",
+      "flip_actions": 0,
+      "flipped_bits": 0,
+      "group": "A",
+      "model": "v9c",
+      "observation": {
+        "h_xy_layer": [
+          [
+            25,
+            2,
+            0
+          ],
+          [
+            24,
+            2,
+            1
+          ]
+        ],
+        "inner_decoded_ab_d": 0,
+        "inner_points": 1962,
+        "raw": [
+          1,
+          1
+        ],
+        "raw_d": 0,
+        "reference": [
+          1,
+          1
+        ],
+        "voted": [
+          1,
+          1
+        ]
+      },
+      "order_descents": 1351281,
+      "phase_d": 0,
+      "physical": 0,
+      "prev_d": 0,
+      "protocol": "phase5_full",
+      "r28": "R394",
+      "retry_success": 20672,
+      "snapshots": 5,
+      "success": 2830410,
+      "tape": "Q",
+      "unexpected_register_bits": 0,
+      "wrong_slots": 0
+    },
+    "D16/phase5_zero_prev": {
+      "actions": 2851082,
+      "attempts": 2851082,
+      "bits_per_cell": 16,
+      "blocked": 20672,
+      "completed": true,
+      "curr_d": 0,
+      "event": "none",
+      "flip_actions": 0,
+      "flipped_bits": 0,
+      "group": "A",
+      "model": "v9c",
+      "observation": {
+        "h_xy_layer": [
+          [
+            25,
+            2,
+            0
+          ],
+          [
+            24,
+            2,
+            1
+          ]
+        ],
+        "inner_decoded_ab_d": 0,
+        "inner_points": 1962,
+        "raw": [
+          1,
+          1
+        ],
+        "raw_d": 0,
+        "reference": [
+          1,
+          1
+        ],
+        "voted": [
+          1,
+          1
+        ]
+      },
+      "order_descents": 1351281,
+      "phase_d": 0,
+      "physical": 0,
+      "prev_d": 0,
+      "protocol": "phase5_zero_prev",
+      "r28": "R394",
+      "retry_success": 20672,
+      "snapshots": 5,
+      "success": 2830410,
+      "tape": "Q",
+      "unexpected_register_bits": 0,
+      "wrong_slots": 0
+    },
+    "D17/phase5_full": {
+      "actions": 265839,
+      "attempts": 265838,
+      "bits_per_cell": 18,
+      "blocked": 1806,
+      "completed": true,
+      "curr_d": 0,
+      "event": "phase",
+      "flip_actions": 1,
+      "flipped_bits": 1,
+      "group": "B",
+      "model": "v9",
+      "observation": {
+        "h_xy_layer": [
+          [
+            18,
+            0,
+            0
+          ],
+          [
+            -8,
+            0,
+            0
+          ]
+        ],
+        "inner_decoded_ab_d": 0,
+        "inner_points": 810,
+        "raw": [
+          1,
+          1
+        ],
+        "raw_d": 0,
+        "reference": [
+          1,
+          1
+        ],
+        "voted": [
+          1,
+          1
+        ]
+      },
+      "order_descents": 118499,
+      "phase_d": 0,
+      "physical": 0,
+      "prev_d": 0,
+      "protocol": "phase5_full",
+      "r28": "R140",
+      "retry_success": 1806,
+      "snapshots": 8,
+      "success": 264032,
+      "tape": "P",
+      "unexpected_register_bits": 0,
+      "wrong_slots": 0
+    },
+    "D17/phase5_zero_prev": {
+      "actions": 265839,
+      "attempts": 265838,
+      "bits_per_cell": 14,
+      "blocked": 1806,
+      "completed": true,
+      "curr_d": 0,
+      "event": "phase",
+      "flip_actions": 1,
+      "flipped_bits": 1,
+      "group": "B",
+      "model": "v9",
+      "observation": {
+        "h_xy_layer": [
+          [
+            18,
+            0,
+            0
+          ],
+          [
+            -8,
+            0,
+            0
+          ]
+        ],
+        "inner_decoded_ab_d": 0,
+        "inner_points": 810,
+        "raw": [
+          1,
+          1
+        ],
+        "raw_d": 0,
+        "reference": [
+          1,
+          1
+        ],
+        "voted": [
+          1,
+          1
+        ]
+      },
+      "order_descents": 118499,
+      "phase_d": 0,
+      "physical": 0,
+      "prev_d": 0,
+      "protocol": "phase5_zero_prev",
+      "r28": "R140",
+      "retry_success": 1806,
+      "snapshots": 8,
+      "success": 264032,
+      "tape": "P",
+      "unexpected_register_bits": 0,
+      "wrong_slots": 0
+    },
+    "D18/phase5_full": {
+      "actions": 265839,
+      "attempts": 265838,
+      "bits_per_cell": 18,
+      "blocked": 1806,
+      "completed": true,
+      "curr_d": 0,
+      "event": "prev",
+      "flip_actions": 1,
+      "flipped_bits": 1,
+      "group": "B",
+      "model": "v9",
+      "observation": {
+        "h_xy_layer": [
+          [
+            18,
+            0,
+            0
+          ],
+          [
+            -8,
+            0,
+            0
+          ]
+        ],
+        "inner_decoded_ab_d": 0,
+        "inner_points": 810,
+        "raw": [
+          1,
+          1
+        ],
+        "raw_d": 0,
+        "reference": [
+          1,
+          1
+        ],
+        "voted": [
+          1,
+          1
+        ]
+      },
+      "order_descents": 118499,
+      "phase_d": 0,
+      "physical": 0,
+      "prev_d": 0,
+      "protocol": "phase5_full",
+      "r28": "R140",
+      "retry_success": 1806,
+      "snapshots": 8,
+      "success": 264032,
+      "tape": "P",
+      "unexpected_register_bits": 0,
+      "wrong_slots": 0
+    },
+    "D19/phase5_full": {
+      "actions": 265839,
+      "attempts": 265838,
+      "bits_per_cell": 18,
+      "blocked": 1806,
+      "completed": true,
+      "curr_d": 1,
+      "event": "one",
+      "flip_actions": 1,
+      "flipped_bits": 1,
+      "group": "B",
+      "model": "v9",
+      "observation": {
+        "h_xy_layer": [
+          [
+            18,
+            0,
+            0
+          ],
+          [
+            -8,
+            0,
+            0
+          ]
+        ],
+        "inner_decoded_ab_d": 0,
+        "inner_points": 810,
+        "raw": [
+          1,
+          1
+        ],
+        "raw_d": 1,
+        "reference": [
+          1,
+          1
+        ],
+        "voted": [
+          1,
+          1
+        ]
+      },
+      "order_descents": 118499,
+      "phase_d": 0,
+      "physical": 2,
+      "prev_d": 1,
+      "protocol": "phase5_full",
+      "r28": "R140",
+      "retry_success": 1806,
+      "snapshots": 8,
+      "success": 264032,
+      "tape": "P",
+      "unexpected_register_bits": 0,
+      "wrong_slots": 0
+    },
+    "D19/phase5_zero_prev": {
+      "actions": 265839,
+      "attempts": 265838,
+      "bits_per_cell": 14,
+      "blocked": 1806,
+      "completed": true,
+      "curr_d": 1,
+      "event": "one",
+      "flip_actions": 1,
+      "flipped_bits": 1,
+      "group": "B",
+      "model": "v9",
+      "observation": {
+        "h_xy_layer": [
+          [
+            18,
+            0,
+            0
+          ],
+          [
+            -8,
+            0,
+            0
+          ]
+        ],
+        "inner_decoded_ab_d": 0,
+        "inner_points": 810,
+        "raw": [
+          1,
+          1
+        ],
+        "raw_d": 1,
+        "reference": [
+          1,
+          1
+        ],
+        "voted": [
+          1,
+          1
+        ]
+      },
+      "order_descents": 118499,
+      "phase_d": 0,
+      "physical": 1,
+      "prev_d": 0,
+      "protocol": "phase5_zero_prev",
+      "r28": "R140",
+      "retry_success": 1806,
+      "snapshots": 8,
+      "success": 264032,
+      "tape": "P",
+      "unexpected_register_bits": 0,
+      "wrong_slots": 0
+    },
+    "D20/phase5_full": {
+      "actions": 265839,
+      "attempts": 265838,
+      "bits_per_cell": 22,
+      "blocked": 1806,
+      "completed": true,
+      "curr_d": 0,
+      "event": "phase",
+      "flip_actions": 1,
+      "flipped_bits": 1,
+      "group": "B",
+      "model": "v9c",
+      "observation": {
+        "h_xy_layer": [
+          [
+            18,
+            0,
+            0
+          ],
+          [
+            -8,
+            0,
+            0
+          ]
+        ],
+        "inner_decoded_ab_d": 0,
+        "inner_points": 810,
+        "raw": [
+          1,
+          1
+        ],
+        "raw_d": 0,
+        "reference": [
+          1,
+          1
+        ],
+        "voted": [
+          1,
+          1
+        ]
+      },
+      "order_descents": 118499,
+      "phase_d": 0,
+      "physical": 0,
+      "prev_d": 0,
+      "protocol": "phase5_full",
+      "r28": "R338",
+      "retry_success": 1806,
+      "snapshots": 8,
+      "success": 264032,
+      "tape": "P",
+      "unexpected_register_bits": 0,
+      "wrong_slots": 0
+    },
+    "D20/phase5_zero_prev": {
+      "actions": 265839,
+      "attempts": 265838,
+      "bits_per_cell": 16,
+      "blocked": 1806,
+      "completed": true,
+      "curr_d": 0,
+      "event": "phase",
+      "flip_actions": 1,
+      "flipped_bits": 1,
+      "group": "B",
+      "model": "v9c",
+      "observation": {
+        "h_xy_layer": [
+          [
+            18,
+            0,
+            0
+          ],
+          [
+            -8,
+            0,
+            0
+          ]
+        ],
+        "inner_decoded_ab_d": 0,
+        "inner_points": 810,
+        "raw": [
+          1,
+          1
+        ],
+        "raw_d": 0,
+        "reference": [
+          1,
+          1
+        ],
+        "voted": [
+          1,
+          1
+        ]
+      },
+      "order_descents": 118499,
+      "phase_d": 0,
+      "physical": 0,
+      "prev_d": 0,
+      "protocol": "phase5_zero_prev",
+      "r28": "R338",
+      "retry_success": 1806,
+      "snapshots": 8,
+      "success": 264032,
+      "tape": "P",
+      "unexpected_register_bits": 0,
+      "wrong_slots": 0
+    },
+    "D21/phase5_full": {
+      "actions": 265839,
+      "attempts": 265838,
+      "bits_per_cell": 22,
+      "blocked": 1806,
+      "completed": true,
+      "curr_d": 0,
+      "event": "prev",
+      "flip_actions": 1,
+      "flipped_bits": 1,
+      "group": "B",
+      "model": "v9c",
+      "observation": {
+        "h_xy_layer": [
+          [
+            18,
+            0,
+            0
+          ],
+          [
+            -8,
+            0,
+            0
+          ]
+        ],
+        "inner_decoded_ab_d": 0,
+        "inner_points": 810,
+        "raw": [
+          1,
+          1
+        ],
+        "raw_d": 0,
+        "reference": [
+          1,
+          1
+        ],
+        "voted": [
+          1,
+          1
+        ]
+      },
+      "order_descents": 118499,
+      "phase_d": 0,
+      "physical": 0,
+      "prev_d": 0,
+      "protocol": "phase5_full",
+      "r28": "R338",
+      "retry_success": 1806,
+      "snapshots": 8,
+      "success": 264032,
+      "tape": "P",
+      "unexpected_register_bits": 0,
+      "wrong_slots": 0
+    },
+    "D22/phase5_full": {
+      "actions": 265839,
+      "attempts": 265838,
+      "bits_per_cell": 22,
+      "blocked": 1806,
+      "completed": true,
+      "curr_d": 2,
+      "event": "same",
+      "flip_actions": 1,
+      "flipped_bits": 2,
+      "group": "B",
+      "model": "v9c",
+      "observation": {
+        "h_xy_layer": [
+          [
+            18,
+            0,
+            0
+          ],
+          [
+            -8,
+            0,
+            0
+          ]
+        ],
+        "inner_decoded_ab_d": 0,
+        "inner_points": 810,
+        "raw": [
+          1,
+          1
+        ],
+        "raw_d": 2,
+        "reference": [
+          1,
+          1
+        ],
+        "voted": [
+          1,
+          1
+        ]
+      },
+      "order_descents": 118499,
+      "phase_d": 0,
+      "physical": 4,
+      "prev_d": 2,
+      "protocol": "phase5_full",
+      "r28": "R338",
+      "retry_success": 1806,
+      "snapshots": 8,
+      "success": 264032,
+      "tape": "P",
+      "unexpected_register_bits": 0,
+      "wrong_slots": 0
+    },
+    "D22/phase5_zero_prev": {
+      "actions": 265839,
+      "attempts": 265838,
+      "bits_per_cell": 16,
+      "blocked": 1806,
+      "completed": true,
+      "curr_d": 2,
+      "event": "same",
+      "flip_actions": 1,
+      "flipped_bits": 2,
+      "group": "B",
+      "model": "v9c",
+      "observation": {
+        "h_xy_layer": [
+          [
+            18,
+            0,
+            0
+          ],
+          [
+            -8,
+            0,
+            0
+          ]
+        ],
+        "inner_decoded_ab_d": 0,
+        "inner_points": 810,
+        "raw": [
+          1,
+          1
+        ],
+        "raw_d": 2,
+        "reference": [
+          1,
+          1
+        ],
+        "voted": [
+          1,
+          1
+        ]
+      },
+      "order_descents": 118499,
+      "phase_d": 0,
+      "physical": 2,
+      "prev_d": 0,
+      "protocol": "phase5_zero_prev",
+      "r28": "R338",
+      "retry_success": 1806,
+      "snapshots": 8,
+      "success": 264032,
+      "tape": "P",
+      "unexpected_register_bits": 0,
+      "wrong_slots": 0
+    },
+    "D23/phase5_full": {
+      "actions": 265839,
+      "attempts": 265838,
+      "bits_per_cell": 22,
+      "blocked": 1806,
+      "completed": true,
+      "curr_d": 2,
+      "event": "cross",
+      "flip_actions": 1,
+      "flipped_bits": 2,
+      "group": "B",
+      "model": "v9c",
+      "observation": {
+        "h_xy_layer": [
+          [
+            18,
+            0,
+            0
+          ],
+          [
+            -8,
+            0,
+            0
+          ]
+        ],
+        "inner_decoded_ab_d": 0,
+        "inner_points": 810,
+        "raw": [
+          1,
+          1
+        ],
+        "raw_d": 2,
+        "reference": [
+          1,
+          1
+        ],
+        "voted": [
+          1,
+          1
+        ]
+      },
+      "order_descents": 118499,
+      "phase_d": 0,
+      "physical": 4,
+      "prev_d": 2,
+      "protocol": "phase5_full",
+      "r28": "R338",
+      "retry_success": 1806,
+      "snapshots": 8,
+      "success": 264032,
+      "tape": "P",
+      "unexpected_register_bits": 0,
+      "wrong_slots": 0
+    },
+    "D23/phase5_zero_prev": {
+      "actions": 265839,
+      "attempts": 265838,
+      "bits_per_cell": 16,
+      "blocked": 1806,
+      "completed": true,
+      "curr_d": 2,
+      "event": "cross",
+      "flip_actions": 1,
+      "flipped_bits": 2,
+      "group": "B",
+      "model": "v9c",
+      "observation": {
+        "h_xy_layer": [
+          [
+            18,
+            0,
+            0
+          ],
+          [
+            -8,
+            0,
+            0
+          ]
+        ],
+        "inner_decoded_ab_d": 0,
+        "inner_points": 810,
+        "raw": [
+          1,
+          1
+        ],
+        "raw_d": 2,
+        "reference": [
+          1,
+          1
+        ],
+        "voted": [
+          1,
+          1
+        ]
+      },
+      "order_descents": 118499,
+      "phase_d": 0,
+      "physical": 2,
+      "prev_d": 0,
+      "protocol": "phase5_zero_prev",
+      "r28": "R338",
+      "retry_success": 1806,
+      "snapshots": 8,
+      "success": 264032,
+      "tape": "P",
+      "unexpected_register_bits": 0,
+      "wrong_slots": 0
+    },
+    "D24/phase5_full": {
+      "actions": 2851083,
+      "attempts": 2851082,
+      "bits_per_cell": 18,
+      "blocked": 20672,
+      "completed": true,
+      "curr_d": 0,
+      "event": "phase",
+      "flip_actions": 1,
+      "flipped_bits": 1,
+      "group": "B",
+      "model": "v9",
+      "observation": {
+        "h_xy_layer": [
+          [
+            25,
+            2,
+            0
+          ],
+          [
+            24,
+            2,
+            1
+          ]
+        ],
+        "inner_decoded_ab_d": 0,
+        "inner_points": 1962,
+        "raw": [
+          1,
+          1
+        ],
+        "raw_d": 0,
+        "reference": [
+          1,
+          1
+        ],
+        "voted": [
+          1,
+          1
+        ]
+      },
+      "order_descents": 1351281,
+      "phase_d": 0,
+      "physical": 0,
+      "prev_d": 0,
+      "protocol": "phase5_full",
+      "r28": "R196",
+      "retry_success": 20672,
+      "snapshots": 8,
+      "success": 2830410,
+      "tape": "Q",
+      "unexpected_register_bits": 0,
+      "wrong_slots": 0
+    },
+    "D24/phase5_zero_prev": {
+      "actions": 2851083,
+      "attempts": 2851082,
+      "bits_per_cell": 14,
+      "blocked": 20672,
+      "completed": true,
+      "curr_d": 0,
+      "event": "phase",
+      "flip_actions": 1,
+      "flipped_bits": 1,
+      "group": "B",
+      "model": "v9",
+      "observation": {
+        "h_xy_layer": [
+          [
+            25,
+            2,
+            0
+          ],
+          [
+            24,
+            2,
+            1
+          ]
+        ],
+        "inner_decoded_ab_d": 0,
+        "inner_points": 1962,
+        "raw": [
+          1,
+          1
+        ],
+        "raw_d": 0,
+        "reference": [
+          1,
+          1
+        ],
+        "voted": [
+          1,
+          1
+        ]
+      },
+      "order_descents": 1351281,
+      "phase_d": 0,
+      "physical": 0,
+      "prev_d": 0,
+      "protocol": "phase5_zero_prev",
+      "r28": "R196",
+      "retry_success": 20672,
+      "snapshots": 8,
+      "success": 2830410,
+      "tape": "Q",
+      "unexpected_register_bits": 0,
+      "wrong_slots": 0
+    },
+    "D25/phase5_full": {
+      "actions": 2851083,
+      "attempts": 2851082,
+      "bits_per_cell": 18,
+      "blocked": 20672,
+      "completed": true,
+      "curr_d": 0,
+      "event": "prev",
+      "flip_actions": 1,
+      "flipped_bits": 1,
+      "group": "B",
+      "model": "v9",
+      "observation": {
+        "h_xy_layer": [
+          [
+            25,
+            2,
+            0
+          ],
+          [
+            24,
+            2,
+            1
+          ]
+        ],
+        "inner_decoded_ab_d": 0,
+        "inner_points": 1962,
+        "raw": [
+          1,
+          1
+        ],
+        "raw_d": 0,
+        "reference": [
+          1,
+          1
+        ],
+        "voted": [
+          1,
+          1
+        ]
+      },
+      "order_descents": 1351281,
+      "phase_d": 0,
+      "physical": 0,
+      "prev_d": 0,
+      "protocol": "phase5_full",
+      "r28": "R196",
+      "retry_success": 20672,
+      "snapshots": 8,
+      "success": 2830410,
+      "tape": "Q",
+      "unexpected_register_bits": 0,
+      "wrong_slots": 0
+    },
+    "D26/phase5_full": {
+      "actions": 2851083,
+      "attempts": 2851082,
+      "bits_per_cell": 18,
+      "blocked": 20672,
+      "completed": true,
+      "curr_d": 1,
+      "event": "one",
+      "flip_actions": 1,
+      "flipped_bits": 1,
+      "group": "B",
+      "model": "v9",
+      "observation": {
+        "h_xy_layer": [
+          [
+            25,
+            2,
+            0
+          ],
+          [
+            24,
+            2,
+            1
+          ]
+        ],
+        "inner_decoded_ab_d": 0,
+        "inner_points": 1962,
+        "raw": [
+          1,
+          1
+        ],
+        "raw_d": 1,
+        "reference": [
+          1,
+          1
+        ],
+        "voted": [
+          1,
+          1
+        ]
+      },
+      "order_descents": 1351281,
+      "phase_d": 0,
+      "physical": 2,
+      "prev_d": 1,
+      "protocol": "phase5_full",
+      "r28": "R196",
+      "retry_success": 20672,
+      "snapshots": 8,
+      "success": 2830410,
+      "tape": "Q",
+      "unexpected_register_bits": 0,
+      "wrong_slots": 0
+    },
+    "D26/phase5_zero_prev": {
+      "actions": 2851083,
+      "attempts": 2851082,
+      "bits_per_cell": 14,
+      "blocked": 20672,
+      "completed": true,
+      "curr_d": 1,
+      "event": "one",
+      "flip_actions": 1,
+      "flipped_bits": 1,
+      "group": "B",
+      "model": "v9",
+      "observation": {
+        "h_xy_layer": [
+          [
+            25,
+            2,
+            0
+          ],
+          [
+            24,
+            2,
+            1
+          ]
+        ],
+        "inner_decoded_ab_d": 0,
+        "inner_points": 1962,
+        "raw": [
+          1,
+          1
+        ],
+        "raw_d": 1,
+        "reference": [
+          1,
+          1
+        ],
+        "voted": [
+          1,
+          1
+        ]
+      },
+      "order_descents": 1351281,
+      "phase_d": 0,
+      "physical": 1,
+      "prev_d": 0,
+      "protocol": "phase5_zero_prev",
+      "r28": "R196",
+      "retry_success": 20672,
+      "snapshots": 8,
+      "success": 2830410,
+      "tape": "Q",
+      "unexpected_register_bits": 0,
+      "wrong_slots": 0
+    },
+    "D27/phase5_full": {
+      "actions": 2851083,
+      "attempts": 2851082,
+      "bits_per_cell": 22,
+      "blocked": 20672,
+      "completed": true,
+      "curr_d": 0,
+      "event": "phase",
+      "flip_actions": 1,
+      "flipped_bits": 1,
+      "group": "B",
+      "model": "v9c",
+      "observation": {
+        "h_xy_layer": [
+          [
+            25,
+            2,
+            0
+          ],
+          [
+            24,
+            2,
+            1
+          ]
+        ],
+        "inner_decoded_ab_d": 0,
+        "inner_points": 1962,
+        "raw": [
+          1,
+          1
+        ],
+        "raw_d": 0,
+        "reference": [
+          1,
+          1
+        ],
+        "voted": [
+          1,
+          1
+        ]
+      },
+      "order_descents": 1351281,
+      "phase_d": 0,
+      "physical": 0,
+      "prev_d": 0,
+      "protocol": "phase5_full",
+      "r28": "R394",
+      "retry_success": 20672,
+      "snapshots": 8,
+      "success": 2830410,
+      "tape": "Q",
+      "unexpected_register_bits": 0,
+      "wrong_slots": 0
+    },
+    "D27/phase5_zero_prev": {
+      "actions": 2851083,
+      "attempts": 2851082,
+      "bits_per_cell": 16,
+      "blocked": 20672,
+      "completed": true,
+      "curr_d": 0,
+      "event": "phase",
+      "flip_actions": 1,
+      "flipped_bits": 1,
+      "group": "B",
+      "model": "v9c",
+      "observation": {
+        "h_xy_layer": [
+          [
+            25,
+            2,
+            0
+          ],
+          [
+            24,
+            2,
+            1
+          ]
+        ],
+        "inner_decoded_ab_d": 0,
+        "inner_points": 1962,
+        "raw": [
+          1,
+          1
+        ],
+        "raw_d": 0,
+        "reference": [
+          1,
+          1
+        ],
+        "voted": [
+          1,
+          1
+        ]
+      },
+      "order_descents": 1351281,
+      "phase_d": 0,
+      "physical": 0,
+      "prev_d": 0,
+      "protocol": "phase5_zero_prev",
+      "r28": "R394",
+      "retry_success": 20672,
+      "snapshots": 8,
+      "success": 2830410,
+      "tape": "Q",
+      "unexpected_register_bits": 0,
+      "wrong_slots": 0
+    },
+    "D28/phase5_full": {
+      "actions": 2851083,
+      "attempts": 2851082,
+      "bits_per_cell": 22,
+      "blocked": 20672,
+      "completed": true,
+      "curr_d": 0,
+      "event": "prev",
+      "flip_actions": 1,
+      "flipped_bits": 1,
+      "group": "B",
+      "model": "v9c",
+      "observation": {
+        "h_xy_layer": [
+          [
+            25,
+            2,
+            0
+          ],
+          [
+            24,
+            2,
+            1
+          ]
+        ],
+        "inner_decoded_ab_d": 0,
+        "inner_points": 1962,
+        "raw": [
+          1,
+          1
+        ],
+        "raw_d": 0,
+        "reference": [
+          1,
+          1
+        ],
+        "voted": [
+          1,
+          1
+        ]
+      },
+      "order_descents": 1351281,
+      "phase_d": 0,
+      "physical": 0,
+      "prev_d": 0,
+      "protocol": "phase5_full",
+      "r28": "R394",
+      "retry_success": 20672,
+      "snapshots": 8,
+      "success": 2830410,
+      "tape": "Q",
+      "unexpected_register_bits": 0,
+      "wrong_slots": 0
+    },
+    "D29/phase5_full": {
+      "actions": 2851083,
+      "attempts": 2851082,
+      "bits_per_cell": 22,
+      "blocked": 20672,
+      "completed": true,
+      "curr_d": 2,
+      "event": "same",
+      "flip_actions": 1,
+      "flipped_bits": 2,
+      "group": "B",
+      "model": "v9c",
+      "observation": {
+        "h_xy_layer": [
+          [
+            25,
+            2,
+            0
+          ],
+          [
+            24,
+            2,
+            1
+          ]
+        ],
+        "inner_decoded_ab_d": 0,
+        "inner_points": 1962,
+        "raw": [
+          1,
+          1
+        ],
+        "raw_d": 2,
+        "reference": [
+          1,
+          1
+        ],
+        "voted": [
+          1,
+          1
+        ]
+      },
+      "order_descents": 1351281,
+      "phase_d": 0,
+      "physical": 4,
+      "prev_d": 2,
+      "protocol": "phase5_full",
+      "r28": "R394",
+      "retry_success": 20672,
+      "snapshots": 8,
+      "success": 2830410,
+      "tape": "Q",
+      "unexpected_register_bits": 0,
+      "wrong_slots": 0
+    },
+    "D29/phase5_zero_prev": {
+      "actions": 2851083,
+      "attempts": 2851082,
+      "bits_per_cell": 16,
+      "blocked": 20672,
+      "completed": true,
+      "curr_d": 2,
+      "event": "same",
+      "flip_actions": 1,
+      "flipped_bits": 2,
+      "group": "B",
+      "model": "v9c",
+      "observation": {
+        "h_xy_layer": [
+          [
+            25,
+            2,
+            0
+          ],
+          [
+            24,
+            2,
+            1
+          ]
+        ],
+        "inner_decoded_ab_d": 0,
+        "inner_points": 1962,
+        "raw": [
+          1,
+          1
+        ],
+        "raw_d": 2,
+        "reference": [
+          1,
+          1
+        ],
+        "voted": [
+          1,
+          1
+        ]
+      },
+      "order_descents": 1351281,
+      "phase_d": 0,
+      "physical": 2,
+      "prev_d": 0,
+      "protocol": "phase5_zero_prev",
+      "r28": "R394",
+      "retry_success": 20672,
+      "snapshots": 8,
+      "success": 2830410,
+      "tape": "Q",
+      "unexpected_register_bits": 0,
+      "wrong_slots": 0
+    },
+    "D30/phase5_full": {
+      "actions": 2851083,
+      "attempts": 2851082,
+      "bits_per_cell": 22,
+      "blocked": 20672,
+      "completed": true,
+      "curr_d": 2,
+      "event": "cross",
+      "flip_actions": 1,
+      "flipped_bits": 2,
+      "group": "B",
+      "model": "v9c",
+      "observation": {
+        "h_xy_layer": [
+          [
+            25,
+            2,
+            0
+          ],
+          [
+            24,
+            2,
+            1
+          ]
+        ],
+        "inner_decoded_ab_d": 0,
+        "inner_points": 1962,
+        "raw": [
+          1,
+          1
+        ],
+        "raw_d": 2,
+        "reference": [
+          1,
+          1
+        ],
+        "voted": [
+          1,
+          1
+        ]
+      },
+      "order_descents": 1351281,
+      "phase_d": 0,
+      "physical": 4,
+      "prev_d": 2,
+      "protocol": "phase5_full",
+      "r28": "R394",
+      "retry_success": 20672,
+      "snapshots": 8,
+      "success": 2830410,
+      "tape": "Q",
+      "unexpected_register_bits": 0,
+      "wrong_slots": 0
+    },
+    "D30/phase5_zero_prev": {
+      "actions": 2851083,
+      "attempts": 2851082,
+      "bits_per_cell": 16,
+      "blocked": 20672,
+      "completed": true,
+      "curr_d": 2,
+      "event": "cross",
+      "flip_actions": 1,
+      "flipped_bits": 2,
+      "group": "B",
+      "model": "v9c",
+      "observation": {
+        "h_xy_layer": [
+          [
+            25,
+            2,
+            0
+          ],
+          [
+            24,
+            2,
+            1
+          ]
+        ],
+        "inner_decoded_ab_d": 0,
+        "inner_points": 1962,
+        "raw": [
+          1,
+          1
+        ],
+        "raw_d": 2,
+        "reference": [
+          1,
+          1
+        ],
+        "voted": [
+          1,
+          1
+        ]
+      },
+      "order_descents": 1351281,
+      "phase_d": 0,
+      "physical": 2,
+      "prev_d": 0,
+      "protocol": "phase5_zero_prev",
+      "r28": "R394",
+      "retry_success": 20672,
+      "snapshots": 8,
+      "success": 2830410,
+      "tape": "Q",
+      "unexpected_register_bits": 0,
+      "wrong_slots": 0
+    },
+    "D31/phase5_full": {
+      "actions": 36118,
+      "attempts": 36117,
+      "bits_per_cell": 22,
+      "blocked": 251,
+      "completed": false,
+      "curr_d": 0,
+      "event": "limit",
+      "flip_actions": 1,
+      "flipped_bits": 2,
+      "group": "C",
+      "model": "v9c",
+      "observation": {
+        "closed": true,
+        "decoded": [
+          1,
+          2,
+          0
+        ],
+        "k": [
+          10,
+          9,
+          9
+        ],
+        "outside_success": 15,
+        "points": [
+          [
+            -1,
+            0,
+            "h"
+          ],
+          [
+            0,
+            0,
+            "h"
+          ],
+          [
+            1,
+            0,
+            "h"
+          ]
+        ],
+        "raw_phase": [
+          28,
+          18,
+          0
+        ],
+        "tail_step_point_blocked": [
+          [
+            36089,
+            [
+              22,
+              -10,
+              "n"
+            ],
+            false
+          ],
+          [
+            36090,
+            [
+              1,
+              0,
+              "h"
+            ],
+            true
+          ],
+          [
+            36091,
+            [
+              25,
+              -10,
+              "n"
+            ],
+            false
+          ],
+          [
+            36092,
+            [
+              23,
+              -10,
+              "n"
+            ],
+            false
+          ],
+          [
+            36093,
+            [
+              0,
+              0,
+              "h"
+            ],
+            true
+          ],
+          [
+            36094,
+            [
+              -1,
+              0,
+              "h"
+            ],
+            true
+          ],
+          [
+            36095,
+            [
+              0,
+              0,
+              "h"
+            ],
+            true
+          ],
+          [
+            36096,
+            [
+              22,
+              -9,
+              "n"
+            ],
+            false
+          ],
+          [
+            36097,
+            [
+              23,
+              -9,
+              "h"
+            ],
+            false
+          ],
+          [
+            36098,
+            [
+              22,
+              -9,
+              "h"
+            ],
+            false
+          ],
+          [
+            36099,
+            [
+              -1,
+              0,
+              "h"
+            ],
+            true
+          ],
+          [
+            36100,
+            [
+              1,
+              0,
+              "h"
+            ],
+            true
+          ],
+          [
+            36101,
+            [
+              0,
+              0,
+              "h"
+            ],
+            true
+          ],
+          [
+            36102,
+            [
+              -1,
+              0,
+              "h"
+            ],
+            true
+          ],
+          [
+            36103,
+            [
+              25,
+              -9,
+              "n"
+            ],
+            false
+          ],
+          [
+            36104,
+            [
+              1,
+              0,
+              "h"
+            ],
+            true
+          ],
+          [
+            36105,
+            [
+              24,
+              -9,
+              "n"
+            ],
+            false
+          ],
+          [
+            36106,
+            [
+              24,
+              -9,
+              "h"
+            ],
+            false
+          ],
+          [
+            36107,
+            [
+              13,
+              -8,
+              "n"
+            ],
+            false
+          ],
+          [
+            36108,
+            [
+              -1,
+              0,
+              "h"
+            ],
+            true
+          ],
+          [
+            36109,
+            [
+              0,
+              0,
+              "h"
+            ],
+            true
+          ],
+          [
+            36110,
+            [
+              1,
+              0,
+              "h"
+            ],
+            true
+          ],
+          [
+            36111,
+            [
+              29,
+              -9,
+              "n"
+            ],
+            false
+          ],
+          [
+            36112,
+            [
+              28,
+              -9,
+              "n"
+            ],
+            false
+          ],
+          [
+            36113,
+            [
+              1,
+              0,
+              "h"
+            ],
+            true
+          ],
+          [
+            36114,
+            [
+              14,
+              -8,
+              "n"
+            ],
+            false
+          ],
+          [
+            36115,
+            [
+              -1,
+              0,
+              "h"
+            ],
+            true
+          ],
+          [
+            36116,
+            [
+              0,
+              0,
+              "h"
+            ],
+            true
+          ],
+          [
+            36117,
+            [
+              14,
+              -8,
+              "h"
+            ],
+            false
+          ],
+          [
+            36118,
+            [
+              15,
+              -8,
+              "h"
+            ],
+            false
+          ]
+        ],
+        "waits": [
+          [
+            [
+              -1,
+              0,
+              "h"
+            ],
+            [
+              1,
+              0,
+              "h"
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              "h"
+            ],
+            [
+              0,
+              0,
+              "h"
+            ]
+          ],
+          [
+            [
+              0,
+              0,
+              "h"
+            ],
+            [
+              -1,
+              0,
+              "h"
+            ]
+          ]
+        ]
+      },
+      "order_descents": 14676,
+      "phase_d": 2,
+      "physical": 2,
+      "prev_d": 0,
+      "protocol": "phase5_full",
+      "r28": "R338",
+      "retry_success": 225,
+      "snapshots": 7,
+      "success": 35866,
+      "tape": "U",
+      "unexpected_register_bits": 0,
+      "wrong_slots": 0
+    },
+    "D31/phase5_zero_prev": {
+      "actions": 36118,
+      "attempts": 36117,
+      "bits_per_cell": 16,
+      "blocked": 251,
+      "completed": false,
+      "curr_d": 0,
+      "event": "limit",
+      "flip_actions": 1,
+      "flipped_bits": 2,
+      "group": "C",
+      "model": "v9c",
+      "observation": {
+        "closed": true,
+        "decoded": [
+          1,
+          2,
+          0
+        ],
+        "k": [
+          10,
+          9,
+          9
+        ],
+        "outside_success": 15,
+        "points": [
+          [
+            -1,
+            0,
+            "h"
+          ],
+          [
+            0,
+            0,
+            "h"
+          ],
+          [
+            1,
+            0,
+            "h"
+          ]
+        ],
+        "raw_phase": [
+          28,
+          18,
+          0
+        ],
+        "tail_step_point_blocked": [
+          [
+            36089,
+            [
+              22,
+              -10,
+              "n"
+            ],
+            false
+          ],
+          [
+            36090,
+            [
+              1,
+              0,
+              "h"
+            ],
+            true
+          ],
+          [
+            36091,
+            [
+              25,
+              -10,
+              "n"
+            ],
+            false
+          ],
+          [
+            36092,
+            [
+              23,
+              -10,
+              "n"
+            ],
+            false
+          ],
+          [
+            36093,
+            [
+              0,
+              0,
+              "h"
+            ],
+            true
+          ],
+          [
+            36094,
+            [
+              -1,
+              0,
+              "h"
+            ],
+            true
+          ],
+          [
+            36095,
+            [
+              0,
+              0,
+              "h"
+            ],
+            true
+          ],
+          [
+            36096,
+            [
+              22,
+              -9,
+              "n"
+            ],
+            false
+          ],
+          [
+            36097,
+            [
+              23,
+              -9,
+              "h"
+            ],
+            false
+          ],
+          [
+            36098,
+            [
+              22,
+              -9,
+              "h"
+            ],
+            false
+          ],
+          [
+            36099,
+            [
+              -1,
+              0,
+              "h"
+            ],
+            true
+          ],
+          [
+            36100,
+            [
+              1,
+              0,
+              "h"
+            ],
+            true
+          ],
+          [
+            36101,
+            [
+              0,
+              0,
+              "h"
+            ],
+            true
+          ],
+          [
+            36102,
+            [
+              -1,
+              0,
+              "h"
+            ],
+            true
+          ],
+          [
+            36103,
+            [
+              25,
+              -9,
+              "n"
+            ],
+            false
+          ],
+          [
+            36104,
+            [
+              1,
+              0,
+              "h"
+            ],
+            true
+          ],
+          [
+            36105,
+            [
+              24,
+              -9,
+              "n"
+            ],
+            false
+          ],
+          [
+            36106,
+            [
+              24,
+              -9,
+              "h"
+            ],
+            false
+          ],
+          [
+            36107,
+            [
+              13,
+              -8,
+              "n"
+            ],
+            false
+          ],
+          [
+            36108,
+            [
+              -1,
+              0,
+              "h"
+            ],
+            true
+          ],
+          [
+            36109,
+            [
+              0,
+              0,
+              "h"
+            ],
+            true
+          ],
+          [
+            36110,
+            [
+              1,
+              0,
+              "h"
+            ],
+            true
+          ],
+          [
+            36111,
+            [
+              29,
+              -9,
+              "n"
+            ],
+            false
+          ],
+          [
+            36112,
+            [
+              28,
+              -9,
+              "n"
+            ],
+            false
+          ],
+          [
+            36113,
+            [
+              1,
+              0,
+              "h"
+            ],
+            true
+          ],
+          [
+            36114,
+            [
+              14,
+              -8,
+              "n"
+            ],
+            false
+          ],
+          [
+            36115,
+            [
+              -1,
+              0,
+              "h"
+            ],
+            true
+          ],
+          [
+            36116,
+            [
+              0,
+              0,
+              "h"
+            ],
+            true
+          ],
+          [
+            36117,
+            [
+              14,
+              -8,
+              "h"
+            ],
+            false
+          ],
+          [
+            36118,
+            [
+              15,
+              -8,
+              "h"
+            ],
+            false
+          ]
+        ],
+        "waits": [
+          [
+            [
+              -1,
+              0,
+              "h"
+            ],
+            [
+              1,
+              0,
+              "h"
+            ]
+          ],
+          [
+            [
+              1,
+              0,
+              "h"
+            ],
+            [
+              0,
+              0,
+              "h"
+            ]
+          ],
+          [
+            [
+              0,
+              0,
+              "h"
+            ],
+            [
+              -1,
+              0,
+              "h"
+            ]
+          ]
+        ]
+      },
+      "order_descents": 14676,
+      "phase_d": 2,
+      "physical": 2,
+      "prev_d": 0,
+      "protocol": "phase5_zero_prev",
+      "r28": "R338",
+      "retry_success": 225,
+      "snapshots": 7,
+      "success": 35866,
+      "tape": "U",
+      "unexpected_register_bits": 0,
+      "wrong_slots": 0
+    }
+  },
+  "totals": {
+    "A": {
+      "actions": 49870720,
+      "blocked": 359648,
+      "flip_actions": 0,
+      "flipped_bits": 0,
+      "order_descents": 23516480,
+      "retry_success": 359648,
+      "runs": 32,
+      "snapshots": 160,
+      "success": 49511072
+    },
+    "B": {
+      "actions": 37403064,
+      "blocked": 269736,
+      "flip_actions": 24,
+      "flipped_bits": 32,
+      "order_descents": 17637360,
+      "retry_success": 269736,
+      "runs": 24,
+      "snapshots": 192,
+      "success": 37133304
+    },
+    "C": {
+      "actions": 72236,
+      "blocked": 502,
+      "flip_actions": 2,
+      "flipped_bits": 4,
+      "order_descents": 29352,
+      "retry_success": 450,
+      "runs": 2,
+      "snapshots": 14,
+      "success": 71732
+    },
+    "all": {
+      "actions": 87346020,
+      "blocked": 629886,
+      "flip_actions": 26,
+      "flipped_bits": 36,
+      "order_descents": 41183192,
+      "retry_success": 629834,
+      "runs": 58,
+      "snapshots": 366,
+      "success": 86716108
+    }
+  }
+}

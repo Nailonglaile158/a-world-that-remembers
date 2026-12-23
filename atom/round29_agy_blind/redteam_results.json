@@ -1,0 +1,257 @@
+{
+  "seed": 20261223,
+  "total_tests": 20,
+  "passed": 20,
+  "failed": 0,
+  "counterexamples": 0,
+  "tests": [
+    {
+      "id": "RT01",
+      "name": "5-bit phase codeword decode table exhaustiveness",
+      "status": "PASS",
+      "counterexample": false,
+      "detail": {
+        "phase_codes": [
+          0,
+          28,
+          19
+        ],
+        "decode_counts": {
+          "-1": 14,
+          "0": 6,
+          "1": 6,
+          "2": 6
+        }
+      }
+    },
+    {
+      "id": "RT02",
+      "name": "Gamma 34-neighbor cardinality and symmetry",
+      "status": "PASS",
+      "counterexample": false,
+      "detail": {
+        "gamma_h": 34,
+        "gamma_n": 34,
+        "symmetric": true
+      }
+    },
+    {
+      "id": "RT03",
+      "name": "Reverse-only Gamma neighbor (delta=2) blocks commit",
+      "status": "PASS",
+      "counterexample": false,
+      "detail": {
+        "in_gamma": true,
+        "in_data": false,
+        "blocks_d2": 1,
+        "commits": 0
+      }
+    },
+    {
+      "id": "RT04",
+      "name": "Reverse-only Gamma neighbor (invalid codeword) blocks commit",
+      "status": "PASS",
+      "counterexample": false,
+      "detail": {
+        "blocks_nbr": 1,
+        "commits": 0
+      }
+    },
+    {
+      "id": "RT05",
+      "name": "Single-bit phase flip (HD=1) auto-recovers and commits canonical code",
+      "status": "PASS",
+      "counterexample": false,
+      "detail": {
+        "commits": 1,
+        "new_phase_raw": 28,
+        "expected": 28
+      }
+    },
+    {
+      "id": "RT06",
+      "name": "Double-bit phase flip (HD>=2) causes local stall, far site proceeds",
+      "status": "PASS",
+      "counterexample": false,
+      "detail": {
+        "stats": {
+          "commits": 1,
+          "blocks_self": 1,
+          "blocks_nbr": 1,
+          "blocks_d2": 1
+        },
+        "k_center": 0,
+        "k_far": 1
+      }
+    },
+    {
+      "id": "RT07",
+      "name": "Random async full vs zero_prev equivalence (v9, 4000 attempts)",
+      "status": "PASS",
+      "counterexample": false,
+      "detail": {
+        "full_stats": {
+          "commits": 114,
+          "blocks_self": 0,
+          "blocks_nbr": 0,
+          "blocks_d2": 3886
+        },
+        "match_phase_k_curr": true,
+        "min_k_int": 1,
+        "max_k_int": 2
+      }
+    },
+    {
+      "id": "RT08",
+      "name": "Random async full vs zero_prev equivalence (v9c, 4000 attempts)",
+      "status": "PASS",
+      "counterexample": false,
+      "detail": {
+        "full_stats": {
+          "commits": 114,
+          "blocks_self": 0,
+          "blocks_nbr": 0,
+          "blocks_d2": 3886
+        },
+        "match_phase_k_curr": true,
+        "min_k_int": 1,
+        "max_k_int": 2
+      }
+    },
+    {
+      "id": "RT09",
+      "name": "Random async vs synchronous 2-round equivalence (v9)",
+      "status": "PASS",
+      "counterexample": false,
+      "detail": {
+        "async_attempts": 964,
+        "commits": 964,
+        "blocks_d2": 0,
+        "mismatches": 0
+      }
+    },
+    {
+      "id": "RT10",
+      "name": "Random async vs synchronous 2-round equivalence (v9c)",
+      "status": "PASS",
+      "counterexample": false,
+      "detail": {
+        "async_attempts": 964,
+        "commits": 964,
+        "blocks_d2": 0,
+        "mismatches": 0
+      }
+    },
+    {
+      "id": "RT11",
+      "name": "delta=1 read-slot full vs zero_prev exact match (v9)",
+      "status": "PASS",
+      "counterexample": false,
+      "detail": {
+        "commits_full": 2,
+        "commits_zero": 2,
+        "exact_match": true
+      }
+    },
+    {
+      "id": "RT12",
+      "name": "delta=1 read-slot full vs zero_prev exact match (v9c)",
+      "status": "PASS",
+      "counterexample": false,
+      "detail": {
+        "commits_full": 2,
+        "commits_zero": 2,
+        "exact_match": true
+      }
+    },
+    {
+      "id": "RT13",
+      "name": "phase5_full prev.a flip isolation (ignored at delta=0, visible at delta=1)",
+      "status": "PASS",
+      "counterexample": false,
+      "detail": {
+        "delta0_unaffected": true,
+        "delta1_val": 1,
+        "clean_val": 1
+      }
+    },
+    {
+      "id": "RT14",
+      "name": "v9 curr.a single-bit flip: q masked in new.a, bypass preserved in new.b",
+      "status": "PASS",
+      "counterexample": false,
+      "detail": {
+        "new_a_matches_clean": true,
+        "new_b_flipped": true
+      }
+    },
+    {
+      "id": "RT15",
+      "name": "v9c curr.a flip on delta=1 neighbor masked by 6-vote majority (zero_prev)",
+      "status": "PASS",
+      "counterexample": false,
+      "detail": {
+        "n_site_matches_clean": true,
+        "ref": 5,
+        "flp": 5
+      }
+    },
+    {
+      "id": "RT16",
+      "name": "2-bit curr perturbation: full vs zero_prev (v9c, 1000 attempts)",
+      "status": "PASS",
+      "counterexample": false,
+      "detail": {
+        "commits_equal": true,
+        "curr_diff_sites": 0
+      }
+    },
+    {
+      "id": "RT17",
+      "name": "Deadlock-freedom & zero invalid-phase blocks on clean async field",
+      "status": "PASS",
+      "counterexample": false,
+      "detail": {
+        "commits": 114,
+        "blocks_self": 0,
+        "blocks_nbr": 0,
+        "blocks_d2": 1886
+      }
+    },
+    {
+      "id": "RT18",
+      "name": "Bounded Gamma-neighbor skew |k[u]-k[v]| <= 1 (10000 async attempts)",
+      "status": "PASS",
+      "counterexample": false,
+      "detail": {
+        "max_skew": 1,
+        "commits": 114,
+        "blocks_d2": 9886
+      }
+    },
+    {
+      "id": "RT19",
+      "name": "changes [j, edits] step counting & checkpoint before/after timing",
+      "status": "PASS",
+      "counterexample": false,
+      "detail": {
+        "total_actions": 5,
+        "blocks_invalid_self": 1,
+        "edit_changed_digest": true,
+        "blocked_step_unchanged": true
+      }
+    },
+    {
+      "id": "RT20",
+      "name": "Binary checkpoint byte layout exact match (3N vs 4N)",
+      "status": "PASS",
+      "counterexample": false,
+      "detail": {
+        "n_sites": 8,
+        "full_bytes": 32,
+        "zero_prev_bytes": 24,
+        "digest_match": true
+      }
+    }
+  ]
+}
