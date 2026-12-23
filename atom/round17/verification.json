@@ -1,0 +1,173 @@
+{
+  "checks": {
+    "E2-M/check/KF": {
+      "Bdiff": 3,
+      "N": null,
+      "take": 7,
+      "write": 5
+    },
+    "E2-M/check/KS": {
+      "Bdiff": 3,
+      "N": 32,
+      "take": 84,
+      "write": 5
+    },
+    "E2-M/check/KX": {
+      "bits": "0111",
+      "xor": 1
+    },
+    "E2/check/K8": {
+      "differences": [
+        {
+          "computed": "1|1,R11,0,1,1,0,1,0,F10,0|1,0,0,F10,0,1,R11,0,1,1",
+          "paper": "1|1,R11,0,1,1,0,1,0,F11,0|1,0,0,F10,0,1,R11,0,1,1",
+          "t": 7
+        },
+        {
+          "computed": "1|1,1,R21,1,1,0,1,F20,1,0|1,0,F20,1,0,1,1,R21,1,1",
+          "paper": "1|1,1,R21,1,1,0,1,F21,1,0|1,0,F20,1,0,1,1,R21,1",
+          "t": 8
+        }
+      ],
+      "exact": false,
+      "rows": 9,
+      "take": 1,
+      "write": 1
+    },
+    "E2/check/KF": {
+      "Bdiff": 3,
+      "N": null,
+      "take": 7,
+      "write": 5
+    },
+    "E2/check/KS": {
+      "Bdiff": 3,
+      "N": 32,
+      "take": 84,
+      "write": 5
+    },
+    "E2/check/KX": {
+      "bits": "0111",
+      "xor": 1
+    }
+  },
+  "differing_rows": 0,
+  "frames": 82493,
+  "hashes": {
+    "diagnostics.json": "22bdf3e48e5ccb84787883d48990aa6a1ed5ef831efdbc20d2d4068bc284fae5",
+    "experiment.py": "104be4da510c347703af4366b16bab2b41d384cb65ef7001a1e1100a15c5f32b",
+    "frames.csv.gz": "a9959020efb679c9fd03c64c9585a0b89ad8f824fa9c991cbecac20b7a539a18",
+    "readings.csv": "24f4d136df4b8b11b81fd139ec31373abc5b1d2a210d1a9e6c757688ec4944de",
+    "run.log": "74dafa0cf4dce15561c1ce6599a3996916a6818453fe43ddeca214b4b31c21d0",
+    "spec.sha256": "6cab78f9682440d663002959601d6524603a83d25eae9ee1a0e40c79da236f89",
+    "summary.json": "213e35ac836a5094bed918d5f485e12d67f414b80cca5891df4a307e0808eb6c",
+    "trajectories_summary.json": "89a4c62d684bbaaf0ec02d74dd60ddeb821f8ea87f7969c6d690c69e2c535a26",
+    "verify.py": "3b9f7217d00fdfa0ed8104f2e4e1165a79ff31f236b7b463fe1ff13987114017"
+  },
+  "independent_replay": "PASS",
+  "invariants": {
+    "clean_read": 4096,
+    "connected_pair_ant_counts": 82493,
+    "cut_read": 3072,
+    "cut_walk": 3120,
+    "flip_read": 3072,
+    "flip_walk": 3120,
+    "histories": 32784,
+    "paper_flip": 210,
+    "probe": 5120,
+    "seam_and_surviving_order_rings": 163736,
+    "variants": 32784
+  },
+  "matched": [
+    "summary.json",
+    "diagnostics.json",
+    "trajectories_summary.json",
+    "run.log",
+    "frames.csv.gz",
+    "readings.csv"
+  ],
+  "natural": 32,
+  "paper_exact": 3,
+  "paper_items": 4,
+  "paths": 625,
+  "readings": 640,
+  "results": {
+    "E2": {
+      "G1": true,
+      "branches": 304,
+      "cumulative": {
+        "G2": [
+          "I-00",
+          "I-01",
+          "I-10",
+          "I-11",
+          "II-00",
+          "II-01",
+          "II-10",
+          "II-11"
+        ],
+        "G3": [],
+        "G4": []
+      },
+      "hits": [],
+      "result": "FAIL",
+      "single": {
+        "G2": [
+          "I-00",
+          "I-01",
+          "I-10",
+          "I-11",
+          "II-00",
+          "II-01",
+          "II-10",
+          "II-11"
+        ],
+        "G3": [],
+        "G4": [
+          "I-00",
+          "I-10",
+          "I-11"
+        ],
+        "cut": []
+      }
+    },
+    "E2-M": {
+      "G1": true,
+      "branches": 304,
+      "cumulative": {
+        "G2": [
+          "I-00",
+          "I-01",
+          "I-10",
+          "I-11",
+          "II-00",
+          "II-01",
+          "II-10",
+          "II-11"
+        ],
+        "G3": [],
+        "G4": []
+      },
+      "hits": [],
+      "result": "FAIL",
+      "single": {
+        "G2": [
+          "I-00",
+          "I-01",
+          "I-10",
+          "I-11",
+          "II-00",
+          "II-01",
+          "II-10",
+          "II-11"
+        ],
+        "G3": [],
+        "G4": [
+          "I-01"
+        ],
+        "cut": []
+      }
+    }
+  },
+  "status": "PAPER_MISMATCH"
+}

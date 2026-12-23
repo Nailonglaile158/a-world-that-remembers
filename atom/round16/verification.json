@@ -1,0 +1,42 @@
+{
+  "by_kind": {
+    "check": 3,
+    "cut": 24,
+    "flip": 24,
+    "natural": 32,
+    "read": 264
+  },
+  "cases": 99,
+  "checks": [
+    "all inputs",
+    "D oriented port matching, connectivity, P/Q, size ledger",
+    "E two closed cycles, R/F, length ledger, anchored seam",
+    "all frames, events and sticky flags",
+    "all reading rows and distances",
+    "all trajectory summaries, diagnostics, rescue tests and four gates"
+  ],
+  "decisions": {
+    "D": "FAIL",
+    "E": "FAIL"
+  },
+  "differences": 0,
+  "frames": 53492,
+  "motion_comparisons": {
+    "cut_read_right": 1536,
+    "cut_right": 1560,
+    "flip_left": 1560,
+    "flip_read_left": 1536,
+    "flip_read_right": 1536,
+    "flip_right": 1560,
+    "probe": 5120
+  },
+  "papers": {
+    "KB": true,
+    "KD": true,
+    "KE": true
+  },
+  "paths": 347,
+  "readings": 160,
+  "spec_sha256": "6a3ce4744210f5c872d7fd2b6b0d745d2e02e58db91e0d920b3d07353e9a61d7",
+  "status": "PASS"
+}

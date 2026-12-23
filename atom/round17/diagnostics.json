@@ -1,0 +1,8017 @@
+{
+  "checks": {
+    "E2-M/check/KF": {
+      "Bdiff": 3,
+      "N": null,
+      "take": 7,
+      "write": 5
+    },
+    "E2-M/check/KS": {
+      "Bdiff": 3,
+      "N": 32,
+      "take": 84,
+      "write": 5
+    },
+    "E2-M/check/KX": {
+      "bits": "0111",
+      "xor": 1
+    },
+    "E2/check/K8": {
+      "differences": [
+        {
+          "computed": "1|1,R11,0,1,1,0,1,0,F10,0|1,0,0,F10,0,1,R11,0,1,1",
+          "paper": "1|1,R11,0,1,1,0,1,0,F11,0|1,0,0,F10,0,1,R11,0,1,1",
+          "t": 7
+        },
+        {
+          "computed": "1|1,1,R21,1,1,0,1,F20,1,0|1,0,F20,1,0,1,1,R21,1,1",
+          "paper": "1|1,1,R21,1,1,0,1,F21,1,0|1,0,F20,1,0,1,1,R21,1",
+          "t": 8
+        }
+      ],
+      "exact": false,
+      "rows": 9,
+      "take": 1,
+      "write": 1
+    },
+    "E2/check/KF": {
+      "Bdiff": 3,
+      "N": null,
+      "take": 7,
+      "write": 5
+    },
+    "E2/check/KS": {
+      "Bdiff": 3,
+      "N": 32,
+      "take": 84,
+      "write": 5
+    },
+    "E2/check/KX": {
+      "bits": "0111",
+      "xor": 1
+    }
+  },
+  "groups": {
+    "E2-M/I-00": {
+      "G2": true,
+      "G3": false,
+      "G4": false,
+      "cut": false,
+      "times": {
+        "1024": {
+          "G3": true,
+          "J": 40,
+          "J_collision": false,
+          "N": 40,
+          "N_collision": false,
+          "field_only": false,
+          "interaction": 10,
+          "merged": false,
+          "zero_only": false
+        },
+        "256": {
+          "G3": false,
+          "J": 32,
+          "J_collision": false,
+          "N": 37,
+          "N_collision": false,
+          "field_only": false,
+          "interaction": 0,
+          "merged": false,
+          "zero_only": true
+        }
+      }
+    },
+    "E2-M/I-01": {
+      "G2": true,
+      "G3": false,
+      "G4": true,
+      "cut": false,
+      "times": {
+        "1024": {
+          "G3": false,
+          "J": 48,
+          "J_collision": false,
+          "N": 29,
+          "N_collision": false,
+          "field_only": false,
+          "interaction": 0,
+          "merged": false,
+          "zero_only": true
+        },
+        "256": {
+          "G3": false,
+          "J": 12,
+          "J_collision": false,
+          "N": 11,
+          "N_collision": false,
+          "field_only": false,
+          "interaction": 0,
+          "merged": false,
+          "zero_only": true
+        }
+      }
+    },
+    "E2-M/I-10": {
+      "G2": true,
+      "G3": false,
+      "G4": false,
+      "cut": false,
+      "times": {
+        "1024": {
+          "G3": true,
+          "J": 42,
+          "J_collision": false,
+          "N": 48,
+          "N_collision": false,
+          "field_only": false,
+          "interaction": 10,
+          "merged": false,
+          "zero_only": false
+        },
+        "256": {
+          "G3": false,
+          "J": 20,
+          "J_collision": false,
+          "N": 11,
+          "N_collision": false,
+          "field_only": false,
+          "interaction": 0,
+          "merged": false,
+          "zero_only": true
+        }
+      }
+    },
+    "E2-M/I-11": {
+      "G2": true,
+      "G3": false,
+      "G4": false,
+      "cut": false,
+      "times": {
+        "1024": {
+          "G3": true,
+          "J": 26,
+          "J_collision": false,
+          "N": 16,
+          "N_collision": false,
+          "field_only": false,
+          "interaction": 10,
+          "merged": false,
+          "zero_only": false
+        },
+        "256": {
+          "G3": false,
+          "J": 12,
+          "J_collision": false,
+          "N": 34,
+          "N_collision": false,
+          "field_only": false,
+          "interaction": 0,
+          "merged": false,
+          "zero_only": true
+        }
+      }
+    },
+    "E2-M/II-00": {
+      "G2": true,
+      "G3": false,
+      "G4": false,
+      "cut": false,
+      "times": {
+        "1024": {
+          "G3": false,
+          "J": 16,
+          "J_collision": false,
+          "N": 11,
+          "N_collision": false,
+          "field_only": false,
+          "interaction": 0,
+          "merged": false,
+          "zero_only": true
+        },
+        "256": {
+          "G3": false,
+          "J": 46,
+          "J_collision": false,
+          "N": 40,
+          "N_collision": false,
+          "field_only": false,
+          "interaction": 0,
+          "merged": false,
+          "zero_only": true
+        }
+      }
+    },
+    "E2-M/II-01": {
+      "G2": true,
+      "G3": false,
+      "G4": false,
+      "cut": false,
+      "times": {
+        "1024": {
+          "G3": false,
+          "J": 0,
+          "J_collision": true,
+          "N": 8,
+          "N_collision": false,
+          "field_only": false,
+          "interaction": 0,
+          "merged": false,
+          "zero_only": false
+        },
+        "256": {
+          "G3": false,
+          "J": 8,
+          "J_collision": false,
+          "N": 17,
+          "N_collision": false,
+          "field_only": false,
+          "interaction": 0,
+          "merged": false,
+          "zero_only": true
+        }
+      }
+    },
+    "E2-M/II-10": {
+      "G2": true,
+      "G3": false,
+      "G4": false,
+      "cut": false,
+      "times": {
+        "1024": {
+          "G3": false,
+          "J": 18,
+          "J_collision": false,
+          "N": 24,
+          "N_collision": false,
+          "field_only": false,
+          "interaction": 0,
+          "merged": false,
+          "zero_only": true
+        },
+        "256": {
+          "G3": false,
+          "J": 2,
+          "J_collision": false,
+          "N": 15,
+          "N_collision": false,
+          "field_only": false,
+          "interaction": 0,
+          "merged": false,
+          "zero_only": true
+        }
+      }
+    },
+    "E2-M/II-11": {
+      "G2": true,
+      "G3": false,
+      "G4": false,
+      "cut": false,
+      "times": {
+        "1024": {
+          "G3": false,
+          "J": 22,
+          "J_collision": false,
+          "N": 34,
+          "N_collision": false,
+          "field_only": false,
+          "interaction": 0,
+          "merged": false,
+          "zero_only": true
+        },
+        "256": {
+          "G3": false,
+          "J": 12,
+          "J_collision": false,
+          "N": 21,
+          "N_collision": false,
+          "field_only": false,
+          "interaction": 0,
+          "merged": false,
+          "zero_only": true
+        }
+      }
+    },
+    "E2/I-00": {
+      "G2": true,
+      "G3": false,
+      "G4": true,
+      "cut": false,
+      "times": {
+        "1024": {
+          "G3": false,
+          "J": 6,
+          "J_collision": false,
+          "N": 17,
+          "N_collision": false,
+          "field_only": false,
+          "interaction": 0,
+          "merged": false,
+          "zero_only": true
+        },
+        "256": {
+          "G3": false,
+          "J": 26,
+          "J_collision": false,
+          "N": 43,
+          "N_collision": false,
+          "field_only": false,
+          "interaction": 0,
+          "merged": false,
+          "zero_only": true
+        }
+      }
+    },
+    "E2/I-01": {
+      "G2": true,
+      "G3": false,
+      "G4": false,
+      "cut": false,
+      "times": {
+        "1024": {
+          "G3": false,
+          "J": 36,
+          "J_collision": false,
+          "N": 43,
+          "N_collision": false,
+          "field_only": false,
+          "interaction": 0,
+          "merged": false,
+          "zero_only": true
+        },
+        "256": {
+          "G3": false,
+          "J": 58,
+          "J_collision": false,
+          "N": 33,
+          "N_collision": false,
+          "field_only": false,
+          "interaction": 0,
+          "merged": false,
+          "zero_only": true
+        }
+      }
+    },
+    "E2/I-10": {
+      "G2": true,
+      "G3": false,
+      "G4": true,
+      "cut": false,
+      "times": {
+        "1024": {
+          "G3": false,
+          "J": 30,
+          "J_collision": false,
+          "N": 40,
+          "N_collision": false,
+          "field_only": false,
+          "interaction": 0,
+          "merged": false,
+          "zero_only": true
+        },
+        "256": {
+          "G3": false,
+          "J": 26,
+          "J_collision": false,
+          "N": 17,
+          "N_collision": false,
+          "field_only": false,
+          "interaction": 0,
+          "merged": false,
+          "zero_only": true
+        }
+      }
+    },
+    "E2/I-11": {
+      "G2": true,
+      "G3": false,
+      "G4": true,
+      "cut": false,
+      "times": {
+        "1024": {
+          "G3": false,
+          "J": 26,
+          "J_collision": false,
+          "N": 28,
+          "N_collision": false,
+          "field_only": false,
+          "interaction": 0,
+          "merged": false,
+          "zero_only": true
+        },
+        "256": {
+          "G3": false,
+          "J": 44,
+          "J_collision": false,
+          "N": 52,
+          "N_collision": false,
+          "field_only": false,
+          "interaction": 0,
+          "merged": false,
+          "zero_only": true
+        }
+      }
+    },
+    "E2/II-00": {
+      "G2": true,
+      "G3": false,
+      "G4": false,
+      "cut": false,
+      "times": {
+        "1024": {
+          "G3": false,
+          "J": 26,
+          "J_collision": false,
+          "N": 37,
+          "N_collision": false,
+          "field_only": false,
+          "interaction": 0,
+          "merged": false,
+          "zero_only": true
+        },
+        "256": {
+          "G3": false,
+          "J": 46,
+          "J_collision": false,
+          "N": 34,
+          "N_collision": false,
+          "field_only": false,
+          "interaction": 0,
+          "merged": false,
+          "zero_only": true
+        }
+      }
+    },
+    "E2/II-01": {
+      "G2": true,
+      "G3": false,
+      "G4": false,
+      "cut": false,
+      "times": {
+        "1024": {
+          "G3": false,
+          "J": 12,
+          "J_collision": false,
+          "N": 23,
+          "N_collision": false,
+          "field_only": false,
+          "interaction": 0,
+          "merged": false,
+          "zero_only": true
+        },
+        "256": {
+          "G3": false,
+          "J": 30,
+          "J_collision": false,
+          "N": 35,
+          "N_collision": false,
+          "field_only": false,
+          "interaction": 0,
+          "merged": false,
+          "zero_only": true
+        }
+      }
+    },
+    "E2/II-10": {
+      "G2": true,
+      "G3": false,
+      "G4": false,
+      "cut": false,
+      "times": {
+        "1024": {
+          "G3": false,
+          "J": 20,
+          "J_collision": false,
+          "N": 30,
+          "N_collision": false,
+          "field_only": false,
+          "interaction": 0,
+          "merged": false,
+          "zero_only": true
+        },
+        "256": {
+          "G3": false,
+          "J": 60,
+          "J_collision": false,
+          "N": 47,
+          "N_collision": false,
+          "field_only": false,
+          "interaction": 0,
+          "merged": false,
+          "zero_only": true
+        }
+      }
+    },
+    "E2/II-11": {
+      "G2": true,
+      "G3": false,
+      "G4": false,
+      "cut": false,
+      "times": {
+        "1024": {
+          "G3": false,
+          "J": 26,
+          "J_collision": false,
+          "N": 20,
+          "N_collision": false,
+          "field_only": false,
+          "interaction": 0,
+          "merged": false,
+          "zero_only": true
+        },
+        "256": {
+          "G3": false,
+          "J": 32,
+          "J_collision": false,
+          "N": 38,
+          "N_collision": false,
+          "field_only": false,
+          "interaction": 0,
+          "merged": false,
+          "zero_only": true
+        }
+      }
+    }
+  },
+  "injury": {
+    "E2-M/I-00-0/1024/cut": {
+      "J": {
+        "Aother": 16,
+        "Aown": 24,
+        "NNrescue": false,
+        "exact": false,
+        "far": true,
+        "other": 29,
+        "over": false,
+        "own": 41,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "N": {
+        "Aother": 22,
+        "Aown": 14,
+        "NNrescue": false,
+        "exact": false,
+        "far": true,
+        "other": 24,
+        "over": false,
+        "own": 42,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "edits": [
+        [
+          7,
+          0,
+          33,
+          0
+        ],
+        [
+          8,
+          2,
+          30,
+          0
+        ]
+      ],
+      "field": 13,
+      "first": [
+        25,
+        32,
+        32
+      ],
+      "local": true
+    },
+    "E2-M/I-00-0/1024/flip": {
+      "J": {
+        "Aother": 12,
+        "Aown": 0,
+        "NNrescue": false,
+        "exact": true,
+        "far": false,
+        "other": 40,
+        "over": false,
+        "own": 0,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "N": {
+        "Aother": 12,
+        "Aown": 0,
+        "NNrescue": false,
+        "exact": true,
+        "far": false,
+        "other": 40,
+        "over": false,
+        "own": 0,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "edits": [
+        [
+          1,
+          0,
+          30,
+          0
+        ],
+        [
+          0,
+          1,
+          30,
+          0
+        ]
+      ],
+      "field": 4,
+      "first": [
+        27,
+        32,
+        32
+      ],
+      "local": true
+    },
+    "E2-M/I-00-0/256/cut": {
+      "J": {
+        "Aother": 24,
+        "Aown": 8,
+        "NNrescue": false,
+        "exact": false,
+        "far": false,
+        "other": 54,
+        "over": true,
+        "own": 38,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "N": {
+        "Aother": 19,
+        "Aown": 11,
+        "NNrescue": false,
+        "exact": false,
+        "far": false,
+        "other": 49,
+        "over": true,
+        "own": 26,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "edits": [
+        [
+          6,
+          0,
+          30,
+          0
+        ],
+        [
+          7,
+          2,
+          33,
+          0
+        ]
+      ],
+      "field": 11,
+      "first": [
+        19,
+        26,
+        26
+      ],
+      "local": true
+    },
+    "E2-M/I-00-0/256/flip": {
+      "J": {
+        "Aother": 32,
+        "Aown": 0,
+        "NNrescue": false,
+        "exact": true,
+        "far": false,
+        "other": 32,
+        "over": false,
+        "own": 0,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "N": {
+        "Aother": 22,
+        "Aown": 0,
+        "NNrescue": false,
+        "exact": true,
+        "far": false,
+        "other": 37,
+        "over": false,
+        "own": 0,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "edits": [
+        [
+          1,
+          0,
+          30,
+          0
+        ],
+        [
+          0,
+          1,
+          30,
+          0
+        ]
+      ],
+      "field": 4,
+      "first": [
+        21,
+        26,
+        26
+      ],
+      "local": true
+    },
+    "E2-M/I-00-1/1024/cut": {
+      "J": {
+        "Aother": 20,
+        "Aown": 12,
+        "NNrescue": false,
+        "exact": false,
+        "far": false,
+        "other": 39,
+        "over": true,
+        "own": 23,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "N": {
+        "Aother": 15,
+        "Aown": 23,
+        "NNrescue": false,
+        "exact": false,
+        "far": true,
+        "other": 22,
+        "over": false,
+        "own": 48,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "edits": [
+        [
+          7,
+          2,
+          33,
+          1
+        ],
+        [
+          9,
+          2,
+          30,
+          1
+        ]
+      ],
+      "field": 21,
+      "first": [
+        8,
+        14,
+        14
+      ],
+      "local": true
+    },
+    "E2-M/I-00-1/1024/flip": {
+      "J": {
+        "Aother": 12,
+        "Aown": 0,
+        "NNrescue": false,
+        "exact": true,
+        "far": false,
+        "other": 40,
+        "over": false,
+        "own": 0,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "N": {
+        "Aother": 12,
+        "Aown": 0,
+        "NNrescue": false,
+        "exact": true,
+        "far": false,
+        "other": 40,
+        "over": false,
+        "own": 0,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "edits": [
+        [
+          1,
+          0,
+          30,
+          0
+        ],
+        [
+          1,
+          2,
+          30,
+          0
+        ]
+      ],
+      "field": 15,
+      "first": [
+        27,
+        32,
+        32
+      ],
+      "local": true
+    },
+    "E2-M/I-00-1/256/cut": {
+      "J": {
+        "Aother": 24,
+        "Aown": 8,
+        "NNrescue": false,
+        "exact": false,
+        "far": false,
+        "other": 54,
+        "over": true,
+        "own": 38,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "N": {
+        "Aother": 21,
+        "Aown": 9,
+        "NNrescue": false,
+        "exact": false,
+        "far": false,
+        "other": 51,
+        "over": true,
+        "own": 24,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "edits": [
+        [
+          6,
+          0,
+          30,
+          0
+        ],
+        [
+          9,
+          3,
+          33,
+          0
+        ]
+      ],
+      "field": 22,
+      "first": [
+        19,
+        26,
+        26
+      ],
+      "local": true
+    },
+    "E2-M/I-00-1/256/flip": {
+      "J": {
+        "Aother": 0,
+        "Aown": 32,
+        "NNrescue": false,
+        "exact": false,
+        "far": true,
+        "other": 32,
+        "over": false,
+        "own": 64,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "N": {
+        "Aother": 14,
+        "Aown": 28,
+        "NNrescue": false,
+        "exact": false,
+        "far": true,
+        "other": 31,
+        "over": false,
+        "own": 58,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "edits": [
+        [
+          1,
+          0,
+          30,
+          0
+        ],
+        [
+          4,
+          7,
+          30,
+          0
+        ]
+      ],
+      "field": 36,
+      "first": [
+        21,
+        26,
+        26
+      ],
+      "local": true
+    },
+    "E2-M/I-01-0/1024/cut": {
+      "J": {
+        "Aother": 16,
+        "Aown": 10,
+        "NNrescue": false,
+        "exact": false,
+        "far": false,
+        "other": 31,
+        "over": true,
+        "own": 25,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "N": {
+        "Aother": 10,
+        "Aown": 13,
+        "NNrescue": true,
+        "exact": false,
+        "far": false,
+        "other": 37,
+        "over": true,
+        "own": 24,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "edits": [
+        [
+          8,
+          2,
+          33,
+          1
+        ],
+        [
+          10,
+          7,
+          30,
+          1
+        ]
+      ],
+      "field": 27,
+      "first": [
+        9,
+        14,
+        14
+      ],
+      "local": false
+    },
+    "E2-M/I-01-0/1024/flip": {
+      "J": {
+        "Aother": 26,
+        "Aown": 0,
+        "NNrescue": false,
+        "exact": true,
+        "far": false,
+        "other": 48,
+        "over": false,
+        "own": 0,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "N": {
+        "Aother": 13,
+        "Aown": 0,
+        "NNrescue": false,
+        "exact": true,
+        "far": false,
+        "other": 29,
+        "over": false,
+        "own": 0,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "edits": [
+        [
+          1,
+          0,
+          30,
+          0
+        ],
+        [
+          1,
+          2,
+          30,
+          0
+        ]
+      ],
+      "field": 15,
+      "first": [
+        27,
+        32,
+        32
+      ],
+      "local": true
+    },
+    "E2-M/I-01-0/256/cut": {
+      "J": {
+        "Aother": 22,
+        "Aown": 24,
+        "NNrescue": false,
+        "exact": false,
+        "far": true,
+        "other": 52,
+        "over": false,
+        "own": 56,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "N": {
+        "Aother": 18,
+        "Aown": 17,
+        "NNrescue": false,
+        "exact": false,
+        "far": false,
+        "other": 48,
+        "over": true,
+        "own": 47,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "edits": [
+        [
+          6,
+          0,
+          30,
+          0
+        ],
+        [
+          11,
+          6,
+          33,
+          0
+        ]
+      ],
+      "field": 31,
+      "first": [
+        19,
+        26,
+        26
+      ],
+      "local": false
+    },
+    "E2-M/I-01-0/256/flip": {
+      "J": {
+        "Aother": 10,
+        "Aown": 0,
+        "NNrescue": false,
+        "exact": true,
+        "far": false,
+        "other": 12,
+        "over": false,
+        "own": 0,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "N": {
+        "Aother": 9,
+        "Aown": 0,
+        "NNrescue": false,
+        "exact": true,
+        "far": false,
+        "other": 11,
+        "over": false,
+        "own": 0,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "edits": [
+        [
+          1,
+          0,
+          30,
+          0
+        ],
+        [
+          0,
+          1,
+          30,
+          0
+        ]
+      ],
+      "field": 4,
+      "first": [
+        21,
+        26,
+        26
+      ],
+      "local": true
+    },
+    "E2-M/I-01-1/1024/cut": {
+      "J": {
+        "Aother": 8,
+        "Aown": 18,
+        "NNrescue": false,
+        "exact": false,
+        "far": true,
+        "other": 25,
+        "over": false,
+        "own": 35,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "N": {
+        "Aother": 3,
+        "Aown": 16,
+        "NNrescue": false,
+        "exact": false,
+        "far": true,
+        "other": 6,
+        "over": false,
+        "own": 35,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "edits": [
+        [
+          9,
+          0,
+          33,
+          0
+        ],
+        [
+          7,
+          1,
+          30,
+          1
+        ]
+      ],
+      "field": 13,
+      "first": [
+        8,
+        50,
+        50
+      ],
+      "local": true
+    },
+    "E2-M/I-01-1/1024/flip": {
+      "J": {
+        "Aother": 26,
+        "Aown": 0,
+        "NNrescue": false,
+        "exact": true,
+        "far": false,
+        "other": 48,
+        "over": false,
+        "own": 0,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "N": {
+        "Aother": 13,
+        "Aown": 0,
+        "NNrescue": false,
+        "exact": true,
+        "far": false,
+        "other": 29,
+        "over": false,
+        "own": 0,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "edits": [
+        [
+          1,
+          0,
+          30,
+          0
+        ],
+        [
+          0,
+          1,
+          30,
+          0
+        ]
+      ],
+      "field": 4,
+      "first": [
+        27,
+        32,
+        32
+      ],
+      "local": true
+    },
+    "E2-M/I-01-1/256/cut": {
+      "J": {
+        "Aother": 8,
+        "Aown": 10,
+        "NNrescue": false,
+        "exact": false,
+        "far": false,
+        "other": 10,
+        "over": false,
+        "own": 10,
+        "rescue": false,
+        "tie": true,
+        "win": false
+      },
+      "N": {
+        "Aother": 16,
+        "Aown": 17,
+        "NNrescue": false,
+        "exact": false,
+        "far": true,
+        "other": 31,
+        "over": false,
+        "own": 32,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "edits": [
+        [
+          7,
+          0,
+          30,
+          0
+        ],
+        [
+          6,
+          0,
+          33,
+          0
+        ]
+      ],
+      "field": 6,
+      "first": [
+        19,
+        null,
+        null
+      ],
+      "local": true
+    },
+    "E2-M/I-01-1/256/flip": {
+      "J": {
+        "Aother": 8,
+        "Aown": 6,
+        "NNrescue": false,
+        "exact": false,
+        "far": false,
+        "other": 10,
+        "over": false,
+        "own": 6,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "N": {
+        "Aother": 7,
+        "Aown": 6,
+        "NNrescue": false,
+        "exact": false,
+        "far": false,
+        "other": 9,
+        "over": false,
+        "own": 6,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "edits": [
+        [
+          1,
+          0,
+          30,
+          0
+        ],
+        [
+          4,
+          3,
+          30,
+          0
+        ]
+      ],
+      "field": 20,
+      "first": [
+        21,
+        26,
+        26
+      ],
+      "local": true
+    },
+    "E2-M/I-10-0/1024/cut": {
+      "J": {
+        "Aother": 18,
+        "Aown": 18,
+        "NNrescue": false,
+        "exact": false,
+        "far": true,
+        "other": 31,
+        "over": false,
+        "own": 35,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "N": {
+        "Aother": 9,
+        "Aown": 11,
+        "NNrescue": true,
+        "exact": false,
+        "far": false,
+        "other": 25,
+        "over": true,
+        "own": 23,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "edits": [
+        [
+          8,
+          1,
+          33,
+          0
+        ],
+        [
+          9,
+          3,
+          30,
+          0
+        ]
+      ],
+      "field": 24,
+      "first": [
+        8,
+        14,
+        14
+      ],
+      "local": true
+    },
+    "E2-M/I-10-0/1024/flip": {
+      "J": {
+        "Aother": 14,
+        "Aown": 0,
+        "NNrescue": false,
+        "exact": true,
+        "far": false,
+        "other": 42,
+        "over": false,
+        "own": 0,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "N": {
+        "Aother": 20,
+        "Aown": 0,
+        "NNrescue": false,
+        "exact": true,
+        "far": false,
+        "other": 48,
+        "over": false,
+        "own": 0,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "edits": [
+        [
+          1,
+          0,
+          30,
+          0
+        ],
+        [
+          1,
+          2,
+          30,
+          0
+        ]
+      ],
+      "field": 15,
+      "first": [
+        27,
+        32,
+        32
+      ],
+      "local": true
+    },
+    "E2-M/I-10-0/256/cut": {
+      "J": {
+        "Aother": 22,
+        "Aown": 10,
+        "NNrescue": false,
+        "exact": false,
+        "far": false,
+        "other": 22,
+        "over": false,
+        "own": 10,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "N": {
+        "Aother": 13,
+        "Aown": 10,
+        "NNrescue": false,
+        "exact": false,
+        "far": false,
+        "other": 13,
+        "over": false,
+        "own": 10,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "edits": [
+        [
+          6,
+          0,
+          30,
+          0
+        ],
+        [
+          6,
+          1,
+          33,
+          0
+        ]
+      ],
+      "field": 9,
+      "first": [
+        21,
+        26,
+        26
+      ],
+      "local": true
+    },
+    "E2-M/I-10-0/256/flip": {
+      "J": {
+        "Aother": 20,
+        "Aown": 0,
+        "NNrescue": false,
+        "exact": true,
+        "far": false,
+        "other": 20,
+        "over": false,
+        "own": 0,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "N": {
+        "Aother": 11,
+        "Aown": 0,
+        "NNrescue": false,
+        "exact": true,
+        "far": false,
+        "other": 11,
+        "over": false,
+        "own": 0,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "edits": [
+        [
+          1,
+          0,
+          30,
+          0
+        ],
+        [
+          0,
+          1,
+          30,
+          0
+        ]
+      ],
+      "field": 4,
+      "first": [
+        21,
+        26,
+        26
+      ],
+      "local": true
+    },
+    "E2-M/I-10-1/1024/cut": {
+      "J": {
+        "Aother": 10,
+        "Aown": 6,
+        "NNrescue": false,
+        "exact": false,
+        "far": false,
+        "other": 29,
+        "over": true,
+        "own": 17,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "N": {
+        "Aother": 17,
+        "Aown": 17,
+        "NNrescue": true,
+        "exact": false,
+        "far": false,
+        "other": 45,
+        "over": true,
+        "own": 17,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "edits": [
+        [
+          7,
+          1,
+          33,
+          0
+        ],
+        [
+          11,
+          1,
+          30,
+          1
+        ]
+      ],
+      "field": 10,
+      "first": [
+        9,
+        14,
+        14
+      ],
+      "local": true
+    },
+    "E2-M/I-10-1/1024/flip": {
+      "J": {
+        "Aother": 14,
+        "Aown": 0,
+        "NNrescue": false,
+        "exact": true,
+        "far": false,
+        "other": 42,
+        "over": false,
+        "own": 0,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "N": {
+        "Aother": 20,
+        "Aown": 0,
+        "NNrescue": false,
+        "exact": true,
+        "far": false,
+        "other": 48,
+        "over": false,
+        "own": 0,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "edits": [
+        [
+          1,
+          0,
+          30,
+          0
+        ],
+        [
+          0,
+          1,
+          30,
+          0
+        ]
+      ],
+      "field": 4,
+      "first": [
+        27,
+        32,
+        32
+      ],
+      "local": true
+    },
+    "E2-M/I-10-1/256/cut": {
+      "J": {
+        "Aother": 22,
+        "Aown": 10,
+        "NNrescue": false,
+        "exact": false,
+        "far": false,
+        "other": 22,
+        "over": false,
+        "own": 10,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "N": {
+        "Aother": 9,
+        "Aown": 8,
+        "NNrescue": false,
+        "exact": false,
+        "far": false,
+        "other": 24,
+        "over": true,
+        "own": 23,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "edits": [
+        [
+          7,
+          0,
+          30,
+          0
+        ],
+        [
+          6,
+          0,
+          33,
+          0
+        ]
+      ],
+      "field": 6,
+      "first": [
+        20,
+        null,
+        null
+      ],
+      "local": true
+    },
+    "E2-M/I-10-1/256/flip": {
+      "J": {
+        "Aother": 10,
+        "Aown": 30,
+        "NNrescue": false,
+        "exact": false,
+        "far": true,
+        "other": 10,
+        "over": false,
+        "own": 30,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "N": {
+        "Aother": 18,
+        "Aown": 27,
+        "NNrescue": false,
+        "exact": false,
+        "far": true,
+        "other": 18,
+        "over": false,
+        "own": 27,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "edits": [
+        [
+          1,
+          0,
+          30,
+          0
+        ],
+        [
+          1,
+          3,
+          30,
+          1
+        ]
+      ],
+      "field": 19,
+      "first": [
+        21,
+        26,
+        26
+      ],
+      "local": true
+    },
+    "E2-M/I-11-0/1024/cut": {
+      "J": {
+        "Aother": 12,
+        "Aown": 26,
+        "NNrescue": false,
+        "exact": false,
+        "far": true,
+        "other": 25,
+        "over": false,
+        "own": 43,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "N": {
+        "Aother": 16,
+        "Aown": 17,
+        "NNrescue": false,
+        "exact": false,
+        "far": true,
+        "other": 27,
+        "over": false,
+        "own": 29,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "edits": [
+        [
+          8,
+          2,
+          33,
+          1
+        ],
+        [
+          8,
+          3,
+          30,
+          1
+        ]
+      ],
+      "field": 25,
+      "first": [
+        9,
+        14,
+        14
+      ],
+      "local": true
+    },
+    "E2-M/I-11-0/1024/flip": {
+      "J": {
+        "Aother": 16,
+        "Aown": 0,
+        "NNrescue": false,
+        "exact": true,
+        "far": false,
+        "other": 26,
+        "over": false,
+        "own": 0,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "N": {
+        "Aother": 9,
+        "Aown": 0,
+        "NNrescue": false,
+        "exact": true,
+        "far": false,
+        "other": 16,
+        "over": false,
+        "own": 0,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "edits": [
+        [
+          1,
+          0,
+          30,
+          0
+        ],
+        [
+          1,
+          2,
+          30,
+          0
+        ]
+      ],
+      "field": 15,
+      "first": [
+        27,
+        32,
+        32
+      ],
+      "local": true
+    },
+    "E2-M/I-11-0/256/cut": {
+      "J": {
+        "Aother": 12,
+        "Aown": 8,
+        "NNrescue": false,
+        "exact": false,
+        "far": false,
+        "other": 12,
+        "over": false,
+        "own": 8,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "N": {
+        "Aother": 15,
+        "Aown": 10,
+        "NNrescue": false,
+        "exact": false,
+        "far": false,
+        "other": 30,
+        "over": false,
+        "own": 10,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "edits": [
+        [
+          7,
+          0,
+          30,
+          0
+        ],
+        [
+          6,
+          0,
+          33,
+          0
+        ]
+      ],
+      "field": 6,
+      "first": [
+        20,
+        null,
+        null
+      ],
+      "local": true
+    },
+    "E2-M/I-11-0/256/flip": {
+      "J": {
+        "Aother": 12,
+        "Aown": 0,
+        "NNrescue": false,
+        "exact": true,
+        "far": false,
+        "other": 12,
+        "over": false,
+        "own": 0,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "N": {
+        "Aother": 19,
+        "Aown": 0,
+        "NNrescue": false,
+        "exact": true,
+        "far": false,
+        "other": 34,
+        "over": false,
+        "own": 0,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "edits": [
+        [
+          1,
+          0,
+          30,
+          0
+        ],
+        [
+          0,
+          1,
+          30,
+          0
+        ]
+      ],
+      "field": 4,
+      "first": [
+        21,
+        26,
+        26
+      ],
+      "local": true
+    },
+    "E2-M/I-11-1/1024/cut": {
+      "J": {
+        "Aother": 6,
+        "Aown": 14,
+        "NNrescue": false,
+        "exact": false,
+        "far": false,
+        "other": 25,
+        "over": false,
+        "own": 25,
+        "rescue": false,
+        "tie": true,
+        "win": false
+      },
+      "N": {
+        "Aother": 6,
+        "Aown": 9,
+        "NNrescue": false,
+        "exact": false,
+        "far": false,
+        "other": 27,
+        "over": false,
+        "own": 27,
+        "rescue": false,
+        "tie": true,
+        "win": false
+      },
+      "edits": [
+        [
+          7,
+          1,
+          33,
+          0
+        ],
+        [
+          8,
+          1,
+          30,
+          0
+        ]
+      ],
+      "field": 9,
+      "first": [
+        8,
+        14,
+        14
+      ],
+      "local": true
+    },
+    "E2-M/I-11-1/1024/flip": {
+      "J": {
+        "Aother": 16,
+        "Aown": 0,
+        "NNrescue": false,
+        "exact": true,
+        "far": false,
+        "other": 26,
+        "over": false,
+        "own": 0,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "N": {
+        "Aother": 9,
+        "Aown": 0,
+        "NNrescue": false,
+        "exact": true,
+        "far": false,
+        "other": 16,
+        "over": false,
+        "own": 0,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "edits": [
+        [
+          1,
+          0,
+          30,
+          0
+        ],
+        [
+          0,
+          1,
+          30,
+          0
+        ]
+      ],
+      "field": 4,
+      "first": [
+        27,
+        32,
+        32
+      ],
+      "local": true
+    },
+    "E2-M/I-11-1/256/cut": {
+      "J": {
+        "Aother": 12,
+        "Aown": 8,
+        "NNrescue": false,
+        "exact": false,
+        "far": false,
+        "other": 12,
+        "over": false,
+        "own": 8,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "N": {
+        "Aother": 17,
+        "Aown": 8,
+        "NNrescue": false,
+        "exact": false,
+        "far": false,
+        "other": 32,
+        "over": false,
+        "own": 8,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "edits": [
+        [
+          7,
+          0,
+          30,
+          0
+        ],
+        [
+          7,
+          0,
+          33,
+          0
+        ]
+      ],
+      "field": 11,
+      "first": [
+        19,
+        null,
+        null
+      ],
+      "local": true
+    },
+    "E2-M/I-11-1/256/flip": {
+      "J": {
+        "Aother": 22,
+        "Aown": 30,
+        "NNrescue": false,
+        "exact": false,
+        "far": true,
+        "other": 24,
+        "over": false,
+        "own": 32,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "N": {
+        "Aother": 22,
+        "Aown": 19,
+        "NNrescue": false,
+        "exact": false,
+        "far": false,
+        "other": 39,
+        "over": true,
+        "own": 21,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "edits": [
+        [
+          1,
+          0,
+          30,
+          0
+        ],
+        [
+          1,
+          5,
+          30,
+          1
+        ]
+      ],
+      "field": 19,
+      "first": [
+        21,
+        26,
+        26
+      ],
+      "local": true
+    },
+    "E2-M/II-00-0/1024/cut": {
+      "J": {
+        "Aother": 10,
+        "Aown": 14,
+        "NNrescue": false,
+        "exact": false,
+        "far": true,
+        "other": 10,
+        "over": false,
+        "own": 14,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "N": {
+        "Aother": 13,
+        "Aown": 14,
+        "NNrescue": true,
+        "exact": false,
+        "far": false,
+        "other": 15,
+        "over": false,
+        "own": 14,
+        "rescue": true,
+        "tie": false,
+        "win": true
+      },
+      "edits": [
+        [
+          8,
+          0,
+          35,
+          1
+        ],
+        [
+          10,
+          0,
+          32,
+          0
+        ]
+      ],
+      "field": 34,
+      "first": [
+        16,
+        null,
+        null
+      ],
+      "local": true
+    },
+    "E2-M/II-00-0/1024/flip": {
+      "J": {
+        "Aother": 2,
+        "Aown": 14,
+        "NNrescue": false,
+        "exact": false,
+        "far": true,
+        "other": 2,
+        "over": false,
+        "own": 14,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "N": {
+        "Aother": 2,
+        "Aown": 7,
+        "NNrescue": false,
+        "exact": false,
+        "far": true,
+        "other": 4,
+        "over": false,
+        "own": 7,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "edits": [
+        [
+          1,
+          0,
+          32,
+          0
+        ],
+        [
+          1,
+          0,
+          32,
+          0
+        ]
+      ],
+      "field": 17,
+      "first": [
+        36,
+        null,
+        null
+      ],
+      "local": true
+    },
+    "E2-M/II-00-1/1024/cut": {
+      "J": {
+        "Aother": 18,
+        "Aown": 22,
+        "NNrescue": false,
+        "exact": false,
+        "far": true,
+        "other": 18,
+        "over": false,
+        "own": 22,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "N": {
+        "Aother": 19,
+        "Aown": 20,
+        "NNrescue": true,
+        "exact": false,
+        "far": false,
+        "other": 21,
+        "over": true,
+        "own": 20,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "edits": [
+        [
+          6,
+          0,
+          35,
+          0
+        ],
+        [
+          11,
+          0,
+          32,
+          0
+        ]
+      ],
+      "field": 31,
+      "first": [
+        18,
+        null,
+        null
+      ],
+      "local": true
+    },
+    "E2-M/II-00-1/1024/flip": {
+      "J": {
+        "Aother": 0,
+        "Aown": 16,
+        "NNrescue": false,
+        "exact": false,
+        "far": true,
+        "other": 0,
+        "over": false,
+        "own": 16,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "N": {
+        "Aother": 4,
+        "Aown": 13,
+        "NNrescue": false,
+        "exact": false,
+        "far": true,
+        "other": 6,
+        "over": false,
+        "own": 13,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "edits": [
+        [
+          1,
+          0,
+          32,
+          0
+        ],
+        [
+          8,
+          0,
+          32,
+          1
+        ]
+      ],
+      "field": 11,
+      "first": [
+        37,
+        null,
+        null
+      ],
+      "local": true
+    },
+    "E2-M/II-01-0/1024/cut": {
+      "J": {
+        "Aother": 16,
+        "Aown": 16,
+        "NNrescue": false,
+        "exact": false,
+        "far": false,
+        "other": 16,
+        "over": false,
+        "own": 16,
+        "rescue": false,
+        "tie": true,
+        "win": false
+      },
+      "N": {
+        "Aother": 14,
+        "Aown": 17,
+        "NNrescue": false,
+        "exact": false,
+        "far": true,
+        "other": 15,
+        "over": false,
+        "own": 17,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "edits": [
+        [
+          7,
+          0,
+          35,
+          0
+        ],
+        [
+          7,
+          0,
+          32,
+          1
+        ]
+      ],
+      "field": 16,
+      "first": [
+        17,
+        null,
+        null
+      ],
+      "local": true
+    },
+    "E2-M/II-01-0/1024/flip": {
+      "J": {
+        "Aother": 14,
+        "Aown": 14,
+        "NNrescue": false,
+        "exact": false,
+        "far": false,
+        "other": 14,
+        "over": false,
+        "own": 14,
+        "rescue": false,
+        "tie": true,
+        "win": false
+      },
+      "N": {
+        "Aother": 14,
+        "Aown": 7,
+        "NNrescue": false,
+        "exact": false,
+        "far": false,
+        "other": 15,
+        "over": false,
+        "own": 7,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "edits": [
+        [
+          1,
+          0,
+          32,
+          0
+        ],
+        [
+          1,
+          0,
+          32,
+          0
+        ]
+      ],
+      "field": 17,
+      "first": [
+        36,
+        null,
+        null
+      ],
+      "local": true
+    },
+    "E2-M/II-01-1/1024/cut": {
+      "J": {
+        "Aother": 16,
+        "Aown": 16,
+        "NNrescue": false,
+        "exact": false,
+        "far": false,
+        "other": 16,
+        "over": false,
+        "own": 16,
+        "rescue": false,
+        "tie": true,
+        "win": false
+      },
+      "N": {
+        "Aother": 10,
+        "Aown": 13,
+        "NNrescue": false,
+        "exact": false,
+        "far": true,
+        "other": 11,
+        "over": false,
+        "own": 13,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "edits": [
+        [
+          6,
+          0,
+          35,
+          1
+        ],
+        [
+          9,
+          0,
+          32,
+          0
+        ]
+      ],
+      "field": 24,
+      "first": [
+        16,
+        null,
+        null
+      ],
+      "local": true
+    },
+    "E2-M/II-01-1/1024/flip": {
+      "J": {
+        "Aother": 26,
+        "Aown": 26,
+        "NNrescue": false,
+        "exact": false,
+        "far": false,
+        "other": 26,
+        "over": false,
+        "own": 26,
+        "rescue": false,
+        "tie": true,
+        "win": false
+      },
+      "N": {
+        "Aother": 28,
+        "Aown": 23,
+        "NNrescue": false,
+        "exact": false,
+        "far": false,
+        "other": 29,
+        "over": true,
+        "own": 23,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "edits": [
+        [
+          1,
+          0,
+          32,
+          0
+        ],
+        [
+          7,
+          0,
+          32,
+          0
+        ]
+      ],
+      "field": 18,
+      "first": [
+        37,
+        null,
+        null
+      ],
+      "local": true
+    },
+    "E2-M/II-10-0/1024/cut": {
+      "J": {
+        "Aother": 10,
+        "Aown": 16,
+        "NNrescue": false,
+        "exact": false,
+        "far": true,
+        "other": 10,
+        "over": false,
+        "own": 16,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "N": {
+        "Aother": 11,
+        "Aown": 21,
+        "NNrescue": false,
+        "exact": false,
+        "far": true,
+        "other": 11,
+        "over": false,
+        "own": 21,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "edits": [
+        [
+          8,
+          0,
+          35,
+          0
+        ],
+        [
+          8,
+          0,
+          32,
+          0
+        ]
+      ],
+      "field": 6,
+      "first": [
+        17,
+        null,
+        null
+      ],
+      "local": true
+    },
+    "E2-M/II-10-0/1024/flip": {
+      "J": {
+        "Aother": 2,
+        "Aown": 16,
+        "NNrescue": false,
+        "exact": false,
+        "far": true,
+        "other": 2,
+        "over": false,
+        "own": 16,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "N": {
+        "Aother": 3,
+        "Aown": 21,
+        "NNrescue": false,
+        "exact": false,
+        "far": true,
+        "other": 3,
+        "over": false,
+        "own": 21,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "edits": [
+        [
+          1,
+          0,
+          32,
+          0
+        ],
+        [
+          4,
+          0,
+          32,
+          1
+        ]
+      ],
+      "field": 27,
+      "first": [
+        37,
+        null,
+        null
+      ],
+      "local": true
+    },
+    "E2-M/II-10-1/1024/cut": {
+      "J": {
+        "Aother": 16,
+        "Aown": 10,
+        "NNrescue": false,
+        "exact": false,
+        "far": false,
+        "other": 16,
+        "over": false,
+        "own": 10,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "N": {
+        "Aother": 17,
+        "Aown": 11,
+        "NNrescue": false,
+        "exact": false,
+        "far": false,
+        "other": 17,
+        "over": false,
+        "own": 11,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "edits": [
+        [
+          7,
+          0,
+          35,
+          0
+        ],
+        [
+          8,
+          0,
+          32,
+          0
+        ]
+      ],
+      "field": 1,
+      "first": [
+        17,
+        null,
+        null
+      ],
+      "local": true
+    },
+    "E2-M/II-10-1/1024/flip": {
+      "J": {
+        "Aother": 16,
+        "Aown": 30,
+        "NNrescue": false,
+        "exact": false,
+        "far": true,
+        "other": 16,
+        "over": false,
+        "own": 30,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "N": {
+        "Aother": 14,
+        "Aown": 24,
+        "NNrescue": false,
+        "exact": false,
+        "far": true,
+        "other": 14,
+        "over": false,
+        "own": 24,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "edits": [
+        [
+          1,
+          0,
+          32,
+          0
+        ],
+        [
+          4,
+          0,
+          32,
+          1
+        ]
+      ],
+      "field": 11,
+      "first": [
+        37,
+        null,
+        null
+      ],
+      "local": true
+    },
+    "E2-M/II-11-0/1024/cut": {
+      "J": {
+        "Aother": 24,
+        "Aown": 18,
+        "NNrescue": false,
+        "exact": false,
+        "far": false,
+        "other": 32,
+        "over": true,
+        "own": 18,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "N": {
+        "Aother": 24,
+        "Aown": 22,
+        "NNrescue": false,
+        "exact": false,
+        "far": false,
+        "other": 44,
+        "over": true,
+        "own": 22,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "edits": [
+        [
+          8,
+          0,
+          35,
+          0
+        ],
+        [
+          11,
+          0,
+          32,
+          1
+        ]
+      ],
+      "field": 28,
+      "first": [
+        33,
+        null,
+        null
+      ],
+      "local": true
+    },
+    "E2-M/II-11-0/1024/flip": {
+      "J": {
+        "Aother": 0,
+        "Aown": 14,
+        "NNrescue": false,
+        "exact": false,
+        "far": true,
+        "other": 8,
+        "over": false,
+        "own": 14,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "N": {
+        "Aother": 7,
+        "Aown": 7,
+        "NNrescue": true,
+        "exact": false,
+        "far": false,
+        "other": 27,
+        "over": false,
+        "own": 7,
+        "rescue": true,
+        "tie": false,
+        "win": true
+      },
+      "edits": [
+        [
+          1,
+          0,
+          32,
+          0
+        ],
+        [
+          1,
+          0,
+          32,
+          0
+        ]
+      ],
+      "field": 17,
+      "first": [
+        36,
+        null,
+        null
+      ],
+      "local": true
+    },
+    "E2-M/II-11-1/1024/cut": {
+      "J": {
+        "Aother": 18,
+        "Aown": 24,
+        "NNrescue": true,
+        "exact": false,
+        "far": false,
+        "other": 26,
+        "over": true,
+        "own": 24,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "N": {
+        "Aother": 16,
+        "Aown": 24,
+        "NNrescue": true,
+        "exact": false,
+        "far": false,
+        "other": 36,
+        "over": true,
+        "own": 24,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "edits": [
+        [
+          7,
+          0,
+          35,
+          0
+        ],
+        [
+          9,
+          0,
+          32,
+          1
+        ]
+      ],
+      "field": 27,
+      "first": [
+        17,
+        null,
+        null
+      ],
+      "local": true
+    },
+    "E2-M/II-11-1/1024/flip": {
+      "J": {
+        "Aother": 16,
+        "Aown": 30,
+        "NNrescue": false,
+        "exact": false,
+        "far": true,
+        "other": 24,
+        "over": false,
+        "own": 30,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "N": {
+        "Aother": 20,
+        "Aown": 28,
+        "NNrescue": true,
+        "exact": false,
+        "far": false,
+        "other": 40,
+        "over": true,
+        "own": 28,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "edits": [
+        [
+          1,
+          0,
+          32,
+          0
+        ],
+        [
+          4,
+          0,
+          32,
+          1
+        ]
+      ],
+      "field": 11,
+      "first": [
+        37,
+        null,
+        null
+      ],
+      "local": true
+    },
+    "E2/I-00-0/1024/cut": {
+      "J": {
+        "Aother": 10,
+        "Aown": 10,
+        "NNrescue": true,
+        "exact": false,
+        "far": false,
+        "other": 27,
+        "over": true,
+        "own": 21,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "N": {
+        "Aother": 12,
+        "Aown": 2,
+        "NNrescue": false,
+        "exact": false,
+        "far": false,
+        "other": 17,
+        "over": false,
+        "own": 2,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "edits": [
+        [
+          6,
+          0,
+          33,
+          0
+        ],
+        [
+          7,
+          1,
+          30,
+          0
+        ]
+      ],
+      "field": 8,
+      "first": [
+        8,
+        32,
+        32
+      ],
+      "local": true
+    },
+    "E2/I-00-0/1024/flip": {
+      "J": {
+        "Aother": 0,
+        "Aown": 0,
+        "NNrescue": true,
+        "exact": true,
+        "far": false,
+        "other": 6,
+        "over": false,
+        "own": 0,
+        "rescue": true,
+        "tie": false,
+        "win": true
+      },
+      "N": {
+        "Aother": 12,
+        "Aown": 0,
+        "NNrescue": false,
+        "exact": true,
+        "far": false,
+        "other": 17,
+        "over": false,
+        "own": 0,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "edits": [
+        [
+          1,
+          0,
+          30,
+          0
+        ],
+        [
+          0,
+          1,
+          30,
+          0
+        ]
+      ],
+      "field": 4,
+      "first": [
+        27,
+        32,
+        32
+      ],
+      "local": true
+    },
+    "E2/I-00-0/256/cut": {
+      "J": {
+        "Aother": 22,
+        "Aown": 16,
+        "NNrescue": false,
+        "exact": false,
+        "far": false,
+        "other": 52,
+        "over": true,
+        "own": 46,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "N": {
+        "Aother": 17,
+        "Aown": 19,
+        "NNrescue": false,
+        "exact": false,
+        "far": true,
+        "other": 34,
+        "over": false,
+        "own": 49,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "edits": [
+        [
+          8,
+          0,
+          30,
+          0
+        ],
+        [
+          6,
+          2,
+          33,
+          0
+        ]
+      ],
+      "field": 14,
+      "first": [
+        19,
+        44,
+        44
+      ],
+      "local": true
+    },
+    "E2/I-00-0/256/flip": {
+      "J": {
+        "Aother": 26,
+        "Aown": 0,
+        "NNrescue": false,
+        "exact": true,
+        "far": false,
+        "other": 26,
+        "over": false,
+        "own": 0,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "N": {
+        "Aother": 28,
+        "Aown": 0,
+        "NNrescue": false,
+        "exact": true,
+        "far": false,
+        "other": 43,
+        "over": false,
+        "own": 0,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "edits": [
+        [
+          1,
+          0,
+          30,
+          0
+        ],
+        [
+          0,
+          1,
+          30,
+          0
+        ]
+      ],
+      "field": 4,
+      "first": [
+        21,
+        26,
+        26
+      ],
+      "local": true
+    },
+    "E2/I-00-1/1024/cut": {
+      "J": {
+        "Aother": 8,
+        "Aown": 8,
+        "NNrescue": false,
+        "exact": false,
+        "far": true,
+        "other": 19,
+        "over": false,
+        "own": 25,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "N": {
+        "Aother": 2,
+        "Aown": 12,
+        "NNrescue": false,
+        "exact": false,
+        "far": true,
+        "other": 13,
+        "over": false,
+        "own": 24,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "edits": [
+        [
+          6,
+          0,
+          33,
+          0
+        ],
+        [
+          10,
+          1,
+          30,
+          1
+        ]
+      ],
+      "field": 7,
+      "first": [
+        8,
+        50,
+        50
+      ],
+      "local": true
+    },
+    "E2/I-00-1/1024/flip": {
+      "J": {
+        "Aother": 0,
+        "Aown": 0,
+        "NNrescue": true,
+        "exact": true,
+        "far": false,
+        "other": 6,
+        "over": false,
+        "own": 0,
+        "rescue": true,
+        "tie": false,
+        "win": true
+      },
+      "N": {
+        "Aother": 12,
+        "Aown": 0,
+        "NNrescue": false,
+        "exact": true,
+        "far": false,
+        "other": 17,
+        "over": false,
+        "own": 0,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "edits": [
+        [
+          1,
+          0,
+          30,
+          0
+        ],
+        [
+          0,
+          1,
+          30,
+          0
+        ]
+      ],
+      "field": 4,
+      "first": [
+        27,
+        32,
+        32
+      ],
+      "local": true
+    },
+    "E2/I-00-1/256/cut": {
+      "J": {
+        "Aother": 16,
+        "Aown": 10,
+        "NNrescue": false,
+        "exact": false,
+        "far": false,
+        "other": 46,
+        "over": true,
+        "own": 40,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "N": {
+        "Aother": 23,
+        "Aown": 7,
+        "NNrescue": false,
+        "exact": false,
+        "far": false,
+        "other": 40,
+        "over": true,
+        "own": 37,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "edits": [
+        [
+          7,
+          0,
+          30,
+          0
+        ],
+        [
+          9,
+          3,
+          33,
+          0
+        ]
+      ],
+      "field": 19,
+      "first": [
+        19,
+        26,
+        26
+      ],
+      "local": true
+    },
+    "E2/I-00-1/256/flip": {
+      "J": {
+        "Aother": 26,
+        "Aown": 0,
+        "NNrescue": false,
+        "exact": true,
+        "far": false,
+        "other": 26,
+        "over": false,
+        "own": 0,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "N": {
+        "Aother": 28,
+        "Aown": 0,
+        "NNrescue": false,
+        "exact": true,
+        "far": false,
+        "other": 43,
+        "over": false,
+        "own": 0,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "edits": [
+        [
+          1,
+          0,
+          30,
+          0
+        ],
+        [
+          0,
+          1,
+          30,
+          0
+        ]
+      ],
+      "field": 4,
+      "first": [
+        21,
+        26,
+        26
+      ],
+      "local": true
+    },
+    "E2/I-01-0/1024/cut": {
+      "J": {
+        "Aother": 8,
+        "Aown": 10,
+        "NNrescue": true,
+        "exact": false,
+        "far": false,
+        "other": 29,
+        "over": true,
+        "own": 21,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "N": {
+        "Aother": 19,
+        "Aown": 12,
+        "NNrescue": false,
+        "exact": false,
+        "far": false,
+        "other": 33,
+        "over": true,
+        "own": 28,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "edits": [
+        [
+          7,
+          0,
+          33,
+          0
+        ],
+        [
+          8,
+          0,
+          30,
+          1
+        ]
+      ],
+      "field": 9,
+      "first": [
+        25,
+        null,
+        null
+      ],
+      "local": true
+    },
+    "E2/I-01-0/1024/flip": {
+      "J": {
+        "Aother": 4,
+        "Aown": 0,
+        "NNrescue": false,
+        "exact": true,
+        "far": false,
+        "other": 36,
+        "over": false,
+        "own": 0,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "N": {
+        "Aother": 13,
+        "Aown": 0,
+        "NNrescue": false,
+        "exact": true,
+        "far": false,
+        "other": 43,
+        "over": false,
+        "own": 0,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "edits": [
+        [
+          1,
+          0,
+          30,
+          0
+        ],
+        [
+          0,
+          1,
+          30,
+          0
+        ]
+      ],
+      "field": 4,
+      "first": [
+        27,
+        32,
+        32
+      ],
+      "local": true
+    },
+    "E2/I-01-0/256/cut": {
+      "J": {
+        "Aother": 28,
+        "Aown": 8,
+        "NNrescue": false,
+        "exact": false,
+        "far": false,
+        "other": 58,
+        "over": false,
+        "own": 8,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "N": {
+        "Aother": 16,
+        "Aown": 8,
+        "NNrescue": false,
+        "exact": false,
+        "far": false,
+        "other": 33,
+        "over": false,
+        "own": 8,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "edits": [
+        [
+          4,
+          0,
+          30,
+          0
+        ],
+        [
+          9,
+          2,
+          33,
+          0
+        ]
+      ],
+      "field": 11,
+      "first": [
+        20,
+        26,
+        26
+      ],
+      "local": true
+    },
+    "E2/I-01-0/256/flip": {
+      "J": {
+        "Aother": 28,
+        "Aown": 0,
+        "NNrescue": false,
+        "exact": true,
+        "far": false,
+        "other": 58,
+        "over": false,
+        "own": 0,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "N": {
+        "Aother": 16,
+        "Aown": 0,
+        "NNrescue": false,
+        "exact": true,
+        "far": false,
+        "other": 33,
+        "over": false,
+        "own": 0,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "edits": [
+        [
+          1,
+          0,
+          30,
+          0
+        ],
+        [
+          0,
+          1,
+          30,
+          0
+        ]
+      ],
+      "field": 4,
+      "first": [
+        21,
+        26,
+        26
+      ],
+      "local": true
+    },
+    "E2/I-01-1/1024/cut": {
+      "J": {
+        "Aother": 14,
+        "Aown": 12,
+        "NNrescue": false,
+        "exact": false,
+        "far": false,
+        "other": 35,
+        "over": true,
+        "own": 23,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "N": {
+        "Aother": 8,
+        "Aown": 15,
+        "NNrescue": true,
+        "exact": false,
+        "far": false,
+        "other": 38,
+        "over": false,
+        "own": 15,
+        "rescue": true,
+        "tie": false,
+        "win": true
+      },
+      "edits": [
+        [
+          6,
+          1,
+          33,
+          0
+        ],
+        [
+          10,
+          2,
+          30,
+          1
+        ]
+      ],
+      "field": 15,
+      "first": [
+        8,
+        14,
+        14
+      ],
+      "local": true
+    },
+    "E2/I-01-1/1024/flip": {
+      "J": {
+        "Aother": 4,
+        "Aown": 0,
+        "NNrescue": false,
+        "exact": true,
+        "far": false,
+        "other": 36,
+        "over": false,
+        "own": 0,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "N": {
+        "Aother": 13,
+        "Aown": 0,
+        "NNrescue": false,
+        "exact": true,
+        "far": false,
+        "other": 43,
+        "over": false,
+        "own": 0,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "edits": [
+        [
+          1,
+          0,
+          30,
+          0
+        ],
+        [
+          0,
+          1,
+          30,
+          0
+        ]
+      ],
+      "field": 4,
+      "first": [
+        27,
+        32,
+        32
+      ],
+      "local": true
+    },
+    "E2/I-01-1/256/cut": {
+      "J": {
+        "Aother": 24,
+        "Aown": 4,
+        "NNrescue": false,
+        "exact": false,
+        "far": true,
+        "other": 24,
+        "over": false,
+        "own": 34,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "N": {
+        "Aother": 13,
+        "Aown": 7,
+        "NNrescue": false,
+        "exact": false,
+        "far": true,
+        "other": 15,
+        "over": false,
+        "own": 22,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "edits": [
+        [
+          4,
+          0,
+          30,
+          0
+        ],
+        [
+          10,
+          5,
+          33,
+          0
+        ]
+      ],
+      "field": 22,
+      "first": [
+        19,
+        26,
+        26
+      ],
+      "local": true
+    },
+    "E2/I-01-1/256/flip": {
+      "J": {
+        "Aother": 30,
+        "Aown": 6,
+        "NNrescue": false,
+        "exact": false,
+        "far": true,
+        "other": 30,
+        "over": false,
+        "own": 36,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "N": {
+        "Aother": 16,
+        "Aown": 6,
+        "NNrescue": false,
+        "exact": false,
+        "far": true,
+        "other": 18,
+        "over": false,
+        "own": 21,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "edits": [
+        [
+          1,
+          0,
+          30,
+          0
+        ],
+        [
+          5,
+          5,
+          30,
+          0
+        ]
+      ],
+      "field": 26,
+      "first": [
+        21,
+        26,
+        26
+      ],
+      "local": true
+    },
+    "E2/I-10-0/1024/cut": {
+      "J": {
+        "Aother": 16,
+        "Aown": 18,
+        "NNrescue": false,
+        "exact": false,
+        "far": true,
+        "other": 33,
+        "over": false,
+        "own": 35,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "N": {
+        "Aother": 15,
+        "Aown": 18,
+        "NNrescue": false,
+        "exact": false,
+        "far": true,
+        "other": 20,
+        "over": false,
+        "own": 30,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "edits": [
+        [
+          8,
+          1,
+          33,
+          0
+        ],
+        [
+          9,
+          2,
+          30,
+          0
+        ]
+      ],
+      "field": 12,
+      "first": [
+        8,
+        14,
+        14
+      ],
+      "local": true
+    },
+    "E2/I-10-0/1024/flip": {
+      "J": {
+        "Aother": 30,
+        "Aown": 0,
+        "NNrescue": false,
+        "exact": true,
+        "far": false,
+        "other": 30,
+        "over": false,
+        "own": 0,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "N": {
+        "Aother": 31,
+        "Aown": 0,
+        "NNrescue": false,
+        "exact": true,
+        "far": false,
+        "other": 40,
+        "over": false,
+        "own": 0,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "edits": [
+        [
+          1,
+          0,
+          30,
+          0
+        ],
+        [
+          0,
+          1,
+          30,
+          0
+        ]
+      ],
+      "field": 4,
+      "first": [
+        27,
+        32,
+        32
+      ],
+      "local": true
+    },
+    "E2/I-10-0/256/cut": {
+      "J": {
+        "Aother": 28,
+        "Aown": 10,
+        "NNrescue": false,
+        "exact": false,
+        "far": false,
+        "other": 58,
+        "over": true,
+        "own": 40,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "N": {
+        "Aother": 21,
+        "Aown": 8,
+        "NNrescue": false,
+        "exact": false,
+        "far": false,
+        "other": 51,
+        "over": true,
+        "own": 38,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "edits": [
+        [
+          6,
+          0,
+          30,
+          0
+        ],
+        [
+          9,
+          2,
+          33,
+          0
+        ]
+      ],
+      "field": 17,
+      "first": [
+        20,
+        26,
+        26
+      ],
+      "local": true
+    },
+    "E2/I-10-0/256/flip": {
+      "J": {
+        "Aother": 26,
+        "Aown": 0,
+        "NNrescue": false,
+        "exact": true,
+        "far": false,
+        "other": 26,
+        "over": false,
+        "own": 0,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "N": {
+        "Aother": 15,
+        "Aown": 0,
+        "NNrescue": false,
+        "exact": true,
+        "far": false,
+        "other": 17,
+        "over": false,
+        "own": 0,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "edits": [
+        [
+          1,
+          0,
+          30,
+          0
+        ],
+        [
+          0,
+          1,
+          30,
+          0
+        ]
+      ],
+      "field": 4,
+      "first": [
+        21,
+        26,
+        26
+      ],
+      "local": true
+    },
+    "E2/I-10-1/1024/cut": {
+      "J": {
+        "Aother": 14,
+        "Aown": 16,
+        "NNrescue": false,
+        "exact": false,
+        "far": true,
+        "other": 25,
+        "over": false,
+        "own": 27,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "N": {
+        "Aother": 14,
+        "Aown": 17,
+        "NNrescue": true,
+        "exact": false,
+        "far": false,
+        "other": 39,
+        "over": true,
+        "own": 33,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "edits": [
+        [
+          9,
+          0,
+          33,
+          0
+        ],
+        [
+          8,
+          1,
+          30,
+          1
+        ]
+      ],
+      "field": 13,
+      "first": [
+        8,
+        32,
+        32
+      ],
+      "local": true
+    },
+    "E2/I-10-1/1024/flip": {
+      "J": {
+        "Aother": 30,
+        "Aown": 0,
+        "NNrescue": false,
+        "exact": true,
+        "far": false,
+        "other": 30,
+        "over": false,
+        "own": 0,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "N": {
+        "Aother": 31,
+        "Aown": 0,
+        "NNrescue": false,
+        "exact": true,
+        "far": false,
+        "other": 40,
+        "over": false,
+        "own": 0,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "edits": [
+        [
+          1,
+          0,
+          30,
+          0
+        ],
+        [
+          0,
+          1,
+          30,
+          0
+        ]
+      ],
+      "field": 4,
+      "first": [
+        27,
+        32,
+        32
+      ],
+      "local": true
+    },
+    "E2/I-10-1/256/cut": {
+      "J": {
+        "Aother": 22,
+        "Aown": 4,
+        "NNrescue": false,
+        "exact": false,
+        "far": false,
+        "other": 22,
+        "over": false,
+        "own": 4,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "N": {
+        "Aother": 18,
+        "Aown": 5,
+        "NNrescue": false,
+        "exact": false,
+        "far": false,
+        "other": 20,
+        "over": false,
+        "own": 5,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "edits": [
+        [
+          4,
+          0,
+          30,
+          0
+        ],
+        [
+          7,
+          2,
+          33,
+          0
+        ]
+      ],
+      "field": 17,
+      "first": [
+        19,
+        26,
+        26
+      ],
+      "local": true
+    },
+    "E2/I-10-1/256/flip": {
+      "J": {
+        "Aother": 26,
+        "Aown": 0,
+        "NNrescue": false,
+        "exact": true,
+        "far": false,
+        "other": 26,
+        "over": false,
+        "own": 0,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "N": {
+        "Aother": 15,
+        "Aown": 0,
+        "NNrescue": false,
+        "exact": true,
+        "far": false,
+        "other": 17,
+        "over": false,
+        "own": 0,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "edits": [
+        [
+          1,
+          0,
+          30,
+          0
+        ],
+        [
+          1,
+          2,
+          30,
+          0
+        ]
+      ],
+      "field": 15,
+      "first": [
+        21,
+        26,
+        26
+      ],
+      "local": true
+    },
+    "E2/I-11-0/1024/cut": {
+      "J": {
+        "Aother": 14,
+        "Aown": 22,
+        "NNrescue": false,
+        "exact": false,
+        "far": true,
+        "other": 35,
+        "over": false,
+        "own": 39,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "N": {
+        "Aother": 14,
+        "Aown": 18,
+        "NNrescue": false,
+        "exact": false,
+        "far": true,
+        "other": 35,
+        "over": false,
+        "own": 37,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "edits": [
+        [
+          9,
+          1,
+          33,
+          0
+        ],
+        [
+          10,
+          2,
+          30,
+          1
+        ]
+      ],
+      "field": 17,
+      "first": [
+        9,
+        14,
+        14
+      ],
+      "local": true
+    },
+    "E2/I-11-0/1024/flip": {
+      "J": {
+        "Aother": 22,
+        "Aown": 0,
+        "NNrescue": false,
+        "exact": true,
+        "far": false,
+        "other": 26,
+        "over": false,
+        "own": 0,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "N": {
+        "Aother": 26,
+        "Aown": 0,
+        "NNrescue": false,
+        "exact": true,
+        "far": false,
+        "other": 28,
+        "over": false,
+        "own": 0,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "edits": [
+        [
+          1,
+          0,
+          30,
+          0
+        ],
+        [
+          0,
+          1,
+          30,
+          0
+        ]
+      ],
+      "field": 4,
+      "first": [
+        27,
+        32,
+        32
+      ],
+      "local": true
+    },
+    "E2/I-11-0/256/cut": {
+      "J": {
+        "Aother": 10,
+        "Aown": 10,
+        "NNrescue": true,
+        "exact": false,
+        "far": false,
+        "other": 42,
+        "over": false,
+        "own": 10,
+        "rescue": true,
+        "tie": false,
+        "win": true
+      },
+      "N": {
+        "Aother": 16,
+        "Aown": 10,
+        "NNrescue": false,
+        "exact": false,
+        "far": false,
+        "other": 33,
+        "over": true,
+        "own": 25,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "edits": [
+        [
+          5,
+          0,
+          30,
+          0
+        ],
+        [
+          13,
+          2,
+          33,
+          0
+        ]
+      ],
+      "field": 20,
+      "first": [
+        20,
+        26,
+        26
+      ],
+      "local": true
+    },
+    "E2/I-11-0/256/flip": {
+      "J": {
+        "Aother": 12,
+        "Aown": 0,
+        "NNrescue": false,
+        "exact": true,
+        "far": false,
+        "other": 44,
+        "over": false,
+        "own": 0,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "N": {
+        "Aother": 20,
+        "Aown": 0,
+        "NNrescue": false,
+        "exact": true,
+        "far": false,
+        "other": 52,
+        "over": false,
+        "own": 0,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "edits": [
+        [
+          1,
+          0,
+          30,
+          0
+        ],
+        [
+          0,
+          1,
+          30,
+          0
+        ]
+      ],
+      "field": 4,
+      "first": [
+        21,
+        26,
+        26
+      ],
+      "local": true
+    },
+    "E2/I-11-1/1024/cut": {
+      "J": {
+        "Aother": 18,
+        "Aown": 10,
+        "NNrescue": false,
+        "exact": false,
+        "far": false,
+        "other": 39,
+        "over": true,
+        "own": 27,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "N": {
+        "Aother": 24,
+        "Aown": 4,
+        "NNrescue": false,
+        "exact": false,
+        "far": false,
+        "other": 29,
+        "over": false,
+        "own": 7,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "edits": [
+        [
+          7,
+          1,
+          33,
+          0
+        ],
+        [
+          10,
+          2,
+          30,
+          0
+        ]
+      ],
+      "field": 11,
+      "first": [
+        9,
+        14,
+        14
+      ],
+      "local": true
+    },
+    "E2/I-11-1/1024/flip": {
+      "J": {
+        "Aother": 22,
+        "Aown": 0,
+        "NNrescue": false,
+        "exact": true,
+        "far": false,
+        "other": 26,
+        "over": false,
+        "own": 0,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "N": {
+        "Aother": 26,
+        "Aown": 0,
+        "NNrescue": false,
+        "exact": true,
+        "far": false,
+        "other": 28,
+        "over": false,
+        "own": 0,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "edits": [
+        [
+          1,
+          0,
+          30,
+          0
+        ],
+        [
+          0,
+          1,
+          30,
+          0
+        ]
+      ],
+      "field": 4,
+      "first": [
+        27,
+        32,
+        32
+      ],
+      "local": true
+    },
+    "E2/I-11-1/256/cut": {
+      "J": {
+        "Aother": 10,
+        "Aown": 10,
+        "NNrescue": true,
+        "exact": false,
+        "far": false,
+        "other": 42,
+        "over": false,
+        "own": 10,
+        "rescue": true,
+        "tie": false,
+        "win": true
+      },
+      "N": {
+        "Aother": 12,
+        "Aown": 10,
+        "NNrescue": false,
+        "exact": false,
+        "far": false,
+        "other": 44,
+        "over": false,
+        "own": 10,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "edits": [
+        [
+          6,
+          0,
+          30,
+          0
+        ],
+        [
+          6,
+          2,
+          33,
+          0
+        ]
+      ],
+      "field": 12,
+      "first": [
+        20,
+        26,
+        26
+      ],
+      "local": true
+    },
+    "E2/I-11-1/256/flip": {
+      "J": {
+        "Aother": 12,
+        "Aown": 0,
+        "NNrescue": false,
+        "exact": true,
+        "far": false,
+        "other": 44,
+        "over": false,
+        "own": 0,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "N": {
+        "Aother": 20,
+        "Aown": 0,
+        "NNrescue": false,
+        "exact": true,
+        "far": false,
+        "other": 52,
+        "over": false,
+        "own": 0,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "edits": [
+        [
+          1,
+          0,
+          30,
+          0
+        ],
+        [
+          0,
+          1,
+          30,
+          0
+        ]
+      ],
+      "field": 4,
+      "first": [
+        21,
+        26,
+        26
+      ],
+      "local": true
+    },
+    "E2/II-00-0/1024/cut": {
+      "J": {
+        "Aother": 8,
+        "Aown": 18,
+        "NNrescue": false,
+        "exact": false,
+        "far": true,
+        "other": 16,
+        "over": false,
+        "own": 18,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "N": {
+        "Aother": 5,
+        "Aown": 20,
+        "NNrescue": true,
+        "exact": false,
+        "far": false,
+        "other": 23,
+        "over": true,
+        "own": 20,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "edits": [
+        [
+          8,
+          0,
+          35,
+          0
+        ],
+        [
+          12,
+          0,
+          32,
+          1
+        ]
+      ],
+      "field": 28,
+      "first": [
+        32,
+        null,
+        null
+      ],
+      "local": true
+    },
+    "E2/II-00-0/1024/flip": {
+      "J": {
+        "Aother": 32,
+        "Aown": 14,
+        "NNrescue": false,
+        "exact": false,
+        "far": false,
+        "other": 40,
+        "over": false,
+        "own": 14,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "N": {
+        "Aother": 26,
+        "Aown": 7,
+        "NNrescue": false,
+        "exact": false,
+        "far": false,
+        "other": 44,
+        "over": false,
+        "own": 7,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "edits": [
+        [
+          1,
+          0,
+          32,
+          0
+        ],
+        [
+          1,
+          0,
+          32,
+          0
+        ]
+      ],
+      "field": 17,
+      "first": [
+        36,
+        null,
+        null
+      ],
+      "local": true
+    },
+    "E2/II-00-1/1024/cut": {
+      "J": {
+        "Aother": 14,
+        "Aown": 24,
+        "NNrescue": false,
+        "exact": false,
+        "far": true,
+        "other": 22,
+        "over": false,
+        "own": 24,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "N": {
+        "Aother": 11,
+        "Aown": 26,
+        "NNrescue": true,
+        "exact": false,
+        "far": false,
+        "other": 29,
+        "over": true,
+        "own": 26,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "edits": [
+        [
+          6,
+          0,
+          35,
+          0
+        ],
+        [
+          12,
+          0,
+          32,
+          0
+        ]
+      ],
+      "field": 35,
+      "first": [
+        18,
+        null,
+        null
+      ],
+      "local": true
+    },
+    "E2/II-00-1/1024/flip": {
+      "J": {
+        "Aother": 0,
+        "Aown": 18,
+        "NNrescue": false,
+        "exact": false,
+        "far": true,
+        "other": 8,
+        "over": false,
+        "own": 18,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "N": {
+        "Aother": 3,
+        "Aown": 20,
+        "NNrescue": true,
+        "exact": false,
+        "far": false,
+        "other": 21,
+        "over": true,
+        "own": 20,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "edits": [
+        [
+          1,
+          0,
+          32,
+          0
+        ],
+        [
+          9,
+          0,
+          32,
+          0
+        ]
+      ],
+      "field": 2,
+      "first": [
+        37,
+        null,
+        null
+      ],
+      "local": true
+    },
+    "E2/II-01-0/1024/cut": {
+      "J": {
+        "Aother": 22,
+        "Aown": 10,
+        "NNrescue": false,
+        "exact": false,
+        "far": false,
+        "other": 22,
+        "over": false,
+        "own": 10,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "N": {
+        "Aother": 20,
+        "Aown": 11,
+        "NNrescue": false,
+        "exact": false,
+        "far": false,
+        "other": 22,
+        "over": false,
+        "own": 11,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "edits": [
+        [
+          6,
+          0,
+          35,
+          0
+        ],
+        [
+          9,
+          0,
+          32,
+          0
+        ]
+      ],
+      "field": 14,
+      "first": [
+        18,
+        null,
+        null
+      ],
+      "local": true
+    },
+    "E2/II-01-0/1024/flip": {
+      "J": {
+        "Aother": 26,
+        "Aown": 14,
+        "NNrescue": false,
+        "exact": false,
+        "far": false,
+        "other": 26,
+        "over": false,
+        "own": 14,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "N": {
+        "Aother": 28,
+        "Aown": 7,
+        "NNrescue": false,
+        "exact": false,
+        "far": false,
+        "other": 30,
+        "over": false,
+        "own": 7,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "edits": [
+        [
+          1,
+          0,
+          32,
+          0
+        ],
+        [
+          1,
+          0,
+          32,
+          0
+        ]
+      ],
+      "field": 17,
+      "first": [
+        36,
+        null,
+        null
+      ],
+      "local": true
+    },
+    "E2/II-01-1/1024/cut": {
+      "J": {
+        "Aother": 16,
+        "Aown": 28,
+        "NNrescue": false,
+        "exact": false,
+        "far": true,
+        "other": 16,
+        "over": false,
+        "own": 28,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "N": {
+        "Aother": 14,
+        "Aown": 23,
+        "NNrescue": false,
+        "exact": false,
+        "far": true,
+        "other": 16,
+        "over": false,
+        "own": 23,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "edits": [
+        [
+          9,
+          0,
+          35,
+          0
+        ],
+        [
+          9,
+          0,
+          32,
+          0
+        ]
+      ],
+      "field": 31,
+      "first": [
+        17,
+        null,
+        null
+      ],
+      "local": true
+    },
+    "E2/II-01-1/1024/flip": {
+      "J": {
+        "Aother": 32,
+        "Aown": 20,
+        "NNrescue": false,
+        "exact": false,
+        "far": false,
+        "other": 32,
+        "over": true,
+        "own": 20,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "N": {
+        "Aother": 26,
+        "Aown": 17,
+        "NNrescue": false,
+        "exact": false,
+        "far": false,
+        "other": 28,
+        "over": true,
+        "own": 17,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "edits": [
+        [
+          1,
+          0,
+          32,
+          0
+        ],
+        [
+          7,
+          0,
+          32,
+          0
+        ]
+      ],
+      "field": 18,
+      "first": [
+        37,
+        null,
+        null
+      ],
+      "local": true
+    },
+    "E2/II-10-0/1024/cut": {
+      "J": {
+        "Aother": 16,
+        "Aown": 24,
+        "NNrescue": false,
+        "exact": false,
+        "far": true,
+        "other": 20,
+        "over": false,
+        "own": 24,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "N": {
+        "Aother": 17,
+        "Aown": 23,
+        "NNrescue": true,
+        "exact": false,
+        "far": false,
+        "other": 33,
+        "over": true,
+        "own": 23,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "edits": [
+        [
+          7,
+          0,
+          35,
+          1
+        ],
+        [
+          10,
+          0,
+          32,
+          0
+        ]
+      ],
+      "field": 22,
+      "first": [
+        16,
+        null,
+        null
+      ],
+      "local": true
+    },
+    "E2/II-10-0/1024/flip": {
+      "J": {
+        "Aother": 18,
+        "Aown": 30,
+        "NNrescue": false,
+        "exact": false,
+        "far": true,
+        "other": 22,
+        "over": false,
+        "own": 30,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "N": {
+        "Aother": 24,
+        "Aown": 24,
+        "NNrescue": true,
+        "exact": false,
+        "far": false,
+        "other": 40,
+        "over": true,
+        "own": 24,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "edits": [
+        [
+          1,
+          0,
+          32,
+          0
+        ],
+        [
+          4,
+          0,
+          32,
+          1
+        ]
+      ],
+      "field": 11,
+      "first": [
+        37,
+        null,
+        null
+      ],
+      "local": true
+    },
+    "E2/II-10-1/1024/cut": {
+      "J": {
+        "Aother": 14,
+        "Aown": 10,
+        "NNrescue": false,
+        "exact": false,
+        "far": false,
+        "other": 18,
+        "over": false,
+        "own": 10,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "N": {
+        "Aother": 11,
+        "Aown": 13,
+        "NNrescue": true,
+        "exact": false,
+        "far": false,
+        "other": 27,
+        "over": false,
+        "own": 13,
+        "rescue": true,
+        "tie": false,
+        "win": true
+      },
+      "edits": [
+        [
+          8,
+          0,
+          35,
+          1
+        ],
+        [
+          10,
+          0,
+          32,
+          0
+        ]
+      ],
+      "field": 4,
+      "first": [
+        16,
+        null,
+        null
+      ],
+      "local": true
+    },
+    "E2/II-10-1/1024/flip": {
+      "J": {
+        "Aother": 30,
+        "Aown": 18,
+        "NNrescue": false,
+        "exact": false,
+        "far": false,
+        "other": 34,
+        "over": true,
+        "own": 18,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "N": {
+        "Aother": 24,
+        "Aown": 24,
+        "NNrescue": true,
+        "exact": false,
+        "far": false,
+        "other": 40,
+        "over": true,
+        "own": 24,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "edits": [
+        [
+          1,
+          0,
+          32,
+          0
+        ],
+        [
+          9,
+          0,
+          32,
+          0
+        ]
+      ],
+      "field": 2,
+      "first": [
+        37,
+        null,
+        null
+      ],
+      "local": true
+    },
+    "E2/II-11-0/1024/cut": {
+      "J": {
+        "Aother": 16,
+        "Aown": 14,
+        "NNrescue": false,
+        "exact": false,
+        "far": false,
+        "other": 40,
+        "over": false,
+        "own": 14,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "N": {
+        "Aother": 16,
+        "Aown": 13,
+        "NNrescue": false,
+        "exact": false,
+        "far": false,
+        "other": 29,
+        "over": false,
+        "own": 13,
+        "rescue": false,
+        "tie": false,
+        "win": true
+      },
+      "edits": [
+        [
+          8,
+          0,
+          35,
+          1
+        ],
+        [
+          10,
+          0,
+          32,
+          0
+        ]
+      ],
+      "field": 34,
+      "first": [
+        16,
+        null,
+        null
+      ],
+      "local": true
+    },
+    "E2/II-11-0/1024/flip": {
+      "J": {
+        "Aother": 30,
+        "Aown": 32,
+        "NNrescue": true,
+        "exact": false,
+        "far": false,
+        "other": 54,
+        "over": true,
+        "own": 32,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "N": {
+        "Aother": 24,
+        "Aown": 31,
+        "NNrescue": true,
+        "exact": false,
+        "far": false,
+        "other": 37,
+        "over": true,
+        "own": 31,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "edits": [
+        [
+          1,
+          0,
+          32,
+          0
+        ],
+        [
+          5,
+          0,
+          32,
+          0
+        ]
+      ],
+      "field": 18,
+      "first": [
+        37,
+        null,
+        null
+      ],
+      "local": true
+    },
+    "E2/II-11-1/1024/cut": {
+      "J": {
+        "Aother": 24,
+        "Aown": 22,
+        "NNrescue": false,
+        "exact": false,
+        "far": false,
+        "other": 48,
+        "over": true,
+        "own": 22,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "N": {
+        "Aother": 18,
+        "Aown": 19,
+        "NNrescue": true,
+        "exact": false,
+        "far": false,
+        "other": 31,
+        "over": true,
+        "own": 19,
+        "rescue": false,
+        "tie": false,
+        "win": false
+      },
+      "edits": [
+        [
+          7,
+          0,
+          35,
+          1
+        ],
+        [
+          11,
+          0,
+          32,
+          0
+        ]
+      ],
+      "field": 33,
+      "first": [
+        16,
+        null,
+        null
+      ],
+      "local": true
+    },
+    "E2/II-11-1/1024/flip": {
+      "J": {
+        "Aother": 4,
+        "Aown": 6,
+        "NNrescue": true,
+        "exact": false,
+        "far": false,
+        "other": 28,
+        "over": false,
+        "own": 6,
+        "rescue": true,
+        "tie": false,
+        "win": true
+      },
+      "N": {
+        "Aother": 3,
+        "Aown": 10,
+        "NNrescue": true,
+        "exact": false,
+        "far": false,
+        "other": 16,
+        "over": false,
+        "own": 10,
+        "rescue": true,
+        "tie": false,
+        "win": true
+      },
+      "edits": [
+        [
+          1,
+          0,
+          32,
+          0
+        ],
+        [
+          11,
+          0,
+          32,
+          0
+        ]
+      ],
+      "field": 2,
+      "first": [
+        37,
+        null,
+        null
+      ],
+      "local": true
+    }
+  },
+  "paired": {
+    "E2-M/I-00": {
+      "AB": [
+        114,
+        62
+      ],
+      "BA": [
+        114,
+        58
+      ]
+    },
+    "E2-M/I-01": {
+      "AB": [
+        114,
+        60
+      ],
+      "BA": [
+        114,
+        58
+      ]
+    },
+    "E2-M/I-10": {
+      "AB": [
+        114,
+        65
+      ],
+      "BA": [
+        114,
+        58
+      ]
+    },
+    "E2-M/I-11": {
+      "AB": [
+        114,
+        57
+      ],
+      "BA": [
+        114,
+        56
+      ]
+    },
+    "E2-M/II-00": {
+      "AB": [
+        5,
+        2
+      ],
+      "BA": [
+        5,
+        1
+      ]
+    },
+    "E2-M/II-01": {
+      "AB": [
+        5,
+        2
+      ],
+      "BA": [
+        5,
+        2
+      ]
+    },
+    "E2-M/II-10": {
+      "AB": [
+        5,
+        2
+      ],
+      "BA": [
+        5,
+        1
+      ]
+    },
+    "E2-M/II-11": {
+      "AB": [
+        5,
+        2
+      ],
+      "BA": [
+        5,
+        1
+      ]
+    },
+    "E2/I-00": {
+      "AB": [
+        114,
+        56
+      ],
+      "BA": [
+        114,
+        57
+      ]
+    },
+    "E2/I-01": {
+      "AB": [
+        114,
+        75
+      ],
+      "BA": [
+        114,
+        75
+      ]
+    },
+    "E2/I-10": {
+      "AB": [
+        114,
+        60
+      ],
+      "BA": [
+        114,
+        59
+      ]
+    },
+    "E2/I-11": {
+      "AB": [
+        114,
+        31
+      ],
+      "BA": [
+        114,
+        31
+      ]
+    },
+    "E2/II-00": {
+      "AB": [
+        5,
+        4
+      ],
+      "BA": [
+        5,
+        3
+      ]
+    },
+    "E2/II-01": {
+      "AB": [
+        5,
+        4
+      ],
+      "BA": [
+        5,
+        4
+      ]
+    },
+    "E2/II-10": {
+      "AB": [
+        5,
+        4
+      ],
+      "BA": [
+        5,
+        3
+      ]
+    },
+    "E2/II-11": {
+      "AB": [
+        5,
+        4
+      ],
+      "BA": [
+        5,
+        3
+      ]
+    }
+  },
+  "strata": {
+    "E2-M/I/cut/1024/J": {
+      "NNrescue": 0,
+      "exact": 0,
+      "far": 4,
+      "fixed": 8,
+      "hist": {
+        "17": 1,
+        "23": 1,
+        "25": 2,
+        "35": 2,
+        "41": 1,
+        "43": 1
+      },
+      "over": 3,
+      "rescue": 0,
+      "tie": 1,
+      "valid": 8,
+      "win": 0
+    },
+    "E2-M/I/cut/1024/N": {
+      "NNrescue": 3,
+      "exact": 0,
+      "far": 4,
+      "fixed": 8,
+      "hist": {
+        "17": 1,
+        "23": 1,
+        "24": 1,
+        "27": 1,
+        "29": 1,
+        "35": 1,
+        "42": 1,
+        "48": 1
+      },
+      "over": 3,
+      "rescue": 0,
+      "tie": 1,
+      "valid": 8,
+      "win": 0
+    },
+    "E2-M/I/cut/256/J": {
+      "NNrescue": 0,
+      "exact": 0,
+      "far": 1,
+      "fixed": 8,
+      "hist": {
+        "10": 3,
+        "38": 2,
+        "56": 1,
+        "8": 2
+      },
+      "over": 2,
+      "rescue": 0,
+      "tie": 1,
+      "valid": 8,
+      "win": 4
+    },
+    "E2-M/I/cut/256/N": {
+      "NNrescue": 0,
+      "exact": 0,
+      "far": 1,
+      "fixed": 8,
+      "hist": {
+        "10": 2,
+        "23": 1,
+        "24": 1,
+        "26": 1,
+        "32": 1,
+        "47": 1,
+        "8": 1
+      },
+      "over": 4,
+      "rescue": 0,
+      "tie": 0,
+      "valid": 8,
+      "win": 3
+    },
+    "E2-M/I/flip/1024/J": {
+      "NNrescue": 0,
+      "exact": 8,
+      "far": 0,
+      "fixed": 8,
+      "hist": {
+        "0": 8
+      },
+      "over": 0,
+      "rescue": 0,
+      "tie": 0,
+      "valid": 8,
+      "win": 8
+    },
+    "E2-M/I/flip/1024/N": {
+      "NNrescue": 0,
+      "exact": 8,
+      "far": 0,
+      "fixed": 8,
+      "hist": {
+        "0": 8
+      },
+      "over": 0,
+      "rescue": 0,
+      "tie": 0,
+      "valid": 8,
+      "win": 8
+    },
+    "E2-M/I/flip/256/J": {
+      "NNrescue": 0,
+      "exact": 4,
+      "far": 3,
+      "fixed": 8,
+      "hist": {
+        "0": 4,
+        "30": 1,
+        "32": 1,
+        "6": 1,
+        "64": 1
+      },
+      "over": 0,
+      "rescue": 0,
+      "tie": 0,
+      "valid": 8,
+      "win": 5
+    },
+    "E2-M/I/flip/256/N": {
+      "NNrescue": 0,
+      "exact": 4,
+      "far": 2,
+      "fixed": 8,
+      "hist": {
+        "0": 4,
+        "21": 1,
+        "27": 1,
+        "58": 1,
+        "6": 1
+      },
+      "over": 1,
+      "rescue": 0,
+      "tie": 0,
+      "valid": 8,
+      "win": 5
+    },
+    "E2-M/II/cut/1024/J": {
+      "NNrescue": 1,
+      "exact": 0,
+      "far": 3,
+      "fixed": 8,
+      "hist": {
+        "10": 1,
+        "14": 1,
+        "16": 3,
+        "18": 1,
+        "22": 1,
+        "24": 1
+      },
+      "over": 2,
+      "rescue": 0,
+      "tie": 2,
+      "valid": 8,
+      "win": 1
+    },
+    "E2-M/II/cut/1024/N": {
+      "NNrescue": 3,
+      "exact": 0,
+      "far": 3,
+      "fixed": 8,
+      "hist": {
+        "11": 1,
+        "13": 1,
+        "14": 1,
+        "17": 1,
+        "20": 1,
+        "21": 1,
+        "22": 1,
+        "24": 1
+      },
+      "over": 3,
+      "rescue": 1,
+      "tie": 0,
+      "valid": 8,
+      "win": 2
+    },
+    "E2-M/II/cut/256/J": {
+      "NNrescue": 0,
+      "exact": 0,
+      "far": 0,
+      "fixed": 8,
+      "hist": {},
+      "over": 0,
+      "rescue": 0,
+      "tie": 0,
+      "valid": 0,
+      "win": 0
+    },
+    "E2-M/II/cut/256/N": {
+      "NNrescue": 0,
+      "exact": 0,
+      "far": 0,
+      "fixed": 8,
+      "hist": {},
+      "over": 0,
+      "rescue": 0,
+      "tie": 0,
+      "valid": 0,
+      "win": 0
+    },
+    "E2-M/II/flip/1024/J": {
+      "NNrescue": 0,
+      "exact": 0,
+      "far": 6,
+      "fixed": 8,
+      "hist": {
+        "14": 3,
+        "16": 2,
+        "26": 1,
+        "30": 2
+      },
+      "over": 0,
+      "rescue": 0,
+      "tie": 2,
+      "valid": 8,
+      "win": 0
+    },
+    "E2-M/II/flip/1024/N": {
+      "NNrescue": 2,
+      "exact": 0,
+      "far": 4,
+      "fixed": 8,
+      "hist": {
+        "13": 1,
+        "21": 1,
+        "23": 1,
+        "24": 1,
+        "28": 1,
+        "7": 3
+      },
+      "over": 2,
+      "rescue": 1,
+      "tie": 0,
+      "valid": 8,
+      "win": 2
+    },
+    "E2-M/II/flip/256/J": {
+      "NNrescue": 0,
+      "exact": 0,
+      "far": 0,
+      "fixed": 8,
+      "hist": {},
+      "over": 0,
+      "rescue": 0,
+      "tie": 0,
+      "valid": 0,
+      "win": 0
+    },
+    "E2-M/II/flip/256/N": {
+      "NNrescue": 0,
+      "exact": 0,
+      "far": 0,
+      "fixed": 8,
+      "hist": {},
+      "over": 0,
+      "rescue": 0,
+      "tie": 0,
+      "valid": 0,
+      "win": 0
+    },
+    "E2/I/cut/1024/J": {
+      "NNrescue": 2,
+      "exact": 0,
+      "far": 4,
+      "fixed": 8,
+      "hist": {
+        "21": 2,
+        "23": 1,
+        "25": 1,
+        "27": 2,
+        "35": 1,
+        "39": 1
+      },
+      "over": 4,
+      "rescue": 0,
+      "tie": 0,
+      "valid": 8,
+      "win": 0
+    },
+    "E2/I/cut/1024/N": {
+      "NNrescue": 2,
+      "exact": 0,
+      "far": 3,
+      "fixed": 8,
+      "hist": {
+        "15": 1,
+        "2": 1,
+        "24": 1,
+        "28": 1,
+        "30": 1,
+        "33": 1,
+        "37": 1,
+        "7": 1
+      },
+      "over": 2,
+      "rescue": 1,
+      "tie": 0,
+      "valid": 8,
+      "win": 3
+    },
+    "E2/I/cut/256/J": {
+      "NNrescue": 2,
+      "exact": 0,
+      "far": 1,
+      "fixed": 8,
+      "hist": {
+        "10": 2,
+        "34": 1,
+        "4": 1,
+        "40": 2,
+        "46": 1,
+        "8": 1
+      },
+      "over": 3,
+      "rescue": 2,
+      "tie": 0,
+      "valid": 8,
+      "win": 4
+    },
+    "E2/I/cut/256/N": {
+      "NNrescue": 0,
+      "exact": 0,
+      "far": 2,
+      "fixed": 8,
+      "hist": {
+        "10": 1,
+        "22": 1,
+        "25": 1,
+        "37": 1,
+        "38": 1,
+        "49": 1,
+        "5": 1,
+        "8": 1
+      },
+      "over": 3,
+      "rescue": 0,
+      "tie": 0,
+      "valid": 8,
+      "win": 3
+    },
+    "E2/I/flip/1024/J": {
+      "NNrescue": 2,
+      "exact": 8,
+      "far": 0,
+      "fixed": 8,
+      "hist": {
+        "0": 8
+      },
+      "over": 0,
+      "rescue": 2,
+      "tie": 0,
+      "valid": 8,
+      "win": 8
+    },
+    "E2/I/flip/1024/N": {
+      "NNrescue": 0,
+      "exact": 8,
+      "far": 0,
+      "fixed": 8,
+      "hist": {
+        "0": 8
+      },
+      "over": 0,
+      "rescue": 0,
+      "tie": 0,
+      "valid": 8,
+      "win": 8
+    },
+    "E2/I/flip/256/J": {
+      "NNrescue": 0,
+      "exact": 7,
+      "far": 1,
+      "fixed": 8,
+      "hist": {
+        "0": 7,
+        "36": 1
+      },
+      "over": 0,
+      "rescue": 0,
+      "tie": 0,
+      "valid": 8,
+      "win": 7
+    },
+    "E2/I/flip/256/N": {
+      "NNrescue": 0,
+      "exact": 7,
+      "far": 1,
+      "fixed": 8,
+      "hist": {
+        "0": 7,
+        "21": 1
+      },
+      "over": 0,
+      "rescue": 0,
+      "tie": 0,
+      "valid": 8,
+      "win": 7
+    },
+    "E2/II/cut/1024/J": {
+      "NNrescue": 0,
+      "exact": 0,
+      "far": 4,
+      "fixed": 8,
+      "hist": {
+        "10": 2,
+        "14": 1,
+        "18": 1,
+        "22": 1,
+        "24": 2,
+        "28": 1
+      },
+      "over": 1,
+      "rescue": 0,
+      "tie": 0,
+      "valid": 8,
+      "win": 3
+    },
+    "E2/II/cut/1024/N": {
+      "NNrescue": 5,
+      "exact": 0,
+      "far": 1,
+      "fixed": 8,
+      "hist": {
+        "11": 1,
+        "13": 2,
+        "19": 1,
+        "20": 1,
+        "23": 2,
+        "26": 1
+      },
+      "over": 4,
+      "rescue": 1,
+      "tie": 0,
+      "valid": 8,
+      "win": 3
+    },
+    "E2/II/cut/256/J": {
+      "NNrescue": 0,
+      "exact": 0,
+      "far": 0,
+      "fixed": 8,
+      "hist": {},
+      "over": 0,
+      "rescue": 0,
+      "tie": 0,
+      "valid": 0,
+      "win": 0
+    },
+    "E2/II/cut/256/N": {
+      "NNrescue": 0,
+      "exact": 0,
+      "far": 0,
+      "fixed": 8,
+      "hist": {},
+      "over": 0,
+      "rescue": 0,
+      "tie": 0,
+      "valid": 0,
+      "win": 0
+    },
+    "E2/II/flip/1024/J": {
+      "NNrescue": 2,
+      "exact": 0,
+      "far": 2,
+      "fixed": 8,
+      "hist": {
+        "14": 2,
+        "18": 2,
+        "20": 1,
+        "30": 1,
+        "32": 1,
+        "6": 1
+      },
+      "over": 3,
+      "rescue": 1,
+      "tie": 0,
+      "valid": 8,
+      "win": 3
+    },
+    "E2/II/flip/1024/N": {
+      "NNrescue": 5,
+      "exact": 0,
+      "far": 0,
+      "fixed": 8,
+      "hist": {
+        "10": 1,
+        "17": 1,
+        "20": 1,
+        "24": 2,
+        "31": 1,
+        "7": 2
+      },
+      "over": 5,
+      "rescue": 1,
+      "tie": 0,
+      "valid": 8,
+      "win": 3
+    },
+    "E2/II/flip/256/J": {
+      "NNrescue": 0,
+      "exact": 0,
+      "far": 0,
+      "fixed": 8,
+      "hist": {},
+      "over": 0,
+      "rescue": 0,
+      "tie": 0,
+      "valid": 0,
+      "win": 0
+    },
+    "E2/II/flip/256/N": {
+      "NNrescue": 0,
+      "exact": 0,
+      "far": 0,
+      "fixed": 8,
+      "hist": {},
+      "over": 0,
+      "rescue": 0,
+      "tie": 0,
+      "valid": 0,
+      "win": 0
+    }
+  },
+  "targets": {
+    "E2-M/I-00-0/1024": {
+      "cell": "0",
+      "target": true
+    },
+    "E2-M/I-00-0/256": {
+      "cell": "0",
+      "target": true
+    },
+    "E2-M/I-00-1/1024": {
+      "cell": "1",
+      "target": true
+    },
+    "E2-M/I-00-1/256": {
+      "cell": "1",
+      "target": true
+    },
+    "E2-M/I-01-0/1024": {
+      "cell": "0",
+      "target": true
+    },
+    "E2-M/I-01-0/256": {
+      "cell": "1",
+      "target": true
+    },
+    "E2-M/I-01-1/1024": {
+      "cell": "0",
+      "target": true
+    },
+    "E2-M/I-01-1/256": {
+      "cell": "0",
+      "target": true
+    },
+    "E2-M/I-10-0/1024": {
+      "cell": "1",
+      "target": true
+    },
+    "E2-M/I-10-0/256": {
+      "cell": "1",
+      "target": true
+    },
+    "E2-M/I-10-1/1024": {
+      "cell": "1",
+      "target": true
+    },
+    "E2-M/I-10-1/256": {
+      "cell": "0",
+      "target": true
+    },
+    "E2-M/I-11-0/1024": {
+      "cell": "0",
+      "target": true
+    },
+    "E2-M/I-11-0/256": {
+      "cell": "0",
+      "target": true
+    },
+    "E2-M/I-11-1/1024": {
+      "cell": "0",
+      "target": true
+    },
+    "E2-M/I-11-1/256": {
+      "cell": "0",
+      "target": true
+    },
+    "E2-M/II-00-0/1024": {
+      "cell": "0",
+      "target": true
+    },
+    "E2-M/II-00-0/256": {
+      "cell": "R11",
+      "target": false
+    },
+    "E2-M/II-00-1/1024": {
+      "cell": "0",
+      "target": true
+    },
+    "E2-M/II-00-1/256": {
+      "cell": "R10",
+      "target": false
+    },
+    "E2-M/II-01-0/1024": {
+      "cell": "0",
+      "target": true
+    },
+    "E2-M/II-01-0/256": {
+      "cell": "R11",
+      "target": false
+    },
+    "E2-M/II-01-1/1024": {
+      "cell": "0",
+      "target": true
+    },
+    "E2-M/II-01-1/256": {
+      "cell": "R11",
+      "target": false
+    },
+    "E2-M/II-10-0/1024": {
+      "cell": "0",
+      "target": true
+    },
+    "E2-M/II-10-0/256": {
+      "cell": "R11",
+      "target": false
+    },
+    "E2-M/II-10-1/1024": {
+      "cell": "0",
+      "target": true
+    },
+    "E2-M/II-10-1/256": {
+      "cell": "R11",
+      "target": false
+    },
+    "E2-M/II-11-0/1024": {
+      "cell": "0",
+      "target": true
+    },
+    "E2-M/II-11-0/256": {
+      "cell": "R10",
+      "target": false
+    },
+    "E2-M/II-11-1/1024": {
+      "cell": "0",
+      "target": true
+    },
+    "E2-M/II-11-1/256": {
+      "cell": "R11",
+      "target": false
+    },
+    "E2/I-00-0/1024": {
+      "cell": "1",
+      "target": true
+    },
+    "E2/I-00-0/256": {
+      "cell": "1",
+      "target": true
+    },
+    "E2/I-00-1/1024": {
+      "cell": "0",
+      "target": true
+    },
+    "E2/I-00-1/256": {
+      "cell": "0",
+      "target": true
+    },
+    "E2/I-01-0/1024": {
+      "cell": "0",
+      "target": true
+    },
+    "E2/I-01-0/256": {
+      "cell": "1",
+      "target": true
+    },
+    "E2/I-01-1/1024": {
+      "cell": "1",
+      "target": true
+    },
+    "E2/I-01-1/256": {
+      "cell": "1",
+      "target": true
+    },
+    "E2/I-10-0/1024": {
+      "cell": "0",
+      "target": true
+    },
+    "E2/I-10-0/256": {
+      "cell": "1",
+      "target": true
+    },
+    "E2/I-10-1/1024": {
+      "cell": "1",
+      "target": true
+    },
+    "E2/I-10-1/256": {
+      "cell": "1",
+      "target": true
+    },
+    "E2/I-11-0/1024": {
+      "cell": "1",
+      "target": true
+    },
+    "E2/I-11-0/256": {
+      "cell": "1",
+      "target": true
+    },
+    "E2/I-11-1/1024": {
+      "cell": "1",
+      "target": true
+    },
+    "E2/I-11-1/256": {
+      "cell": "1",
+      "target": true
+    },
+    "E2/II-00-0/1024": {
+      "cell": "0",
+      "target": true
+    },
+    "E2/II-00-0/256": {
+      "cell": "R11",
+      "target": false
+    },
+    "E2/II-00-1/1024": {
+      "cell": "0",
+      "target": true
+    },
+    "E2/II-00-1/256": {
+      "cell": "R10",
+      "target": false
+    },
+    "E2/II-01-0/1024": {
+      "cell": "0",
+      "target": true
+    },
+    "E2/II-01-0/256": {
+      "cell": "R11",
+      "target": false
+    },
+    "E2/II-01-1/1024": {
+      "cell": "0",
+      "target": true
+    },
+    "E2/II-01-1/256": {
+      "cell": "R11",
+      "target": false
+    },
+    "E2/II-10-0/1024": {
+      "cell": "0",
+      "target": true
+    },
+    "E2/II-10-0/256": {
+      "cell": "R11",
+      "target": false
+    },
+    "E2/II-10-1/1024": {
+      "cell": "0",
+      "target": true
+    },
+    "E2/II-10-1/256": {
+      "cell": "R11",
+      "target": false
+    },
+    "E2/II-11-0/1024": {
+      "cell": "0",
+      "target": true
+    },
+    "E2/II-11-0/256": {
+      "cell": "R11",
+      "target": false
+    },
+    "E2/II-11-1/1024": {
+      "cell": "0",
+      "target": true
+    },
+    "E2/II-11-1/256": {
+      "cell": "R10",
+      "target": false
+    }
+  },
+  "traffic": {
+    "E2-M/I-00-0": {
+      "AA": {
+        "changed": 122,
+        "events": 224,
+        "got": 122,
+        "raw": 122,
+        "wait": {
+          "1": 224
+        }
+      },
+      "AB": {
+        "changed": 61,
+        "events": 114,
+        "got": 53,
+        "raw": 61,
+        "wait": {
+          "2": 2,
+          "3": 112
+        }
+      },
+      "BA": {
+        "changed": 53,
+        "events": 114,
+        "got": 53,
+        "raw": 53,
+        "wait": {
+          "10": 1,
+          "11": 111,
+          "6": 1,
+          "9": 1
+        }
+      },
+      "BB": {
+        "changed": 120,
+        "events": 226,
+        "got": 106,
+        "raw": 120,
+        "wait": {
+          "1": 226
+        }
+      },
+      "dual": {
+        "changed": 0,
+        "events": 1,
+        "got": 1,
+        "raw": 0,
+        "wait": {}
+      },
+      "firstB": {
+        "changed": 0,
+        "events": 1,
+        "got": 1,
+        "raw": 0,
+        "wait": {}
+      }
+    },
+    "E2-M/I-00-1": {
+      "AA": {
+        "changed": 131,
+        "events": 224,
+        "got": 131,
+        "raw": 131,
+        "wait": {
+          "1": 224
+        }
+      },
+      "AB": {
+        "changed": 75,
+        "events": 114,
+        "got": 39,
+        "raw": 75,
+        "wait": {
+          "2": 2,
+          "3": 112
+        }
+      },
+      "BA": {
+        "changed": 58,
+        "events": 114,
+        "got": 58,
+        "raw": 58,
+        "wait": {
+          "10": 1,
+          "11": 111,
+          "6": 1,
+          "9": 1
+        }
+      },
+      "BB": {
+        "changed": 116,
+        "events": 226,
+        "got": 110,
+        "raw": 116,
+        "wait": {
+          "1": 226
+        }
+      },
+      "dual": {
+        "changed": 0,
+        "events": 1,
+        "got": 1,
+        "raw": 0,
+        "wait": {}
+      },
+      "firstB": {
+        "changed": 0,
+        "events": 1,
+        "got": 1,
+        "raw": 0,
+        "wait": {}
+      }
+    },
+    "E2-M/I-01-0": {
+      "AA": {
+        "changed": 127,
+        "events": 224,
+        "got": 127,
+        "raw": 127,
+        "wait": {
+          "1": 224
+        }
+      },
+      "AB": {
+        "changed": 63,
+        "events": 114,
+        "got": 51,
+        "raw": 63,
+        "wait": {
+          "2": 2,
+          "3": 112
+        }
+      },
+      "BA": {
+        "changed": 48,
+        "events": 114,
+        "got": 48,
+        "raw": 48,
+        "wait": {
+          "10": 1,
+          "11": 111,
+          "6": 1,
+          "9": 1
+        }
+      },
+      "BB": {
+        "changed": 112,
+        "events": 226,
+        "got": 114,
+        "raw": 112,
+        "wait": {
+          "1": 226
+        }
+      },
+      "dual": {
+        "changed": 0,
+        "events": 1,
+        "got": 1,
+        "raw": 0,
+        "wait": {}
+      },
+      "firstB": {
+        "changed": 0,
+        "events": 1,
+        "got": 1,
+        "raw": 0,
+        "wait": {}
+      }
+    },
+    "E2-M/I-01-1": {
+      "AA": {
+        "changed": 108,
+        "events": 224,
+        "got": 108,
+        "raw": 108,
+        "wait": {
+          "1": 224
+        }
+      },
+      "AB": {
+        "changed": 57,
+        "events": 114,
+        "got": 57,
+        "raw": 57,
+        "wait": {
+          "2": 2,
+          "3": 112
+        }
+      },
+      "BA": {
+        "changed": 61,
+        "events": 114,
+        "got": 61,
+        "raw": 61,
+        "wait": {
+          "10": 1,
+          "11": 111,
+          "6": 1,
+          "9": 1
+        }
+      },
+      "BB": {
+        "changed": 127,
+        "events": 226,
+        "got": 99,
+        "raw": 127,
+        "wait": {
+          "1": 226
+        }
+      },
+      "dual": {
+        "changed": 0,
+        "events": 1,
+        "got": 1,
+        "raw": 0,
+        "wait": {}
+      },
+      "firstB": {
+        "changed": 0,
+        "events": 1,
+        "got": 1,
+        "raw": 0,
+        "wait": {}
+      }
+    },
+    "E2-M/I-10-0": {
+      "AA": {
+        "changed": 97,
+        "events": 224,
+        "got": 97,
+        "raw": 97,
+        "wait": {
+          "1": 224
+        }
+      },
+      "AB": {
+        "changed": 47,
+        "events": 114,
+        "got": 67,
+        "raw": 47,
+        "wait": {
+          "2": 2,
+          "3": 112
+        }
+      },
+      "BA": {
+        "changed": 52,
+        "events": 114,
+        "got": 52,
+        "raw": 52,
+        "wait": {
+          "10": 1,
+          "11": 111,
+          "6": 1,
+          "9": 1
+        }
+      },
+      "BB": {
+        "changed": 124,
+        "events": 226,
+        "got": 102,
+        "raw": 124,
+        "wait": {
+          "1": 226
+        }
+      },
+      "dual": {
+        "changed": 0,
+        "events": 1,
+        "got": 1,
+        "raw": 0,
+        "wait": {}
+      },
+      "firstB": {
+        "changed": 0,
+        "events": 1,
+        "got": 1,
+        "raw": 0,
+        "wait": {}
+      }
+    },
+    "E2-M/I-10-1": {
+      "AA": {
+        "changed": 134,
+        "events": 224,
+        "got": 134,
+        "raw": 134,
+        "wait": {
+          "1": 224
+        }
+      },
+      "AB": {
+        "changed": 71,
+        "events": 114,
+        "got": 43,
+        "raw": 71,
+        "wait": {
+          "2": 2,
+          "3": 112
+        }
+      },
+      "BA": {
+        "changed": 46,
+        "events": 114,
+        "got": 46,
+        "raw": 46,
+        "wait": {
+          "10": 1,
+          "11": 111,
+          "6": 1,
+          "9": 1
+        }
+      },
+      "BB": {
+        "changed": 117,
+        "events": 226,
+        "got": 109,
+        "raw": 117,
+        "wait": {
+          "1": 226
+        }
+      },
+      "dual": {
+        "changed": 0,
+        "events": 1,
+        "got": 1,
+        "raw": 0,
+        "wait": {}
+      },
+      "firstB": {
+        "changed": 0,
+        "events": 1,
+        "got": 1,
+        "raw": 0,
+        "wait": {}
+      }
+    },
+    "E2-M/I-11-0": {
+      "AA": {
+        "changed": 118,
+        "events": 224,
+        "got": 118,
+        "raw": 118,
+        "wait": {
+          "1": 224
+        }
+      },
+      "AB": {
+        "changed": 60,
+        "events": 114,
+        "got": 54,
+        "raw": 60,
+        "wait": {
+          "2": 2,
+          "3": 112
+        }
+      },
+      "BA": {
+        "changed": 58,
+        "events": 114,
+        "got": 58,
+        "raw": 58,
+        "wait": {
+          "10": 1,
+          "11": 111,
+          "6": 1,
+          "9": 1
+        }
+      },
+      "BB": {
+        "changed": 119,
+        "events": 226,
+        "got": 107,
+        "raw": 119,
+        "wait": {
+          "1": 226
+        }
+      },
+      "dual": {
+        "changed": 0,
+        "events": 1,
+        "got": 1,
+        "raw": 0,
+        "wait": {}
+      },
+      "firstB": {
+        "changed": 0,
+        "events": 1,
+        "got": 1,
+        "raw": 0,
+        "wait": {}
+      }
+    },
+    "E2-M/I-11-1": {
+      "AA": {
+        "changed": 134,
+        "events": 224,
+        "got": 134,
+        "raw": 134,
+        "wait": {
+          "1": 224
+        }
+      },
+      "AB": {
+        "changed": 62,
+        "events": 114,
+        "got": 52,
+        "raw": 62,
+        "wait": {
+          "2": 2,
+          "3": 112
+        }
+      },
+      "BA": {
+        "changed": 43,
+        "events": 114,
+        "got": 43,
+        "raw": 43,
+        "wait": {
+          "10": 1,
+          "11": 111,
+          "6": 1,
+          "9": 1
+        }
+      },
+      "BB": {
+        "changed": 115,
+        "events": 226,
+        "got": 111,
+        "raw": 115,
+        "wait": {
+          "1": 226
+        }
+      },
+      "dual": {
+        "changed": 0,
+        "events": 1,
+        "got": 1,
+        "raw": 0,
+        "wait": {}
+      },
+      "firstB": {
+        "changed": 0,
+        "events": 1,
+        "got": 1,
+        "raw": 0,
+        "wait": {}
+      }
+    },
+    "E2-M/II-00-0": {
+      "AA": {
+        "changed": 144,
+        "events": 334,
+        "got": 144,
+        "raw": 144,
+        "wait": {
+          "1": 225,
+          "16": 109
+        }
+      },
+      "AB": {
+        "changed": 3,
+        "events": 5,
+        "got": 2,
+        "raw": 3,
+        "wait": {
+          "3": 1,
+          "4": 4
+        }
+      },
+      "BA": {
+        "changed": 2,
+        "events": 5,
+        "got": 2,
+        "raw": 2,
+        "wait": {
+          "10": 1,
+          "11": 1,
+          "12": 1,
+          "5": 1,
+          "9": 1
+        }
+      },
+      "BB": {
+        "changed": 2,
+        "events": 5,
+        "got": 3,
+        "raw": 2,
+        "wait": {
+          "1": 5
+        }
+      },
+      "dual": {
+        "changed": 0,
+        "events": 1,
+        "got": 1,
+        "raw": 0,
+        "wait": {}
+      },
+      "firstA": {
+        "changed": 0,
+        "events": 1,
+        "got": 0,
+        "raw": 0,
+        "wait": {}
+      }
+    },
+    "E2-M/II-00-1": {
+      "AA": {
+        "changed": 223,
+        "events": 334,
+        "got": 223,
+        "raw": 223,
+        "wait": {
+          "1": 225,
+          "16": 109
+        }
+      },
+      "AB": {
+        "changed": 3,
+        "events": 5,
+        "got": 2,
+        "raw": 3,
+        "wait": {
+          "3": 1,
+          "4": 4
+        }
+      },
+      "BA": {
+        "changed": 1,
+        "events": 5,
+        "got": 1,
+        "raw": 1,
+        "wait": {
+          "10": 1,
+          "11": 1,
+          "12": 1,
+          "5": 1,
+          "9": 1
+        }
+      },
+      "BB": {
+        "changed": 3,
+        "events": 5,
+        "got": 2,
+        "raw": 3,
+        "wait": {
+          "1": 5
+        }
+      },
+      "dual": {
+        "changed": 0,
+        "events": 1,
+        "got": 1,
+        "raw": 0,
+        "wait": {}
+      },
+      "firstA": {
+        "changed": 0,
+        "events": 1,
+        "got": 0,
+        "raw": 0,
+        "wait": {}
+      }
+    },
+    "E2-M/II-01-0": {
+      "AA": {
+        "changed": 222,
+        "events": 334,
+        "got": 222,
+        "raw": 222,
+        "wait": {
+          "1": 225,
+          "16": 109
+        }
+      },
+      "AB": {
+        "changed": 2,
+        "events": 5,
+        "got": 3,
+        "raw": 2,
+        "wait": {
+          "3": 1,
+          "4": 4
+        }
+      },
+      "BA": {
+        "changed": 1,
+        "events": 5,
+        "got": 1,
+        "raw": 1,
+        "wait": {
+          "10": 1,
+          "11": 1,
+          "12": 1,
+          "5": 1,
+          "9": 1
+        }
+      },
+      "BB": {
+        "changed": 1,
+        "events": 5,
+        "got": 4,
+        "raw": 1,
+        "wait": {
+          "1": 5
+        }
+      },
+      "dual": {
+        "changed": 0,
+        "events": 1,
+        "got": 1,
+        "raw": 0,
+        "wait": {}
+      },
+      "firstA": {
+        "changed": 0,
+        "events": 1,
+        "got": 0,
+        "raw": 0,
+        "wait": {}
+      }
+    },
+    "E2-M/II-01-1": {
+      "AA": {
+        "changed": 181,
+        "events": 334,
+        "got": 181,
+        "raw": 181,
+        "wait": {
+          "1": 225,
+          "16": 109
+        }
+      },
+      "AB": {
+        "changed": 3,
+        "events": 5,
+        "got": 2,
+        "raw": 3,
+        "wait": {
+          "3": 1,
+          "4": 4
+        }
+      },
+      "BA": {
+        "changed": 2,
+        "events": 5,
+        "got": 2,
+        "raw": 2,
+        "wait": {
+          "10": 1,
+          "11": 1,
+          "12": 1,
+          "5": 1,
+          "9": 1
+        }
+      },
+      "BB": {
+        "changed": 4,
+        "events": 5,
+        "got": 1,
+        "raw": 4,
+        "wait": {
+          "1": 5
+        }
+      },
+      "dual": {
+        "changed": 0,
+        "events": 1,
+        "got": 1,
+        "raw": 0,
+        "wait": {}
+      },
+      "firstA": {
+        "changed": 0,
+        "events": 1,
+        "got": 0,
+        "raw": 0,
+        "wait": {}
+      }
+    },
+    "E2-M/II-10-0": {
+      "AA": {
+        "changed": 144,
+        "events": 334,
+        "got": 144,
+        "raw": 144,
+        "wait": {
+          "1": 225,
+          "16": 109
+        }
+      },
+      "AB": {
+        "changed": 2,
+        "events": 5,
+        "got": 3,
+        "raw": 2,
+        "wait": {
+          "3": 1,
+          "4": 4
+        }
+      },
+      "BA": {
+        "changed": 2,
+        "events": 5,
+        "got": 2,
+        "raw": 2,
+        "wait": {
+          "10": 1,
+          "11": 1,
+          "12": 1,
+          "5": 1,
+          "9": 1
+        }
+      },
+      "BB": {
+        "changed": 3,
+        "events": 5,
+        "got": 2,
+        "raw": 3,
+        "wait": {
+          "1": 5
+        }
+      },
+      "dual": {
+        "changed": 0,
+        "events": 1,
+        "got": 1,
+        "raw": 0,
+        "wait": {}
+      },
+      "firstA": {
+        "changed": 0,
+        "events": 1,
+        "got": 0,
+        "raw": 0,
+        "wait": {}
+      }
+    },
+    "E2-M/II-10-1": {
+      "AA": {
+        "changed": 169,
+        "events": 334,
+        "got": 169,
+        "raw": 169,
+        "wait": {
+          "1": 225,
+          "16": 109
+        }
+      },
+      "AB": {
+        "changed": 1,
+        "events": 5,
+        "got": 4,
+        "raw": 1,
+        "wait": {
+          "3": 1,
+          "4": 4
+        }
+      },
+      "BA": {
+        "changed": 3,
+        "events": 5,
+        "got": 3,
+        "raw": 3,
+        "wait": {
+          "10": 1,
+          "11": 1,
+          "12": 1,
+          "5": 1,
+          "9": 1
+        }
+      },
+      "BB": {
+        "changed": 1,
+        "events": 5,
+        "got": 4,
+        "raw": 1,
+        "wait": {
+          "1": 5
+        }
+      },
+      "dual": {
+        "changed": 0,
+        "events": 1,
+        "got": 1,
+        "raw": 0,
+        "wait": {}
+      },
+      "firstA": {
+        "changed": 0,
+        "events": 1,
+        "got": 0,
+        "raw": 0,
+        "wait": {}
+      }
+    },
+    "E2-M/II-11-0": {
+      "AA": {
+        "changed": 144,
+        "events": 334,
+        "got": 144,
+        "raw": 144,
+        "wait": {
+          "1": 225,
+          "16": 109
+        }
+      },
+      "AB": {
+        "changed": 2,
+        "events": 5,
+        "got": 3,
+        "raw": 2,
+        "wait": {
+          "3": 1,
+          "4": 4
+        }
+      },
+      "BA": {
+        "changed": 3,
+        "events": 5,
+        "got": 3,
+        "raw": 3,
+        "wait": {
+          "10": 1,
+          "11": 1,
+          "12": 1,
+          "5": 1,
+          "9": 1
+        }
+      },
+      "BB": {
+        "changed": 4,
+        "events": 5,
+        "got": 1,
+        "raw": 4,
+        "wait": {
+          "1": 5
+        }
+      },
+      "dual": {
+        "changed": 0,
+        "events": 1,
+        "got": 1,
+        "raw": 0,
+        "wait": {}
+      },
+      "firstA": {
+        "changed": 0,
+        "events": 1,
+        "got": 0,
+        "raw": 0,
+        "wait": {}
+      }
+    },
+    "E2-M/II-11-1": {
+      "AA": {
+        "changed": 111,
+        "events": 334,
+        "got": 111,
+        "raw": 111,
+        "wait": {
+          "1": 225,
+          "16": 109
+        }
+      },
+      "AB": {
+        "changed": 1,
+        "events": 5,
+        "got": 4,
+        "raw": 1,
+        "wait": {
+          "3": 1,
+          "4": 4
+        }
+      },
+      "BA": {
+        "changed": 1,
+        "events": 5,
+        "got": 1,
+        "raw": 1,
+        "wait": {
+          "10": 1,
+          "11": 1,
+          "12": 1,
+          "5": 1,
+          "9": 1
+        }
+      },
+      "BB": {
+        "changed": 2,
+        "events": 5,
+        "got": 3,
+        "raw": 2,
+        "wait": {
+          "1": 5
+        }
+      },
+      "dual": {
+        "changed": 0,
+        "events": 1,
+        "got": 1,
+        "raw": 0,
+        "wait": {}
+      },
+      "firstA": {
+        "changed": 0,
+        "events": 1,
+        "got": 0,
+        "raw": 0,
+        "wait": {}
+      }
+    },
+    "E2/I-00-0": {
+      "AA": {
+        "changed": 103,
+        "events": 224,
+        "got": 103,
+        "raw": 103,
+        "wait": {
+          "1": 224
+        }
+      },
+      "AB": {
+        "changed": 47,
+        "events": 114,
+        "got": 47,
+        "raw": 47,
+        "wait": {
+          "2": 2,
+          "3": 112
+        }
+      },
+      "BA": {
+        "changed": 44,
+        "events": 114,
+        "got": 44,
+        "raw": 44,
+        "wait": {
+          "10": 1,
+          "11": 111,
+          "6": 1,
+          "9": 1
+        }
+      },
+      "BB": {
+        "changed": 79,
+        "events": 226,
+        "got": 79,
+        "raw": 79,
+        "wait": {
+          "1": 226
+        }
+      },
+      "dual": {
+        "changed": 0,
+        "events": 1,
+        "got": 0,
+        "raw": 0,
+        "wait": {}
+      },
+      "firstB": {
+        "changed": 0,
+        "events": 1,
+        "got": 0,
+        "raw": 0,
+        "wait": {}
+      }
+    },
+    "E2/I-00-1": {
+      "AA": {
+        "changed": 101,
+        "events": 224,
+        "got": 101,
+        "raw": 101,
+        "wait": {
+          "1": 224
+        }
+      },
+      "AB": {
+        "changed": 46,
+        "events": 114,
+        "got": 46,
+        "raw": 46,
+        "wait": {
+          "2": 2,
+          "3": 112
+        }
+      },
+      "BA": {
+        "changed": 49,
+        "events": 114,
+        "got": 49,
+        "raw": 49,
+        "wait": {
+          "10": 1,
+          "11": 111,
+          "6": 1,
+          "9": 1
+        }
+      },
+      "BB": {
+        "changed": 109,
+        "events": 226,
+        "got": 109,
+        "raw": 109,
+        "wait": {
+          "1": 226
+        }
+      },
+      "dual": {
+        "changed": 0,
+        "events": 1,
+        "got": 0,
+        "raw": 0,
+        "wait": {}
+      },
+      "firstB": {
+        "changed": 0,
+        "events": 1,
+        "got": 0,
+        "raw": 0,
+        "wait": {}
+      }
+    },
+    "E2/I-01-0": {
+      "AA": {
+        "changed": 82,
+        "events": 224,
+        "got": 82,
+        "raw": 82,
+        "wait": {
+          "1": 224
+        }
+      },
+      "AB": {
+        "changed": 49,
+        "events": 114,
+        "got": 49,
+        "raw": 49,
+        "wait": {
+          "2": 2,
+          "3": 112
+        }
+      },
+      "BA": {
+        "changed": 51,
+        "events": 114,
+        "got": 51,
+        "raw": 51,
+        "wait": {
+          "10": 1,
+          "11": 111,
+          "6": 1,
+          "9": 1
+        }
+      },
+      "BB": {
+        "changed": 78,
+        "events": 226,
+        "got": 78,
+        "raw": 78,
+        "wait": {
+          "1": 226
+        }
+      },
+      "dual": {
+        "changed": 0,
+        "events": 1,
+        "got": 0,
+        "raw": 0,
+        "wait": {}
+      },
+      "firstB": {
+        "changed": 0,
+        "events": 1,
+        "got": 0,
+        "raw": 0,
+        "wait": {}
+      }
+    },
+    "E2/I-01-1": {
+      "AA": {
+        "changed": 117,
+        "events": 224,
+        "got": 117,
+        "raw": 117,
+        "wait": {
+          "1": 224
+        }
+      },
+      "AB": {
+        "changed": 69,
+        "events": 114,
+        "got": 69,
+        "raw": 69,
+        "wait": {
+          "2": 2,
+          "3": 112
+        }
+      },
+      "BA": {
+        "changed": 70,
+        "events": 114,
+        "got": 70,
+        "raw": 70,
+        "wait": {
+          "10": 1,
+          "11": 111,
+          "6": 1,
+          "9": 1
+        }
+      },
+      "BB": {
+        "changed": 123,
+        "events": 226,
+        "got": 123,
+        "raw": 123,
+        "wait": {
+          "1": 226
+        }
+      },
+      "dual": {
+        "changed": 0,
+        "events": 1,
+        "got": 0,
+        "raw": 0,
+        "wait": {}
+      },
+      "firstB": {
+        "changed": 0,
+        "events": 1,
+        "got": 0,
+        "raw": 0,
+        "wait": {}
+      }
+    },
+    "E2/I-10-0": {
+      "AA": {
+        "changed": 105,
+        "events": 224,
+        "got": 105,
+        "raw": 105,
+        "wait": {
+          "1": 224
+        }
+      },
+      "AB": {
+        "changed": 63,
+        "events": 114,
+        "got": 63,
+        "raw": 63,
+        "wait": {
+          "2": 2,
+          "3": 112
+        }
+      },
+      "BA": {
+        "changed": 61,
+        "events": 114,
+        "got": 61,
+        "raw": 61,
+        "wait": {
+          "10": 1,
+          "11": 111,
+          "6": 1,
+          "9": 1
+        }
+      },
+      "BB": {
+        "changed": 104,
+        "events": 226,
+        "got": 104,
+        "raw": 104,
+        "wait": {
+          "1": 226
+        }
+      },
+      "dual": {
+        "changed": 0,
+        "events": 1,
+        "got": 0,
+        "raw": 0,
+        "wait": {}
+      },
+      "firstB": {
+        "changed": 0,
+        "events": 1,
+        "got": 0,
+        "raw": 0,
+        "wait": {}
+      }
+    },
+    "E2/I-10-1": {
+      "AA": {
+        "changed": 86,
+        "events": 224,
+        "got": 86,
+        "raw": 86,
+        "wait": {
+          "1": 224
+        }
+      },
+      "AB": {
+        "changed": 56,
+        "events": 114,
+        "got": 56,
+        "raw": 56,
+        "wait": {
+          "2": 2,
+          "3": 112
+        }
+      },
+      "BA": {
+        "changed": 51,
+        "events": 114,
+        "got": 51,
+        "raw": 51,
+        "wait": {
+          "10": 1,
+          "11": 111,
+          "6": 1,
+          "9": 1
+        }
+      },
+      "BB": {
+        "changed": 102,
+        "events": 226,
+        "got": 102,
+        "raw": 102,
+        "wait": {
+          "1": 226
+        }
+      },
+      "dual": {
+        "changed": 0,
+        "events": 1,
+        "got": 0,
+        "raw": 0,
+        "wait": {}
+      },
+      "firstB": {
+        "changed": 0,
+        "events": 1,
+        "got": 0,
+        "raw": 0,
+        "wait": {}
+      }
+    },
+    "E2/I-11-0": {
+      "AA": {
+        "changed": 131,
+        "events": 224,
+        "got": 131,
+        "raw": 131,
+        "wait": {
+          "1": 224
+        }
+      },
+      "AB": {
+        "changed": 32,
+        "events": 114,
+        "got": 32,
+        "raw": 32,
+        "wait": {
+          "2": 2,
+          "3": 112
+        }
+      },
+      "BA": {
+        "changed": 33,
+        "events": 114,
+        "got": 33,
+        "raw": 33,
+        "wait": {
+          "10": 1,
+          "11": 111,
+          "6": 1,
+          "9": 1
+        }
+      },
+      "BB": {
+        "changed": 134,
+        "events": 226,
+        "got": 134,
+        "raw": 134,
+        "wait": {
+          "1": 226
+        }
+      },
+      "dual": {
+        "changed": 0,
+        "events": 1,
+        "got": 0,
+        "raw": 0,
+        "wait": {}
+      },
+      "firstB": {
+        "changed": 0,
+        "events": 1,
+        "got": 0,
+        "raw": 0,
+        "wait": {}
+      }
+    },
+    "E2/I-11-1": {
+      "AA": {
+        "changed": 108,
+        "events": 224,
+        "got": 108,
+        "raw": 108,
+        "wait": {
+          "1": 224
+        }
+      },
+      "AB": {
+        "changed": 32,
+        "events": 114,
+        "got": 32,
+        "raw": 32,
+        "wait": {
+          "2": 2,
+          "3": 112
+        }
+      },
+      "BA": {
+        "changed": 32,
+        "events": 114,
+        "got": 32,
+        "raw": 32,
+        "wait": {
+          "10": 1,
+          "11": 111,
+          "6": 1,
+          "9": 1
+        }
+      },
+      "BB": {
+        "changed": 100,
+        "events": 226,
+        "got": 100,
+        "raw": 100,
+        "wait": {
+          "1": 226
+        }
+      },
+      "dual": {
+        "changed": 0,
+        "events": 1,
+        "got": 0,
+        "raw": 0,
+        "wait": {}
+      },
+      "firstB": {
+        "changed": 0,
+        "events": 1,
+        "got": 0,
+        "raw": 0,
+        "wait": {}
+      }
+    },
+    "E2/II-00-0": {
+      "AA": {
+        "changed": 110,
+        "events": 334,
+        "got": 110,
+        "raw": 110,
+        "wait": {
+          "1": 225,
+          "16": 109
+        }
+      },
+      "AB": {
+        "changed": 4,
+        "events": 5,
+        "got": 4,
+        "raw": 4,
+        "wait": {
+          "3": 1,
+          "4": 4
+        }
+      },
+      "BA": {
+        "changed": 4,
+        "events": 5,
+        "got": 4,
+        "raw": 4,
+        "wait": {
+          "10": 1,
+          "11": 1,
+          "12": 1,
+          "5": 1,
+          "9": 1
+        }
+      },
+      "BB": {
+        "changed": 1,
+        "events": 5,
+        "got": 1,
+        "raw": 1,
+        "wait": {
+          "1": 5
+        }
+      },
+      "dual": {
+        "changed": 0,
+        "events": 1,
+        "got": 0,
+        "raw": 0,
+        "wait": {}
+      },
+      "firstA": {
+        "changed": 0,
+        "events": 1,
+        "got": 0,
+        "raw": 0,
+        "wait": {}
+      }
+    },
+    "E2/II-00-1": {
+      "AA": {
+        "changed": 197,
+        "events": 334,
+        "got": 197,
+        "raw": 197,
+        "wait": {
+          "1": 225,
+          "16": 109
+        }
+      },
+      "AB": {
+        "changed": 3,
+        "events": 5,
+        "got": 3,
+        "raw": 3,
+        "wait": {
+          "3": 1,
+          "4": 4
+        }
+      },
+      "BA": {
+        "changed": 5,
+        "events": 5,
+        "got": 5,
+        "raw": 5,
+        "wait": {
+          "10": 1,
+          "11": 1,
+          "12": 1,
+          "5": 1,
+          "9": 1
+        }
+      },
+      "BB": {
+        "changed": 3,
+        "events": 5,
+        "got": 3,
+        "raw": 3,
+        "wait": {
+          "1": 5
+        }
+      },
+      "dual": {
+        "changed": 0,
+        "events": 1,
+        "got": 0,
+        "raw": 0,
+        "wait": {}
+      },
+      "firstA": {
+        "changed": 0,
+        "events": 1,
+        "got": 0,
+        "raw": 0,
+        "wait": {}
+      }
+    },
+    "E2/II-01-0": {
+      "AA": {
+        "changed": 168,
+        "events": 334,
+        "got": 168,
+        "raw": 168,
+        "wait": {
+          "1": 225,
+          "16": 109
+        }
+      },
+      "AB": {
+        "changed": 2,
+        "events": 5,
+        "got": 2,
+        "raw": 2,
+        "wait": {
+          "3": 1,
+          "4": 4
+        }
+      },
+      "BA": {
+        "changed": 4,
+        "events": 5,
+        "got": 4,
+        "raw": 4,
+        "wait": {
+          "10": 1,
+          "11": 1,
+          "12": 1,
+          "5": 1,
+          "9": 1
+        }
+      },
+      "BB": {
+        "changed": 2,
+        "events": 5,
+        "got": 2,
+        "raw": 2,
+        "wait": {
+          "1": 5
+        }
+      },
+      "dual": {
+        "changed": 0,
+        "events": 1,
+        "got": 0,
+        "raw": 0,
+        "wait": {}
+      },
+      "firstA": {
+        "changed": 0,
+        "events": 1,
+        "got": 0,
+        "raw": 0,
+        "wait": {}
+      }
+    },
+    "E2/II-01-1": {
+      "AA": {
+        "changed": 141,
+        "events": 334,
+        "got": 141,
+        "raw": 141,
+        "wait": {
+          "1": 225,
+          "16": 109
+        }
+      },
+      "AB": {
+        "changed": 4,
+        "events": 5,
+        "got": 4,
+        "raw": 4,
+        "wait": {
+          "3": 1,
+          "4": 4
+        }
+      },
+      "BA": {
+        "changed": 4,
+        "events": 5,
+        "got": 4,
+        "raw": 4,
+        "wait": {
+          "10": 1,
+          "11": 1,
+          "12": 1,
+          "5": 1,
+          "9": 1
+        }
+      },
+      "BB": {
+        "changed": 2,
+        "events": 5,
+        "got": 2,
+        "raw": 2,
+        "wait": {
+          "1": 5
+        }
+      },
+      "dual": {
+        "changed": 0,
+        "events": 1,
+        "got": 0,
+        "raw": 0,
+        "wait": {}
+      },
+      "firstA": {
+        "changed": 0,
+        "events": 1,
+        "got": 0,
+        "raw": 0,
+        "wait": {}
+      }
+    },
+    "E2/II-10-0": {
+      "AA": {
+        "changed": 171,
+        "events": 334,
+        "got": 171,
+        "raw": 171,
+        "wait": {
+          "1": 225,
+          "16": 109
+        }
+      },
+      "AB": {
+        "changed": 1,
+        "events": 5,
+        "got": 1,
+        "raw": 1,
+        "wait": {
+          "3": 1,
+          "4": 4
+        }
+      },
+      "BA": {
+        "changed": 3,
+        "events": 5,
+        "got": 3,
+        "raw": 3,
+        "wait": {
+          "10": 1,
+          "11": 1,
+          "12": 1,
+          "5": 1,
+          "9": 1
+        }
+      },
+      "BB": {
+        "changed": 1,
+        "events": 5,
+        "got": 1,
+        "raw": 1,
+        "wait": {
+          "1": 5
+        }
+      },
+      "dual": {
+        "changed": 0,
+        "events": 1,
+        "got": 0,
+        "raw": 0,
+        "wait": {}
+      },
+      "firstA": {
+        "changed": 0,
+        "events": 1,
+        "got": 0,
+        "raw": 0,
+        "wait": {}
+      }
+    },
+    "E2/II-10-1": {
+      "AA": {
+        "changed": 143,
+        "events": 334,
+        "got": 143,
+        "raw": 143,
+        "wait": {
+          "1": 225,
+          "16": 109
+        }
+      },
+      "AB": {
+        "changed": 3,
+        "events": 5,
+        "got": 3,
+        "raw": 3,
+        "wait": {
+          "3": 1,
+          "4": 4
+        }
+      },
+      "BA": {
+        "changed": 1,
+        "events": 5,
+        "got": 1,
+        "raw": 1,
+        "wait": {
+          "10": 1,
+          "11": 1,
+          "12": 1,
+          "5": 1,
+          "9": 1
+        }
+      },
+      "BB": {
+        "changed": 2,
+        "events": 5,
+        "got": 2,
+        "raw": 2,
+        "wait": {
+          "1": 5
+        }
+      },
+      "dual": {
+        "changed": 0,
+        "events": 1,
+        "got": 0,
+        "raw": 0,
+        "wait": {}
+      },
+      "firstA": {
+        "changed": 0,
+        "events": 1,
+        "got": 0,
+        "raw": 0,
+        "wait": {}
+      }
+    },
+    "E2/II-11-0": {
+      "AA": {
+        "changed": 196,
+        "events": 334,
+        "got": 196,
+        "raw": 196,
+        "wait": {
+          "1": 225,
+          "16": 109
+        }
+      },
+      "AB": {
+        "changed": 2,
+        "events": 5,
+        "got": 2,
+        "raw": 2,
+        "wait": {
+          "3": 1,
+          "4": 4
+        }
+      },
+      "BA": {
+        "changed": 1,
+        "events": 5,
+        "got": 1,
+        "raw": 1,
+        "wait": {
+          "10": 1,
+          "11": 1,
+          "12": 1,
+          "5": 1,
+          "9": 1
+        }
+      },
+      "BB": {
+        "changed": 2,
+        "events": 5,
+        "got": 2,
+        "raw": 2,
+        "wait": {
+          "1": 5
+        }
+      },
+      "dual": {
+        "changed": 0,
+        "events": 1,
+        "got": 0,
+        "raw": 0,
+        "wait": {}
+      },
+      "firstA": {
+        "changed": 0,
+        "events": 1,
+        "got": 0,
+        "raw": 0,
+        "wait": {}
+      }
+    },
+    "E2/II-11-1": {
+      "AA": {
+        "changed": 146,
+        "events": 334,
+        "got": 146,
+        "raw": 146,
+        "wait": {
+          "1": 225,
+          "16": 109
+        }
+      },
+      "AB": {
+        "changed": 2,
+        "events": 5,
+        "got": 2,
+        "raw": 2,
+        "wait": {
+          "3": 1,
+          "4": 4
+        }
+      },
+      "BA": {
+        "changed": 3,
+        "events": 5,
+        "got": 3,
+        "raw": 3,
+        "wait": {
+          "10": 1,
+          "11": 1,
+          "12": 1,
+          "5": 1,
+          "9": 1
+        }
+      },
+      "BB": {
+        "changed": 3,
+        "events": 5,
+        "got": 3,
+        "raw": 3,
+        "wait": {
+          "1": 5
+        }
+      },
+      "dual": {
+        "changed": 0,
+        "events": 1,
+        "got": 0,
+        "raw": 0,
+        "wait": {}
+      },
+      "firstA": {
+        "changed": 0,
+        "events": 1,
+        "got": 0,
+        "raw": 0,
+        "wait": {}
+      }
+    }
+  }
+}

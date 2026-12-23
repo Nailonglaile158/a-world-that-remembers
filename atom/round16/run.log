@@ -1,0 +1,15 @@
+design 6a3ce4744210f5c872d7fd2b6b0d745d2e02e58db91e0d920b3d07353e9a61d7  DESIGN.md
+locked inputs and protected files checked; KD KB KE passed
+paths=347 frames=53492 readings=160
+D safety=False decision=FAIL
+natural paths=16 sticky=12 limit=12
+derived paths=24 sticky=0 limit=0
+growth: single 0/8 cumulative 0/8
+read: single 0/8 cumulative 0/8
+injury: single 0/8 cumulative 0/8
+E safety=True decision=FAIL
+natural paths=16 sticky=0 limit=0
+derived paths=288 sticky=0 limit=0
+growth: single 8/8 cumulative 8/8
+read: single 0/8 cumulative 0/8
+injury: single 0/8 cumulative 0/8

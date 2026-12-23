@@ -1,0 +1,14 @@
+Round 15 | design d4a1104319a79b6529d745d7bd1df64085288b6d1b74ca0c56f49b81a3175296
+locked specifications and protected files checked
+K9 K10 K98: all mathematical checks passed
+paths=477 frames=273211 readings=96
+A: 16 natural | FAIL
+dynamics single=0/8 cumulative=0/8
+reading single=6/8 cumulative=0/8
+damage single=0/8 cumulative=0/8
+C: 129 natural | FAIL
+natural_safety 129 paths: limit=12, highway=0, either=12
+derived_safety 216 paths: limit=0, highway=0, either=0
+dynamics single=2/8 cumulative=2/8
+reading single=3/8 cumulative=0/8
+damage single=0/8 cumulative=0/8

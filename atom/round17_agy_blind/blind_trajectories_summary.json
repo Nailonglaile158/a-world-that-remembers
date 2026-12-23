@@ -1,0 +1,3500 @@
+[
+  {
+    "variant": "E2",
+    "seed": "I-00-0",
+    "end": 2048,
+    "completed": true,
+    "peak": 34,
+    "peak_a": 18,
+    "peak_b": 18,
+    "repeat": [
+      1766,
+      2036
+    ],
+    "period": 270,
+    "short_period": false,
+    "ring_a_period": {
+      "first_repeat": [
+        195,
+        1077
+      ],
+      "period": 270,
+      "proven": true
+    },
+    "ring_b_period": {
+      "first_repeat": [
+        331,
+        403
+      ],
+      "period": 270,
+      "proven": true
+    },
+    "first_meltdown": null,
+    "transfers": {
+      "counts": {
+        "first_single": 1,
+        "AA": 224,
+        "BB": 226,
+        "AB": 114,
+        "BA": 114,
+        "AB_both": 1
+      },
+      "field_changed": {
+        "first_single": 0,
+        "AA": 103,
+        "BB": 79,
+        "AB": 47,
+        "BA": 44,
+        "AB_both": 0
+      },
+      "raw_send_diff": {
+        "first_single": 0,
+        "AA": 103,
+        "BB": 79,
+        "AB": 47,
+        "BA": 44,
+        "AB_both": 0
+      },
+      "recv_diff": {
+        "first_single": 0,
+        "AA": 103,
+        "BB": 79,
+        "AB": 47,
+        "BA": 44,
+        "AB_both": 0
+      },
+      "wait_min_max": {
+        "AA": [
+          1,
+          1
+        ],
+        "BB": [
+          1,
+          1
+        ],
+        "AB": [
+          2,
+          3
+        ],
+        "BA": [
+          6,
+          11
+        ]
+      }
+    },
+    "w0_both16": true,
+    "wa1": {
+      "pos": true,
+      "neg": true,
+      "band": 284,
+      "total": 7848
+    },
+    "wa2": {
+      "pos": true,
+      "neg": true,
+      "band": 285,
+      "total": 7852
+    },
+    "wb1": {
+      "pos": true,
+      "neg": true,
+      "band": 284,
+      "total": 7850
+    },
+    "wb2": {
+      "pos": true,
+      "neg": true,
+      "band": 284,
+      "total": 7850
+    },
+    "gate2_pass": true,
+    "sha256": "184a4f23e90b6dcc611835b3a0a554de670418eb89c74d376837e34a5465289c"
+  },
+  {
+    "variant": "E2",
+    "seed": "I-00-1",
+    "end": 2048,
+    "completed": true,
+    "peak": 34,
+    "peak_a": 18,
+    "peak_b": 18,
+    "repeat": [
+      119,
+      389
+    ],
+    "period": 270,
+    "short_period": false,
+    "ring_a_period": {
+      "first_repeat": [
+        119,
+        389
+      ],
+      "period": 270,
+      "proven": true
+    },
+    "ring_b_period": {
+      "first_repeat": [
+        88,
+        358
+      ],
+      "period": 270,
+      "proven": true
+    },
+    "first_meltdown": null,
+    "transfers": {
+      "counts": {
+        "first_single": 1,
+        "AA": 224,
+        "BB": 226,
+        "AB": 114,
+        "BA": 114,
+        "AB_both": 1
+      },
+      "field_changed": {
+        "first_single": 0,
+        "AA": 101,
+        "BB": 109,
+        "AB": 46,
+        "BA": 49,
+        "AB_both": 0
+      },
+      "raw_send_diff": {
+        "first_single": 0,
+        "AA": 101,
+        "BB": 109,
+        "AB": 46,
+        "BA": 49,
+        "AB_both": 0
+      },
+      "recv_diff": {
+        "first_single": 0,
+        "AA": 101,
+        "BB": 109,
+        "AB": 46,
+        "BA": 49,
+        "AB_both": 0
+      },
+      "wait_min_max": {
+        "AA": [
+          1,
+          1
+        ],
+        "BB": [
+          1,
+          1
+        ],
+        "AB": [
+          2,
+          3
+        ],
+        "BA": [
+          6,
+          11
+        ]
+      }
+    },
+    "w0_both16": true,
+    "wa1": {
+      "pos": true,
+      "neg": true,
+      "band": 284,
+      "total": 7848
+    },
+    "wa2": {
+      "pos": true,
+      "neg": true,
+      "band": 285,
+      "total": 7852
+    },
+    "wb1": {
+      "pos": true,
+      "neg": true,
+      "band": 284,
+      "total": 7850
+    },
+    "wb2": {
+      "pos": true,
+      "neg": true,
+      "band": 284,
+      "total": 7850
+    },
+    "gate2_pass": true,
+    "sha256": "74ad27ace41352417f1cfb84ab1bad00adcdabeca183c5a3e2e76dbd90a92b86"
+  },
+  {
+    "variant": "E2",
+    "seed": "I-01-0",
+    "end": 2048,
+    "completed": true,
+    "peak": 34,
+    "peak_a": 18,
+    "peak_b": 18,
+    "repeat": [
+      839,
+      1109
+    ],
+    "period": 270,
+    "short_period": false,
+    "ring_a_period": {
+      "first_repeat": [
+        897,
+        1059
+      ],
+      "period": 270,
+      "proven": true
+    },
+    "ring_b_period": {
+      "first_repeat": [
+        200,
+        416
+      ],
+      "period": 270,
+      "proven": true
+    },
+    "first_meltdown": null,
+    "transfers": {
+      "counts": {
+        "first_single": 1,
+        "AA": 224,
+        "BB": 226,
+        "AB": 114,
+        "BA": 114,
+        "AB_both": 1
+      },
+      "field_changed": {
+        "first_single": 0,
+        "AA": 82,
+        "BB": 78,
+        "AB": 49,
+        "BA": 51,
+        "AB_both": 0
+      },
+      "raw_send_diff": {
+        "first_single": 0,
+        "AA": 82,
+        "BB": 78,
+        "AB": 49,
+        "BA": 51,
+        "AB_both": 0
+      },
+      "recv_diff": {
+        "first_single": 0,
+        "AA": 82,
+        "BB": 78,
+        "AB": 49,
+        "BA": 51,
+        "AB_both": 0
+      },
+      "wait_min_max": {
+        "AA": [
+          1,
+          1
+        ],
+        "BB": [
+          1,
+          1
+        ],
+        "AB": [
+          2,
+          3
+        ],
+        "BA": [
+          6,
+          11
+        ]
+      }
+    },
+    "w0_both16": true,
+    "wa1": {
+      "pos": true,
+      "neg": true,
+      "band": 284,
+      "total": 7848
+    },
+    "wa2": {
+      "pos": true,
+      "neg": true,
+      "band": 285,
+      "total": 7852
+    },
+    "wb1": {
+      "pos": true,
+      "neg": true,
+      "band": 284,
+      "total": 7850
+    },
+    "wb2": {
+      "pos": true,
+      "neg": true,
+      "band": 284,
+      "total": 7850
+    },
+    "gate2_pass": true,
+    "sha256": "038d1055d5a0c88d4e450248984bc43f40f77e576b68654e093a6bb24c3a9a4d"
+  },
+  {
+    "variant": "E2",
+    "seed": "I-01-1",
+    "end": 2048,
+    "completed": true,
+    "peak": 34,
+    "peak_a": 18,
+    "peak_b": 18,
+    "repeat": [
+      893,
+      1163
+    ],
+    "period": 270,
+    "short_period": false,
+    "ring_a_period": {
+      "first_repeat": [
+        1041,
+        1131
+      ],
+      "period": 270,
+      "proven": true
+    },
+    "ring_b_period": {
+      "first_repeat": [
+        902,
+        992
+      ],
+      "period": 270,
+      "proven": true
+    },
+    "first_meltdown": null,
+    "transfers": {
+      "counts": {
+        "first_single": 1,
+        "AA": 224,
+        "BB": 226,
+        "AB": 114,
+        "BA": 114,
+        "AB_both": 1
+      },
+      "field_changed": {
+        "first_single": 0,
+        "AA": 117,
+        "BB": 123,
+        "AB": 69,
+        "BA": 70,
+        "AB_both": 0
+      },
+      "raw_send_diff": {
+        "first_single": 0,
+        "AA": 117,
+        "BB": 123,
+        "AB": 69,
+        "BA": 70,
+        "AB_both": 0
+      },
+      "recv_diff": {
+        "first_single": 0,
+        "AA": 117,
+        "BB": 123,
+        "AB": 69,
+        "BA": 70,
+        "AB_both": 0
+      },
+      "wait_min_max": {
+        "AA": [
+          1,
+          1
+        ],
+        "BB": [
+          1,
+          1
+        ],
+        "AB": [
+          2,
+          3
+        ],
+        "BA": [
+          6,
+          11
+        ]
+      }
+    },
+    "w0_both16": true,
+    "wa1": {
+      "pos": true,
+      "neg": true,
+      "band": 284,
+      "total": 7848
+    },
+    "wa2": {
+      "pos": true,
+      "neg": true,
+      "band": 285,
+      "total": 7852
+    },
+    "wb1": {
+      "pos": true,
+      "neg": true,
+      "band": 284,
+      "total": 7850
+    },
+    "wb2": {
+      "pos": true,
+      "neg": true,
+      "band": 284,
+      "total": 7850
+    },
+    "gate2_pass": true,
+    "sha256": "00d276ad96ea5d3b9b7c59bab4978502f82c3868923be8d6269879e5e12f6453"
+  },
+  {
+    "variant": "E2",
+    "seed": "I-10-0",
+    "end": 2048,
+    "completed": true,
+    "peak": 34,
+    "peak_a": 18,
+    "peak_b": 18,
+    "repeat": [
+      250,
+      520
+    ],
+    "period": 270,
+    "short_period": false,
+    "ring_a_period": {
+      "first_repeat": [
+        191,
+        425
+      ],
+      "period": 270,
+      "proven": true
+    },
+    "ring_b_period": {
+      "first_repeat": [
+        272,
+        308
+      ],
+      "period": 270,
+      "proven": true
+    },
+    "first_meltdown": null,
+    "transfers": {
+      "counts": {
+        "first_single": 1,
+        "AA": 224,
+        "BB": 226,
+        "AB": 114,
+        "BA": 114,
+        "AB_both": 1
+      },
+      "field_changed": {
+        "first_single": 0,
+        "AA": 105,
+        "BB": 104,
+        "AB": 63,
+        "BA": 61,
+        "AB_both": 0
+      },
+      "raw_send_diff": {
+        "first_single": 0,
+        "AA": 105,
+        "BB": 104,
+        "AB": 63,
+        "BA": 61,
+        "AB_both": 0
+      },
+      "recv_diff": {
+        "first_single": 0,
+        "AA": 105,
+        "BB": 104,
+        "AB": 63,
+        "BA": 61,
+        "AB_both": 0
+      },
+      "wait_min_max": {
+        "AA": [
+          1,
+          1
+        ],
+        "BB": [
+          1,
+          1
+        ],
+        "AB": [
+          2,
+          3
+        ],
+        "BA": [
+          6,
+          11
+        ]
+      }
+    },
+    "w0_both16": true,
+    "wa1": {
+      "pos": true,
+      "neg": true,
+      "band": 284,
+      "total": 7848
+    },
+    "wa2": {
+      "pos": true,
+      "neg": true,
+      "band": 285,
+      "total": 7852
+    },
+    "wb1": {
+      "pos": true,
+      "neg": true,
+      "band": 284,
+      "total": 7850
+    },
+    "wb2": {
+      "pos": true,
+      "neg": true,
+      "band": 284,
+      "total": 7850
+    },
+    "gate2_pass": true,
+    "sha256": "f64c2264ff7b3473cc59a40e3fa5daae9041c31145ba0a4fa7979cee748cdda3"
+  },
+  {
+    "variant": "E2",
+    "seed": "I-10-1",
+    "end": 2048,
+    "completed": true,
+    "peak": 34,
+    "peak_a": 18,
+    "peak_b": 18,
+    "repeat": [
+      1429,
+      1699
+    ],
+    "period": 270,
+    "short_period": false,
+    "ring_a_period": {
+      "first_repeat": [
+        753,
+        879
+      ],
+      "period": 270,
+      "proven": true
+    },
+    "ring_b_period": {
+      "first_repeat": [
+        614,
+        740
+      ],
+      "period": 270,
+      "proven": true
+    },
+    "first_meltdown": null,
+    "transfers": {
+      "counts": {
+        "first_single": 1,
+        "AA": 224,
+        "BB": 226,
+        "AB": 114,
+        "BA": 114,
+        "AB_both": 1
+      },
+      "field_changed": {
+        "first_single": 0,
+        "AA": 86,
+        "BB": 102,
+        "AB": 56,
+        "BA": 51,
+        "AB_both": 0
+      },
+      "raw_send_diff": {
+        "first_single": 0,
+        "AA": 86,
+        "BB": 102,
+        "AB": 56,
+        "BA": 51,
+        "AB_both": 0
+      },
+      "recv_diff": {
+        "first_single": 0,
+        "AA": 86,
+        "BB": 102,
+        "AB": 56,
+        "BA": 51,
+        "AB_both": 0
+      },
+      "wait_min_max": {
+        "AA": [
+          1,
+          1
+        ],
+        "BB": [
+          1,
+          1
+        ],
+        "AB": [
+          2,
+          3
+        ],
+        "BA": [
+          6,
+          11
+        ]
+      }
+    },
+    "w0_both16": true,
+    "wa1": {
+      "pos": true,
+      "neg": true,
+      "band": 284,
+      "total": 7848
+    },
+    "wa2": {
+      "pos": true,
+      "neg": true,
+      "band": 285,
+      "total": 7852
+    },
+    "wb1": {
+      "pos": true,
+      "neg": true,
+      "band": 284,
+      "total": 7850
+    },
+    "wb2": {
+      "pos": true,
+      "neg": true,
+      "band": 284,
+      "total": 7850
+    },
+    "gate2_pass": true,
+    "sha256": "6cfbfdcc20eeb21b37ecf889acdedfe236c42beef520b787deeb37c97608f870"
+  },
+  {
+    "variant": "E2",
+    "seed": "I-11-0",
+    "end": 2048,
+    "completed": true,
+    "peak": 34,
+    "peak_a": 18,
+    "peak_b": 18,
+    "repeat": [
+      164,
+      434
+    ],
+    "period": 270,
+    "short_period": false,
+    "ring_a_period": {
+      "first_repeat": [
+        164,
+        434
+      ],
+      "period": 270,
+      "proven": true
+    },
+    "ring_b_period": {
+      "first_repeat": [
+        160,
+        430
+      ],
+      "period": 270,
+      "proven": true
+    },
+    "first_meltdown": null,
+    "transfers": {
+      "counts": {
+        "first_single": 1,
+        "AA": 224,
+        "BB": 226,
+        "AB": 114,
+        "BA": 114,
+        "AB_both": 1
+      },
+      "field_changed": {
+        "first_single": 0,
+        "AA": 131,
+        "BB": 134,
+        "AB": 32,
+        "BA": 33,
+        "AB_both": 0
+      },
+      "raw_send_diff": {
+        "first_single": 0,
+        "AA": 131,
+        "BB": 134,
+        "AB": 32,
+        "BA": 33,
+        "AB_both": 0
+      },
+      "recv_diff": {
+        "first_single": 0,
+        "AA": 131,
+        "BB": 134,
+        "AB": 32,
+        "BA": 33,
+        "AB_both": 0
+      },
+      "wait_min_max": {
+        "AA": [
+          1,
+          1
+        ],
+        "BB": [
+          1,
+          1
+        ],
+        "AB": [
+          2,
+          3
+        ],
+        "BA": [
+          6,
+          11
+        ]
+      }
+    },
+    "w0_both16": true,
+    "wa1": {
+      "pos": true,
+      "neg": true,
+      "band": 284,
+      "total": 7848
+    },
+    "wa2": {
+      "pos": true,
+      "neg": true,
+      "band": 285,
+      "total": 7852
+    },
+    "wb1": {
+      "pos": true,
+      "neg": true,
+      "band": 284,
+      "total": 7850
+    },
+    "wb2": {
+      "pos": true,
+      "neg": true,
+      "band": 284,
+      "total": 7850
+    },
+    "gate2_pass": true,
+    "sha256": "3b7a74bc08f853f14a79244a88d8be528193f17cc746b17a5af300d52f57df46"
+  },
+  {
+    "variant": "E2",
+    "seed": "I-11-1",
+    "end": 2048,
+    "completed": true,
+    "peak": 34,
+    "peak_a": 18,
+    "peak_b": 18,
+    "repeat": [
+      182,
+      452
+    ],
+    "period": 270,
+    "short_period": false,
+    "ring_a_period": {
+      "first_repeat": [
+        213,
+        357
+      ],
+      "period": 270,
+      "proven": true
+    },
+    "ring_b_period": {
+      "first_repeat": [
+        218,
+        344
+      ],
+      "period": 270,
+      "proven": true
+    },
+    "first_meltdown": null,
+    "transfers": {
+      "counts": {
+        "first_single": 1,
+        "AA": 224,
+        "BB": 226,
+        "AB": 114,
+        "BA": 114,
+        "AB_both": 1
+      },
+      "field_changed": {
+        "first_single": 0,
+        "AA": 108,
+        "BB": 100,
+        "AB": 32,
+        "BA": 32,
+        "AB_both": 0
+      },
+      "raw_send_diff": {
+        "first_single": 0,
+        "AA": 108,
+        "BB": 100,
+        "AB": 32,
+        "BA": 32,
+        "AB_both": 0
+      },
+      "recv_diff": {
+        "first_single": 0,
+        "AA": 108,
+        "BB": 100,
+        "AB": 32,
+        "BA": 32,
+        "AB_both": 0
+      },
+      "wait_min_max": {
+        "AA": [
+          1,
+          1
+        ],
+        "BB": [
+          1,
+          1
+        ],
+        "AB": [
+          2,
+          3
+        ],
+        "BA": [
+          6,
+          11
+        ]
+      }
+    },
+    "w0_both16": true,
+    "wa1": {
+      "pos": true,
+      "neg": true,
+      "band": 284,
+      "total": 7848
+    },
+    "wa2": {
+      "pos": true,
+      "neg": true,
+      "band": 285,
+      "total": 7852
+    },
+    "wb1": {
+      "pos": true,
+      "neg": true,
+      "band": 284,
+      "total": 7850
+    },
+    "wb2": {
+      "pos": true,
+      "neg": true,
+      "band": 284,
+      "total": 7850
+    },
+    "gate2_pass": true,
+    "sha256": "e3b15d5cd70658b2b717ef497c4290e6dee4af023d3a1e7bd36705fe52cf8764"
+  },
+  {
+    "variant": "E2",
+    "seed": "II-00-0",
+    "end": 2048,
+    "completed": true,
+    "peak": 36,
+    "peak_a": 18,
+    "peak_b": 20,
+    "repeat": null,
+    "period": null,
+    "short_period": false,
+    "ring_a_period": {
+      "first_repeat": [
+        74,
+        218
+      ],
+      "period": 144,
+      "proven": false
+    },
+    "ring_b_period": {
+      "first_repeat": [
+        421,
+        1249
+      ],
+      "period": null,
+      "proven": false
+    },
+    "first_meltdown": null,
+    "transfers": {
+      "counts": {
+        "first_single": 1,
+        "AA": 334,
+        "BB": 5,
+        "AB": 5,
+        "BA": 5,
+        "AB_both": 1
+      },
+      "field_changed": {
+        "first_single": 0,
+        "AA": 110,
+        "BB": 1,
+        "AB": 4,
+        "BA": 4,
+        "AB_both": 0
+      },
+      "raw_send_diff": {
+        "first_single": 0,
+        "AA": 110,
+        "BB": 1,
+        "AB": 4,
+        "BA": 4,
+        "AB_both": 0
+      },
+      "recv_diff": {
+        "first_single": 0,
+        "AA": 110,
+        "BB": 1,
+        "AB": 4,
+        "BA": 4,
+        "AB_both": 0
+      },
+      "wait_min_max": {
+        "AA": [
+          1,
+          16
+        ],
+        "BB": [
+          1,
+          1
+        ],
+        "AB": [
+          3,
+          4
+        ],
+        "BA": [
+          5,
+          12
+        ]
+      }
+    },
+    "w0_both16": true,
+    "wa1": {
+      "pos": true,
+      "neg": true,
+      "band": 284,
+      "total": 7848
+    },
+    "wa2": {
+      "pos": true,
+      "neg": true,
+      "band": 285,
+      "total": 7852
+    },
+    "wb1": {
+      "pos": true,
+      "neg": true,
+      "band": 512,
+      "total": 8874
+    },
+    "wb2": {
+      "pos": true,
+      "neg": true,
+      "band": 512,
+      "total": 8874
+    },
+    "gate2_pass": true,
+    "sha256": "eb881fc9013a89a6d9ade3ec66b361e8ed077e203e4f190306d78afbc855d9f6"
+  },
+  {
+    "variant": "E2",
+    "seed": "II-00-1",
+    "end": 2048,
+    "completed": true,
+    "peak": 36,
+    "peak_a": 18,
+    "peak_b": 20,
+    "repeat": [
+      385,
+      1393
+    ],
+    "period": 1008,
+    "short_period": false,
+    "ring_a_period": {
+      "first_repeat": [
+        200,
+        344
+      ],
+      "period": 144,
+      "proven": true
+    },
+    "ring_b_period": {
+      "first_repeat": [
+        385,
+        637
+      ],
+      "period": 252,
+      "proven": true
+    },
+    "first_meltdown": null,
+    "transfers": {
+      "counts": {
+        "first_single": 1,
+        "AA": 334,
+        "BB": 5,
+        "AB": 5,
+        "BA": 5,
+        "AB_both": 1
+      },
+      "field_changed": {
+        "first_single": 0,
+        "AA": 197,
+        "BB": 3,
+        "AB": 3,
+        "BA": 5,
+        "AB_both": 0
+      },
+      "raw_send_diff": {
+        "first_single": 0,
+        "AA": 197,
+        "BB": 3,
+        "AB": 3,
+        "BA": 5,
+        "AB_both": 0
+      },
+      "recv_diff": {
+        "first_single": 0,
+        "AA": 197,
+        "BB": 3,
+        "AB": 3,
+        "BA": 5,
+        "AB_both": 0
+      },
+      "wait_min_max": {
+        "AA": [
+          1,
+          16
+        ],
+        "BB": [
+          1,
+          1
+        ],
+        "AB": [
+          3,
+          4
+        ],
+        "BA": [
+          5,
+          12
+        ]
+      }
+    },
+    "w0_both16": true,
+    "wa1": {
+      "pos": true,
+      "neg": true,
+      "band": 284,
+      "total": 7848
+    },
+    "wa2": {
+      "pos": true,
+      "neg": true,
+      "band": 285,
+      "total": 7852
+    },
+    "wb1": {
+      "pos": true,
+      "neg": true,
+      "band": 512,
+      "total": 8874
+    },
+    "wb2": {
+      "pos": true,
+      "neg": true,
+      "band": 512,
+      "total": 8874
+    },
+    "gate2_pass": true,
+    "sha256": "04ddff713c4a7d15c337e090f4b69f3394068beebb5be480ba8aa84b3b1d857a"
+  },
+  {
+    "variant": "E2",
+    "seed": "II-01-0",
+    "end": 2048,
+    "completed": true,
+    "peak": 36,
+    "peak_a": 18,
+    "peak_b": 20,
+    "repeat": null,
+    "period": null,
+    "short_period": false,
+    "ring_a_period": {
+      "first_repeat": [
+        74,
+        218
+      ],
+      "period": 144,
+      "proven": false
+    },
+    "ring_b_period": {
+      "first_repeat": [
+        79,
+        835
+      ],
+      "period": null,
+      "proven": false
+    },
+    "first_meltdown": null,
+    "transfers": {
+      "counts": {
+        "first_single": 1,
+        "AA": 334,
+        "BB": 5,
+        "AB": 5,
+        "BA": 5,
+        "AB_both": 1
+      },
+      "field_changed": {
+        "first_single": 0,
+        "AA": 168,
+        "BB": 2,
+        "AB": 2,
+        "BA": 4,
+        "AB_both": 0
+      },
+      "raw_send_diff": {
+        "first_single": 0,
+        "AA": 168,
+        "BB": 2,
+        "AB": 2,
+        "BA": 4,
+        "AB_both": 0
+      },
+      "recv_diff": {
+        "first_single": 0,
+        "AA": 168,
+        "BB": 2,
+        "AB": 2,
+        "BA": 4,
+        "AB_both": 0
+      },
+      "wait_min_max": {
+        "AA": [
+          1,
+          16
+        ],
+        "BB": [
+          1,
+          1
+        ],
+        "AB": [
+          3,
+          4
+        ],
+        "BA": [
+          5,
+          12
+        ]
+      }
+    },
+    "w0_both16": true,
+    "wa1": {
+      "pos": true,
+      "neg": true,
+      "band": 284,
+      "total": 7848
+    },
+    "wa2": {
+      "pos": true,
+      "neg": true,
+      "band": 285,
+      "total": 7852
+    },
+    "wb1": {
+      "pos": true,
+      "neg": true,
+      "band": 512,
+      "total": 8874
+    },
+    "wb2": {
+      "pos": true,
+      "neg": true,
+      "band": 512,
+      "total": 8874
+    },
+    "gate2_pass": true,
+    "sha256": "1028e51423a06b7329369c2a43977735b799e86faf63a89af5187fb23c191bc3"
+  },
+  {
+    "variant": "E2",
+    "seed": "II-01-1",
+    "end": 2048,
+    "completed": true,
+    "peak": 36,
+    "peak_a": 18,
+    "peak_b": 20,
+    "repeat": null,
+    "period": null,
+    "short_period": false,
+    "ring_a_period": {
+      "first_repeat": [
+        281,
+        803
+      ],
+      "period": null,
+      "proven": false
+    },
+    "ring_b_period": {
+      "first_repeat": [
+        979,
+        1231
+      ],
+      "period": 252,
+      "proven": false
+    },
+    "first_meltdown": null,
+    "transfers": {
+      "counts": {
+        "first_single": 1,
+        "AA": 334,
+        "BB": 5,
+        "AB": 5,
+        "BA": 5,
+        "AB_both": 1
+      },
+      "field_changed": {
+        "first_single": 0,
+        "AA": 141,
+        "BB": 2,
+        "AB": 4,
+        "BA": 4,
+        "AB_both": 0
+      },
+      "raw_send_diff": {
+        "first_single": 0,
+        "AA": 141,
+        "BB": 2,
+        "AB": 4,
+        "BA": 4,
+        "AB_both": 0
+      },
+      "recv_diff": {
+        "first_single": 0,
+        "AA": 141,
+        "BB": 2,
+        "AB": 4,
+        "BA": 4,
+        "AB_both": 0
+      },
+      "wait_min_max": {
+        "AA": [
+          1,
+          16
+        ],
+        "BB": [
+          1,
+          1
+        ],
+        "AB": [
+          3,
+          4
+        ],
+        "BA": [
+          5,
+          12
+        ]
+      }
+    },
+    "w0_both16": true,
+    "wa1": {
+      "pos": true,
+      "neg": true,
+      "band": 284,
+      "total": 7848
+    },
+    "wa2": {
+      "pos": true,
+      "neg": true,
+      "band": 285,
+      "total": 7852
+    },
+    "wb1": {
+      "pos": true,
+      "neg": true,
+      "band": 512,
+      "total": 8874
+    },
+    "wb2": {
+      "pos": true,
+      "neg": true,
+      "band": 512,
+      "total": 8874
+    },
+    "gate2_pass": true,
+    "sha256": "c0215c87bf6faca24bb9c9e4fa5a169ffa5e08f9b228c88a00c7cf8fb9b32eee"
+  },
+  {
+    "variant": "E2",
+    "seed": "II-10-0",
+    "end": 2048,
+    "completed": true,
+    "peak": 36,
+    "peak_a": 18,
+    "peak_b": 20,
+    "repeat": [
+      709,
+      1717
+    ],
+    "period": 1008,
+    "short_period": false,
+    "ring_a_period": {
+      "first_repeat": [
+        182,
+        326
+      ],
+      "period": 144,
+      "proven": true
+    },
+    "ring_b_period": {
+      "first_repeat": [
+        709,
+        961
+      ],
+      "period": 252,
+      "proven": true
+    },
+    "first_meltdown": null,
+    "transfers": {
+      "counts": {
+        "first_single": 1,
+        "AA": 334,
+        "BB": 5,
+        "AB": 5,
+        "BA": 5,
+        "AB_both": 1
+      },
+      "field_changed": {
+        "first_single": 0,
+        "AA": 171,
+        "BB": 1,
+        "AB": 1,
+        "BA": 3,
+        "AB_both": 0
+      },
+      "raw_send_diff": {
+        "first_single": 0,
+        "AA": 171,
+        "BB": 1,
+        "AB": 1,
+        "BA": 3,
+        "AB_both": 0
+      },
+      "recv_diff": {
+        "first_single": 0,
+        "AA": 171,
+        "BB": 1,
+        "AB": 1,
+        "BA": 3,
+        "AB_both": 0
+      },
+      "wait_min_max": {
+        "AA": [
+          1,
+          16
+        ],
+        "BB": [
+          1,
+          1
+        ],
+        "AB": [
+          3,
+          4
+        ],
+        "BA": [
+          5,
+          12
+        ]
+      }
+    },
+    "w0_both16": true,
+    "wa1": {
+      "pos": true,
+      "neg": true,
+      "band": 284,
+      "total": 7848
+    },
+    "wa2": {
+      "pos": true,
+      "neg": true,
+      "band": 285,
+      "total": 7852
+    },
+    "wb1": {
+      "pos": true,
+      "neg": true,
+      "band": 512,
+      "total": 8874
+    },
+    "wb2": {
+      "pos": true,
+      "neg": true,
+      "band": 512,
+      "total": 8874
+    },
+    "gate2_pass": true,
+    "sha256": "0a7e7f25cdeaaae6fd5760fb3c98e3e87bb7b2e26f205d9b7b125a8b602865c8"
+  },
+  {
+    "variant": "E2",
+    "seed": "II-10-1",
+    "end": 2048,
+    "completed": true,
+    "peak": 36,
+    "peak_a": 18,
+    "peak_b": 20,
+    "repeat": [
+      236,
+      1244
+    ],
+    "period": 1008,
+    "short_period": false,
+    "ring_a_period": {
+      "first_repeat": [
+        236,
+        380
+      ],
+      "period": 144,
+      "proven": true
+    },
+    "ring_b_period": {
+      "first_repeat": [
+        66,
+        318
+      ],
+      "period": 252,
+      "proven": true
+    },
+    "first_meltdown": null,
+    "transfers": {
+      "counts": {
+        "first_single": 1,
+        "AA": 334,
+        "BB": 5,
+        "AB": 5,
+        "BA": 5,
+        "AB_both": 1
+      },
+      "field_changed": {
+        "first_single": 0,
+        "AA": 143,
+        "BB": 2,
+        "AB": 3,
+        "BA": 1,
+        "AB_both": 0
+      },
+      "raw_send_diff": {
+        "first_single": 0,
+        "AA": 143,
+        "BB": 2,
+        "AB": 3,
+        "BA": 1,
+        "AB_both": 0
+      },
+      "recv_diff": {
+        "first_single": 0,
+        "AA": 143,
+        "BB": 2,
+        "AB": 3,
+        "BA": 1,
+        "AB_both": 0
+      },
+      "wait_min_max": {
+        "AA": [
+          1,
+          16
+        ],
+        "BB": [
+          1,
+          1
+        ],
+        "AB": [
+          3,
+          4
+        ],
+        "BA": [
+          5,
+          12
+        ]
+      }
+    },
+    "w0_both16": true,
+    "wa1": {
+      "pos": true,
+      "neg": true,
+      "band": 284,
+      "total": 7848
+    },
+    "wa2": {
+      "pos": true,
+      "neg": true,
+      "band": 285,
+      "total": 7852
+    },
+    "wb1": {
+      "pos": true,
+      "neg": true,
+      "band": 512,
+      "total": 8874
+    },
+    "wb2": {
+      "pos": true,
+      "neg": true,
+      "band": 512,
+      "total": 8874
+    },
+    "gate2_pass": true,
+    "sha256": "c605bd409c810067b9abda844aa8099bbb50a415007efce121dc138104281947"
+  },
+  {
+    "variant": "E2",
+    "seed": "II-11-0",
+    "end": 2048,
+    "completed": true,
+    "peak": 36,
+    "peak_a": 18,
+    "peak_b": 20,
+    "repeat": [
+      290,
+      1298
+    ],
+    "period": 1008,
+    "short_period": false,
+    "ring_a_period": {
+      "first_repeat": [
+        290,
+        434
+      ],
+      "period": 144,
+      "proven": true
+    },
+    "ring_b_period": {
+      "first_repeat": [
+        66,
+        318
+      ],
+      "period": 252,
+      "proven": true
+    },
+    "first_meltdown": null,
+    "transfers": {
+      "counts": {
+        "first_single": 1,
+        "AA": 334,
+        "BB": 5,
+        "AB": 5,
+        "BA": 5,
+        "AB_both": 1
+      },
+      "field_changed": {
+        "first_single": 0,
+        "AA": 196,
+        "BB": 2,
+        "AB": 2,
+        "BA": 1,
+        "AB_both": 0
+      },
+      "raw_send_diff": {
+        "first_single": 0,
+        "AA": 196,
+        "BB": 2,
+        "AB": 2,
+        "BA": 1,
+        "AB_both": 0
+      },
+      "recv_diff": {
+        "first_single": 0,
+        "AA": 196,
+        "BB": 2,
+        "AB": 2,
+        "BA": 1,
+        "AB_both": 0
+      },
+      "wait_min_max": {
+        "AA": [
+          1,
+          16
+        ],
+        "BB": [
+          1,
+          1
+        ],
+        "AB": [
+          3,
+          4
+        ],
+        "BA": [
+          5,
+          12
+        ]
+      }
+    },
+    "w0_both16": true,
+    "wa1": {
+      "pos": true,
+      "neg": true,
+      "band": 284,
+      "total": 7848
+    },
+    "wa2": {
+      "pos": true,
+      "neg": true,
+      "band": 285,
+      "total": 7852
+    },
+    "wb1": {
+      "pos": true,
+      "neg": true,
+      "band": 512,
+      "total": 8874
+    },
+    "wb2": {
+      "pos": true,
+      "neg": true,
+      "band": 512,
+      "total": 8874
+    },
+    "gate2_pass": true,
+    "sha256": "80642e68b4c38cf4019f99f2ad695fe47069c5916a540efc8c470315b98f2595"
+  },
+  {
+    "variant": "E2",
+    "seed": "II-11-1",
+    "end": 2048,
+    "completed": true,
+    "peak": 36,
+    "peak_a": 18,
+    "peak_b": 20,
+    "repeat": [
+      457,
+      1465
+    ],
+    "period": 1008,
+    "short_period": false,
+    "ring_a_period": {
+      "first_repeat": [
+        362,
+        506
+      ],
+      "period": 144,
+      "proven": true
+    },
+    "ring_b_period": {
+      "first_repeat": [
+        457,
+        709
+      ],
+      "period": 252,
+      "proven": true
+    },
+    "first_meltdown": null,
+    "transfers": {
+      "counts": {
+        "first_single": 1,
+        "AA": 334,
+        "BB": 5,
+        "AB": 5,
+        "BA": 5,
+        "AB_both": 1
+      },
+      "field_changed": {
+        "first_single": 0,
+        "AA": 146,
+        "BB": 3,
+        "AB": 2,
+        "BA": 3,
+        "AB_both": 0
+      },
+      "raw_send_diff": {
+        "first_single": 0,
+        "AA": 146,
+        "BB": 3,
+        "AB": 2,
+        "BA": 3,
+        "AB_both": 0
+      },
+      "recv_diff": {
+        "first_single": 0,
+        "AA": 146,
+        "BB": 3,
+        "AB": 2,
+        "BA": 3,
+        "AB_both": 0
+      },
+      "wait_min_max": {
+        "AA": [
+          1,
+          16
+        ],
+        "BB": [
+          1,
+          1
+        ],
+        "AB": [
+          3,
+          4
+        ],
+        "BA": [
+          5,
+          12
+        ]
+      }
+    },
+    "w0_both16": true,
+    "wa1": {
+      "pos": true,
+      "neg": true,
+      "band": 284,
+      "total": 7848
+    },
+    "wa2": {
+      "pos": true,
+      "neg": true,
+      "band": 285,
+      "total": 7852
+    },
+    "wb1": {
+      "pos": true,
+      "neg": true,
+      "band": 512,
+      "total": 8874
+    },
+    "wb2": {
+      "pos": true,
+      "neg": true,
+      "band": 512,
+      "total": 8874
+    },
+    "gate2_pass": true,
+    "sha256": "d0bd372ef5d3beb245e1278ca08d205c4eb39bcc76e06796a714d58b18bada4f"
+  },
+  {
+    "variant": "E2-M",
+    "seed": "I-00-0",
+    "end": 2048,
+    "completed": true,
+    "peak": 34,
+    "peak_a": 18,
+    "peak_b": 18,
+    "repeat": null,
+    "period": null,
+    "short_period": false,
+    "ring_a_period": {
+      "first_repeat": [
+        303,
+        429
+      ],
+      "period": null,
+      "proven": false
+    },
+    "ring_b_period": {
+      "first_repeat": [
+        434,
+        560
+      ],
+      "period": null,
+      "proven": false
+    },
+    "first_meltdown": null,
+    "transfers": {
+      "counts": {
+        "first_single": 1,
+        "AA": 224,
+        "BB": 226,
+        "AB": 114,
+        "BA": 114,
+        "AB_both": 1
+      },
+      "field_changed": {
+        "first_single": 0,
+        "AA": 122,
+        "BB": 120,
+        "AB": 61,
+        "BA": 53,
+        "AB_both": 0
+      },
+      "raw_send_diff": {
+        "first_single": 0,
+        "AA": 122,
+        "BB": 120,
+        "AB": 61,
+        "BA": 53,
+        "AB_both": 0
+      },
+      "recv_diff": {
+        "first_single": 1,
+        "AA": 122,
+        "BB": 106,
+        "AB": 53,
+        "BA": 53,
+        "AB_both": 1
+      },
+      "wait_min_max": {
+        "AA": [
+          1,
+          1
+        ],
+        "BB": [
+          1,
+          1
+        ],
+        "AB": [
+          2,
+          3
+        ],
+        "BA": [
+          6,
+          11
+        ]
+      }
+    },
+    "w0_both16": true,
+    "wa1": {
+      "pos": true,
+      "neg": true,
+      "band": 284,
+      "total": 7848
+    },
+    "wa2": {
+      "pos": true,
+      "neg": true,
+      "band": 285,
+      "total": 7852
+    },
+    "wb1": {
+      "pos": true,
+      "neg": true,
+      "band": 284,
+      "total": 7850
+    },
+    "wb2": {
+      "pos": true,
+      "neg": true,
+      "band": 284,
+      "total": 7850
+    },
+    "gate2_pass": true,
+    "sha256": "1bb05fba5c789ad9af1bf6acf3602e81a582b72dad94941f0eff54988d8fec0a"
+  },
+  {
+    "variant": "E2-M",
+    "seed": "I-00-1",
+    "end": 2048,
+    "completed": true,
+    "peak": 34,
+    "peak_a": 18,
+    "peak_b": 18,
+    "repeat": null,
+    "period": null,
+    "short_period": false,
+    "ring_a_period": {
+      "first_repeat": [
+        245,
+        389
+      ],
+      "period": null,
+      "proven": false
+    },
+    "ring_b_period": {
+      "first_repeat": [
+        718,
+        880
+      ],
+      "period": null,
+      "proven": false
+    },
+    "first_meltdown": null,
+    "transfers": {
+      "counts": {
+        "first_single": 1,
+        "AA": 224,
+        "BB": 226,
+        "AB": 114,
+        "BA": 114,
+        "AB_both": 1
+      },
+      "field_changed": {
+        "first_single": 0,
+        "AA": 131,
+        "BB": 116,
+        "AB": 75,
+        "BA": 58,
+        "AB_both": 0
+      },
+      "raw_send_diff": {
+        "first_single": 0,
+        "AA": 131,
+        "BB": 116,
+        "AB": 75,
+        "BA": 58,
+        "AB_both": 0
+      },
+      "recv_diff": {
+        "first_single": 1,
+        "AA": 131,
+        "BB": 110,
+        "AB": 39,
+        "BA": 58,
+        "AB_both": 1
+      },
+      "wait_min_max": {
+        "AA": [
+          1,
+          1
+        ],
+        "BB": [
+          1,
+          1
+        ],
+        "AB": [
+          2,
+          3
+        ],
+        "BA": [
+          6,
+          11
+        ]
+      }
+    },
+    "w0_both16": true,
+    "wa1": {
+      "pos": true,
+      "neg": true,
+      "band": 284,
+      "total": 7848
+    },
+    "wa2": {
+      "pos": true,
+      "neg": true,
+      "band": 285,
+      "total": 7852
+    },
+    "wb1": {
+      "pos": true,
+      "neg": true,
+      "band": 284,
+      "total": 7850
+    },
+    "wb2": {
+      "pos": true,
+      "neg": true,
+      "band": 284,
+      "total": 7850
+    },
+    "gate2_pass": true,
+    "sha256": "15de267b670501dee4ed5684f33eb19a2e0aa5776bf118acaa5bb236aa4166d5"
+  },
+  {
+    "variant": "E2-M",
+    "seed": "I-01-0",
+    "end": 2048,
+    "completed": true,
+    "peak": 34,
+    "peak_a": 18,
+    "peak_b": 18,
+    "repeat": null,
+    "period": null,
+    "short_period": false,
+    "ring_a_period": {
+      "first_repeat": [
+        389,
+        479
+      ],
+      "period": null,
+      "proven": false
+    },
+    "ring_b_period": {
+      "first_repeat": [
+        380,
+        650
+      ],
+      "period": null,
+      "proven": false
+    },
+    "first_meltdown": null,
+    "transfers": {
+      "counts": {
+        "first_single": 1,
+        "AA": 224,
+        "BB": 226,
+        "AB": 114,
+        "BA": 114,
+        "AB_both": 1
+      },
+      "field_changed": {
+        "first_single": 0,
+        "AA": 127,
+        "BB": 112,
+        "AB": 63,
+        "BA": 48,
+        "AB_both": 0
+      },
+      "raw_send_diff": {
+        "first_single": 0,
+        "AA": 127,
+        "BB": 112,
+        "AB": 63,
+        "BA": 48,
+        "AB_both": 0
+      },
+      "recv_diff": {
+        "first_single": 1,
+        "AA": 127,
+        "BB": 114,
+        "AB": 51,
+        "BA": 48,
+        "AB_both": 1
+      },
+      "wait_min_max": {
+        "AA": [
+          1,
+          1
+        ],
+        "BB": [
+          1,
+          1
+        ],
+        "AB": [
+          2,
+          3
+        ],
+        "BA": [
+          6,
+          11
+        ]
+      }
+    },
+    "w0_both16": true,
+    "wa1": {
+      "pos": true,
+      "neg": true,
+      "band": 284,
+      "total": 7848
+    },
+    "wa2": {
+      "pos": true,
+      "neg": true,
+      "band": 285,
+      "total": 7852
+    },
+    "wb1": {
+      "pos": true,
+      "neg": true,
+      "band": 284,
+      "total": 7850
+    },
+    "wb2": {
+      "pos": true,
+      "neg": true,
+      "band": 284,
+      "total": 7850
+    },
+    "gate2_pass": true,
+    "sha256": "a4e1c9b09ef6a1166e22c853f172d3a4d1a19ba4267f08e74903389bbb17ee00"
+  },
+  {
+    "variant": "E2-M",
+    "seed": "I-01-1",
+    "end": 2048,
+    "completed": true,
+    "peak": 34,
+    "peak_a": 18,
+    "peak_b": 18,
+    "repeat": null,
+    "period": null,
+    "short_period": false,
+    "ring_a_period": {
+      "first_repeat": [
+        627,
+        807
+      ],
+      "period": null,
+      "proven": false
+    },
+    "ring_b_period": {
+      "first_repeat": [
+        236,
+        632
+      ],
+      "period": null,
+      "proven": false
+    },
+    "first_meltdown": null,
+    "transfers": {
+      "counts": {
+        "first_single": 1,
+        "AA": 224,
+        "BB": 226,
+        "AB": 114,
+        "BA": 114,
+        "AB_both": 1
+      },
+      "field_changed": {
+        "first_single": 0,
+        "AA": 108,
+        "BB": 127,
+        "AB": 57,
+        "BA": 61,
+        "AB_both": 0
+      },
+      "raw_send_diff": {
+        "first_single": 0,
+        "AA": 108,
+        "BB": 127,
+        "AB": 57,
+        "BA": 61,
+        "AB_both": 0
+      },
+      "recv_diff": {
+        "first_single": 1,
+        "AA": 108,
+        "BB": 99,
+        "AB": 57,
+        "BA": 61,
+        "AB_both": 1
+      },
+      "wait_min_max": {
+        "AA": [
+          1,
+          1
+        ],
+        "BB": [
+          1,
+          1
+        ],
+        "AB": [
+          2,
+          3
+        ],
+        "BA": [
+          6,
+          11
+        ]
+      }
+    },
+    "w0_both16": true,
+    "wa1": {
+      "pos": true,
+      "neg": true,
+      "band": 284,
+      "total": 7848
+    },
+    "wa2": {
+      "pos": true,
+      "neg": true,
+      "band": 285,
+      "total": 7852
+    },
+    "wb1": {
+      "pos": true,
+      "neg": true,
+      "band": 284,
+      "total": 7850
+    },
+    "wb2": {
+      "pos": true,
+      "neg": true,
+      "band": 284,
+      "total": 7850
+    },
+    "gate2_pass": true,
+    "sha256": "7ee0f1c15d73a558d2d476608e90d14fc315db814007bc071a91a7fcc3682d0c"
+  },
+  {
+    "variant": "E2-M",
+    "seed": "I-10-0",
+    "end": 2048,
+    "completed": true,
+    "peak": 34,
+    "peak_a": 18,
+    "peak_b": 18,
+    "repeat": null,
+    "period": null,
+    "short_period": false,
+    "ring_a_period": {
+      "first_repeat": [
+        717,
+        753
+      ],
+      "period": null,
+      "proven": false
+    },
+    "ring_b_period": {
+      "first_repeat": [
+        1060,
+        1420
+      ],
+      "period": null,
+      "proven": false
+    },
+    "first_meltdown": null,
+    "transfers": {
+      "counts": {
+        "first_single": 1,
+        "AA": 224,
+        "BB": 226,
+        "AB": 114,
+        "BA": 114,
+        "AB_both": 1
+      },
+      "field_changed": {
+        "first_single": 0,
+        "AA": 97,
+        "BB": 124,
+        "AB": 47,
+        "BA": 52,
+        "AB_both": 0
+      },
+      "raw_send_diff": {
+        "first_single": 0,
+        "AA": 97,
+        "BB": 124,
+        "AB": 47,
+        "BA": 52,
+        "AB_both": 0
+      },
+      "recv_diff": {
+        "first_single": 1,
+        "AA": 97,
+        "BB": 102,
+        "AB": 67,
+        "BA": 52,
+        "AB_both": 1
+      },
+      "wait_min_max": {
+        "AA": [
+          1,
+          1
+        ],
+        "BB": [
+          1,
+          1
+        ],
+        "AB": [
+          2,
+          3
+        ],
+        "BA": [
+          6,
+          11
+        ]
+      }
+    },
+    "w0_both16": true,
+    "wa1": {
+      "pos": true,
+      "neg": true,
+      "band": 284,
+      "total": 7848
+    },
+    "wa2": {
+      "pos": true,
+      "neg": true,
+      "band": 285,
+      "total": 7852
+    },
+    "wb1": {
+      "pos": true,
+      "neg": true,
+      "band": 284,
+      "total": 7850
+    },
+    "wb2": {
+      "pos": true,
+      "neg": true,
+      "band": 284,
+      "total": 7850
+    },
+    "gate2_pass": true,
+    "sha256": "19dd6f176ca3608185daeaca14f2e56374707c20fba95a8775aecca76060948d"
+  },
+  {
+    "variant": "E2-M",
+    "seed": "I-10-1",
+    "end": 2048,
+    "completed": true,
+    "peak": 34,
+    "peak_a": 18,
+    "peak_b": 18,
+    "repeat": null,
+    "period": null,
+    "short_period": false,
+    "ring_a_period": {
+      "first_repeat": [
+        191,
+        551
+      ],
+      "period": null,
+      "proven": false
+    },
+    "ring_b_period": {
+      "first_repeat": [
+        524,
+        650
+      ],
+      "period": null,
+      "proven": false
+    },
+    "first_meltdown": null,
+    "transfers": {
+      "counts": {
+        "first_single": 1,
+        "AA": 224,
+        "BB": 226,
+        "AB": 114,
+        "BA": 114,
+        "AB_both": 1
+      },
+      "field_changed": {
+        "first_single": 0,
+        "AA": 134,
+        "BB": 117,
+        "AB": 71,
+        "BA": 46,
+        "AB_both": 0
+      },
+      "raw_send_diff": {
+        "first_single": 0,
+        "AA": 134,
+        "BB": 117,
+        "AB": 71,
+        "BA": 46,
+        "AB_both": 0
+      },
+      "recv_diff": {
+        "first_single": 1,
+        "AA": 134,
+        "BB": 109,
+        "AB": 43,
+        "BA": 46,
+        "AB_both": 1
+      },
+      "wait_min_max": {
+        "AA": [
+          1,
+          1
+        ],
+        "BB": [
+          1,
+          1
+        ],
+        "AB": [
+          2,
+          3
+        ],
+        "BA": [
+          6,
+          11
+        ]
+      }
+    },
+    "w0_both16": true,
+    "wa1": {
+      "pos": true,
+      "neg": true,
+      "band": 284,
+      "total": 7848
+    },
+    "wa2": {
+      "pos": true,
+      "neg": true,
+      "band": 285,
+      "total": 7852
+    },
+    "wb1": {
+      "pos": true,
+      "neg": true,
+      "band": 284,
+      "total": 7850
+    },
+    "wb2": {
+      "pos": true,
+      "neg": true,
+      "band": 284,
+      "total": 7850
+    },
+    "gate2_pass": true,
+    "sha256": "93ed7ad3a5cba1a399c9833c0a9a9d32633a97cca46ab2a3f4a5e8a94389dd91"
+  },
+  {
+    "variant": "E2-M",
+    "seed": "I-11-0",
+    "end": 2048,
+    "completed": true,
+    "peak": 34,
+    "peak_a": 18,
+    "peak_b": 18,
+    "repeat": null,
+    "period": null,
+    "short_period": false,
+    "ring_a_period": {
+      "first_repeat": [
+        195,
+        285
+      ],
+      "period": null,
+      "proven": false
+    },
+    "ring_b_period": {
+      "first_repeat": [
+        182,
+        308
+      ],
+      "period": null,
+      "proven": false
+    },
+    "first_meltdown": null,
+    "transfers": {
+      "counts": {
+        "first_single": 1,
+        "AA": 224,
+        "BB": 226,
+        "AB": 114,
+        "BA": 114,
+        "AB_both": 1
+      },
+      "field_changed": {
+        "first_single": 0,
+        "AA": 118,
+        "BB": 119,
+        "AB": 60,
+        "BA": 58,
+        "AB_both": 0
+      },
+      "raw_send_diff": {
+        "first_single": 0,
+        "AA": 118,
+        "BB": 119,
+        "AB": 60,
+        "BA": 58,
+        "AB_both": 0
+      },
+      "recv_diff": {
+        "first_single": 1,
+        "AA": 118,
+        "BB": 107,
+        "AB": 54,
+        "BA": 58,
+        "AB_both": 1
+      },
+      "wait_min_max": {
+        "AA": [
+          1,
+          1
+        ],
+        "BB": [
+          1,
+          1
+        ],
+        "AB": [
+          2,
+          3
+        ],
+        "BA": [
+          6,
+          11
+        ]
+      }
+    },
+    "w0_both16": true,
+    "wa1": {
+      "pos": true,
+      "neg": true,
+      "band": 284,
+      "total": 7848
+    },
+    "wa2": {
+      "pos": true,
+      "neg": true,
+      "band": 285,
+      "total": 7852
+    },
+    "wb1": {
+      "pos": true,
+      "neg": true,
+      "band": 284,
+      "total": 7850
+    },
+    "wb2": {
+      "pos": true,
+      "neg": true,
+      "band": 284,
+      "total": 7850
+    },
+    "gate2_pass": true,
+    "sha256": "f85f6402bb0810bcd6e208beff3e1b00d42a77d4cb40fb98b1754e5a4a858e84"
+  },
+  {
+    "variant": "E2-M",
+    "seed": "I-11-1",
+    "end": 2048,
+    "completed": true,
+    "peak": 34,
+    "peak_a": 18,
+    "peak_b": 18,
+    "repeat": null,
+    "period": null,
+    "short_period": false,
+    "ring_a_period": {
+      "first_repeat": [
+        357,
+        519
+      ],
+      "period": null,
+      "proven": false
+    },
+    "ring_b_period": {
+      "first_repeat": [
+        556,
+        1546
+      ],
+      "period": null,
+      "proven": false
+    },
+    "first_meltdown": null,
+    "transfers": {
+      "counts": {
+        "first_single": 1,
+        "AA": 224,
+        "BB": 226,
+        "AB": 114,
+        "BA": 114,
+        "AB_both": 1
+      },
+      "field_changed": {
+        "first_single": 0,
+        "AA": 134,
+        "BB": 115,
+        "AB": 62,
+        "BA": 43,
+        "AB_both": 0
+      },
+      "raw_send_diff": {
+        "first_single": 0,
+        "AA": 134,
+        "BB": 115,
+        "AB": 62,
+        "BA": 43,
+        "AB_both": 0
+      },
+      "recv_diff": {
+        "first_single": 1,
+        "AA": 134,
+        "BB": 111,
+        "AB": 52,
+        "BA": 43,
+        "AB_both": 1
+      },
+      "wait_min_max": {
+        "AA": [
+          1,
+          1
+        ],
+        "BB": [
+          1,
+          1
+        ],
+        "AB": [
+          2,
+          3
+        ],
+        "BA": [
+          6,
+          11
+        ]
+      }
+    },
+    "w0_both16": true,
+    "wa1": {
+      "pos": true,
+      "neg": true,
+      "band": 284,
+      "total": 7848
+    },
+    "wa2": {
+      "pos": true,
+      "neg": true,
+      "band": 285,
+      "total": 7852
+    },
+    "wb1": {
+      "pos": true,
+      "neg": true,
+      "band": 284,
+      "total": 7850
+    },
+    "wb2": {
+      "pos": true,
+      "neg": true,
+      "band": 284,
+      "total": 7850
+    },
+    "gate2_pass": true,
+    "sha256": "538e6b5e12557e0da4b731634e04740988e44ce9eaae3cc39688236117445e00"
+  },
+  {
+    "variant": "E2-M",
+    "seed": "II-00-0",
+    "end": 2048,
+    "completed": true,
+    "peak": 36,
+    "peak_a": 18,
+    "peak_b": 20,
+    "repeat": null,
+    "period": null,
+    "short_period": false,
+    "ring_a_period": {
+      "first_repeat": [
+        65,
+        209
+      ],
+      "period": 144,
+      "proven": false
+    },
+    "ring_b_period": {
+      "first_repeat": [
+        241,
+        1069
+      ],
+      "period": null,
+      "proven": false
+    },
+    "first_meltdown": null,
+    "transfers": {
+      "counts": {
+        "first_single": 1,
+        "AA": 334,
+        "BB": 5,
+        "AB": 5,
+        "BA": 5,
+        "AB_both": 1
+      },
+      "field_changed": {
+        "first_single": 0,
+        "AA": 144,
+        "BB": 2,
+        "AB": 3,
+        "BA": 2,
+        "AB_both": 0
+      },
+      "raw_send_diff": {
+        "first_single": 0,
+        "AA": 144,
+        "BB": 2,
+        "AB": 3,
+        "BA": 2,
+        "AB_both": 0
+      },
+      "recv_diff": {
+        "first_single": 0,
+        "AA": 144,
+        "BB": 3,
+        "AB": 2,
+        "BA": 2,
+        "AB_both": 1
+      },
+      "wait_min_max": {
+        "AA": [
+          1,
+          16
+        ],
+        "BB": [
+          1,
+          1
+        ],
+        "AB": [
+          3,
+          4
+        ],
+        "BA": [
+          5,
+          12
+        ]
+      }
+    },
+    "w0_both16": true,
+    "wa1": {
+      "pos": true,
+      "neg": true,
+      "band": 284,
+      "total": 7848
+    },
+    "wa2": {
+      "pos": true,
+      "neg": true,
+      "band": 285,
+      "total": 7852
+    },
+    "wb1": {
+      "pos": true,
+      "neg": true,
+      "band": 512,
+      "total": 8874
+    },
+    "wb2": {
+      "pos": true,
+      "neg": true,
+      "band": 512,
+      "total": 8874
+    },
+    "gate2_pass": true,
+    "sha256": "80848510ee50d20e5c243100d2db47037e5108f56761a214aeffea02722aa509"
+  },
+  {
+    "variant": "E2-M",
+    "seed": "II-00-1",
+    "end": 2048,
+    "completed": true,
+    "peak": 36,
+    "peak_a": 18,
+    "peak_b": 20,
+    "repeat": null,
+    "period": null,
+    "short_period": false,
+    "ring_a_period": {
+      "first_repeat": [
+        200,
+        344
+      ],
+      "period": 144,
+      "proven": false
+    },
+    "ring_b_period": {
+      "first_repeat": [
+        250,
+        1006
+      ],
+      "period": null,
+      "proven": false
+    },
+    "first_meltdown": null,
+    "transfers": {
+      "counts": {
+        "first_single": 1,
+        "AA": 334,
+        "BB": 5,
+        "AB": 5,
+        "BA": 5,
+        "AB_both": 1
+      },
+      "field_changed": {
+        "first_single": 0,
+        "AA": 223,
+        "BB": 3,
+        "AB": 3,
+        "BA": 1,
+        "AB_both": 0
+      },
+      "raw_send_diff": {
+        "first_single": 0,
+        "AA": 223,
+        "BB": 3,
+        "AB": 3,
+        "BA": 1,
+        "AB_both": 0
+      },
+      "recv_diff": {
+        "first_single": 0,
+        "AA": 223,
+        "BB": 2,
+        "AB": 2,
+        "BA": 1,
+        "AB_both": 1
+      },
+      "wait_min_max": {
+        "AA": [
+          1,
+          16
+        ],
+        "BB": [
+          1,
+          1
+        ],
+        "AB": [
+          3,
+          4
+        ],
+        "BA": [
+          5,
+          12
+        ]
+      }
+    },
+    "w0_both16": true,
+    "wa1": {
+      "pos": true,
+      "neg": true,
+      "band": 284,
+      "total": 7848
+    },
+    "wa2": {
+      "pos": true,
+      "neg": true,
+      "band": 285,
+      "total": 7852
+    },
+    "wb1": {
+      "pos": true,
+      "neg": true,
+      "band": 512,
+      "total": 8874
+    },
+    "wb2": {
+      "pos": true,
+      "neg": true,
+      "band": 512,
+      "total": 8874
+    },
+    "gate2_pass": true,
+    "sha256": "aa66588369d0dc4818570a908c5583db0c1345aa1bf23ecfe91cadc81ff8cdb4"
+  },
+  {
+    "variant": "E2-M",
+    "seed": "II-01-0",
+    "end": 2048,
+    "completed": true,
+    "peak": 36,
+    "peak_a": 18,
+    "peak_b": 20,
+    "repeat": null,
+    "period": null,
+    "short_period": false,
+    "ring_a_period": {
+      "first_repeat": [
+        65,
+        209
+      ],
+      "period": 144,
+      "proven": false
+    },
+    "ring_b_period": {
+      "first_repeat": [
+        66,
+        822
+      ],
+      "period": null,
+      "proven": false
+    },
+    "first_meltdown": null,
+    "transfers": {
+      "counts": {
+        "first_single": 1,
+        "AA": 334,
+        "BB": 5,
+        "AB": 5,
+        "BA": 5,
+        "AB_both": 1
+      },
+      "field_changed": {
+        "first_single": 0,
+        "AA": 222,
+        "BB": 1,
+        "AB": 2,
+        "BA": 1,
+        "AB_both": 0
+      },
+      "raw_send_diff": {
+        "first_single": 0,
+        "AA": 222,
+        "BB": 1,
+        "AB": 2,
+        "BA": 1,
+        "AB_both": 0
+      },
+      "recv_diff": {
+        "first_single": 0,
+        "AA": 222,
+        "BB": 4,
+        "AB": 3,
+        "BA": 1,
+        "AB_both": 1
+      },
+      "wait_min_max": {
+        "AA": [
+          1,
+          16
+        ],
+        "BB": [
+          1,
+          1
+        ],
+        "AB": [
+          3,
+          4
+        ],
+        "BA": [
+          5,
+          12
+        ]
+      }
+    },
+    "w0_both16": true,
+    "wa1": {
+      "pos": true,
+      "neg": true,
+      "band": 284,
+      "total": 7848
+    },
+    "wa2": {
+      "pos": true,
+      "neg": true,
+      "band": 285,
+      "total": 7852
+    },
+    "wb1": {
+      "pos": true,
+      "neg": true,
+      "band": 512,
+      "total": 8874
+    },
+    "wb2": {
+      "pos": true,
+      "neg": true,
+      "band": 512,
+      "total": 8874
+    },
+    "gate2_pass": true,
+    "sha256": "95808261f3908caf5a783b2f882476b2f15b0b5f9b9d9023d6e1e6d4a70f2f46"
+  },
+  {
+    "variant": "E2-M",
+    "seed": "II-01-1",
+    "end": 2048,
+    "completed": true,
+    "peak": 36,
+    "peak_a": 18,
+    "peak_b": 20,
+    "repeat": null,
+    "period": null,
+    "short_period": false,
+    "ring_a_period": {
+      "first_repeat": [
+        1028,
+        1172
+      ],
+      "period": null,
+      "proven": false
+    },
+    "ring_b_period": {
+      "first_repeat": [
+        133,
+        889
+      ],
+      "period": null,
+      "proven": false
+    },
+    "first_meltdown": null,
+    "transfers": {
+      "counts": {
+        "first_single": 1,
+        "AA": 334,
+        "BB": 5,
+        "AB": 5,
+        "BA": 5,
+        "AB_both": 1
+      },
+      "field_changed": {
+        "first_single": 0,
+        "AA": 181,
+        "BB": 4,
+        "AB": 3,
+        "BA": 2,
+        "AB_both": 0
+      },
+      "raw_send_diff": {
+        "first_single": 0,
+        "AA": 181,
+        "BB": 4,
+        "AB": 3,
+        "BA": 2,
+        "AB_both": 0
+      },
+      "recv_diff": {
+        "first_single": 0,
+        "AA": 181,
+        "BB": 1,
+        "AB": 2,
+        "BA": 2,
+        "AB_both": 1
+      },
+      "wait_min_max": {
+        "AA": [
+          1,
+          16
+        ],
+        "BB": [
+          1,
+          1
+        ],
+        "AB": [
+          3,
+          4
+        ],
+        "BA": [
+          5,
+          12
+        ]
+      }
+    },
+    "w0_both16": true,
+    "wa1": {
+      "pos": true,
+      "neg": true,
+      "band": 284,
+      "total": 7848
+    },
+    "wa2": {
+      "pos": true,
+      "neg": true,
+      "band": 285,
+      "total": 7852
+    },
+    "wb1": {
+      "pos": true,
+      "neg": true,
+      "band": 512,
+      "total": 8874
+    },
+    "wb2": {
+      "pos": true,
+      "neg": true,
+      "band": 512,
+      "total": 8874
+    },
+    "gate2_pass": true,
+    "sha256": "03804ad5714014eb3ff93f57c9e2b74e82eb86ec211c87678c267ec657523fef"
+  },
+  {
+    "variant": "E2-M",
+    "seed": "II-10-0",
+    "end": 2048,
+    "completed": true,
+    "peak": 36,
+    "peak_a": 18,
+    "peak_b": 20,
+    "repeat": null,
+    "period": null,
+    "short_period": false,
+    "ring_a_period": {
+      "first_repeat": [
+        227,
+        371
+      ],
+      "period": 144,
+      "proven": false
+    },
+    "ring_b_period": {
+      "first_repeat": [
+        295,
+        1123
+      ],
+      "period": null,
+      "proven": false
+    },
+    "first_meltdown": null,
+    "transfers": {
+      "counts": {
+        "first_single": 1,
+        "AA": 334,
+        "BB": 5,
+        "AB": 5,
+        "BA": 5,
+        "AB_both": 1
+      },
+      "field_changed": {
+        "first_single": 0,
+        "AA": 144,
+        "BB": 3,
+        "AB": 2,
+        "BA": 2,
+        "AB_both": 0
+      },
+      "raw_send_diff": {
+        "first_single": 0,
+        "AA": 144,
+        "BB": 3,
+        "AB": 2,
+        "BA": 2,
+        "AB_both": 0
+      },
+      "recv_diff": {
+        "first_single": 0,
+        "AA": 144,
+        "BB": 2,
+        "AB": 3,
+        "BA": 2,
+        "AB_both": 1
+      },
+      "wait_min_max": {
+        "AA": [
+          1,
+          16
+        ],
+        "BB": [
+          1,
+          1
+        ],
+        "AB": [
+          3,
+          4
+        ],
+        "BA": [
+          5,
+          12
+        ]
+      }
+    },
+    "w0_both16": true,
+    "wa1": {
+      "pos": true,
+      "neg": true,
+      "band": 284,
+      "total": 7848
+    },
+    "wa2": {
+      "pos": true,
+      "neg": true,
+      "band": 285,
+      "total": 7852
+    },
+    "wb1": {
+      "pos": true,
+      "neg": true,
+      "band": 512,
+      "total": 8874
+    },
+    "wb2": {
+      "pos": true,
+      "neg": true,
+      "band": 512,
+      "total": 8874
+    },
+    "gate2_pass": true,
+    "sha256": "0b663aac5e448c18c001ac26c5fbad463b8077a0d40dd26de4c454e3df02b40f"
+  },
+  {
+    "variant": "E2-M",
+    "seed": "II-10-1",
+    "end": 2048,
+    "completed": true,
+    "peak": 36,
+    "peak_a": 18,
+    "peak_b": 20,
+    "repeat": null,
+    "period": null,
+    "short_period": false,
+    "ring_a_period": {
+      "first_repeat": [
+        74,
+        218
+      ],
+      "period": 144,
+      "proven": false
+    },
+    "ring_b_period": {
+      "first_repeat": [
+        1465,
+        1717
+      ],
+      "period": null,
+      "proven": false
+    },
+    "first_meltdown": null,
+    "transfers": {
+      "counts": {
+        "first_single": 1,
+        "AA": 334,
+        "BB": 5,
+        "AB": 5,
+        "BA": 5,
+        "AB_both": 1
+      },
+      "field_changed": {
+        "first_single": 0,
+        "AA": 169,
+        "BB": 1,
+        "AB": 1,
+        "BA": 3,
+        "AB_both": 0
+      },
+      "raw_send_diff": {
+        "first_single": 0,
+        "AA": 169,
+        "BB": 1,
+        "AB": 1,
+        "BA": 3,
+        "AB_both": 0
+      },
+      "recv_diff": {
+        "first_single": 0,
+        "AA": 169,
+        "BB": 4,
+        "AB": 4,
+        "BA": 3,
+        "AB_both": 1
+      },
+      "wait_min_max": {
+        "AA": [
+          1,
+          16
+        ],
+        "BB": [
+          1,
+          1
+        ],
+        "AB": [
+          3,
+          4
+        ],
+        "BA": [
+          5,
+          12
+        ]
+      }
+    },
+    "w0_both16": true,
+    "wa1": {
+      "pos": true,
+      "neg": true,
+      "band": 284,
+      "total": 7848
+    },
+    "wa2": {
+      "pos": true,
+      "neg": true,
+      "band": 285,
+      "total": 7852
+    },
+    "wb1": {
+      "pos": true,
+      "neg": true,
+      "band": 512,
+      "total": 8874
+    },
+    "wb2": {
+      "pos": true,
+      "neg": true,
+      "band": 512,
+      "total": 8874
+    },
+    "gate2_pass": true,
+    "sha256": "2151786d0c2e7c9332532144e681342db130dc60729c504bf74c48e27d5bcfb4"
+  },
+  {
+    "variant": "E2-M",
+    "seed": "II-11-0",
+    "end": 2048,
+    "completed": true,
+    "peak": 36,
+    "peak_a": 18,
+    "peak_b": 20,
+    "repeat": [
+      772,
+      1780
+    ],
+    "period": 1008,
+    "short_period": false,
+    "ring_a_period": {
+      "first_repeat": [
+        317,
+        461
+      ],
+      "period": 144,
+      "proven": true
+    },
+    "ring_b_period": {
+      "first_repeat": [
+        772,
+        1024
+      ],
+      "period": 252,
+      "proven": true
+    },
+    "first_meltdown": null,
+    "transfers": {
+      "counts": {
+        "first_single": 1,
+        "AA": 334,
+        "BB": 5,
+        "AB": 5,
+        "BA": 5,
+        "AB_both": 1
+      },
+      "field_changed": {
+        "first_single": 0,
+        "AA": 144,
+        "BB": 4,
+        "AB": 2,
+        "BA": 3,
+        "AB_both": 0
+      },
+      "raw_send_diff": {
+        "first_single": 0,
+        "AA": 144,
+        "BB": 4,
+        "AB": 2,
+        "BA": 3,
+        "AB_both": 0
+      },
+      "recv_diff": {
+        "first_single": 0,
+        "AA": 144,
+        "BB": 1,
+        "AB": 3,
+        "BA": 3,
+        "AB_both": 1
+      },
+      "wait_min_max": {
+        "AA": [
+          1,
+          16
+        ],
+        "BB": [
+          1,
+          1
+        ],
+        "AB": [
+          3,
+          4
+        ],
+        "BA": [
+          5,
+          12
+        ]
+      }
+    },
+    "w0_both16": true,
+    "wa1": {
+      "pos": true,
+      "neg": true,
+      "band": 284,
+      "total": 7848
+    },
+    "wa2": {
+      "pos": true,
+      "neg": true,
+      "band": 285,
+      "total": 7852
+    },
+    "wb1": {
+      "pos": true,
+      "neg": true,
+      "band": 512,
+      "total": 8874
+    },
+    "wb2": {
+      "pos": true,
+      "neg": true,
+      "band": 512,
+      "total": 8874
+    },
+    "gate2_pass": true,
+    "sha256": "9db89501fa04e8314261bbe4fdceee7283298287219473c9d3e59e5fab7803ca"
+  },
+  {
+    "variant": "E2-M",
+    "seed": "II-11-1",
+    "end": 2048,
+    "completed": true,
+    "peak": 36,
+    "peak_a": 18,
+    "peak_b": 20,
+    "repeat": null,
+    "period": null,
+    "short_period": false,
+    "ring_a_period": {
+      "first_repeat": [
+        74,
+        218
+      ],
+      "period": 144,
+      "proven": false
+    },
+    "ring_b_period": {
+      "first_repeat": [
+        1204,
+        1456
+      ],
+      "period": null,
+      "proven": false
+    },
+    "first_meltdown": null,
+    "transfers": {
+      "counts": {
+        "first_single": 1,
+        "AA": 334,
+        "BB": 5,
+        "AB": 5,
+        "BA": 5,
+        "AB_both": 1
+      },
+      "field_changed": {
+        "first_single": 0,
+        "AA": 111,
+        "BB": 2,
+        "AB": 1,
+        "BA": 1,
+        "AB_both": 0
+      },
+      "raw_send_diff": {
+        "first_single": 0,
+        "AA": 111,
+        "BB": 2,
+        "AB": 1,
+        "BA": 1,
+        "AB_both": 0
+      },
+      "recv_diff": {
+        "first_single": 0,
+        "AA": 111,
+        "BB": 3,
+        "AB": 4,
+        "BA": 1,
+        "AB_both": 1
+      },
+      "wait_min_max": {
+        "AA": [
+          1,
+          16
+        ],
+        "BB": [
+          1,
+          1
+        ],
+        "AB": [
+          3,
+          4
+        ],
+        "BA": [
+          5,
+          12
+        ]
+      }
+    },
+    "w0_both16": true,
+    "wa1": {
+      "pos": true,
+      "neg": true,
+      "band": 284,
+      "total": 7848
+    },
+    "wa2": {
+      "pos": true,
+      "neg": true,
+      "band": 285,
+      "total": 7852
+    },
+    "wb1": {
+      "pos": true,
+      "neg": true,
+      "band": 512,
+      "total": 8874
+    },
+    "wb2": {
+      "pos": true,
+      "neg": true,
+      "band": 512,
+      "total": 8874
+    },
+    "gate2_pass": true,
+    "sha256": "ab8328e612836838234f58340b74f9f5ab8d74478850171f38f9cb137f36a984"
+  }
+]

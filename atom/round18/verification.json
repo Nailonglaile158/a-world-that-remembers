@@ -1,0 +1,103 @@
+{
+  "checks": {
+    "E3/check/KM": {
+      "exact": true,
+      "frames": 41044,
+      "natural": 32784,
+      "paths": 308
+    },
+    "E3/check/KT": {
+      "exact": true,
+      "first": "1101",
+      "frames": 20,
+      "streams": [
+        "1111111111",
+        "0011111111",
+        "0101010101",
+        "1011111111"
+      ],
+      "xor": "0010101010"
+    }
+  },
+  "differing_rows": 0,
+  "frames": 41044,
+  "hashes": {
+    "diagnostics.json": "b6149f3ea3d897908a83240506705566718b77ef1aa01c3cf3761eb01eab882f",
+    "experiment.py": "27a7a999bdd6664251667ec0c3406a26c9322de88dffde1cd15f78730ce8d542",
+    "frames.csv.gz": "4bf6f1aa39cd231aebeb064b6079b0b2386a977ddaef6c88c16100cc6b5e2d4b",
+    "readings.csv": "327600f06ee31a5f77910058508b9ccb0d4bcf991a0983bbebc9d8c62e71301c",
+    "run.log": "35c23f1a134314fd56680866ed5f74ee251e3ffb6fc16c9ec0867c6d270c8dee",
+    "spec.sha256": "80c6ce8ea952ba1bc0238f2811cc173662a7a4a4a84fb91810bfc93bcc01e35d",
+    "summary.json": "b1fb27db7184634f6bb93ba38e34c0ed74d88fd8ae352c9803b94a7d725c4e0a",
+    "trajectories_summary.json": "ebcc641edb8699d619a5c690d037105944deaf2d2ee973b548519f2866652279",
+    "verify.py": "5e6d1f72ca7164d6e6a142f01c1a7fc1ababf2efa07c6f0770b3b0d74d18f4cd"
+  },
+  "independent_replay": "PASS",
+  "invariants": {
+    "KM_frames": 41044,
+    "clean_read": 2048,
+    "connected_pair_ant_counts": 41044,
+    "cut_read": 1536,
+    "cut_walk": 1560,
+    "flip_read": 1536,
+    "flip_walk": 1560,
+    "histories": 16392,
+    "probe": 2560,
+    "seam_and_surviving_order_rings": 81472
+  },
+  "matched": [
+    "summary.json",
+    "diagnostics.json",
+    "trajectories_summary.json",
+    "run.log",
+    "frames.csv.gz",
+    "readings.csv"
+  ],
+  "natural": 16,
+  "paper_exact": 2,
+  "paper_items": 2,
+  "paths": 308,
+  "readings": 320,
+  "results": {
+    "E3": {
+      "G1": true,
+      "branches": 304,
+      "cumulative": {
+        "G2": [
+          "I-00",
+          "I-01",
+          "I-10",
+          "I-11",
+          "II-00",
+          "II-01",
+          "II-10",
+          "II-11"
+        ],
+        "G3": [
+          "I-11"
+        ],
+        "G4": []
+      },
+      "hits": [],
+      "result": "FAIL",
+      "single": {
+        "G2": [
+          "I-00",
+          "I-01",
+          "I-10",
+          "I-11",
+          "II-00",
+          "II-01",
+          "II-10",
+          "II-11"
+        ],
+        "G3": [
+          "I-11"
+        ],
+        "G4": [],
+        "cut": []
+      }
+    }
+  },
+  "status": "PASS"
+}

@@ -1,0 +1,66 @@
+{
+  "checks": {
+    "E3/check/KM": {
+      "exact": true,
+      "frames": 41044,
+      "natural": 32784,
+      "paths": 308
+    },
+    "E3/check/KT": {
+      "exact": true,
+      "first": "1101",
+      "frames": 20,
+      "streams": [
+        "1111111111",
+        "0011111111",
+        "0101010101",
+        "1011111111"
+      ],
+      "xor": "0010101010"
+    }
+  },
+  "frames": 41044,
+  "readings": 320,
+  "summary": {
+    "E3": {
+      "G1": true,
+      "branches": 304,
+      "cumulative": {
+        "G2": [
+          "I-00",
+          "I-01",
+          "I-10",
+          "I-11",
+          "II-00",
+          "II-01",
+          "II-10",
+          "II-11"
+        ],
+        "G3": [
+          "I-11"
+        ],
+        "G4": []
+      },
+      "hits": [],
+      "result": "FAIL",
+      "single": {
+        "G2": [
+          "I-00",
+          "I-01",
+          "I-10",
+          "I-11",
+          "II-00",
+          "II-01",
+          "II-10",
+          "II-11"
+        ],
+        "G3": [
+          "I-11"
+        ],
+        "G4": [],
+        "cut": []
+      }
+    }
+  },
+  "trajectories": 308
+}

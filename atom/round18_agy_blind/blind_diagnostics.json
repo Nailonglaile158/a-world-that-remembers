@@ -1,0 +1,3386 @@
+{
+  "I-00": {
+    "gate2": true,
+    "gate3": false,
+    "gate3_by_t": {
+      "256": {
+        "pass": false,
+        "state_diff": true,
+        "only_field_diff": false,
+        "N_diff": true,
+        "J_diff": true,
+        "inter_weight": 0
+      },
+      "1024": {
+        "pass": false,
+        "state_diff": true,
+        "only_field_diff": false,
+        "N_diff": true,
+        "J_diff": true,
+        "inter_weight": 0
+      }
+    },
+    "gate4": false,
+    "gate4_by_t": {
+      "256": {
+        "pass": false,
+        "cut_pass": false,
+        "histories": {
+          "0": {
+            "flip": {
+              "scores": {
+                "N": {
+                  "dist": [
+                    15,
+                    59
+                  ],
+                  "left": [
+                    13,
+                    29
+                  ],
+                  "hit": true,
+                  "rescue": false,
+                  "rescue_nn": false
+                },
+                "J": {
+                  "dist": [
+                    1,
+                    57
+                  ],
+                  "left": [
+                    0,
+                    26
+                  ],
+                  "hit": true,
+                  "rescue": false,
+                  "rescue_nn": false
+                }
+              },
+              "target_ok": true,
+              "target": 4,
+              "reason": "ok",
+              "edit16": [
+                2,
+                30
+              ],
+              "edit64": [
+                13,
+                30
+              ],
+              "f_diff16": false,
+              "f_diff64": false,
+              "edit_ok": true,
+              "field_diff_frames": 5,
+              "first_field_diff": 21,
+              "first_b_data_diff": 26,
+              "first_b_read_diff": 26,
+              "passed": true
+            },
+            "cut": {
+              "scores": {
+                "N": {
+                  "dist": [
+                    46,
+                    8
+                  ],
+                  "left": [
+                    16,
+                    6
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                },
+                "J": {
+                  "dist": [
+                    52,
+                    4
+                  ],
+                  "left": [
+                    22,
+                    4
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                }
+              },
+              "target_ok": true,
+              "target": 4,
+              "reason": "ok",
+              "edit16": [
+                7,
+                30
+              ],
+              "edit64": [
+                12,
+                33
+              ],
+              "f_diff16": false,
+              "f_diff64": true,
+              "edit_ok": true,
+              "field_diff_frames": 22,
+              "first_field_diff": 19,
+              "first_b_data_diff": 44,
+              "first_b_read_diff": 44,
+              "passed": false
+            }
+          },
+          "1": {
+            "flip": {
+              "scores": {
+                "N": {
+                  "dist": [
+                    18,
+                    62
+                  ],
+                  "left": [
+                    15,
+                    31
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                },
+                "J": {
+                  "dist": [
+                    8,
+                    64
+                  ],
+                  "left": [
+                    6,
+                    32
+                  ],
+                  "hit": true,
+                  "rescue": false,
+                  "rescue_nn": false
+                }
+              },
+              "target_ok": true,
+              "target": 4,
+              "reason": "ok",
+              "edit16": [
+                2,
+                30
+              ],
+              "edit64": [
+                16,
+                30
+              ],
+              "f_diff16": false,
+              "f_diff64": false,
+              "edit_ok": false,
+              "field_diff_frames": 24,
+              "first_field_diff": 21,
+              "first_b_data_diff": 26,
+              "first_b_read_diff": 26,
+              "passed": false
+            },
+            "cut": {
+              "scores": {
+                "N": {
+                  "dist": [
+                    41,
+                    35
+                  ],
+                  "left": [
+                    26,
+                    20
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                },
+                "J": {
+                  "dist": [
+                    58,
+                    10
+                  ],
+                  "left": [
+                    28,
+                    10
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                }
+              },
+              "target_ok": true,
+              "target": 4,
+              "reason": "ok",
+              "edit16": [
+                8,
+                30
+              ],
+              "edit64": [
+                11,
+                33
+              ],
+              "f_diff16": false,
+              "f_diff64": true,
+              "edit_ok": true,
+              "field_diff_frames": 13,
+              "first_field_diff": 19,
+              "first_b_data_diff": 44,
+              "first_b_read_diff": 44,
+              "passed": false
+            }
+          }
+        }
+      },
+      "1024": {
+        "pass": false,
+        "cut_pass": false,
+        "histories": {
+          "0": {
+            "flip": {
+              "scores": {
+                "N": {
+                  "dist": [
+                    26,
+                    28
+                  ],
+                  "left": [
+                    23,
+                    26
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                },
+                "J": {
+                  "dist": [
+                    18,
+                    16
+                  ],
+                  "left": [
+                    14,
+                    14
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                }
+              },
+              "target_ok": true,
+              "target": 4,
+              "reason": "ok",
+              "edit16": [
+                2,
+                30
+              ],
+              "edit64": [
+                10,
+                30
+              ],
+              "f_diff16": false,
+              "f_diff64": false,
+              "edit_ok": true,
+              "field_diff_frames": 5,
+              "first_field_diff": 27,
+              "first_b_data_diff": 32,
+              "first_b_read_diff": 32,
+              "passed": false
+            },
+            "cut": {
+              "scores": {
+                "N": {
+                  "dist": [
+                    32,
+                    30
+                  ],
+                  "left": [
+                    15,
+                    12
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                },
+                "J": {
+                  "dist": [
+                    20,
+                    24
+                  ],
+                  "left": [
+                    9,
+                    9
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": true
+                }
+              },
+              "target_ok": true,
+              "target": 4,
+              "reason": "ok",
+              "edit16": [
+                9,
+                33
+              ],
+              "edit64": [
+                9,
+                30
+              ],
+              "f_diff16": false,
+              "f_diff64": true,
+              "edit_ok": true,
+              "field_diff_frames": 7,
+              "first_field_diff": 25,
+              "first_b_data_diff": null,
+              "first_b_read_diff": null,
+              "passed": false
+            }
+          },
+          "1": {
+            "flip": {
+              "scores": {
+                "N": {
+                  "dist": [
+                    15,
+                    15
+                  ],
+                  "left": [
+                    11,
+                    12
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                },
+                "J": {
+                  "dist": [
+                    10,
+                    0
+                  ],
+                  "left": [
+                    4,
+                    0
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                }
+              },
+              "target_ok": true,
+              "target": 4,
+              "reason": "ok",
+              "edit16": [
+                1,
+                30
+              ],
+              "edit64": [
+                11,
+                30
+              ],
+              "f_diff16": false,
+              "f_diff64": false,
+              "edit_ok": true,
+              "field_diff_frames": 5,
+              "first_field_diff": 27,
+              "first_b_data_diff": 32,
+              "first_b_read_diff": 32,
+              "passed": false
+            },
+            "cut": {
+              "scores": {
+                "N": {
+                  "dist": [
+                    36,
+                    28
+                  ],
+                  "left": [
+                    14,
+                    9
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                },
+                "J": {
+                  "dist": [
+                    44,
+                    40
+                  ],
+                  "left": [
+                    23,
+                    23
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                }
+              },
+              "target_ok": true,
+              "target": 4,
+              "reason": "ok",
+              "edit16": [
+                12,
+                33
+              ],
+              "edit64": [
+                12,
+                30
+              ],
+              "f_diff16": true,
+              "f_diff64": true,
+              "edit_ok": true,
+              "field_diff_frames": 28,
+              "first_field_diff": 11,
+              "first_b_data_diff": 14,
+              "first_b_read_diff": 14,
+              "passed": false
+            }
+          }
+        }
+      }
+    }
+  },
+  "I-01": {
+    "gate2": true,
+    "gate3": false,
+    "gate3_by_t": {
+      "256": {
+        "pass": true,
+        "state_diff": true,
+        "only_field_diff": false,
+        "N_diff": true,
+        "J_diff": true,
+        "inter_weight": 1
+      },
+      "1024": {
+        "pass": false,
+        "state_diff": true,
+        "only_field_diff": false,
+        "N_diff": true,
+        "J_diff": true,
+        "inter_weight": 0
+      }
+    },
+    "gate4": false,
+    "gate4_by_t": {
+      "256": {
+        "pass": false,
+        "cut_pass": false,
+        "histories": {
+          "0": {
+            "flip": {
+              "scores": {
+                "N": {
+                  "dist": [
+                    38,
+                    37
+                  ],
+                  "left": [
+                    8,
+                    22
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                },
+                "J": {
+                  "dist": [
+                    43,
+                    24
+                  ],
+                  "left": [
+                    12,
+                    24
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                }
+              },
+              "target_ok": true,
+              "target": 4,
+              "reason": "ok",
+              "edit16": [
+                2,
+                30
+              ],
+              "edit64": [
+                12,
+                30
+              ],
+              "f_diff16": false,
+              "f_diff64": false,
+              "edit_ok": true,
+              "field_diff_frames": 5,
+              "first_field_diff": 21,
+              "first_b_data_diff": 26,
+              "first_b_read_diff": 26,
+              "passed": false
+            },
+            "cut": {
+              "scores": {
+                "N": {
+                  "dist": [
+                    15,
+                    34
+                  ],
+                  "left": [
+                    13,
+                    17
+                  ],
+                  "hit": true,
+                  "rescue": false,
+                  "rescue_nn": false
+                },
+                "J": {
+                  "dist": [
+                    10,
+                    59
+                  ],
+                  "left": [
+                    8,
+                    28
+                  ],
+                  "hit": true,
+                  "rescue": false,
+                  "rescue_nn": false
+                }
+              },
+              "target_ok": true,
+              "target": 4,
+              "reason": "ok",
+              "edit16": [
+                6,
+                30
+              ],
+              "edit64": [
+                16,
+                33
+              ],
+              "f_diff16": false,
+              "f_diff64": false,
+              "edit_ok": true,
+              "field_diff_frames": 15,
+              "first_field_diff": 19,
+              "first_b_data_diff": 26,
+              "first_b_read_diff": 26,
+              "passed": true
+            }
+          },
+          "1": {
+            "flip": {
+              "scores": {
+                "N": {
+                  "dist": [
+                    20,
+                    39
+                  ],
+                  "left": [
+                    17,
+                    21
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                },
+                "J": {
+                  "dist": [
+                    6,
+                    63
+                  ],
+                  "left": [
+                    4,
+                    32
+                  ],
+                  "hit": true,
+                  "rescue": false,
+                  "rescue_nn": false
+                }
+              },
+              "target_ok": true,
+              "target": 4,
+              "reason": "ok",
+              "edit16": [
+                2,
+                30
+              ],
+              "edit64": [
+                10,
+                30
+              ],
+              "f_diff16": false,
+              "f_diff64": true,
+              "edit_ok": true,
+              "field_diff_frames": 26,
+              "first_field_diff": 21,
+              "first_b_data_diff": 26,
+              "first_b_read_diff": 26,
+              "passed": false
+            },
+            "cut": {
+              "scores": {
+                "N": {
+                  "dist": [
+                    23,
+                    34
+                  ],
+                  "left": [
+                    21,
+                    17
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": true
+                },
+                "J": {
+                  "dist": [
+                    30,
+                    39
+                  ],
+                  "left": [
+                    28,
+                    8
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": true
+                }
+              },
+              "target_ok": true,
+              "target": 4,
+              "reason": "ok",
+              "edit16": [
+                5,
+                30
+              ],
+              "edit64": [
+                10,
+                33
+              ],
+              "f_diff16": false,
+              "f_diff64": true,
+              "edit_ok": true,
+              "field_diff_frames": 32,
+              "first_field_diff": 19,
+              "first_b_data_diff": 26,
+              "first_b_read_diff": 26,
+              "passed": false
+            }
+          }
+        }
+      },
+      "1024": {
+        "pass": false,
+        "cut_pass": false,
+        "histories": {
+          "0": {
+            "flip": {
+              "scores": {
+                "N": {
+                  "dist": [
+                    33,
+                    26
+                  ],
+                  "left": [
+                    12,
+                    6
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                },
+                "J": {
+                  "dist": [
+                    43,
+                    47
+                  ],
+                  "left": [
+                    15,
+                    17
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                }
+              },
+              "target_ok": true,
+              "target": 4,
+              "reason": "ok",
+              "edit16": [
+                2,
+                30
+              ],
+              "edit64": [
+                9,
+                30
+              ],
+              "f_diff16": false,
+              "f_diff64": false,
+              "edit_ok": true,
+              "field_diff_frames": 19,
+              "first_field_diff": 27,
+              "first_b_data_diff": 32,
+              "first_b_read_diff": 32,
+              "passed": false
+            },
+            "cut": {
+              "scores": {
+                "N": {
+                  "dist": [
+                    41,
+                    46
+                  ],
+                  "left": [
+                    12,
+                    18
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                },
+                "J": {
+                  "dist": [
+                    30,
+                    26
+                  ],
+                  "left": [
+                    11,
+                    7
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                }
+              },
+              "target_ok": true,
+              "target": 4,
+              "reason": "ok",
+              "edit16": [
+                7,
+                33
+              ],
+              "edit64": [
+                14,
+                30
+              ],
+              "f_diff16": false,
+              "f_diff64": true,
+              "edit_ok": true,
+              "field_diff_frames": 16,
+              "first_field_diff": 9,
+              "first_b_data_diff": 14,
+              "first_b_read_diff": 14,
+              "passed": false
+            }
+          },
+          "1": {
+            "flip": {
+              "scores": {
+                "N": {
+                  "dist": [
+                    24,
+                    23
+                  ],
+                  "left": [
+                    22,
+                    18
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                },
+                "J": {
+                  "dist": [
+                    24,
+                    30
+                  ],
+                  "left": [
+                    12,
+                    16
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                }
+              },
+              "target_ok": true,
+              "target": 4,
+              "reason": "ok",
+              "edit16": [
+                3,
+                30
+              ],
+              "edit64": [
+                13,
+                30
+              ],
+              "f_diff16": false,
+              "f_diff64": true,
+              "edit_ok": true,
+              "field_diff_frames": 18,
+              "first_field_diff": 28,
+              "first_b_data_diff": 50,
+              "first_b_read_diff": 50,
+              "passed": false
+            },
+            "cut": {
+              "scores": {
+                "N": {
+                  "dist": [
+                    32,
+                    31
+                  ],
+                  "left": [
+                    19,
+                    21
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                },
+                "J": {
+                  "dist": [
+                    34,
+                    34
+                  ],
+                  "left": [
+                    21,
+                    21
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                }
+              },
+              "target_ok": true,
+              "target": 4,
+              "reason": "ok",
+              "edit16": [
+                8,
+                33
+              ],
+              "edit64": [
+                17,
+                30
+              ],
+              "f_diff16": false,
+              "f_diff64": false,
+              "edit_ok": false,
+              "field_diff_frames": 22,
+              "first_field_diff": 8,
+              "first_b_data_diff": 50,
+              "first_b_read_diff": 50,
+              "passed": false
+            }
+          }
+        }
+      }
+    }
+  },
+  "I-10": {
+    "gate2": true,
+    "gate3": false,
+    "gate3_by_t": {
+      "256": {
+        "pass": false,
+        "state_diff": true,
+        "only_field_diff": false,
+        "N_diff": true,
+        "J_diff": true,
+        "inter_weight": 0
+      },
+      "1024": {
+        "pass": false,
+        "state_diff": true,
+        "only_field_diff": false,
+        "N_diff": true,
+        "J_diff": true,
+        "inter_weight": 0
+      }
+    },
+    "gate4": false,
+    "gate4_by_t": {
+      "256": {
+        "pass": false,
+        "cut_pass": false,
+        "histories": {
+          "0": {
+            "flip": {
+              "scores": {
+                "N": {
+                  "dist": [
+                    37,
+                    8
+                  ],
+                  "left": [
+                    19,
+                    7
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                },
+                "J": {
+                  "dist": [
+                    60,
+                    6
+                  ],
+                  "left": [
+                    28,
+                    6
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                }
+              },
+              "target_ok": true,
+              "target": 4,
+              "reason": "ok",
+              "edit16": [
+                1,
+                30
+              ],
+              "edit64": [
+                15,
+                30
+              ],
+              "f_diff16": false,
+              "f_diff64": true,
+              "edit_ok": true,
+              "field_diff_frames": 25,
+              "first_field_diff": 21,
+              "first_b_data_diff": 26,
+              "first_b_read_diff": 26,
+              "passed": false
+            },
+            "cut": {
+              "scores": {
+                "N": {
+                  "dist": [
+                    43,
+                    14
+                  ],
+                  "left": [
+                    27,
+                    13
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                },
+                "J": {
+                  "dist": [
+                    60,
+                    6
+                  ],
+                  "left": [
+                    28,
+                    6
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                }
+              },
+              "target_ok": true,
+              "target": 4,
+              "reason": "ok",
+              "edit16": [
+                6,
+                30
+              ],
+              "edit64": [
+                16,
+                33
+              ],
+              "f_diff16": false,
+              "f_diff64": true,
+              "edit_ok": true,
+              "field_diff_frames": 21,
+              "first_field_diff": 19,
+              "first_b_data_diff": 26,
+              "first_b_read_diff": 26,
+              "passed": false
+            }
+          },
+          "1": {
+            "flip": {
+              "scores": {
+                "N": {
+                  "dist": [
+                    13,
+                    42
+                  ],
+                  "left": [
+                    12,
+                    26
+                  ],
+                  "hit": true,
+                  "rescue": false,
+                  "rescue_nn": false
+                },
+                "J": {
+                  "dist": [
+                    5,
+                    57
+                  ],
+                  "left": [
+                    4,
+                    26
+                  ],
+                  "hit": true,
+                  "rescue": false,
+                  "rescue_nn": false
+                }
+              },
+              "target_ok": true,
+              "target": 4,
+              "reason": "ok",
+              "edit16": [
+                2,
+                30
+              ],
+              "edit64": [
+                11,
+                30
+              ],
+              "f_diff16": false,
+              "f_diff64": true,
+              "edit_ok": true,
+              "field_diff_frames": 34,
+              "first_field_diff": 21,
+              "first_b_data_diff": 26,
+              "first_b_read_diff": 26,
+              "passed": true
+            },
+            "cut": {
+              "scores": {
+                "N": {
+                  "dist": [
+                    37,
+                    36
+                  ],
+                  "left": [
+                    7,
+                    21
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                },
+                "J": {
+                  "dist": [
+                    38,
+                    28
+                  ],
+                  "left": [
+                    6,
+                    28
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                }
+              },
+              "target_ok": true,
+              "target": 4,
+              "reason": "ok",
+              "edit16": [
+                5,
+                30
+              ],
+              "edit64": [
+                12,
+                33
+              ],
+              "f_diff16": false,
+              "f_diff64": false,
+              "edit_ok": true,
+              "field_diff_frames": 21,
+              "first_field_diff": 19,
+              "first_b_data_diff": 44,
+              "first_b_read_diff": 44,
+              "passed": false
+            }
+          }
+        }
+      },
+      "1024": {
+        "pass": false,
+        "cut_pass": false,
+        "histories": {
+          "0": {
+            "flip": {
+              "scores": {
+                "N": {
+                  "dist": [
+                    33,
+                    38
+                  ],
+                  "left": [
+                    18,
+                    29
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                },
+                "J": {
+                  "dist": [
+                    40,
+                    32
+                  ],
+                  "left": [
+                    28,
+                    32
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                }
+              },
+              "target_ok": true,
+              "target": 4,
+              "reason": "ok",
+              "edit16": [
+                2,
+                30
+              ],
+              "edit64": [
+                13,
+                30
+              ],
+              "f_diff16": false,
+              "f_diff64": true,
+              "edit_ok": true,
+              "field_diff_frames": 10,
+              "first_field_diff": 27,
+              "first_b_data_diff": 32,
+              "first_b_read_diff": 32,
+              "passed": false
+            },
+            "cut": {
+              "scores": {
+                "N": {
+                  "dist": [
+                    32,
+                    33
+                  ],
+                  "left": [
+                    17,
+                    24
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                },
+                "J": {
+                  "dist": [
+                    44,
+                    34
+                  ],
+                  "left": [
+                    23,
+                    23
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                }
+              },
+              "target_ok": true,
+              "target": 4,
+              "reason": "ok",
+              "edit16": [
+                12,
+                33
+              ],
+              "edit64": [
+                18,
+                30
+              ],
+              "f_diff16": true,
+              "f_diff64": true,
+              "edit_ok": false,
+              "field_diff_frames": 35,
+              "first_field_diff": 9,
+              "first_b_data_diff": 14,
+              "first_b_read_diff": 14,
+              "passed": false
+            }
+          },
+          "1": {
+            "flip": {
+              "scores": {
+                "N": {
+                  "dist": [
+                    36,
+                    31
+                  ],
+                  "left": [
+                    26,
+                    17
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                },
+                "J": {
+                  "dist": [
+                    27,
+                    37
+                  ],
+                  "left": [
+                    25,
+                    27
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                }
+              },
+              "target_ok": true,
+              "target": 4,
+              "reason": "ok",
+              "edit16": [
+                3,
+                30
+              ],
+              "edit64": [
+                14,
+                30
+              ],
+              "f_diff16": false,
+              "f_diff64": false,
+              "edit_ok": true,
+              "field_diff_frames": 19,
+              "first_field_diff": 27,
+              "first_b_data_diff": 32,
+              "first_b_read_diff": 32,
+              "passed": false
+            },
+            "cut": {
+              "scores": {
+                "N": {
+                  "dist": [
+                    33,
+                    32
+                  ],
+                  "left": [
+                    23,
+                    18
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                },
+                "J": {
+                  "dist": [
+                    34,
+                    40
+                  ],
+                  "left": [
+                    21,
+                    21
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": true
+                }
+              },
+              "target_ok": true,
+              "target": 4,
+              "reason": "ok",
+              "edit16": [
+                8,
+                33
+              ],
+              "edit64": [
+                14,
+                30
+              ],
+              "f_diff16": false,
+              "f_diff64": false,
+              "edit_ok": true,
+              "field_diff_frames": 20,
+              "first_field_diff": 8,
+              "first_b_data_diff": 32,
+              "first_b_read_diff": 32,
+              "passed": false
+            }
+          }
+        }
+      }
+    }
+  },
+  "I-11": {
+    "gate2": true,
+    "gate3": true,
+    "gate3_by_t": {
+      "256": {
+        "pass": true,
+        "state_diff": true,
+        "only_field_diff": false,
+        "N_diff": true,
+        "J_diff": true,
+        "inter_weight": 1
+      },
+      "1024": {
+        "pass": true,
+        "state_diff": true,
+        "only_field_diff": false,
+        "N_diff": true,
+        "J_diff": true,
+        "inter_weight": 10
+      }
+    },
+    "gate4": false,
+    "gate4_by_t": {
+      "256": {
+        "pass": false,
+        "cut_pass": false,
+        "histories": {
+          "0": {
+            "flip": {
+              "scores": {
+                "N": {
+                  "dist": [
+                    33,
+                    33
+                  ],
+                  "left": [
+                    16,
+                    17
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                },
+                "J": {
+                  "dist": [
+                    31,
+                    24
+                  ],
+                  "left": [
+                    30,
+                    24
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                }
+              },
+              "target_ok": true,
+              "target": 4,
+              "reason": "ok",
+              "edit16": [
+                2,
+                30
+              ],
+              "edit64": [
+                13,
+                30
+              ],
+              "f_diff16": false,
+              "f_diff64": true,
+              "edit_ok": true,
+              "field_diff_frames": 8,
+              "first_field_diff": 21,
+              "first_b_data_diff": 26,
+              "first_b_read_diff": 26,
+              "passed": false
+            },
+            "cut": {
+              "scores": {
+                "N": {
+                  "dist": [
+                    37,
+                    39
+                  ],
+                  "left": [
+                    20,
+                    23
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                },
+                "J": {
+                  "dist": [
+                    23,
+                    28
+                  ],
+                  "left": [
+                    22,
+                    28
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                }
+              },
+              "target_ok": true,
+              "target": 4,
+              "reason": "ok",
+              "edit16": [
+                4,
+                30
+              ],
+              "edit64": [
+                15,
+                33
+              ],
+              "f_diff16": false,
+              "f_diff64": true,
+              "edit_ok": true,
+              "field_diff_frames": 15,
+              "first_field_diff": 20,
+              "first_b_data_diff": 26,
+              "first_b_read_diff": 26,
+              "passed": false
+            }
+          },
+          "1": {
+            "flip": {
+              "scores": {
+                "N": {
+                  "dist": [
+                    33,
+                    33
+                  ],
+                  "left": [
+                    18,
+                    17
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                },
+                "J": {
+                  "dist": [
+                    6,
+                    13
+                  ],
+                  "left": [
+                    6,
+                    12
+                  ],
+                  "hit": true,
+                  "rescue": false,
+                  "rescue_nn": false
+                }
+              },
+              "target_ok": true,
+              "target": 4,
+              "reason": "ok",
+              "edit16": [
+                2,
+                30
+              ],
+              "edit64": [
+                9,
+                30
+              ],
+              "f_diff16": false,
+              "f_diff64": false,
+              "edit_ok": true,
+              "field_diff_frames": 20,
+              "first_field_diff": 21,
+              "first_b_data_diff": 26,
+              "first_b_read_diff": 26,
+              "passed": false
+            },
+            "cut": {
+              "scores": {
+                "N": {
+                  "dist": [
+                    51,
+                    51
+                  ],
+                  "left": [
+                    20,
+                    21
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                },
+                "J": {
+                  "dist": [
+                    47,
+                    52
+                  ],
+                  "left": [
+                    16,
+                    22
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                }
+              },
+              "target_ok": true,
+              "target": 4,
+              "reason": "ok",
+              "edit16": [
+                7,
+                30
+              ],
+              "edit64": [
+                15,
+                33
+              ],
+              "f_diff16": false,
+              "f_diff64": false,
+              "edit_ok": true,
+              "field_diff_frames": 11,
+              "first_field_diff": 21,
+              "first_b_data_diff": 26,
+              "first_b_read_diff": 26,
+              "passed": false
+            }
+          }
+        }
+      },
+      "1024": {
+        "pass": false,
+        "cut_pass": false,
+        "histories": {
+          "0": {
+            "flip": {
+              "scores": {
+                "N": {
+                  "dist": [
+                    30,
+                    16
+                  ],
+                  "left": [
+                    16,
+                    15
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                },
+                "J": {
+                  "dist": [
+                    47,
+                    27
+                  ],
+                  "left": [
+                    27,
+                    25
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                }
+              },
+              "target_ok": true,
+              "target": 4,
+              "reason": "ok",
+              "edit16": [
+                3,
+                30
+              ],
+              "edit64": [
+                15,
+                30
+              ],
+              "f_diff16": false,
+              "f_diff64": false,
+              "edit_ok": true,
+              "field_diff_frames": 33,
+              "first_field_diff": 27,
+              "first_b_data_diff": 32,
+              "first_b_read_diff": 32,
+              "passed": false
+            },
+            "cut": {
+              "scores": {
+                "N": {
+                  "dist": [
+                    14,
+                    22
+                  ],
+                  "left": [
+                    10,
+                    11
+                  ],
+                  "hit": true,
+                  "rescue": false,
+                  "rescue_nn": false
+                },
+                "J": {
+                  "dist": [
+                    33,
+                    33
+                  ],
+                  "left": [
+                    26,
+                    18
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                }
+              },
+              "target_ok": true,
+              "target": 4,
+              "reason": "ok",
+              "edit16": [
+                7,
+                33
+              ],
+              "edit64": [
+                14,
+                30
+              ],
+              "f_diff16": false,
+              "f_diff64": false,
+              "edit_ok": true,
+              "field_diff_frames": 9,
+              "first_field_diff": 8,
+              "first_b_data_diff": 50,
+              "first_b_read_diff": 50,
+              "passed": false
+            }
+          },
+          "1": {
+            "flip": {
+              "scores": {
+                "N": {
+                  "dist": [
+                    12,
+                    20
+                  ],
+                  "left": [
+                    3,
+                    12
+                  ],
+                  "hit": true,
+                  "rescue": false,
+                  "rescue_nn": false
+                },
+                "J": {
+                  "dist": [
+                    0,
+                    32
+                  ],
+                  "left": [
+                    0,
+                    10
+                  ],
+                  "hit": true,
+                  "rescue": false,
+                  "rescue_nn": false
+                }
+              },
+              "target_ok": true,
+              "target": 4,
+              "reason": "ok",
+              "edit16": [
+                4,
+                30
+              ],
+              "edit64": [
+                4,
+                30
+              ],
+              "f_diff16": false,
+              "f_diff64": false,
+              "edit_ok": true,
+              "field_diff_frames": 1,
+              "first_field_diff": 46,
+              "first_b_data_diff": null,
+              "first_b_read_diff": null,
+              "passed": true
+            },
+            "cut": {
+              "scores": {
+                "N": {
+                  "dist": [
+                    35,
+                    29
+                  ],
+                  "left": [
+                    25,
+                    22
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                },
+                "J": {
+                  "dist": [
+                    37,
+                    29
+                  ],
+                  "left": [
+                    26,
+                    18
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                }
+              },
+              "target_ok": true,
+              "target": 4,
+              "reason": "ok",
+              "edit16": [
+                9,
+                33
+              ],
+              "edit64": [
+                15,
+                30
+              ],
+              "f_diff16": false,
+              "f_diff64": false,
+              "edit_ok": true,
+              "field_diff_frames": 16,
+              "first_field_diff": 9,
+              "first_b_data_diff": 50,
+              "first_b_read_diff": 50,
+              "passed": false
+            }
+          }
+        }
+      }
+    }
+  },
+  "II-00": {
+    "gate2": true,
+    "gate3": false,
+    "gate3_by_t": {
+      "256": {
+        "pass": false,
+        "state_diff": true,
+        "only_field_diff": false,
+        "N_diff": true,
+        "J_diff": true,
+        "inter_weight": 0
+      },
+      "1024": {
+        "pass": false,
+        "state_diff": true,
+        "only_field_diff": false,
+        "N_diff": true,
+        "J_diff": true,
+        "inter_weight": 0
+      }
+    },
+    "gate4": false,
+    "gate4_by_t": {
+      "256": {
+        "pass": false,
+        "cut_pass": false,
+        "histories": {
+          "0": {
+            "flip": {
+              "scores": {
+                "N": {
+                  "dist": [
+                    null,
+                    null
+                  ],
+                  "left": [
+                    null,
+                    null
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                },
+                "J": {
+                  "dist": [
+                    null,
+                    null
+                  ],
+                  "left": [
+                    null,
+                    null
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                }
+              },
+              "target_ok": false,
+              "reason": "no_target",
+              "edit16": null,
+              "edit64": null,
+              "f_diff16": null,
+              "f_diff64": null,
+              "edit_ok": false,
+              "field_diff_frames": null,
+              "first_field_diff": null,
+              "first_b_data_diff": null,
+              "first_b_read_diff": null,
+              "passed": false
+            },
+            "cut": {
+              "scores": {
+                "N": {
+                  "dist": [
+                    null,
+                    null
+                  ],
+                  "left": [
+                    null,
+                    null
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                },
+                "J": {
+                  "dist": [
+                    null,
+                    null
+                  ],
+                  "left": [
+                    null,
+                    null
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                }
+              },
+              "target_ok": false,
+              "reason": "no_target",
+              "edit16": null,
+              "edit64": null,
+              "f_diff16": null,
+              "f_diff64": null,
+              "edit_ok": false,
+              "field_diff_frames": null,
+              "first_field_diff": null,
+              "first_b_data_diff": null,
+              "first_b_read_diff": null,
+              "passed": false
+            }
+          },
+          "1": {
+            "flip": {
+              "scores": {
+                "N": {
+                  "dist": [
+                    null,
+                    null
+                  ],
+                  "left": [
+                    null,
+                    null
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                },
+                "J": {
+                  "dist": [
+                    null,
+                    null
+                  ],
+                  "left": [
+                    null,
+                    null
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                }
+              },
+              "target_ok": false,
+              "reason": "no_target",
+              "edit16": null,
+              "edit64": null,
+              "f_diff16": null,
+              "f_diff64": null,
+              "edit_ok": false,
+              "field_diff_frames": null,
+              "first_field_diff": null,
+              "first_b_data_diff": null,
+              "first_b_read_diff": null,
+              "passed": false
+            },
+            "cut": {
+              "scores": {
+                "N": {
+                  "dist": [
+                    null,
+                    null
+                  ],
+                  "left": [
+                    null,
+                    null
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                },
+                "J": {
+                  "dist": [
+                    null,
+                    null
+                  ],
+                  "left": [
+                    null,
+                    null
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                }
+              },
+              "target_ok": false,
+              "reason": "no_target",
+              "edit16": null,
+              "edit64": null,
+              "f_diff16": null,
+              "f_diff64": null,
+              "edit_ok": false,
+              "field_diff_frames": null,
+              "first_field_diff": null,
+              "first_b_data_diff": null,
+              "first_b_read_diff": null,
+              "passed": false
+            }
+          }
+        }
+      },
+      "1024": {
+        "pass": false,
+        "cut_pass": false,
+        "histories": {
+          "0": {
+            "flip": {
+              "scores": {
+                "N": {
+                  "dist": [
+                    20,
+                    26
+                  ],
+                  "left": [
+                    20,
+                    25
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                },
+                "J": {
+                  "dist": [
+                    12,
+                    32
+                  ],
+                  "left": [
+                    12,
+                    32
+                  ],
+                  "hit": true,
+                  "rescue": false,
+                  "rescue_nn": false
+                }
+              },
+              "target_ok": true,
+              "target": 4,
+              "reason": "ok",
+              "edit16": [
+                3,
+                32
+              ],
+              "edit64": [
+                7,
+                32
+              ],
+              "f_diff16": false,
+              "f_diff64": false,
+              "edit_ok": true,
+              "field_diff_frames": 35,
+              "first_field_diff": 18,
+              "first_b_data_diff": null,
+              "first_b_read_diff": null,
+              "passed": false
+            },
+            "cut": {
+              "scores": {
+                "N": {
+                  "dist": [
+                    26,
+                    20
+                  ],
+                  "left": [
+                    26,
+                    19
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                },
+                "J": {
+                  "dist": [
+                    22,
+                    22
+                  ],
+                  "left": [
+                    22,
+                    22
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                }
+              },
+              "target_ok": true,
+              "target": 4,
+              "reason": "ok",
+              "edit16": [
+                7,
+                35
+              ],
+              "edit64": [
+                7,
+                32
+              ],
+              "f_diff16": true,
+              "f_diff64": false,
+              "edit_ok": true,
+              "field_diff_frames": 20,
+              "first_field_diff": 16,
+              "first_b_data_diff": null,
+              "first_b_read_diff": null,
+              "passed": false
+            }
+          },
+          "1": {
+            "flip": {
+              "scores": {
+                "N": {
+                  "dist": [
+                    10,
+                    10
+                  ],
+                  "left": [
+                    10,
+                    9
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                },
+                "J": {
+                  "dist": [
+                    14,
+                    6
+                  ],
+                  "left": [
+                    14,
+                    6
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                }
+              },
+              "target_ok": true,
+              "target": 4,
+              "reason": "ok",
+              "edit16": [
+                4,
+                32
+              ],
+              "edit64": [
+                5,
+                32
+              ],
+              "f_diff16": false,
+              "f_diff64": false,
+              "edit_ok": true,
+              "field_diff_frames": 34,
+              "first_field_diff": 18,
+              "first_b_data_diff": null,
+              "first_b_read_diff": null,
+              "passed": false
+            },
+            "cut": {
+              "scores": {
+                "N": {
+                  "dist": [
+                    17,
+                    29
+                  ],
+                  "left": [
+                    17,
+                    28
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                },
+                "J": {
+                  "dist": [
+                    16,
+                    28
+                  ],
+                  "left": [
+                    16,
+                    28
+                  ],
+                  "hit": true,
+                  "rescue": false,
+                  "rescue_nn": false
+                }
+              },
+              "target_ok": true,
+              "target": 4,
+              "reason": "ok",
+              "edit16": [
+                11,
+                35
+              ],
+              "edit64": [
+                7,
+                32
+              ],
+              "f_diff16": false,
+              "f_diff64": true,
+              "edit_ok": true,
+              "field_diff_frames": 30,
+              "first_field_diff": 18,
+              "first_b_data_diff": null,
+              "first_b_read_diff": null,
+              "passed": false
+            }
+          }
+        }
+      }
+    }
+  },
+  "II-01": {
+    "gate2": true,
+    "gate3": false,
+    "gate3_by_t": {
+      "256": {
+        "pass": false,
+        "state_diff": true,
+        "only_field_diff": false,
+        "N_diff": true,
+        "J_diff": true,
+        "inter_weight": 0
+      },
+      "1024": {
+        "pass": false,
+        "state_diff": true,
+        "only_field_diff": false,
+        "N_diff": true,
+        "J_diff": true,
+        "inter_weight": 0
+      }
+    },
+    "gate4": false,
+    "gate4_by_t": {
+      "256": {
+        "pass": false,
+        "cut_pass": false,
+        "histories": {
+          "0": {
+            "flip": {
+              "scores": {
+                "N": {
+                  "dist": [
+                    null,
+                    null
+                  ],
+                  "left": [
+                    null,
+                    null
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                },
+                "J": {
+                  "dist": [
+                    null,
+                    null
+                  ],
+                  "left": [
+                    null,
+                    null
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                }
+              },
+              "target_ok": false,
+              "reason": "no_target",
+              "edit16": null,
+              "edit64": null,
+              "f_diff16": null,
+              "f_diff64": null,
+              "edit_ok": false,
+              "field_diff_frames": null,
+              "first_field_diff": null,
+              "first_b_data_diff": null,
+              "first_b_read_diff": null,
+              "passed": false
+            },
+            "cut": {
+              "scores": {
+                "N": {
+                  "dist": [
+                    null,
+                    null
+                  ],
+                  "left": [
+                    null,
+                    null
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                },
+                "J": {
+                  "dist": [
+                    null,
+                    null
+                  ],
+                  "left": [
+                    null,
+                    null
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                }
+              },
+              "target_ok": false,
+              "reason": "no_target",
+              "edit16": null,
+              "edit64": null,
+              "f_diff16": null,
+              "f_diff64": null,
+              "edit_ok": false,
+              "field_diff_frames": null,
+              "first_field_diff": null,
+              "first_b_data_diff": null,
+              "first_b_read_diff": null,
+              "passed": false
+            }
+          },
+          "1": {
+            "flip": {
+              "scores": {
+                "N": {
+                  "dist": [
+                    null,
+                    null
+                  ],
+                  "left": [
+                    null,
+                    null
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                },
+                "J": {
+                  "dist": [
+                    null,
+                    null
+                  ],
+                  "left": [
+                    null,
+                    null
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                }
+              },
+              "target_ok": false,
+              "reason": "no_target",
+              "edit16": null,
+              "edit64": null,
+              "f_diff16": null,
+              "f_diff64": null,
+              "edit_ok": false,
+              "field_diff_frames": null,
+              "first_field_diff": null,
+              "first_b_data_diff": null,
+              "first_b_read_diff": null,
+              "passed": false
+            },
+            "cut": {
+              "scores": {
+                "N": {
+                  "dist": [
+                    null,
+                    null
+                  ],
+                  "left": [
+                    null,
+                    null
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                },
+                "J": {
+                  "dist": [
+                    null,
+                    null
+                  ],
+                  "left": [
+                    null,
+                    null
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                }
+              },
+              "target_ok": false,
+              "reason": "no_target",
+              "edit16": null,
+              "edit64": null,
+              "f_diff16": null,
+              "f_diff64": null,
+              "edit_ok": false,
+              "field_diff_frames": null,
+              "first_field_diff": null,
+              "first_b_data_diff": null,
+              "first_b_read_diff": null,
+              "passed": false
+            }
+          }
+        }
+      },
+      "1024": {
+        "pass": false,
+        "cut_pass": false,
+        "histories": {
+          "0": {
+            "flip": {
+              "scores": {
+                "N": {
+                  "dist": [
+                    23,
+                    8
+                  ],
+                  "left": [
+                    23,
+                    7
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                },
+                "J": {
+                  "dist": [
+                    16,
+                    2
+                  ],
+                  "left": [
+                    16,
+                    2
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                }
+              },
+              "target_ok": true,
+              "target": 4,
+              "reason": "ok",
+              "edit16": [
+                1,
+                32
+              ],
+              "edit64": [
+                8,
+                32
+              ],
+              "f_diff16": false,
+              "f_diff64": true,
+              "edit_ok": true,
+              "field_diff_frames": 28,
+              "first_field_diff": 37,
+              "first_b_data_diff": null,
+              "first_b_read_diff": null,
+              "passed": false
+            },
+            "cut": {
+              "scores": {
+                "N": {
+                  "dist": [
+                    12,
+                    21
+                  ],
+                  "left": [
+                    12,
+                    20
+                  ],
+                  "hit": true,
+                  "rescue": false,
+                  "rescue_nn": false
+                },
+                "J": {
+                  "dist": [
+                    10,
+                    16
+                  ],
+                  "left": [
+                    10,
+                    16
+                  ],
+                  "hit": true,
+                  "rescue": false,
+                  "rescue_nn": false
+                }
+              },
+              "target_ok": true,
+              "target": 4,
+              "reason": "ok",
+              "edit16": [
+                8,
+                35
+              ],
+              "edit64": [
+                7,
+                32
+              ],
+              "f_diff16": true,
+              "f_diff64": false,
+              "edit_ok": true,
+              "field_diff_frames": 17,
+              "first_field_diff": 16,
+              "first_b_data_diff": null,
+              "first_b_read_diff": null,
+              "passed": true
+            }
+          },
+          "1": {
+            "flip": {
+              "scores": {
+                "N": {
+                  "dist": [
+                    3,
+                    22
+                  ],
+                  "left": [
+                    3,
+                    21
+                  ],
+                  "hit": true,
+                  "rescue": false,
+                  "rescue_nn": false
+                },
+                "J": {
+                  "dist": [
+                    0,
+                    18
+                  ],
+                  "left": [
+                    0,
+                    18
+                  ],
+                  "hit": true,
+                  "rescue": false,
+                  "rescue_nn": false
+                }
+              },
+              "target_ok": true,
+              "target": 4,
+              "reason": "ok",
+              "edit16": [
+                4,
+                32
+              ],
+              "edit64": [
+                5,
+                32
+              ],
+              "f_diff16": false,
+              "f_diff64": false,
+              "edit_ok": true,
+              "field_diff_frames": 18,
+              "first_field_diff": 18,
+              "first_b_data_diff": null,
+              "first_b_read_diff": null,
+              "passed": true
+            },
+            "cut": {
+              "scores": {
+                "N": {
+                  "dist": [
+                    16,
+                    13
+                  ],
+                  "left": [
+                    16,
+                    12
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                },
+                "J": {
+                  "dist": [
+                    22,
+                    16
+                  ],
+                  "left": [
+                    22,
+                    16
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                }
+              },
+              "target_ok": true,
+              "target": 4,
+              "reason": "ok",
+              "edit16": [
+                9,
+                35
+              ],
+              "edit64": [
+                6,
+                32
+              ],
+              "f_diff16": false,
+              "f_diff64": true,
+              "edit_ok": true,
+              "field_diff_frames": 13,
+              "first_field_diff": 17,
+              "first_b_data_diff": null,
+              "first_b_read_diff": null,
+              "passed": false
+            }
+          }
+        }
+      }
+    }
+  },
+  "II-10": {
+    "gate2": true,
+    "gate3": false,
+    "gate3_by_t": {
+      "256": {
+        "pass": false,
+        "state_diff": true,
+        "only_field_diff": false,
+        "N_diff": true,
+        "J_diff": true,
+        "inter_weight": 0
+      },
+      "1024": {
+        "pass": true,
+        "state_diff": true,
+        "only_field_diff": false,
+        "N_diff": true,
+        "J_diff": true,
+        "inter_weight": 1
+      }
+    },
+    "gate4": false,
+    "gate4_by_t": {
+      "256": {
+        "pass": false,
+        "cut_pass": false,
+        "histories": {
+          "0": {
+            "flip": {
+              "scores": {
+                "N": {
+                  "dist": [
+                    null,
+                    null
+                  ],
+                  "left": [
+                    null,
+                    null
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                },
+                "J": {
+                  "dist": [
+                    null,
+                    null
+                  ],
+                  "left": [
+                    null,
+                    null
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                }
+              },
+              "target_ok": false,
+              "reason": "no_target",
+              "edit16": null,
+              "edit64": null,
+              "f_diff16": null,
+              "f_diff64": null,
+              "edit_ok": false,
+              "field_diff_frames": null,
+              "first_field_diff": null,
+              "first_b_data_diff": null,
+              "first_b_read_diff": null,
+              "passed": false
+            },
+            "cut": {
+              "scores": {
+                "N": {
+                  "dist": [
+                    null,
+                    null
+                  ],
+                  "left": [
+                    null,
+                    null
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                },
+                "J": {
+                  "dist": [
+                    null,
+                    null
+                  ],
+                  "left": [
+                    null,
+                    null
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                }
+              },
+              "target_ok": false,
+              "reason": "no_target",
+              "edit16": null,
+              "edit64": null,
+              "f_diff16": null,
+              "f_diff64": null,
+              "edit_ok": false,
+              "field_diff_frames": null,
+              "first_field_diff": null,
+              "first_b_data_diff": null,
+              "first_b_read_diff": null,
+              "passed": false
+            }
+          },
+          "1": {
+            "flip": {
+              "scores": {
+                "N": {
+                  "dist": [
+                    null,
+                    null
+                  ],
+                  "left": [
+                    null,
+                    null
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                },
+                "J": {
+                  "dist": [
+                    null,
+                    null
+                  ],
+                  "left": [
+                    null,
+                    null
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                }
+              },
+              "target_ok": false,
+              "reason": "no_target",
+              "edit16": null,
+              "edit64": null,
+              "f_diff16": null,
+              "f_diff64": null,
+              "edit_ok": false,
+              "field_diff_frames": null,
+              "first_field_diff": null,
+              "first_b_data_diff": null,
+              "first_b_read_diff": null,
+              "passed": false
+            },
+            "cut": {
+              "scores": {
+                "N": {
+                  "dist": [
+                    null,
+                    null
+                  ],
+                  "left": [
+                    null,
+                    null
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                },
+                "J": {
+                  "dist": [
+                    null,
+                    null
+                  ],
+                  "left": [
+                    null,
+                    null
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                }
+              },
+              "target_ok": false,
+              "reason": "no_target",
+              "edit16": null,
+              "edit64": null,
+              "f_diff16": null,
+              "f_diff64": null,
+              "edit_ok": false,
+              "field_diff_frames": null,
+              "first_field_diff": null,
+              "first_b_data_diff": null,
+              "first_b_read_diff": null,
+              "passed": false
+            }
+          }
+        }
+      },
+      "1024": {
+        "pass": false,
+        "cut_pass": true,
+        "histories": {
+          "0": {
+            "flip": {
+              "scores": {
+                "N": {
+                  "dist": [
+                    21,
+                    32
+                  ],
+                  "left": [
+                    21,
+                    27
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                },
+                "J": {
+                  "dist": [
+                    16,
+                    37
+                  ],
+                  "left": [
+                    16,
+                    30
+                  ],
+                  "hit": true,
+                  "rescue": false,
+                  "rescue_nn": false
+                }
+              },
+              "target_ok": true,
+              "target": 4,
+              "reason": "ok",
+              "edit16": [
+                3,
+                32
+              ],
+              "edit64": [
+                6,
+                32
+              ],
+              "f_diff16": false,
+              "f_diff64": true,
+              "edit_ok": true,
+              "field_diff_frames": 28,
+              "first_field_diff": 18,
+              "first_b_data_diff": null,
+              "first_b_read_diff": null,
+              "passed": false
+            },
+            "cut": {
+              "scores": {
+                "N": {
+                  "dist": [
+                    12,
+                    15
+                  ],
+                  "left": [
+                    12,
+                    10
+                  ],
+                  "hit": true,
+                  "rescue": true,
+                  "rescue_nn": true
+                },
+                "J": {
+                  "dist": [
+                    8,
+                    21
+                  ],
+                  "left": [
+                    8,
+                    14
+                  ],
+                  "hit": true,
+                  "rescue": false,
+                  "rescue_nn": false
+                }
+              },
+              "target_ok": true,
+              "target": 4,
+              "reason": "ok",
+              "edit16": [
+                8,
+                35
+              ],
+              "edit64": [
+                8,
+                32
+              ],
+              "f_diff16": true,
+              "f_diff64": false,
+              "edit_ok": true,
+              "field_diff_frames": 17,
+              "first_field_diff": 16,
+              "first_b_data_diff": null,
+              "first_b_read_diff": null,
+              "passed": true
+            }
+          },
+          "1": {
+            "flip": {
+              "scores": {
+                "N": {
+                  "dist": [
+                    20,
+                    33
+                  ],
+                  "left": [
+                    20,
+                    28
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                },
+                "J": {
+                  "dist": [
+                    16,
+                    37
+                  ],
+                  "left": [
+                    16,
+                    30
+                  ],
+                  "hit": true,
+                  "rescue": false,
+                  "rescue_nn": false
+                }
+              },
+              "target_ok": true,
+              "target": 4,
+              "reason": "ok",
+              "edit16": [
+                2,
+                32
+              ],
+              "edit64": [
+                7,
+                32
+              ],
+              "f_diff16": false,
+              "f_diff64": true,
+              "edit_ok": true,
+              "field_diff_frames": 11,
+              "first_field_diff": 37,
+              "first_b_data_diff": null,
+              "first_b_read_diff": null,
+              "passed": false
+            },
+            "cut": {
+              "scores": {
+                "N": {
+                  "dist": [
+                    4,
+                    19
+                  ],
+                  "left": [
+                    4,
+                    14
+                  ],
+                  "hit": true,
+                  "rescue": false,
+                  "rescue_nn": false
+                },
+                "J": {
+                  "dist": [
+                    8,
+                    21
+                  ],
+                  "left": [
+                    8,
+                    14
+                  ],
+                  "hit": true,
+                  "rescue": false,
+                  "rescue_nn": false
+                }
+              },
+              "target_ok": true,
+              "target": 4,
+              "reason": "ok",
+              "edit16": [
+                6,
+                35
+              ],
+              "edit64": [
+                10,
+                32
+              ],
+              "f_diff16": true,
+              "f_diff64": false,
+              "edit_ok": true,
+              "field_diff_frames": 22,
+              "first_field_diff": 16,
+              "first_b_data_diff": null,
+              "first_b_read_diff": null,
+              "passed": true
+            }
+          }
+        }
+      }
+    }
+  },
+  "II-11": {
+    "gate2": true,
+    "gate3": false,
+    "gate3_by_t": {
+      "256": {
+        "pass": true,
+        "state_diff": true,
+        "only_field_diff": false,
+        "N_diff": true,
+        "J_diff": true,
+        "inter_weight": 7
+      },
+      "1024": {
+        "pass": false,
+        "state_diff": true,
+        "only_field_diff": false,
+        "N_diff": true,
+        "J_diff": true,
+        "inter_weight": 0
+      }
+    },
+    "gate4": false,
+    "gate4_by_t": {
+      "256": {
+        "pass": false,
+        "cut_pass": false,
+        "histories": {
+          "0": {
+            "flip": {
+              "scores": {
+                "N": {
+                  "dist": [
+                    null,
+                    null
+                  ],
+                  "left": [
+                    null,
+                    null
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                },
+                "J": {
+                  "dist": [
+                    null,
+                    null
+                  ],
+                  "left": [
+                    null,
+                    null
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                }
+              },
+              "target_ok": false,
+              "reason": "no_target",
+              "edit16": null,
+              "edit64": null,
+              "f_diff16": null,
+              "f_diff64": null,
+              "edit_ok": false,
+              "field_diff_frames": null,
+              "first_field_diff": null,
+              "first_b_data_diff": null,
+              "first_b_read_diff": null,
+              "passed": false
+            },
+            "cut": {
+              "scores": {
+                "N": {
+                  "dist": [
+                    null,
+                    null
+                  ],
+                  "left": [
+                    null,
+                    null
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                },
+                "J": {
+                  "dist": [
+                    null,
+                    null
+                  ],
+                  "left": [
+                    null,
+                    null
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                }
+              },
+              "target_ok": false,
+              "reason": "no_target",
+              "edit16": null,
+              "edit64": null,
+              "f_diff16": null,
+              "f_diff64": null,
+              "edit_ok": false,
+              "field_diff_frames": null,
+              "first_field_diff": null,
+              "first_b_data_diff": null,
+              "first_b_read_diff": null,
+              "passed": false
+            }
+          },
+          "1": {
+            "flip": {
+              "scores": {
+                "N": {
+                  "dist": [
+                    null,
+                    null
+                  ],
+                  "left": [
+                    null,
+                    null
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                },
+                "J": {
+                  "dist": [
+                    null,
+                    null
+                  ],
+                  "left": [
+                    null,
+                    null
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                }
+              },
+              "target_ok": false,
+              "reason": "no_target",
+              "edit16": null,
+              "edit64": null,
+              "f_diff16": null,
+              "f_diff64": null,
+              "edit_ok": false,
+              "field_diff_frames": null,
+              "first_field_diff": null,
+              "first_b_data_diff": null,
+              "first_b_read_diff": null,
+              "passed": false
+            },
+            "cut": {
+              "scores": {
+                "N": {
+                  "dist": [
+                    null,
+                    null
+                  ],
+                  "left": [
+                    null,
+                    null
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                },
+                "J": {
+                  "dist": [
+                    null,
+                    null
+                  ],
+                  "left": [
+                    null,
+                    null
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                }
+              },
+              "target_ok": false,
+              "reason": "no_target",
+              "edit16": null,
+              "edit64": null,
+              "f_diff16": null,
+              "f_diff64": null,
+              "edit_ok": false,
+              "field_diff_frames": null,
+              "first_field_diff": null,
+              "first_b_data_diff": null,
+              "first_b_read_diff": null,
+              "passed": false
+            }
+          }
+        }
+      },
+      "1024": {
+        "pass": false,
+        "cut_pass": false,
+        "histories": {
+          "0": {
+            "flip": {
+              "scores": {
+                "N": {
+                  "dist": [
+                    2,
+                    10
+                  ],
+                  "left": [
+                    2,
+                    10
+                  ],
+                  "hit": true,
+                  "rescue": false,
+                  "rescue_nn": false
+                },
+                "J": {
+                  "dist": [
+                    4,
+                    16
+                  ],
+                  "left": [
+                    4,
+                    16
+                  ],
+                  "hit": true,
+                  "rescue": false,
+                  "rescue_nn": false
+                }
+              },
+              "target_ok": true,
+              "target": 4,
+              "reason": "ok",
+              "edit16": [
+                4,
+                32
+              ],
+              "edit64": [
+                10,
+                32
+              ],
+              "f_diff16": false,
+              "f_diff64": true,
+              "edit_ok": true,
+              "field_diff_frames": 43,
+              "first_field_diff": 18,
+              "first_b_data_diff": null,
+              "first_b_read_diff": null,
+              "passed": true
+            },
+            "cut": {
+              "scores": {
+                "N": {
+                  "dist": [
+                    10,
+                    14
+                  ],
+                  "left": [
+                    10,
+                    14
+                  ],
+                  "hit": true,
+                  "rescue": false,
+                  "rescue_nn": false
+                },
+                "J": {
+                  "dist": [
+                    10,
+                    10
+                  ],
+                  "left": [
+                    10,
+                    10
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                }
+              },
+              "target_ok": true,
+              "target": 4,
+              "reason": "ok",
+              "edit16": [
+                9,
+                35
+              ],
+              "edit64": [
+                8,
+                32
+              ],
+              "f_diff16": true,
+              "f_diff64": false,
+              "edit_ok": true,
+              "field_diff_frames": 37,
+              "first_field_diff": 16,
+              "first_b_data_diff": null,
+              "first_b_read_diff": null,
+              "passed": false
+            }
+          },
+          "1": {
+            "flip": {
+              "scores": {
+                "N": {
+                  "dist": [
+                    28,
+                    24
+                  ],
+                  "left": [
+                    28,
+                    24
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                },
+                "J": {
+                  "dist": [
+                    28,
+                    16
+                  ],
+                  "left": [
+                    28,
+                    16
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                }
+              },
+              "target_ok": true,
+              "target": 4,
+              "reason": "ok",
+              "edit16": [
+                3,
+                32
+              ],
+              "edit64": [
+                6,
+                32
+              ],
+              "f_diff16": false,
+              "f_diff64": true,
+              "edit_ok": true,
+              "field_diff_frames": 30,
+              "first_field_diff": 18,
+              "first_b_data_diff": null,
+              "first_b_read_diff": null,
+              "passed": false
+            },
+            "cut": {
+              "scores": {
+                "N": {
+                  "dist": [
+                    27,
+                    25
+                  ],
+                  "left": [
+                    27,
+                    25
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                },
+                "J": {
+                  "dist": [
+                    22,
+                    22
+                  ],
+                  "left": [
+                    22,
+                    22
+                  ],
+                  "hit": false,
+                  "rescue": false,
+                  "rescue_nn": false
+                }
+              },
+              "target_ok": true,
+              "target": 4,
+              "reason": "ok",
+              "edit16": [
+                7,
+                35
+              ],
+              "edit64": [
+                9,
+                32
+              ],
+              "f_diff16": false,
+              "f_diff64": true,
+              "edit_ok": true,
+              "field_diff_frames": 41,
+              "first_field_diff": 18,
+              "first_b_data_diff": null,
+              "first_b_read_diff": null,
+              "passed": false
+            }
+          }
+        }
+      }
+    }
+  }
+}

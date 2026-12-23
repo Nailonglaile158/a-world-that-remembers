@@ -1,0 +1,138 @@
+{
+  "D": {
+    "decision": "FAIL",
+    "natural": 16,
+    "gate1": false,
+    "natural_safety": {
+      "sticky": [
+        "D1-00-0",
+        "D1-00-1",
+        "D1-01-0",
+        "D1-01-1",
+        "D1-10-0",
+        "D1-10-1",
+        "D1-11-0",
+        "D1-11-1",
+        "D2-00-1",
+        "D2-01-0",
+        "D2-01-1",
+        "D2-11-0"
+      ],
+      "limit": [
+        "D1-00-0",
+        "D1-00-1",
+        "D1-01-0",
+        "D1-01-1",
+        "D1-10-0",
+        "D1-10-1",
+        "D1-11-0",
+        "D1-11-1",
+        "D2-00-1",
+        "D2-01-0",
+        "D2-01-1",
+        "D2-11-0"
+      ],
+      "either": [
+        "D1-00-0",
+        "D1-00-1",
+        "D1-01-0",
+        "D1-01-1",
+        "D1-10-0",
+        "D1-10-1",
+        "D1-11-0",
+        "D1-11-1",
+        "D2-00-1",
+        "D2-01-0",
+        "D2-01-1",
+        "D2-11-0"
+      ]
+    },
+    "derived_safety": {
+      "sticky": [],
+      "limit": []
+    },
+    "single": {
+      "dynamics": [],
+      "reading": [],
+      "damage": []
+    },
+    "cumulative": {
+      "dynamics": [],
+      "reading": [],
+      "damage": []
+    }
+  },
+  "E": {
+    "decision": "FAIL",
+    "natural": 16,
+    "gate1": true,
+    "natural_safety": {
+      "limit": []
+    },
+    "derived_safety": {
+      "limit": []
+    },
+    "single": {
+      "dynamics": [
+        "E1-00",
+        "E1-01",
+        "E1-10",
+        "E1-11",
+        "E2-00",
+        "E2-01",
+        "E2-10",
+        "E2-11"
+      ],
+      "reading": [],
+      "damage": []
+    },
+    "cumulative": {
+      "dynamics": [
+        "E1-00",
+        "E1-01",
+        "E1-10",
+        "E1-11",
+        "E2-00",
+        "E2-01",
+        "E2-10",
+        "E2-11"
+      ],
+      "reading": [],
+      "damage": []
+    }
+  },
+  "papers": {
+    "KD": {
+      "pass": true,
+      "first_sticky": 4,
+      "len_124": 126,
+      "first_meltdown": 125,
+      "meltdown_len": 128,
+      "sha256": "175140036fb07e2f8c6de76f3f55b48d48c1c480ac983d855d70c67ed24d6eda"
+    },
+    "KB": {
+      "pass": true,
+      "steps_run": 2048,
+      "meetings": 0,
+      "splits": 0,
+      "contracts": 0,
+      "sha256": "ce77235968bc90023cbbef9e2773dcbfb649e40edd16ec693c3fcc937281845c"
+    },
+    "KE": {
+      "pass": true,
+      "swaps": [
+        "diff",
+        "same",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none",
+        "none"
+      ],
+      "dels_a_step5": 2,
+      "dels_b_step5": 2,
+      "sha256": "d2c0303eda64d153c5d6982d603a48485f3c0b3ab044da11335a88ac9e296308"
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "status": "PASS",
+  "differences": 0,
+  "design_sha256": "d4a1104319a79b6529d745d7bd1df64085288b6d1b74ca0c56f49b81a3175296",
+  "method": "queue emissions and two-arc string rewrites, independently scored before comparison",
+  "cases": 196,
+  "readings": 96,
+  "paths": 477,
+  "frames": 273211,
+  "events": 272734,
+  "papers": {
+    "K9": {
+      "frames": [
+        20,
+        29
+      ],
+      "period": 9
+    },
+    "K10": {
+      "limit": 1020,
+      "lengths": [
+        126,
+        130
+      ]
+    },
+    "K98": {
+      "N": [
+        "1100110011001100110011001100110011001100110011001100110011001100",
+        "0011001100110011001100110011001100110011001100110011001100110011"
+      ],
+      "hamming": 64
+    }
+  },
+  "papers_passed": 3,
+  "checks": [
+    "locked specs and full input enumeration",
+    "single ring, A mass and heads, C ants, size ledger",
+    "every frame, outgoing event and highway flag",
+    "all trajectory fields and hashes",
+    "every reading, probe and no-op",
+    "damage targets, distances and classification",
+    "all paper assertions",
+    "group and line decisions"
+  ],
+  "by_kind": {
+    "natural": 145,
+    "check": 4,
+    "read": 282,
+    "damage": 46
+  },
+  "verdicts": {
+    "A": "FAIL",
+    "C": "FAIL"
+  }
+}

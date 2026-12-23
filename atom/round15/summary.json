@@ -1,0 +1,88 @@
+{
+  "A": {
+    "cumulative": {
+      "damage": [],
+      "dynamics": [],
+      "reading": []
+    },
+    "decision": "FAIL",
+    "dynamics_individual": 2,
+    "natural": 16,
+    "single": {
+      "damage": [],
+      "dynamics": [],
+      "reading": [
+        "A1-0001",
+        "A1-0110",
+        "A1-1111",
+        "A2-0110",
+        "A2-1011",
+        "A2-1111"
+      ]
+    }
+  },
+  "C": {
+    "cumulative": {
+      "damage": [],
+      "dynamics": [
+        "C1-00",
+        "C2-00"
+      ],
+      "reading": []
+    },
+    "decision": "FAIL",
+    "derived_safety": {
+      "either": [],
+      "highway": [],
+      "limit": [],
+      "paths": 216
+    },
+    "dynamics_individual": 75,
+    "gate1": false,
+    "natural": 129,
+    "natural_safety": {
+      "either": [
+        "C020",
+        "C041",
+        "C055",
+        "C060",
+        "C068",
+        "C076",
+        "C088",
+        "C091",
+        "C109",
+        "C113",
+        "C119",
+        "C124"
+      ],
+      "highway": [],
+      "limit": [
+        "C020",
+        "C041",
+        "C055",
+        "C060",
+        "C068",
+        "C076",
+        "C088",
+        "C091",
+        "C109",
+        "C113",
+        "C119",
+        "C124"
+      ],
+      "paths": 129
+    },
+    "single": {
+      "damage": [],
+      "dynamics": [
+        "C1-00",
+        "C2-00"
+      ],
+      "reading": [
+        "C1-01",
+        "C1-10",
+        "C2-10"
+      ]
+    }
+  }
+}
