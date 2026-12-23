@@ -1,0 +1,104 @@
+{
+  "archive": {
+    "cases": 109,
+    "control_checked": true,
+    "crc_checked": true,
+    "design_prefix_exact": true,
+    "design_sha256": "34bbbca33288dc0052ff12ad7550512224b7047b3e9233f748d4d52ce95e53cc",
+    "fields": [
+      "id",
+      "model",
+      "suite",
+      "group",
+      "control",
+      "t_max"
+    ],
+    "frames": 1277,
+    "input_schema_checked": true,
+    "members": [
+      "DESIGN.md",
+      "cases.csv",
+      "inputs.json"
+    ],
+    "neutral_indices": true,
+    "spoiler_filter_checked": true,
+    "zero_spoiler_self_check": true,
+    "zip_sha256": "cb78201f950b2de5f5c572161bdc7dc909211fd48deacbf10b2cef3c23b3ba72"
+  },
+  "case_count": 109,
+  "cases_sha256": "0ded2144b65546a1350c9e95a56378854e0ca4645b2fb9adc5e48e23b046c34d",
+  "checks": {
+    "T1.and": 4,
+    "T1.ends": 2,
+    "T1.full_out": 12,
+    "T1.memory": 34,
+    "T1.middle": 52,
+    "T1.repeat": 8,
+    "T2.active": 4,
+    "T2.class": 12,
+    "T2.coverage": 1,
+    "T2.growth_sample": 13,
+    "T2.initial_table": 23,
+    "T2.residual": 23,
+    "T2.same_state": 1,
+    "T2.window": 207,
+    "T3.illegal": 6,
+    "T3.model": 26,
+    "T3.tie": 6,
+    "T4.distance": 702,
+    "T4.gate": 12,
+    "T4.location": 702,
+    "T4.read": 702,
+    "T5.boundary": 1,
+    "T5.initial": 6,
+    "all.check_invariant": 863,
+    "all.clean": 236,
+    "all.faces": 1277,
+    "all.inverse": 1277,
+    "replay.distance": 1277,
+    "replay.faces": 1277,
+    "replay.file": 1,
+    "replay.hash": 1277,
+    "replay.inverse": 1277,
+    "replay.length": 1,
+    "replay.ports": 1277,
+    "replay.reads": 1277,
+    "replay.ties": 1277
+  },
+  "failures": [],
+  "frame_count": 1277,
+  "frames_sha256": "4cacd4e56114c9f1f4c4877593b5c840361be7079af034bde0876de0bb75a1a4",
+  "hash_mismatches": 0,
+  "inverse_failures": 0,
+  "replay_failures": 0,
+  "status": "R22_PASS",
+  "suites": {
+    "T1": {
+      "cases": 7,
+      "frames": 131,
+      "status": "PASS"
+    },
+    "T2": {
+      "cases": 30,
+      "frames": 270,
+      "status": "PASS"
+    },
+    "T3": {
+      "cases": 9,
+      "frames": 81,
+      "status": "PASS"
+    },
+    "T4": {
+      "cases": 57,
+      "frames": 741,
+      "status": "PASS"
+    },
+    "T5": {
+      "cases": 6,
+      "frames": 54,
+      "status": "PASS"
+    }
+  },
+  "tie_total": 243,
+  "tie_total_T3": 189
+}

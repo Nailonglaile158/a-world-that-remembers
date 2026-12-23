@@ -1,0 +1,7339 @@
+{
+  "input_sha256": {
+    "AGY-blind.zip": "72376c836de905ae239b0d1d6ca10f3c8ddf4a1cb866295f794ce5c6ca5ba614",
+    "input/DESIGN.md": "03d9cbc58bbe1f0c1a74717a672f34347a68fec410f30efd95b6036af8bb3a6f",
+    "input/cases.csv": "80a5219565df3a16e9e128bd05f1b380671aadf499c459cb678d0f44ca6cdf06",
+    "input/inputs.json": "4c338b2b59fe0bde1e9c3692ea47085b634099e048be22d7122d9e46886dff99"
+  },
+  "totals": {
+    "tracks": 89,
+    "frames": 1501,
+    "v9_tracks": 41,
+    "v9c_tracks": 48,
+    "roundtrip_failures": 0,
+    "swap_failures": 0,
+    "cross_check_failures": 0,
+    "v9c_tie_frames": 99,
+    "v9c_tie_edge_instances": 270
+  },
+  "roundtrip_failure_details": [],
+  "swap_failure_details": [],
+  "cross_check_failure_details": [],
+  "tracks": [
+    {
+      "id": "R001",
+      "model": "v9",
+      "suite": "T1",
+      "group": "G01",
+      "control": "",
+      "t_max": 64,
+      "events": [],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": null,
+      "d_H_min": null,
+      "d_H_max": null,
+      "d_H_unique": null,
+      "ties_total": null,
+      "ties_seq": null,
+      "probes_count": 30,
+      "probes_a_eq_q": 30,
+      "probes_a_ne_q": 0,
+      "probes_diff": [],
+      "final_weights": [
+        0,
+        0
+      ],
+      "init_weights": [
+        0,
+        0
+      ],
+      "init_odd_faces": [
+        0,
+        0
+      ],
+      "final_odd_faces": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R002",
+      "model": "v9",
+      "suite": "T1",
+      "group": "G01",
+      "control": "",
+      "t_max": 64,
+      "events": [],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": null,
+      "d_H_min": null,
+      "d_H_max": null,
+      "d_H_unique": null,
+      "ties_total": null,
+      "ties_seq": null,
+      "probes_count": 30,
+      "probes_a_eq_q": 30,
+      "probes_a_ne_q": 0,
+      "probes_diff": [],
+      "final_weights": [
+        6,
+        0
+      ],
+      "init_weights": [
+        6,
+        0
+      ],
+      "init_odd_faces": [
+        0,
+        0
+      ],
+      "final_odd_faces": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R003",
+      "model": "v9",
+      "suite": "T1",
+      "group": "G01",
+      "control": "",
+      "t_max": 64,
+      "events": [],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": null,
+      "d_H_min": null,
+      "d_H_max": null,
+      "d_H_unique": null,
+      "ties_total": null,
+      "ties_seq": null,
+      "probes_count": 30,
+      "probes_a_eq_q": 30,
+      "probes_a_ne_q": 0,
+      "probes_diff": [],
+      "final_weights": [
+        0,
+        6
+      ],
+      "init_weights": [
+        0,
+        6
+      ],
+      "init_odd_faces": [
+        0,
+        0
+      ],
+      "final_odd_faces": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R004",
+      "model": "v9",
+      "suite": "T1",
+      "group": "G01",
+      "control": "",
+      "t_max": 64,
+      "events": [],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": null,
+      "d_H_min": null,
+      "d_H_max": null,
+      "d_H_unique": null,
+      "ties_total": null,
+      "ties_seq": null,
+      "probes_count": 30,
+      "probes_a_eq_q": 30,
+      "probes_a_ne_q": 0,
+      "probes_diff": [],
+      "final_weights": [
+        6,
+        6
+      ],
+      "init_weights": [
+        6,
+        6
+      ],
+      "init_odd_faces": [
+        0,
+        0
+      ],
+      "final_odd_faces": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R005",
+      "model": "v9",
+      "suite": "T1",
+      "group": "G02",
+      "control": "",
+      "t_max": 32,
+      "events": [],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": null,
+      "d_H_min": null,
+      "d_H_max": null,
+      "d_H_unique": null,
+      "ties_total": null,
+      "ties_seq": null,
+      "probes_count": 0,
+      "probes_a_eq_q": 0,
+      "probes_a_ne_q": 0,
+      "probes_diff": [],
+      "final_weights": [
+        4,
+        4
+      ],
+      "init_weights": [
+        4,
+        4
+      ],
+      "init_odd_faces": [
+        0,
+        0
+      ],
+      "final_odd_faces": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R006",
+      "model": "v9",
+      "suite": "T1",
+      "group": "G02",
+      "control": "",
+      "t_max": 32,
+      "events": [],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": null,
+      "d_H_min": null,
+      "d_H_max": null,
+      "d_H_unique": null,
+      "ties_total": null,
+      "ties_seq": null,
+      "probes_count": 0,
+      "probes_a_eq_q": 0,
+      "probes_a_ne_q": 0,
+      "probes_diff": [],
+      "final_weights": [
+        4,
+        4
+      ],
+      "init_weights": [
+        4,
+        4
+      ],
+      "init_odd_faces": [
+        0,
+        0
+      ],
+      "final_odd_faces": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R007",
+      "model": "v9",
+      "suite": "T2",
+      "group": "G03",
+      "control": "",
+      "t_max": 16,
+      "events": [],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": null,
+      "d_H_min": null,
+      "d_H_max": null,
+      "d_H_unique": null,
+      "ties_total": null,
+      "ties_seq": null,
+      "probes_count": 68,
+      "probes_a_eq_q": 68,
+      "probes_a_ne_q": 0,
+      "probes_diff": [],
+      "final_weights": [
+        4,
+        4
+      ],
+      "init_weights": [
+        4,
+        4
+      ],
+      "init_odd_faces": [
+        0,
+        0
+      ],
+      "final_odd_faces": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R008",
+      "model": "v9",
+      "suite": "T2",
+      "group": "G03",
+      "control": "",
+      "t_max": 16,
+      "events": [],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": null,
+      "d_H_min": null,
+      "d_H_max": null,
+      "d_H_unique": null,
+      "ties_total": null,
+      "ties_seq": null,
+      "probes_count": 68,
+      "probes_a_eq_q": 68,
+      "probes_a_ne_q": 0,
+      "probes_diff": [],
+      "final_weights": [
+        10,
+        4
+      ],
+      "init_weights": [
+        10,
+        4
+      ],
+      "init_odd_faces": [
+        0,
+        0
+      ],
+      "final_odd_faces": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R009",
+      "model": "v9",
+      "suite": "T2",
+      "group": "G03",
+      "control": "",
+      "t_max": 16,
+      "events": [],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": null,
+      "d_H_min": null,
+      "d_H_max": null,
+      "d_H_unique": null,
+      "ties_total": null,
+      "ties_seq": null,
+      "probes_count": 68,
+      "probes_a_eq_q": 68,
+      "probes_a_ne_q": 0,
+      "probes_diff": [],
+      "final_weights": [
+        4,
+        10
+      ],
+      "init_weights": [
+        4,
+        10
+      ],
+      "init_odd_faces": [
+        0,
+        0
+      ],
+      "final_odd_faces": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R010",
+      "model": "v9",
+      "suite": "T2",
+      "group": "G04",
+      "control": "",
+      "t_max": 24,
+      "events": [],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": null,
+      "d_H_min": null,
+      "d_H_max": null,
+      "d_H_unique": null,
+      "ties_total": null,
+      "ties_seq": null,
+      "probes_count": 125,
+      "probes_a_eq_q": 125,
+      "probes_a_ne_q": 0,
+      "probes_diff": [],
+      "final_weights": [
+        8,
+        8
+      ],
+      "init_weights": [
+        8,
+        8
+      ],
+      "init_odd_faces": [
+        0,
+        0
+      ],
+      "final_odd_faces": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R011",
+      "model": "v9",
+      "suite": "T2",
+      "group": "G04",
+      "control": "",
+      "t_max": 24,
+      "events": [],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": null,
+      "d_H_min": null,
+      "d_H_max": null,
+      "d_H_unique": null,
+      "ties_total": null,
+      "ties_seq": null,
+      "probes_count": 125,
+      "probes_a_eq_q": 125,
+      "probes_a_ne_q": 0,
+      "probes_diff": [],
+      "final_weights": [
+        14,
+        8
+      ],
+      "init_weights": [
+        14,
+        8
+      ],
+      "init_odd_faces": [
+        0,
+        0
+      ],
+      "final_odd_faces": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R012",
+      "model": "v9",
+      "suite": "T2",
+      "group": "G04",
+      "control": "",
+      "t_max": 24,
+      "events": [],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": null,
+      "d_H_min": null,
+      "d_H_max": null,
+      "d_H_unique": null,
+      "ties_total": null,
+      "ties_seq": null,
+      "probes_count": 125,
+      "probes_a_eq_q": 125,
+      "probes_a_ne_q": 0,
+      "probes_diff": [],
+      "final_weights": [
+        10,
+        4
+      ],
+      "init_weights": [
+        10,
+        4
+      ],
+      "init_odd_faces": [
+        0,
+        0
+      ],
+      "final_odd_faces": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R013",
+      "model": "v9",
+      "suite": "T2",
+      "group": "G04",
+      "control": "",
+      "t_max": 24,
+      "events": [],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": null,
+      "d_H_min": null,
+      "d_H_max": null,
+      "d_H_unique": null,
+      "ties_total": null,
+      "ties_seq": null,
+      "probes_count": 125,
+      "probes_a_eq_q": 125,
+      "probes_a_ne_q": 0,
+      "probes_diff": [],
+      "final_weights": [
+        8,
+        8
+      ],
+      "init_weights": [
+        8,
+        8
+      ],
+      "init_odd_faces": [
+        0,
+        0
+      ],
+      "final_odd_faces": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R014",
+      "model": "v9",
+      "suite": "T2",
+      "group": "G04",
+      "control": "",
+      "t_max": 24,
+      "events": [],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": null,
+      "d_H_min": null,
+      "d_H_max": null,
+      "d_H_unique": null,
+      "ties_total": null,
+      "ties_seq": null,
+      "probes_count": 125,
+      "probes_a_eq_q": 125,
+      "probes_a_ne_q": 0,
+      "probes_diff": [],
+      "final_weights": [
+        16,
+        4
+      ],
+      "init_weights": [
+        14,
+        8
+      ],
+      "init_odd_faces": [
+        0,
+        0
+      ],
+      "final_odd_faces": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R015",
+      "model": "v9",
+      "suite": "T2",
+      "group": "G04",
+      "control": "",
+      "t_max": 24,
+      "events": [],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": null,
+      "d_H_min": null,
+      "d_H_max": null,
+      "d_H_unique": null,
+      "ties_total": null,
+      "ties_seq": null,
+      "probes_count": 125,
+      "probes_a_eq_q": 125,
+      "probes_a_ne_q": 0,
+      "probes_diff": [],
+      "final_weights": [
+        10,
+        4
+      ],
+      "init_weights": [
+        10,
+        4
+      ],
+      "init_odd_faces": [
+        0,
+        0
+      ],
+      "final_odd_faces": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R016",
+      "model": "v9",
+      "suite": "T2",
+      "group": "G04",
+      "control": "",
+      "t_max": 24,
+      "events": [],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": null,
+      "d_H_min": null,
+      "d_H_max": null,
+      "d_H_unique": null,
+      "ties_total": null,
+      "ties_seq": null,
+      "probes_count": 125,
+      "probes_a_eq_q": 125,
+      "probes_a_ne_q": 0,
+      "probes_diff": [],
+      "final_weights": [
+        8,
+        8
+      ],
+      "init_weights": [
+        8,
+        8
+      ],
+      "init_odd_faces": [
+        0,
+        0
+      ],
+      "final_odd_faces": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R017",
+      "model": "v9",
+      "suite": "T2",
+      "group": "G04",
+      "control": "",
+      "t_max": 24,
+      "events": [],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": null,
+      "d_H_min": null,
+      "d_H_max": null,
+      "d_H_unique": null,
+      "ties_total": null,
+      "ties_seq": null,
+      "probes_count": 125,
+      "probes_a_eq_q": 125,
+      "probes_a_ne_q": 0,
+      "probes_diff": [],
+      "final_weights": [
+        14,
+        8
+      ],
+      "init_weights": [
+        14,
+        8
+      ],
+      "init_odd_faces": [
+        0,
+        0
+      ],
+      "final_odd_faces": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R018",
+      "model": "v9",
+      "suite": "T2",
+      "group": "G04",
+      "control": "",
+      "t_max": 24,
+      "events": [],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": null,
+      "d_H_min": null,
+      "d_H_max": null,
+      "d_H_unique": null,
+      "ties_total": null,
+      "ties_seq": null,
+      "probes_count": 125,
+      "probes_a_eq_q": 125,
+      "probes_a_ne_q": 0,
+      "probes_diff": [],
+      "final_weights": [
+        10,
+        4
+      ],
+      "init_weights": [
+        10,
+        4
+      ],
+      "init_odd_faces": [
+        0,
+        0
+      ],
+      "final_odd_faces": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R019",
+      "model": "v9",
+      "suite": "T2",
+      "group": "G04",
+      "control": "",
+      "t_max": 24,
+      "events": [],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": null,
+      "d_H_min": null,
+      "d_H_max": null,
+      "d_H_unique": null,
+      "ties_total": null,
+      "ties_seq": null,
+      "probes_count": 125,
+      "probes_a_eq_q": 125,
+      "probes_a_ne_q": 0,
+      "probes_diff": [],
+      "final_weights": [
+        8,
+        8
+      ],
+      "init_weights": [
+        8,
+        8
+      ],
+      "init_odd_faces": [
+        0,
+        0
+      ],
+      "final_odd_faces": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R020",
+      "model": "v9",
+      "suite": "T2",
+      "group": "G04",
+      "control": "",
+      "t_max": 24,
+      "events": [],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": null,
+      "d_H_min": null,
+      "d_H_max": null,
+      "d_H_unique": null,
+      "ties_total": null,
+      "ties_seq": null,
+      "probes_count": 125,
+      "probes_a_eq_q": 125,
+      "probes_a_ne_q": 0,
+      "probes_diff": [],
+      "final_weights": [
+        10,
+        12
+      ],
+      "init_weights": [
+        14,
+        8
+      ],
+      "init_odd_faces": [
+        0,
+        0
+      ],
+      "final_odd_faces": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R021",
+      "model": "v9",
+      "suite": "T2",
+      "group": "G04",
+      "control": "",
+      "t_max": 24,
+      "events": [],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": null,
+      "d_H_min": null,
+      "d_H_max": null,
+      "d_H_unique": null,
+      "ties_total": null,
+      "ties_seq": null,
+      "probes_count": 125,
+      "probes_a_eq_q": 125,
+      "probes_a_ne_q": 0,
+      "probes_diff": [],
+      "final_weights": [
+        10,
+        4
+      ],
+      "init_weights": [
+        10,
+        4
+      ],
+      "init_odd_faces": [
+        0,
+        0
+      ],
+      "final_odd_faces": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R022",
+      "model": "v9",
+      "suite": "T3",
+      "group": "G05",
+      "control": "",
+      "t_max": 16,
+      "events": [],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": null,
+      "d_H_min": null,
+      "d_H_max": null,
+      "d_H_unique": null,
+      "ties_total": null,
+      "ties_seq": null,
+      "probes_count": 51,
+      "probes_a_eq_q": 51,
+      "probes_a_ne_q": 0,
+      "probes_diff": [],
+      "final_weights": [
+        8,
+        14
+      ],
+      "init_weights": [
+        8,
+        8
+      ],
+      "init_odd_faces": [
+        0,
+        0
+      ],
+      "final_odd_faces": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R023",
+      "model": "v9",
+      "suite": "T3",
+      "group": "G05",
+      "control": "",
+      "t_max": 12,
+      "events": [],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": null,
+      "d_H_min": null,
+      "d_H_max": null,
+      "d_H_unique": null,
+      "ties_total": null,
+      "ties_seq": null,
+      "probes_count": 39,
+      "probes_a_eq_q": 39,
+      "probes_a_ne_q": 0,
+      "probes_diff": [],
+      "final_weights": [
+        4,
+        4
+      ],
+      "init_weights": [
+        4,
+        4
+      ],
+      "init_odd_faces": [
+        0,
+        0
+      ],
+      "final_odd_faces": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R024",
+      "model": "v9",
+      "suite": "T3",
+      "group": "G05",
+      "control": "",
+      "t_max": 12,
+      "events": [],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": null,
+      "d_H_min": null,
+      "d_H_max": null,
+      "d_H_unique": null,
+      "ties_total": null,
+      "ties_seq": null,
+      "probes_count": 39,
+      "probes_a_eq_q": 39,
+      "probes_a_ne_q": 0,
+      "probes_diff": [],
+      "final_weights": [
+        4,
+        4
+      ],
+      "init_weights": [
+        4,
+        4
+      ],
+      "init_odd_faces": [
+        0,
+        0
+      ],
+      "final_odd_faces": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R025",
+      "model": "v9",
+      "suite": "T3",
+      "group": "G05",
+      "control": "",
+      "t_max": 12,
+      "events": [],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": null,
+      "d_H_min": null,
+      "d_H_max": null,
+      "d_H_unique": null,
+      "ties_total": null,
+      "ties_seq": null,
+      "probes_count": 39,
+      "probes_a_eq_q": 39,
+      "probes_a_ne_q": 0,
+      "probes_diff": [],
+      "final_weights": [
+        8,
+        8
+      ],
+      "init_weights": [
+        14,
+        8
+      ],
+      "init_odd_faces": [
+        0,
+        0
+      ],
+      "final_odd_faces": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R026",
+      "model": "v9c",
+      "suite": "T4",
+      "group": "G06",
+      "control": "",
+      "t_max": 12,
+      "events": [],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": null,
+      "d_H_min": null,
+      "d_H_max": null,
+      "d_H_unique": null,
+      "ties_total": 0,
+      "ties_seq": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "probes_count": 42,
+      "probes_a_eq_q": 42,
+      "probes_a_ne_q": 0,
+      "probes_diff": [],
+      "final_weights": [
+        0,
+        0,
+        0
+      ],
+      "init_weights": [
+        0,
+        0,
+        0
+      ],
+      "init_odd_faces": [
+        0,
+        0
+      ],
+      "final_odd_faces": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R027",
+      "model": "v9c",
+      "suite": "T4",
+      "group": "G06",
+      "control": "",
+      "t_max": 12,
+      "events": [],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": null,
+      "d_H_min": null,
+      "d_H_max": null,
+      "d_H_unique": null,
+      "ties_total": 0,
+      "ties_seq": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "probes_count": 42,
+      "probes_a_eq_q": 42,
+      "probes_a_ne_q": 0,
+      "probes_diff": [],
+      "final_weights": [
+        6,
+        0,
+        6
+      ],
+      "init_weights": [
+        6,
+        0,
+        6
+      ],
+      "init_odd_faces": [
+        0,
+        0
+      ],
+      "final_odd_faces": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R028",
+      "model": "v9c",
+      "suite": "T4",
+      "group": "G06",
+      "control": "",
+      "t_max": 12,
+      "events": [],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": null,
+      "d_H_min": null,
+      "d_H_max": null,
+      "d_H_unique": null,
+      "ties_total": 0,
+      "ties_seq": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "probes_count": 42,
+      "probes_a_eq_q": 42,
+      "probes_a_ne_q": 0,
+      "probes_diff": [],
+      "final_weights": [
+        10,
+        4,
+        12
+      ],
+      "init_weights": [
+        10,
+        4,
+        12
+      ],
+      "init_odd_faces": [
+        0,
+        0
+      ],
+      "final_odd_faces": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R029",
+      "model": "v9c",
+      "suite": "T4",
+      "group": "G06",
+      "control": "",
+      "t_max": 12,
+      "events": [],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": null,
+      "d_H_min": null,
+      "d_H_max": null,
+      "d_H_unique": null,
+      "ties_total": 0,
+      "ties_seq": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "probes_count": 42,
+      "probes_a_eq_q": 42,
+      "probes_a_ne_q": 0,
+      "probes_diff": [],
+      "final_weights": [
+        8,
+        14,
+        18
+      ],
+      "init_weights": [
+        8,
+        8,
+        12
+      ],
+      "init_odd_faces": [
+        0,
+        0
+      ],
+      "final_odd_faces": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R030",
+      "model": "v9c",
+      "suite": "T4",
+      "group": "G06",
+      "control": "",
+      "t_max": 12,
+      "events": [],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": null,
+      "d_H_min": null,
+      "d_H_max": null,
+      "d_H_unique": null,
+      "ties_total": 0,
+      "ties_seq": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "probes_count": 42,
+      "probes_a_eq_q": 42,
+      "probes_a_ne_q": 0,
+      "probes_diff": [],
+      "final_weights": [
+        8,
+        8,
+        12
+      ],
+      "init_weights": [
+        14,
+        8,
+        18
+      ],
+      "init_odd_faces": [
+        0,
+        0
+      ],
+      "final_odd_faces": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R031",
+      "model": "v9c",
+      "suite": "T4",
+      "group": "G07",
+      "control": "",
+      "t_max": 6,
+      "events": [],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": null,
+      "d_H_min": null,
+      "d_H_max": null,
+      "d_H_unique": null,
+      "ties_total": 28,
+      "ties_seq": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "probes_count": 4,
+      "probes_a_eq_q": 0,
+      "probes_a_ne_q": 4,
+      "probes_diff": [
+        {
+          "t": 0,
+          "edge": [
+            -1,
+            0,
+            "h"
+          ],
+          "a": 1,
+          "q": 0
+        },
+        {
+          "t": 0,
+          "edge": [
+            0,
+            -1,
+            "n"
+          ],
+          "a": 1,
+          "q": 0
+        },
+        {
+          "t": 0,
+          "edge": [
+            0,
+            0,
+            "h"
+          ],
+          "a": 1,
+          "q": 0
+        },
+        {
+          "t": 0,
+          "edge": [
+            0,
+            0,
+            "n"
+          ],
+          "a": 1,
+          "q": 0
+        }
+      ],
+      "final_weights": [
+        4,
+        0,
+        0
+      ],
+      "init_weights": [
+        4,
+        0,
+        0
+      ],
+      "init_odd_faces": [
+        0,
+        0
+      ],
+      "final_odd_faces": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R032",
+      "model": "v9c",
+      "suite": "T4",
+      "group": "G07",
+      "control": "",
+      "t_max": 6,
+      "events": [],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": null,
+      "d_H_min": null,
+      "d_H_max": null,
+      "d_H_unique": null,
+      "ties_total": 28,
+      "ties_seq": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "probes_count": 4,
+      "probes_a_eq_q": 4,
+      "probes_a_ne_q": 0,
+      "probes_diff": [],
+      "final_weights": [
+        0,
+        4,
+        0
+      ],
+      "init_weights": [
+        0,
+        4,
+        0
+      ],
+      "init_odd_faces": [
+        0,
+        0
+      ],
+      "final_odd_faces": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R033",
+      "model": "v9c",
+      "suite": "T4",
+      "group": "G07",
+      "control": "",
+      "t_max": 6,
+      "events": [],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": null,
+      "d_H_min": null,
+      "d_H_max": null,
+      "d_H_unique": null,
+      "ties_total": 28,
+      "ties_seq": [
+        4,
+        4,
+        4,
+        4,
+        4,
+        4,
+        4
+      ],
+      "probes_count": 4,
+      "probes_a_eq_q": 4,
+      "probes_a_ne_q": 0,
+      "probes_diff": [],
+      "final_weights": [
+        0,
+        0,
+        4
+      ],
+      "init_weights": [
+        0,
+        0,
+        4
+      ],
+      "init_odd_faces": [
+        0,
+        0
+      ],
+      "final_odd_faces": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R034",
+      "model": "v9c",
+      "suite": "T4",
+      "group": "G07",
+      "control": "",
+      "t_max": 6,
+      "events": [],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": null,
+      "d_H_min": null,
+      "d_H_max": null,
+      "d_H_unique": null,
+      "ties_total": 43,
+      "ties_seq": [
+        7,
+        5,
+        7,
+        5,
+        7,
+        5,
+        7
+      ],
+      "probes_count": 4,
+      "probes_a_eq_q": 0,
+      "probes_a_ne_q": 4,
+      "probes_diff": [
+        {
+          "t": 0,
+          "edge": [
+            -1,
+            0,
+            "h"
+          ],
+          "a": 1,
+          "q": 0
+        },
+        {
+          "t": 0,
+          "edge": [
+            0,
+            -1,
+            "n"
+          ],
+          "a": 1,
+          "q": 0
+        },
+        {
+          "t": 0,
+          "edge": [
+            0,
+            0,
+            "h"
+          ],
+          "a": 1,
+          "q": 0
+        },
+        {
+          "t": 0,
+          "edge": [
+            0,
+            0,
+            "n"
+          ],
+          "a": 1,
+          "q": 0
+        }
+      ],
+      "final_weights": [
+        6,
+        1,
+        2
+      ],
+      "init_weights": [
+        6,
+        1,
+        2
+      ],
+      "init_odd_faces": [
+        4,
+        2
+      ],
+      "final_odd_faces": [
+        4,
+        2
+      ]
+    },
+    {
+      "id": "R035",
+      "model": "v9c",
+      "suite": "T4",
+      "group": "G07",
+      "control": "",
+      "t_max": 6,
+      "events": [],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": null,
+      "d_H_min": null,
+      "d_H_max": null,
+      "d_H_unique": null,
+      "ties_total": 43,
+      "ties_seq": [
+        7,
+        5,
+        7,
+        5,
+        7,
+        5,
+        7
+      ],
+      "probes_count": 4,
+      "probes_a_eq_q": 4,
+      "probes_a_ne_q": 0,
+      "probes_diff": [],
+      "final_weights": [
+        2,
+        5,
+        2
+      ],
+      "init_weights": [
+        2,
+        5,
+        2
+      ],
+      "init_odd_faces": [
+        4,
+        2
+      ],
+      "final_odd_faces": [
+        4,
+        2
+      ]
+    },
+    {
+      "id": "R036",
+      "model": "v9c",
+      "suite": "T4",
+      "group": "G07",
+      "control": "",
+      "t_max": 6,
+      "events": [],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": null,
+      "d_H_min": null,
+      "d_H_max": null,
+      "d_H_unique": null,
+      "ties_total": 43,
+      "ties_seq": [
+        7,
+        5,
+        7,
+        5,
+        7,
+        5,
+        7
+      ],
+      "probes_count": 4,
+      "probes_a_eq_q": 4,
+      "probes_a_ne_q": 0,
+      "probes_diff": [],
+      "final_weights": [
+        2,
+        1,
+        6
+      ],
+      "init_weights": [
+        2,
+        1,
+        6
+      ],
+      "init_odd_faces": [
+        4,
+        2
+      ],
+      "final_odd_faces": [
+        4,
+        2
+      ]
+    },
+    {
+      "id": "R037",
+      "model": "v9",
+      "suite": "T4",
+      "group": "G08",
+      "control": "R002",
+      "t_max": 12,
+      "events": [
+        [
+          0,
+          "a",
+          -1,
+          0,
+          "h"
+        ]
+      ],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "d_H_min": 1,
+      "d_H_max": 1,
+      "d_H_unique": [
+        1
+      ],
+      "ties_total": null,
+      "ties_seq": null,
+      "probes_count": 41,
+      "probes_a_eq_q": 37,
+      "probes_a_ne_q": 4,
+      "probes_diff": [
+        {
+          "t": 0,
+          "edge": [
+            -1,
+            0,
+            "h"
+          ],
+          "a": 0,
+          "q": 1
+        },
+        {
+          "t": 2,
+          "edge": [
+            -1,
+            0,
+            "h"
+          ],
+          "a": 0,
+          "q": 1
+        },
+        {
+          "t": 6,
+          "edge": [
+            -1,
+            0,
+            "h"
+          ],
+          "a": 0,
+          "q": 1
+        },
+        {
+          "t": 8,
+          "edge": [
+            -1,
+            0,
+            "h"
+          ],
+          "a": 0,
+          "q": 1
+        }
+      ],
+      "final_weights": [
+        5,
+        0
+      ],
+      "init_weights": [
+        5,
+        0
+      ],
+      "init_odd_faces": [
+        2,
+        0
+      ],
+      "final_odd_faces": [
+        2,
+        0
+      ]
+    },
+    {
+      "id": "R038",
+      "model": "v9",
+      "suite": "T4",
+      "group": "G08",
+      "control": "R002",
+      "t_max": 12,
+      "events": [
+        [
+          0,
+          "a",
+          0,
+          0,
+          "n"
+        ]
+      ],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "d_H_min": 1,
+      "d_H_max": 1,
+      "d_H_unique": [
+        1
+      ],
+      "ties_total": null,
+      "ties_seq": null,
+      "probes_count": 41,
+      "probes_a_eq_q": 40,
+      "probes_a_ne_q": 1,
+      "probes_diff": [
+        {
+          "t": 0,
+          "edge": [
+            0,
+            0,
+            "n"
+          ],
+          "a": 0,
+          "q": 1
+        }
+      ],
+      "final_weights": [
+        5,
+        0
+      ],
+      "init_weights": [
+        5,
+        0
+      ],
+      "init_odd_faces": [
+        2,
+        0
+      ],
+      "final_odd_faces": [
+        2,
+        0
+      ]
+    },
+    {
+      "id": "R039",
+      "model": "v9",
+      "suite": "T4",
+      "group": "G08",
+      "control": "R002",
+      "t_max": 12,
+      "events": [
+        [
+          1,
+          "b",
+          0,
+          -1,
+          "n"
+        ]
+      ],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "d_H_min": 0,
+      "d_H_max": 1,
+      "d_H_unique": [
+        0,
+        1
+      ],
+      "ties_total": null,
+      "ties_seq": null,
+      "probes_count": 41,
+      "probes_a_eq_q": 41,
+      "probes_a_ne_q": 0,
+      "probes_diff": [],
+      "final_weights": [
+        5,
+        0
+      ],
+      "init_weights": [
+        6,
+        0
+      ],
+      "init_odd_faces": [
+        0,
+        0
+      ],
+      "final_odd_faces": [
+        2,
+        0
+      ]
+    },
+    {
+      "id": "R040",
+      "model": "v9",
+      "suite": "T4",
+      "group": "G08",
+      "control": "R008",
+      "t_max": 12,
+      "events": [
+        [
+          0,
+          "a",
+          -2,
+          1,
+          "h"
+        ]
+      ],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "d_H_min": 1,
+      "d_H_max": 1,
+      "d_H_unique": [
+        1
+      ],
+      "ties_total": null,
+      "ties_seq": null,
+      "probes_count": 41,
+      "probes_a_eq_q": 37,
+      "probes_a_ne_q": 4,
+      "probes_diff": [
+        {
+          "t": 0,
+          "edge": [
+            -2,
+            1,
+            "h"
+          ],
+          "a": 1,
+          "q": 0
+        },
+        {
+          "t": 2,
+          "edge": [
+            -2,
+            1,
+            "h"
+          ],
+          "a": 0,
+          "q": 1
+        },
+        {
+          "t": 6,
+          "edge": [
+            -2,
+            1,
+            "h"
+          ],
+          "a": 1,
+          "q": 0
+        },
+        {
+          "t": 8,
+          "edge": [
+            -2,
+            1,
+            "h"
+          ],
+          "a": 1,
+          "q": 0
+        }
+      ],
+      "final_weights": [
+        11,
+        4
+      ],
+      "init_weights": [
+        11,
+        4
+      ],
+      "init_odd_faces": [
+        2,
+        0
+      ],
+      "final_odd_faces": [
+        2,
+        0
+      ]
+    },
+    {
+      "id": "R041",
+      "model": "v9",
+      "suite": "T4",
+      "group": "G08",
+      "control": "R008",
+      "t_max": 12,
+      "events": [
+        [
+          0,
+          "a",
+          -1,
+          0,
+          "n"
+        ]
+      ],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "d_H_min": 1,
+      "d_H_max": 1,
+      "d_H_unique": [
+        1
+      ],
+      "ties_total": null,
+      "ties_seq": null,
+      "probes_count": 41,
+      "probes_a_eq_q": 37,
+      "probes_a_ne_q": 4,
+      "probes_diff": [
+        {
+          "t": 0,
+          "edge": [
+            -1,
+            0,
+            "n"
+          ],
+          "a": 1,
+          "q": 0
+        },
+        {
+          "t": 2,
+          "edge": [
+            -1,
+            0,
+            "n"
+          ],
+          "a": 0,
+          "q": 1
+        },
+        {
+          "t": 6,
+          "edge": [
+            -1,
+            0,
+            "n"
+          ],
+          "a": 1,
+          "q": 0
+        },
+        {
+          "t": 8,
+          "edge": [
+            -1,
+            0,
+            "n"
+          ],
+          "a": 1,
+          "q": 0
+        }
+      ],
+      "final_weights": [
+        11,
+        4
+      ],
+      "init_weights": [
+        11,
+        4
+      ],
+      "init_odd_faces": [
+        2,
+        0
+      ],
+      "final_odd_faces": [
+        2,
+        0
+      ]
+    },
+    {
+      "id": "R042",
+      "model": "v9",
+      "suite": "T4",
+      "group": "G08",
+      "control": "R008",
+      "t_max": 12,
+      "events": [
+        [
+          2,
+          "a",
+          -2,
+          1,
+          "h"
+        ]
+      ],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "d_H_min": 0,
+      "d_H_max": 1,
+      "d_H_unique": [
+        0,
+        1
+      ],
+      "ties_total": null,
+      "ties_seq": null,
+      "probes_count": 40,
+      "probes_a_eq_q": 37,
+      "probes_a_ne_q": 3,
+      "probes_diff": [
+        {
+          "t": 2,
+          "edge": [
+            -2,
+            1,
+            "h"
+          ],
+          "a": 0,
+          "q": 1
+        },
+        {
+          "t": 6,
+          "edge": [
+            -2,
+            1,
+            "h"
+          ],
+          "a": 1,
+          "q": 0
+        },
+        {
+          "t": 8,
+          "edge": [
+            -2,
+            1,
+            "h"
+          ],
+          "a": 1,
+          "q": 0
+        }
+      ],
+      "final_weights": [
+        11,
+        4
+      ],
+      "init_weights": [
+        10,
+        4
+      ],
+      "init_odd_faces": [
+        0,
+        0
+      ],
+      "final_odd_faces": [
+        2,
+        0
+      ]
+    },
+    {
+      "id": "R043",
+      "model": "v9",
+      "suite": "T4",
+      "group": "G08",
+      "control": "R008",
+      "t_max": 12,
+      "events": [
+        [
+          2,
+          "a",
+          -1,
+          0,
+          "n"
+        ]
+      ],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "d_H_min": 0,
+      "d_H_max": 1,
+      "d_H_unique": [
+        0,
+        1
+      ],
+      "ties_total": null,
+      "ties_seq": null,
+      "probes_count": 40,
+      "probes_a_eq_q": 37,
+      "probes_a_ne_q": 3,
+      "probes_diff": [
+        {
+          "t": 2,
+          "edge": [
+            -1,
+            0,
+            "n"
+          ],
+          "a": 0,
+          "q": 1
+        },
+        {
+          "t": 6,
+          "edge": [
+            -1,
+            0,
+            "n"
+          ],
+          "a": 1,
+          "q": 0
+        },
+        {
+          "t": 8,
+          "edge": [
+            -1,
+            0,
+            "n"
+          ],
+          "a": 1,
+          "q": 0
+        }
+      ],
+      "final_weights": [
+        11,
+        4
+      ],
+      "init_weights": [
+        10,
+        4
+      ],
+      "init_odd_faces": [
+        0,
+        0
+      ],
+      "final_odd_faces": [
+        2,
+        0
+      ]
+    },
+    {
+      "id": "R044",
+      "model": "v9",
+      "suite": "T4",
+      "group": "G08",
+      "control": "R008",
+      "t_max": 12,
+      "events": [
+        [
+          2,
+          "a",
+          0,
+          0,
+          "n"
+        ]
+      ],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "d_H_min": 0,
+      "d_H_max": 1,
+      "d_H_unique": [
+        0,
+        1
+      ],
+      "ties_total": null,
+      "ties_seq": null,
+      "probes_count": 41,
+      "probes_a_eq_q": 40,
+      "probes_a_ne_q": 1,
+      "probes_diff": [
+        {
+          "t": 2,
+          "edge": [
+            0,
+            0,
+            "n"
+          ],
+          "a": 0,
+          "q": 1
+        }
+      ],
+      "final_weights": [
+        9,
+        4
+      ],
+      "init_weights": [
+        10,
+        4
+      ],
+      "init_odd_faces": [
+        0,
+        0
+      ],
+      "final_odd_faces": [
+        2,
+        0
+      ]
+    },
+    {
+      "id": "R045",
+      "model": "v9",
+      "suite": "T4",
+      "group": "G08",
+      "control": "R008",
+      "t_max": 12,
+      "events": [
+        [
+          8,
+          "a",
+          -6,
+          1,
+          "h"
+        ]
+      ],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "d_H_min": 0,
+      "d_H_max": 1,
+      "d_H_unique": [
+        0,
+        1
+      ],
+      "ties_total": null,
+      "ties_seq": null,
+      "probes_count": 40,
+      "probes_a_eq_q": 39,
+      "probes_a_ne_q": 1,
+      "probes_diff": [
+        {
+          "t": 8,
+          "edge": [
+            -6,
+            1,
+            "h"
+          ],
+          "a": 0,
+          "q": 1
+        }
+      ],
+      "final_weights": [
+        11,
+        4
+      ],
+      "init_weights": [
+        10,
+        4
+      ],
+      "init_odd_faces": [
+        0,
+        0
+      ],
+      "final_odd_faces": [
+        2,
+        0
+      ]
+    },
+    {
+      "id": "R046",
+      "model": "v9",
+      "suite": "T4",
+      "group": "G08",
+      "control": "R007",
+      "t_max": 12,
+      "events": [
+        [
+          8,
+          "a",
+          5,
+          1,
+          "h"
+        ]
+      ],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "d_H_min": 0,
+      "d_H_max": 1,
+      "d_H_unique": [
+        0,
+        1
+      ],
+      "ties_total": null,
+      "ties_seq": null,
+      "probes_count": 40,
+      "probes_a_eq_q": 39,
+      "probes_a_ne_q": 1,
+      "probes_diff": [
+        {
+          "t": 8,
+          "edge": [
+            5,
+            1,
+            "h"
+          ],
+          "a": 0,
+          "q": 1
+        }
+      ],
+      "final_weights": [
+        5,
+        4
+      ],
+      "init_weights": [
+        4,
+        4
+      ],
+      "init_odd_faces": [
+        0,
+        0
+      ],
+      "final_odd_faces": [
+        2,
+        0
+      ]
+    },
+    {
+      "id": "R047",
+      "model": "v9",
+      "suite": "T4",
+      "group": "G08",
+      "control": "R022",
+      "t_max": 12,
+      "events": [
+        [
+          2,
+          "a",
+          0,
+          0,
+          "n"
+        ]
+      ],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "d_H_min": 0,
+      "d_H_max": 1,
+      "d_H_unique": [
+        0,
+        1
+      ],
+      "ties_total": null,
+      "ties_seq": null,
+      "probes_count": 41,
+      "probes_a_eq_q": 40,
+      "probes_a_ne_q": 1,
+      "probes_diff": [
+        {
+          "t": 2,
+          "edge": [
+            0,
+            0,
+            "n"
+          ],
+          "a": 0,
+          "q": 1
+        }
+      ],
+      "final_weights": [
+        9,
+        14
+      ],
+      "init_weights": [
+        8,
+        8
+      ],
+      "init_odd_faces": [
+        0,
+        0
+      ],
+      "final_odd_faces": [
+        2,
+        0
+      ]
+    },
+    {
+      "id": "R048",
+      "model": "v9",
+      "suite": "T4",
+      "group": "G08",
+      "control": "R022",
+      "t_max": 12,
+      "events": [
+        [
+          2,
+          "a",
+          0,
+          -1,
+          "n"
+        ]
+      ],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "d_H_min": 0,
+      "d_H_max": 1,
+      "d_H_unique": [
+        0,
+        1
+      ],
+      "ties_total": null,
+      "ties_seq": null,
+      "probes_count": 41,
+      "probes_a_eq_q": 40,
+      "probes_a_ne_q": 1,
+      "probes_diff": [
+        {
+          "t": 2,
+          "edge": [
+            0,
+            -1,
+            "n"
+          ],
+          "a": 0,
+          "q": 1
+        }
+      ],
+      "final_weights": [
+        9,
+        14
+      ],
+      "init_weights": [
+        8,
+        8
+      ],
+      "init_odd_faces": [
+        0,
+        0
+      ],
+      "final_odd_faces": [
+        2,
+        0
+      ]
+    },
+    {
+      "id": "R049",
+      "model": "v9",
+      "suite": "T4",
+      "group": "G08",
+      "control": "R022",
+      "t_max": 12,
+      "events": [
+        [
+          2,
+          "a",
+          -1,
+          0,
+          "h"
+        ]
+      ],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "d_H_min": 0,
+      "d_H_max": 1,
+      "d_H_unique": [
+        0,
+        1
+      ],
+      "ties_total": null,
+      "ties_seq": null,
+      "probes_count": 40,
+      "probes_a_eq_q": 37,
+      "probes_a_ne_q": 3,
+      "probes_diff": [
+        {
+          "t": 2,
+          "edge": [
+            -1,
+            0,
+            "h"
+          ],
+          "a": 1,
+          "q": 0
+        },
+        {
+          "t": 6,
+          "edge": [
+            -1,
+            0,
+            "h"
+          ],
+          "a": 1,
+          "q": 0
+        },
+        {
+          "t": 8,
+          "edge": [
+            -1,
+            0,
+            "h"
+          ],
+          "a": 1,
+          "q": 0
+        }
+      ],
+      "final_weights": [
+        9,
+        14
+      ],
+      "init_weights": [
+        8,
+        8
+      ],
+      "init_odd_faces": [
+        0,
+        0
+      ],
+      "final_odd_faces": [
+        2,
+        0
+      ]
+    },
+    {
+      "id": "R050",
+      "model": "v9",
+      "suite": "T4",
+      "group": "G08",
+      "control": "R022",
+      "t_max": 12,
+      "events": [
+        [
+          3,
+          "a",
+          1,
+          0,
+          "n"
+        ]
+      ],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "d_H_min": 0,
+      "d_H_max": 1,
+      "d_H_unique": [
+        0,
+        1
+      ],
+      "ties_total": null,
+      "ties_seq": null,
+      "probes_count": 40,
+      "probes_a_eq_q": 38,
+      "probes_a_ne_q": 2,
+      "probes_diff": [
+        {
+          "t": 3,
+          "edge": [
+            1,
+            0,
+            "n"
+          ],
+          "a": 1,
+          "q": 0
+        },
+        {
+          "t": 5,
+          "edge": [
+            1,
+            0,
+            "n"
+          ],
+          "a": 0,
+          "q": 1
+        }
+      ],
+      "final_weights": [
+        8,
+        13
+      ],
+      "init_weights": [
+        8,
+        8
+      ],
+      "init_odd_faces": [
+        0,
+        0
+      ],
+      "final_odd_faces": [
+        0,
+        2
+      ]
+    },
+    {
+      "id": "R051",
+      "model": "v9",
+      "suite": "T4",
+      "group": "G08",
+      "control": "R025",
+      "t_max": 12,
+      "events": [
+        [
+          3,
+          "b",
+          -1,
+          0,
+          "h"
+        ]
+      ],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "d_H_min": 0,
+      "d_H_max": 1,
+      "d_H_unique": [
+        0,
+        1
+      ],
+      "ties_total": null,
+      "ties_seq": null,
+      "probes_count": 40,
+      "probes_a_eq_q": 38,
+      "probes_a_ne_q": 2,
+      "probes_diff": [
+        {
+          "t": 6,
+          "edge": [
+            -1,
+            0,
+            "h"
+          ],
+          "a": 1,
+          "q": 0
+        },
+        {
+          "t": 8,
+          "edge": [
+            -1,
+            0,
+            "h"
+          ],
+          "a": 1,
+          "q": 0
+        }
+      ],
+      "final_weights": [
+        9,
+        8
+      ],
+      "init_weights": [
+        14,
+        8
+      ],
+      "init_odd_faces": [
+        0,
+        0
+      ],
+      "final_odd_faces": [
+        2,
+        0
+      ]
+    },
+    {
+      "id": "R052",
+      "model": "v9",
+      "suite": "T4",
+      "group": "G08",
+      "control": "R025",
+      "t_max": 12,
+      "events": [
+        [
+          3,
+          "a",
+          0,
+          -1,
+          "n"
+        ]
+      ],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": [
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "d_H_min": 0,
+      "d_H_max": 1,
+      "d_H_unique": [
+        0,
+        1
+      ],
+      "ties_total": null,
+      "ties_seq": null,
+      "probes_count": 41,
+      "probes_a_eq_q": 40,
+      "probes_a_ne_q": 1,
+      "probes_diff": [
+        {
+          "t": 3,
+          "edge": [
+            0,
+            -1,
+            "n"
+          ],
+          "a": 0,
+          "q": 1
+        }
+      ],
+      "final_weights": [
+        8,
+        9
+      ],
+      "init_weights": [
+        14,
+        8
+      ],
+      "init_odd_faces": [
+        0,
+        0
+      ],
+      "final_odd_faces": [
+        0,
+        2
+      ]
+    },
+    {
+      "id": "R053",
+      "model": "v9c",
+      "suite": "T4",
+      "group": "G09",
+      "control": "R028",
+      "t_max": 12,
+      "events": [
+        [
+          0,
+          "a",
+          -2,
+          1,
+          "h"
+        ],
+        [
+          0,
+          "a",
+          -1,
+          0,
+          "n"
+        ]
+      ],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "d_H_min": 2,
+      "d_H_max": 2,
+      "d_H_unique": [
+        2
+      ],
+      "ties_total": 0,
+      "ties_seq": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "probes_count": 42,
+      "probes_a_eq_q": 34,
+      "probes_a_ne_q": 8,
+      "probes_diff": [
+        {
+          "t": 0,
+          "edge": [
+            -2,
+            1,
+            "h"
+          ],
+          "a": 1,
+          "q": 0
+        },
+        {
+          "t": 0,
+          "edge": [
+            -1,
+            0,
+            "n"
+          ],
+          "a": 1,
+          "q": 0
+        },
+        {
+          "t": 2,
+          "edge": [
+            -2,
+            1,
+            "h"
+          ],
+          "a": 0,
+          "q": 1
+        },
+        {
+          "t": 2,
+          "edge": [
+            -1,
+            0,
+            "n"
+          ],
+          "a": 0,
+          "q": 1
+        },
+        {
+          "t": 6,
+          "edge": [
+            -2,
+            1,
+            "h"
+          ],
+          "a": 1,
+          "q": 0
+        },
+        {
+          "t": 6,
+          "edge": [
+            -1,
+            0,
+            "n"
+          ],
+          "a": 1,
+          "q": 0
+        },
+        {
+          "t": 8,
+          "edge": [
+            -2,
+            1,
+            "h"
+          ],
+          "a": 1,
+          "q": 0
+        },
+        {
+          "t": 8,
+          "edge": [
+            -1,
+            0,
+            "n"
+          ],
+          "a": 1,
+          "q": 0
+        }
+      ],
+      "final_weights": [
+        12,
+        4,
+        12
+      ],
+      "init_weights": [
+        12,
+        4,
+        12
+      ],
+      "init_odd_faces": [
+        2,
+        0
+      ],
+      "final_odd_faces": [
+        2,
+        0
+      ]
+    },
+    {
+      "id": "R054",
+      "model": "v9c",
+      "suite": "T4",
+      "group": "G09",
+      "control": "R028",
+      "t_max": 12,
+      "events": [
+        [
+          2,
+          "a",
+          -2,
+          1,
+          "h"
+        ],
+        [
+          2,
+          "a",
+          -1,
+          0,
+          "n"
+        ]
+      ],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": [
+        0,
+        0,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "d_H_min": 0,
+      "d_H_max": 2,
+      "d_H_unique": [
+        0,
+        2
+      ],
+      "ties_total": 0,
+      "ties_seq": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "probes_count": 40,
+      "probes_a_eq_q": 34,
+      "probes_a_ne_q": 6,
+      "probes_diff": [
+        {
+          "t": 2,
+          "edge": [
+            -2,
+            1,
+            "h"
+          ],
+          "a": 0,
+          "q": 1
+        },
+        {
+          "t": 2,
+          "edge": [
+            -1,
+            0,
+            "n"
+          ],
+          "a": 0,
+          "q": 1
+        },
+        {
+          "t": 6,
+          "edge": [
+            -2,
+            1,
+            "h"
+          ],
+          "a": 1,
+          "q": 0
+        },
+        {
+          "t": 6,
+          "edge": [
+            -1,
+            0,
+            "n"
+          ],
+          "a": 1,
+          "q": 0
+        },
+        {
+          "t": 8,
+          "edge": [
+            -2,
+            1,
+            "h"
+          ],
+          "a": 1,
+          "q": 0
+        },
+        {
+          "t": 8,
+          "edge": [
+            -1,
+            0,
+            "n"
+          ],
+          "a": 1,
+          "q": 0
+        }
+      ],
+      "final_weights": [
+        12,
+        4,
+        12
+      ],
+      "init_weights": [
+        10,
+        4,
+        12
+      ],
+      "init_odd_faces": [
+        0,
+        0
+      ],
+      "final_odd_faces": [
+        2,
+        0
+      ]
+    },
+    {
+      "id": "R055",
+      "model": "v9c",
+      "suite": "T4",
+      "group": "G09",
+      "control": "R028",
+      "t_max": 12,
+      "events": [
+        [
+          2,
+          "a",
+          -2,
+          1,
+          "h"
+        ],
+        [
+          2,
+          "a",
+          0,
+          0,
+          "n"
+        ]
+      ],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": [
+        0,
+        0,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "d_H_min": 0,
+      "d_H_max": 2,
+      "d_H_unique": [
+        0,
+        2
+      ],
+      "ties_total": 0,
+      "ties_seq": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "probes_count": 41,
+      "probes_a_eq_q": 37,
+      "probes_a_ne_q": 4,
+      "probes_diff": [
+        {
+          "t": 2,
+          "edge": [
+            -2,
+            1,
+            "h"
+          ],
+          "a": 0,
+          "q": 1
+        },
+        {
+          "t": 2,
+          "edge": [
+            0,
+            0,
+            "n"
+          ],
+          "a": 0,
+          "q": 1
+        },
+        {
+          "t": 6,
+          "edge": [
+            -2,
+            1,
+            "h"
+          ],
+          "a": 1,
+          "q": 0
+        },
+        {
+          "t": 8,
+          "edge": [
+            -2,
+            1,
+            "h"
+          ],
+          "a": 1,
+          "q": 0
+        }
+      ],
+      "final_weights": [
+        10,
+        4,
+        12
+      ],
+      "init_weights": [
+        10,
+        4,
+        12
+      ],
+      "init_odd_faces": [
+        0,
+        0
+      ],
+      "final_odd_faces": [
+        4,
+        0
+      ]
+    },
+    {
+      "id": "R056",
+      "model": "v9c",
+      "suite": "T4",
+      "group": "G09",
+      "control": "R028",
+      "t_max": 12,
+      "events": [
+        [
+          2,
+          "b",
+          -2,
+          1,
+          "h"
+        ],
+        [
+          2,
+          "b",
+          -1,
+          0,
+          "n"
+        ]
+      ],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": [
+        0,
+        0,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "d_H_min": 0,
+      "d_H_max": 2,
+      "d_H_unique": [
+        0,
+        2
+      ],
+      "ties_total": 0,
+      "ties_seq": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "probes_count": 40,
+      "probes_a_eq_q": 36,
+      "probes_a_ne_q": 4,
+      "probes_diff": [
+        {
+          "t": 3,
+          "edge": [
+            -2,
+            1,
+            "h"
+          ],
+          "a": 1,
+          "q": 0
+        },
+        {
+          "t": 3,
+          "edge": [
+            -1,
+            0,
+            "n"
+          ],
+          "a": 1,
+          "q": 0
+        },
+        {
+          "t": 5,
+          "edge": [
+            -2,
+            1,
+            "h"
+          ],
+          "a": 0,
+          "q": 1
+        },
+        {
+          "t": 5,
+          "edge": [
+            -1,
+            0,
+            "n"
+          ],
+          "a": 1,
+          "q": 0
+        }
+      ],
+      "final_weights": [
+        10,
+        6,
+        12
+      ],
+      "init_weights": [
+        10,
+        4,
+        12
+      ],
+      "init_odd_faces": [
+        0,
+        0
+      ],
+      "final_odd_faces": [
+        0,
+        2
+      ]
+    },
+    {
+      "id": "R057",
+      "model": "v9c",
+      "suite": "T4",
+      "group": "G09",
+      "control": "R027",
+      "t_max": 12,
+      "events": [
+        [
+          0,
+          "a",
+          -1,
+          0,
+          "h"
+        ],
+        [
+          0,
+          "a",
+          0,
+          0,
+          "n"
+        ]
+      ],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "d_H_min": 2,
+      "d_H_max": 2,
+      "d_H_unique": [
+        2
+      ],
+      "ties_total": 0,
+      "ties_seq": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "probes_count": 42,
+      "probes_a_eq_q": 37,
+      "probes_a_ne_q": 5,
+      "probes_diff": [
+        {
+          "t": 0,
+          "edge": [
+            -1,
+            0,
+            "h"
+          ],
+          "a": 0,
+          "q": 1
+        },
+        {
+          "t": 0,
+          "edge": [
+            0,
+            0,
+            "n"
+          ],
+          "a": 0,
+          "q": 1
+        },
+        {
+          "t": 2,
+          "edge": [
+            -1,
+            0,
+            "h"
+          ],
+          "a": 0,
+          "q": 1
+        },
+        {
+          "t": 6,
+          "edge": [
+            -1,
+            0,
+            "h"
+          ],
+          "a": 0,
+          "q": 1
+        },
+        {
+          "t": 8,
+          "edge": [
+            -1,
+            0,
+            "h"
+          ],
+          "a": 0,
+          "q": 1
+        }
+      ],
+      "final_weights": [
+        4,
+        0,
+        6
+      ],
+      "init_weights": [
+        4,
+        0,
+        6
+      ],
+      "init_odd_faces": [
+        2,
+        0
+      ],
+      "final_odd_faces": [
+        2,
+        0
+      ]
+    },
+    {
+      "id": "R058",
+      "model": "v9c",
+      "suite": "T4",
+      "group": "G09",
+      "control": "R027",
+      "t_max": 12,
+      "events": [
+        [
+          0,
+          "a",
+          0,
+          0,
+          "n"
+        ],
+        [
+          0,
+          "a",
+          0,
+          -1,
+          "n"
+        ]
+      ],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "d_H_min": 2,
+      "d_H_max": 2,
+      "d_H_unique": [
+        2
+      ],
+      "ties_total": 0,
+      "ties_seq": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "probes_count": 42,
+      "probes_a_eq_q": 40,
+      "probes_a_ne_q": 2,
+      "probes_diff": [
+        {
+          "t": 0,
+          "edge": [
+            0,
+            -1,
+            "n"
+          ],
+          "a": 0,
+          "q": 1
+        },
+        {
+          "t": 0,
+          "edge": [
+            0,
+            0,
+            "n"
+          ],
+          "a": 0,
+          "q": 1
+        }
+      ],
+      "final_weights": [
+        4,
+        0,
+        6
+      ],
+      "init_weights": [
+        4,
+        0,
+        6
+      ],
+      "init_odd_faces": [
+        4,
+        0
+      ],
+      "final_odd_faces": [
+        4,
+        0
+      ]
+    },
+    {
+      "id": "R059",
+      "model": "v9c",
+      "suite": "T4",
+      "group": "G09",
+      "control": "R027",
+      "t_max": 12,
+      "events": [
+        [
+          0,
+          "a",
+          -1,
+          0,
+          "h"
+        ],
+        [
+          0,
+          "a",
+          1,
+          0,
+          "h"
+        ]
+      ],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "d_H_min": 2,
+      "d_H_max": 2,
+      "d_H_unique": [
+        2
+      ],
+      "ties_total": 0,
+      "ties_seq": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "probes_count": 42,
+      "probes_a_eq_q": 37,
+      "probes_a_ne_q": 5,
+      "probes_diff": [
+        {
+          "t": 0,
+          "edge": [
+            -1,
+            0,
+            "h"
+          ],
+          "a": 0,
+          "q": 1
+        },
+        {
+          "t": 0,
+          "edge": [
+            1,
+            0,
+            "h"
+          ],
+          "a": 0,
+          "q": 1
+        },
+        {
+          "t": 2,
+          "edge": [
+            -1,
+            0,
+            "h"
+          ],
+          "a": 0,
+          "q": 1
+        },
+        {
+          "t": 6,
+          "edge": [
+            -1,
+            0,
+            "h"
+          ],
+          "a": 0,
+          "q": 1
+        },
+        {
+          "t": 8,
+          "edge": [
+            -1,
+            0,
+            "h"
+          ],
+          "a": 0,
+          "q": 1
+        }
+      ],
+      "final_weights": [
+        4,
+        0,
+        6
+      ],
+      "init_weights": [
+        4,
+        0,
+        6
+      ],
+      "init_odd_faces": [
+        4,
+        0
+      ],
+      "final_odd_faces": [
+        4,
+        0
+      ]
+    },
+    {
+      "id": "R060",
+      "model": "v9c",
+      "suite": "T4",
+      "group": "G09",
+      "control": "R027",
+      "t_max": 12,
+      "events": [
+        [
+          1,
+          "b",
+          0,
+          0,
+          "n"
+        ],
+        [
+          1,
+          "b",
+          0,
+          -1,
+          "n"
+        ]
+      ],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": [
+        0,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "d_H_min": 0,
+      "d_H_max": 2,
+      "d_H_unique": [
+        0,
+        2
+      ],
+      "ties_total": 0,
+      "ties_seq": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "probes_count": 42,
+      "probes_a_eq_q": 42,
+      "probes_a_ne_q": 0,
+      "probes_diff": [],
+      "final_weights": [
+        4,
+        0,
+        6
+      ],
+      "init_weights": [
+        6,
+        0,
+        6
+      ],
+      "init_odd_faces": [
+        0,
+        0
+      ],
+      "final_odd_faces": [
+        4,
+        0
+      ]
+    },
+    {
+      "id": "R061",
+      "model": "v9c",
+      "suite": "T4",
+      "group": "G09",
+      "control": "R029",
+      "t_max": 12,
+      "events": [
+        [
+          0,
+          "a",
+          0,
+          0,
+          "n"
+        ],
+        [
+          0,
+          "a",
+          0,
+          -1,
+          "n"
+        ]
+      ],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "d_H_min": 2,
+      "d_H_max": 2,
+      "d_H_unique": [
+        2
+      ],
+      "ties_total": 0,
+      "ties_seq": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "probes_count": 42,
+      "probes_a_eq_q": 40,
+      "probes_a_ne_q": 2,
+      "probes_diff": [
+        {
+          "t": 0,
+          "edge": [
+            0,
+            -1,
+            "n"
+          ],
+          "a": 1,
+          "q": 0
+        },
+        {
+          "t": 0,
+          "edge": [
+            0,
+            0,
+            "n"
+          ],
+          "a": 1,
+          "q": 0
+        }
+      ],
+      "final_weights": [
+        10,
+        14,
+        18
+      ],
+      "init_weights": [
+        10,
+        8,
+        12
+      ],
+      "init_odd_faces": [
+        4,
+        0
+      ],
+      "final_odd_faces": [
+        4,
+        0
+      ]
+    },
+    {
+      "id": "R062",
+      "model": "v9c",
+      "suite": "T4",
+      "group": "G09",
+      "control": "R029",
+      "t_max": 12,
+      "events": [
+        [
+          2,
+          "a",
+          0,
+          0,
+          "n"
+        ],
+        [
+          2,
+          "a",
+          0,
+          -1,
+          "n"
+        ]
+      ],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": [
+        0,
+        0,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "d_H_min": 0,
+      "d_H_max": 2,
+      "d_H_unique": [
+        0,
+        2
+      ],
+      "ties_total": 0,
+      "ties_seq": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "probes_count": 42,
+      "probes_a_eq_q": 40,
+      "probes_a_ne_q": 2,
+      "probes_diff": [
+        {
+          "t": 2,
+          "edge": [
+            0,
+            -1,
+            "n"
+          ],
+          "a": 0,
+          "q": 1
+        },
+        {
+          "t": 2,
+          "edge": [
+            0,
+            0,
+            "n"
+          ],
+          "a": 0,
+          "q": 1
+        }
+      ],
+      "final_weights": [
+        10,
+        14,
+        18
+      ],
+      "init_weights": [
+        8,
+        8,
+        12
+      ],
+      "init_odd_faces": [
+        0,
+        0
+      ],
+      "final_odd_faces": [
+        4,
+        0
+      ]
+    },
+    {
+      "id": "R063",
+      "model": "v9c",
+      "suite": "T4",
+      "group": "G09",
+      "control": "R029",
+      "t_max": 12,
+      "events": [
+        [
+          2,
+          "a",
+          -1,
+          0,
+          "h"
+        ],
+        [
+          2,
+          "a",
+          0,
+          0,
+          "n"
+        ]
+      ],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": [
+        0,
+        0,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "d_H_min": 0,
+      "d_H_max": 2,
+      "d_H_unique": [
+        0,
+        2
+      ],
+      "ties_total": 0,
+      "ties_seq": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "probes_count": 41,
+      "probes_a_eq_q": 37,
+      "probes_a_ne_q": 4,
+      "probes_diff": [
+        {
+          "t": 2,
+          "edge": [
+            -1,
+            0,
+            "h"
+          ],
+          "a": 1,
+          "q": 0
+        },
+        {
+          "t": 2,
+          "edge": [
+            0,
+            0,
+            "n"
+          ],
+          "a": 0,
+          "q": 1
+        },
+        {
+          "t": 6,
+          "edge": [
+            -1,
+            0,
+            "h"
+          ],
+          "a": 1,
+          "q": 0
+        },
+        {
+          "t": 8,
+          "edge": [
+            -1,
+            0,
+            "h"
+          ],
+          "a": 1,
+          "q": 0
+        }
+      ],
+      "final_weights": [
+        10,
+        14,
+        18
+      ],
+      "init_weights": [
+        8,
+        8,
+        12
+      ],
+      "init_odd_faces": [
+        0,
+        0
+      ],
+      "final_odd_faces": [
+        2,
+        0
+      ]
+    },
+    {
+      "id": "R064",
+      "model": "v9c",
+      "suite": "T4",
+      "group": "G09",
+      "control": "R029",
+      "t_max": 12,
+      "events": [
+        [
+          3,
+          "a",
+          -1,
+          0,
+          "h"
+        ],
+        [
+          3,
+          "c",
+          1,
+          0,
+          "n"
+        ]
+      ],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": [
+        0,
+        0,
+        0,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "d_H_min": 0,
+      "d_H_max": 2,
+      "d_H_unique": [
+        0,
+        2
+      ],
+      "ties_total": 0,
+      "ties_seq": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "probes_count": 40,
+      "probes_a_eq_q": 38,
+      "probes_a_ne_q": 2,
+      "probes_diff": [
+        {
+          "t": 3,
+          "edge": [
+            -1,
+            0,
+            "h"
+          ],
+          "a": 0,
+          "q": 1
+        },
+        {
+          "t": 5,
+          "edge": [
+            -1,
+            0,
+            "h"
+          ],
+          "a": 0,
+          "q": 1
+        }
+      ],
+      "final_weights": [
+        8,
+        13,
+        17
+      ],
+      "init_weights": [
+        8,
+        8,
+        12
+      ],
+      "init_odd_faces": [
+        0,
+        0
+      ],
+      "final_odd_faces": [
+        0,
+        2
+      ]
+    },
+    {
+      "id": "R065",
+      "model": "v9c",
+      "suite": "T4",
+      "group": "G09",
+      "control": "R028",
+      "t_max": 12,
+      "events": [
+        [
+          8,
+          "a",
+          5,
+          1,
+          "h"
+        ],
+        [
+          8,
+          "a",
+          -6,
+          1,
+          "h"
+        ]
+      ],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "d_H_min": 0,
+      "d_H_max": 2,
+      "d_H_unique": [
+        0,
+        2
+      ],
+      "ties_total": 0,
+      "ties_seq": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "probes_count": 40,
+      "probes_a_eq_q": 38,
+      "probes_a_ne_q": 2,
+      "probes_diff": [
+        {
+          "t": 8,
+          "edge": [
+            -6,
+            1,
+            "h"
+          ],
+          "a": 0,
+          "q": 1
+        },
+        {
+          "t": 8,
+          "edge": [
+            5,
+            1,
+            "h"
+          ],
+          "a": 1,
+          "q": 0
+        }
+      ],
+      "final_weights": [
+        12,
+        4,
+        12
+      ],
+      "init_weights": [
+        10,
+        4,
+        12
+      ],
+      "init_odd_faces": [
+        0,
+        0
+      ],
+      "final_odd_faces": [
+        4,
+        0
+      ]
+    },
+    {
+      "id": "R066",
+      "model": "v9c",
+      "suite": "T4",
+      "group": "G09",
+      "control": "R028",
+      "t_max": 12,
+      "events": [
+        [
+          0,
+          "a",
+          5,
+          1,
+          "h"
+        ],
+        [
+          0,
+          "a",
+          -6,
+          1,
+          "h"
+        ]
+      ],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "d_H_min": 2,
+      "d_H_max": 2,
+      "d_H_unique": [
+        2
+      ],
+      "ties_total": 0,
+      "ties_seq": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "probes_count": 42,
+      "probes_a_eq_q": 34,
+      "probes_a_ne_q": 8,
+      "probes_diff": [
+        {
+          "t": 0,
+          "edge": [
+            -6,
+            1,
+            "h"
+          ],
+          "a": 1,
+          "q": 0
+        },
+        {
+          "t": 0,
+          "edge": [
+            5,
+            1,
+            "h"
+          ],
+          "a": 1,
+          "q": 0
+        },
+        {
+          "t": 2,
+          "edge": [
+            -6,
+            1,
+            "h"
+          ],
+          "a": 1,
+          "q": 0
+        },
+        {
+          "t": 2,
+          "edge": [
+            5,
+            1,
+            "h"
+          ],
+          "a": 1,
+          "q": 0
+        },
+        {
+          "t": 6,
+          "edge": [
+            -6,
+            1,
+            "h"
+          ],
+          "a": 1,
+          "q": 0
+        },
+        {
+          "t": 6,
+          "edge": [
+            5,
+            1,
+            "h"
+          ],
+          "a": 1,
+          "q": 0
+        },
+        {
+          "t": 8,
+          "edge": [
+            -6,
+            1,
+            "h"
+          ],
+          "a": 0,
+          "q": 1
+        },
+        {
+          "t": 8,
+          "edge": [
+            5,
+            1,
+            "h"
+          ],
+          "a": 1,
+          "q": 0
+        }
+      ],
+      "final_weights": [
+        12,
+        4,
+        12
+      ],
+      "init_weights": [
+        12,
+        4,
+        12
+      ],
+      "init_odd_faces": [
+        4,
+        0
+      ],
+      "final_odd_faces": [
+        4,
+        0
+      ]
+    },
+    {
+      "id": "R067",
+      "model": "v9c",
+      "suite": "T4",
+      "group": "G09",
+      "control": "R028",
+      "t_max": 12,
+      "events": [
+        [
+          8,
+          "a",
+          -6,
+          1,
+          "h"
+        ],
+        [
+          8,
+          "c",
+          -6,
+          1,
+          "h"
+        ]
+      ],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "d_H_min": 0,
+      "d_H_max": 2,
+      "d_H_unique": [
+        0,
+        2
+      ],
+      "ties_total": 0,
+      "ties_seq": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "probes_count": 40,
+      "probes_a_eq_q": 39,
+      "probes_a_ne_q": 1,
+      "probes_diff": [
+        {
+          "t": 8,
+          "edge": [
+            -6,
+            1,
+            "h"
+          ],
+          "a": 0,
+          "q": 1
+        }
+      ],
+      "final_weights": [
+        11,
+        4,
+        13
+      ],
+      "init_weights": [
+        10,
+        4,
+        12
+      ],
+      "init_odd_faces": [
+        0,
+        0
+      ],
+      "final_odd_faces": [
+        2,
+        0
+      ]
+    },
+    {
+      "id": "R068",
+      "model": "v9c",
+      "suite": "T4",
+      "group": "G09",
+      "control": "R030",
+      "t_max": 12,
+      "events": [
+        [
+          3,
+          "a",
+          0,
+          0,
+          "n"
+        ],
+        [
+          3,
+          "a",
+          0,
+          -1,
+          "n"
+        ]
+      ],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": [
+        0,
+        0,
+        0,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "d_H_min": 0,
+      "d_H_max": 2,
+      "d_H_unique": [
+        0,
+        2
+      ],
+      "ties_total": 0,
+      "ties_seq": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "probes_count": 42,
+      "probes_a_eq_q": 40,
+      "probes_a_ne_q": 2,
+      "probes_diff": [
+        {
+          "t": 3,
+          "edge": [
+            0,
+            -1,
+            "n"
+          ],
+          "a": 0,
+          "q": 1
+        },
+        {
+          "t": 3,
+          "edge": [
+            0,
+            0,
+            "n"
+          ],
+          "a": 0,
+          "q": 1
+        }
+      ],
+      "final_weights": [
+        8,
+        10,
+        12
+      ],
+      "init_weights": [
+        14,
+        8,
+        18
+      ],
+      "init_odd_faces": [
+        0,
+        0
+      ],
+      "final_odd_faces": [
+        0,
+        4
+      ]
+    },
+    {
+      "id": "R069",
+      "model": "v9c",
+      "suite": "T4",
+      "group": "G09",
+      "control": "R030",
+      "t_max": 12,
+      "events": [
+        [
+          3,
+          "b",
+          -1,
+          0,
+          "h"
+        ],
+        [
+          3,
+          "c",
+          0,
+          -1,
+          "n"
+        ]
+      ],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": [
+        0,
+        0,
+        0,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "d_H_min": 0,
+      "d_H_max": 2,
+      "d_H_unique": [
+        0,
+        2
+      ],
+      "ties_total": 0,
+      "ties_seq": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "probes_count": 41,
+      "probes_a_eq_q": 39,
+      "probes_a_ne_q": 2,
+      "probes_diff": [
+        {
+          "t": 6,
+          "edge": [
+            -1,
+            0,
+            "h"
+          ],
+          "a": 1,
+          "q": 0
+        },
+        {
+          "t": 8,
+          "edge": [
+            -1,
+            0,
+            "h"
+          ],
+          "a": 1,
+          "q": 0
+        }
+      ],
+      "final_weights": [
+        9,
+        8,
+        13
+      ],
+      "init_weights": [
+        14,
+        8,
+        18
+      ],
+      "init_odd_faces": [
+        0,
+        0
+      ],
+      "final_odd_faces": [
+        2,
+        0
+      ]
+    },
+    {
+      "id": "R070",
+      "model": "v9c",
+      "suite": "T4",
+      "group": "G09",
+      "control": "R026",
+      "t_max": 12,
+      "events": [
+        [
+          0,
+          "a",
+          0,
+          0,
+          "n"
+        ],
+        [
+          0,
+          "a",
+          0,
+          -1,
+          "n"
+        ]
+      ],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "d_H_min": 2,
+      "d_H_max": 2,
+      "d_H_unique": [
+        2
+      ],
+      "ties_total": 0,
+      "ties_seq": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "probes_count": 42,
+      "probes_a_eq_q": 40,
+      "probes_a_ne_q": 2,
+      "probes_diff": [
+        {
+          "t": 0,
+          "edge": [
+            0,
+            -1,
+            "n"
+          ],
+          "a": 1,
+          "q": 0
+        },
+        {
+          "t": 0,
+          "edge": [
+            0,
+            0,
+            "n"
+          ],
+          "a": 1,
+          "q": 0
+        }
+      ],
+      "final_weights": [
+        2,
+        0,
+        0
+      ],
+      "init_weights": [
+        2,
+        0,
+        0
+      ],
+      "init_odd_faces": [
+        4,
+        0
+      ],
+      "final_odd_faces": [
+        4,
+        0
+      ]
+    },
+    {
+      "id": "R071",
+      "model": "v9c",
+      "suite": "T4",
+      "group": "G09",
+      "control": "R028",
+      "t_max": 12,
+      "events": [
+        [
+          2,
+          "a",
+          -2,
+          1,
+          "h"
+        ],
+        [
+          2,
+          "b",
+          -2,
+          1,
+          "h"
+        ]
+      ],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": [
+        0,
+        0,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "d_H_min": 0,
+      "d_H_max": 2,
+      "d_H_unique": [
+        0,
+        2
+      ],
+      "ties_total": 0,
+      "ties_seq": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "probes_count": 40,
+      "probes_a_eq_q": 35,
+      "probes_a_ne_q": 5,
+      "probes_diff": [
+        {
+          "t": 2,
+          "edge": [
+            -2,
+            1,
+            "h"
+          ],
+          "a": 0,
+          "q": 1
+        },
+        {
+          "t": 3,
+          "edge": [
+            -2,
+            1,
+            "h"
+          ],
+          "a": 1,
+          "q": 0
+        },
+        {
+          "t": 5,
+          "edge": [
+            -2,
+            1,
+            "h"
+          ],
+          "a": 0,
+          "q": 1
+        },
+        {
+          "t": 6,
+          "edge": [
+            -2,
+            1,
+            "h"
+          ],
+          "a": 1,
+          "q": 0
+        },
+        {
+          "t": 8,
+          "edge": [
+            -2,
+            1,
+            "h"
+          ],
+          "a": 1,
+          "q": 0
+        }
+      ],
+      "final_weights": [
+        11,
+        5,
+        12
+      ],
+      "init_weights": [
+        10,
+        4,
+        12
+      ],
+      "init_odd_faces": [
+        0,
+        0
+      ],
+      "final_odd_faces": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "R072",
+      "model": "v9c",
+      "suite": "T4",
+      "group": "G09",
+      "control": "R028",
+      "t_max": 12,
+      "events": [
+        [
+          2,
+          "a",
+          -2,
+          1,
+          "h"
+        ],
+        [
+          2,
+          "c",
+          -2,
+          1,
+          "h"
+        ]
+      ],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": [
+        0,
+        0,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "d_H_min": 0,
+      "d_H_max": 2,
+      "d_H_unique": [
+        0,
+        2
+      ],
+      "ties_total": 0,
+      "ties_seq": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "probes_count": 40,
+      "probes_a_eq_q": 37,
+      "probes_a_ne_q": 3,
+      "probes_diff": [
+        {
+          "t": 2,
+          "edge": [
+            -2,
+            1,
+            "h"
+          ],
+          "a": 0,
+          "q": 1
+        },
+        {
+          "t": 6,
+          "edge": [
+            -2,
+            1,
+            "h"
+          ],
+          "a": 1,
+          "q": 0
+        },
+        {
+          "t": 8,
+          "edge": [
+            -2,
+            1,
+            "h"
+          ],
+          "a": 1,
+          "q": 0
+        }
+      ],
+      "final_weights": [
+        11,
+        4,
+        13
+      ],
+      "init_weights": [
+        10,
+        4,
+        12
+      ],
+      "init_odd_faces": [
+        0,
+        0
+      ],
+      "final_odd_faces": [
+        2,
+        0
+      ]
+    },
+    {
+      "id": "R073",
+      "model": "v9c",
+      "suite": "T4",
+      "group": "G09",
+      "control": "R028",
+      "t_max": 12,
+      "events": [
+        [
+          2,
+          "b",
+          -2,
+          1,
+          "h"
+        ],
+        [
+          2,
+          "c",
+          -2,
+          1,
+          "h"
+        ]
+      ],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": [
+        0,
+        0,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "d_H_min": 0,
+      "d_H_max": 2,
+      "d_H_unique": [
+        0,
+        2
+      ],
+      "ties_total": 0,
+      "ties_seq": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "probes_count": 40,
+      "probes_a_eq_q": 38,
+      "probes_a_ne_q": 2,
+      "probes_diff": [
+        {
+          "t": 3,
+          "edge": [
+            -2,
+            1,
+            "h"
+          ],
+          "a": 1,
+          "q": 0
+        },
+        {
+          "t": 5,
+          "edge": [
+            -2,
+            1,
+            "h"
+          ],
+          "a": 0,
+          "q": 1
+        }
+      ],
+      "final_weights": [
+        10,
+        5,
+        13
+      ],
+      "init_weights": [
+        10,
+        4,
+        12
+      ],
+      "init_odd_faces": [
+        0,
+        0
+      ],
+      "final_odd_faces": [
+        0,
+        2
+      ]
+    },
+    {
+      "id": "R074",
+      "model": "v9c",
+      "suite": "T4",
+      "group": "G09",
+      "control": "R028",
+      "t_max": 12,
+      "events": [
+        [
+          2,
+          "c",
+          -2,
+          1,
+          "h"
+        ],
+        [
+          2,
+          "c",
+          0,
+          -1,
+          "n"
+        ]
+      ],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": [
+        0,
+        0,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "d_H_min": 0,
+      "d_H_max": 2,
+      "d_H_unique": [
+        0,
+        2
+      ],
+      "ties_total": 0,
+      "ties_seq": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "probes_count": 41,
+      "probes_a_eq_q": 41,
+      "probes_a_ne_q": 0,
+      "probes_diff": [],
+      "final_weights": [
+        10,
+        4,
+        12
+      ],
+      "init_weights": [
+        10,
+        4,
+        12
+      ],
+      "init_odd_faces": [
+        0,
+        0
+      ],
+      "final_odd_faces": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R075",
+      "model": "v9c",
+      "suite": "T4",
+      "group": "G09",
+      "control": "R029",
+      "t_max": 12,
+      "events": [
+        [
+          2,
+          "a",
+          0,
+          0,
+          "n"
+        ],
+        [
+          2,
+          "b",
+          0,
+          0,
+          "n"
+        ]
+      ],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": [
+        0,
+        0,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "d_H_min": 0,
+      "d_H_max": 2,
+      "d_H_unique": [
+        0,
+        2
+      ],
+      "ties_total": 0,
+      "ties_seq": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "probes_count": 41,
+      "probes_a_eq_q": 40,
+      "probes_a_ne_q": 1,
+      "probes_diff": [
+        {
+          "t": 2,
+          "edge": [
+            0,
+            0,
+            "n"
+          ],
+          "a": 0,
+          "q": 1
+        }
+      ],
+      "final_weights": [
+        9,
+        13,
+        18
+      ],
+      "init_weights": [
+        8,
+        8,
+        12
+      ],
+      "init_odd_faces": [
+        0,
+        0
+      ],
+      "final_odd_faces": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "R076",
+      "model": "v9c",
+      "suite": "T4",
+      "group": "G09",
+      "control": "R029",
+      "t_max": 12,
+      "events": [
+        [
+          2,
+          "a",
+          0,
+          0,
+          "n"
+        ],
+        [
+          2,
+          "c",
+          0,
+          0,
+          "n"
+        ]
+      ],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": [
+        0,
+        0,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "d_H_min": 0,
+      "d_H_max": 2,
+      "d_H_unique": [
+        0,
+        2
+      ],
+      "ties_total": 0,
+      "ties_seq": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "probes_count": 41,
+      "probes_a_eq_q": 40,
+      "probes_a_ne_q": 1,
+      "probes_diff": [
+        {
+          "t": 2,
+          "edge": [
+            0,
+            0,
+            "n"
+          ],
+          "a": 0,
+          "q": 1
+        }
+      ],
+      "final_weights": [
+        9,
+        14,
+        17
+      ],
+      "init_weights": [
+        8,
+        8,
+        12
+      ],
+      "init_odd_faces": [
+        0,
+        0
+      ],
+      "final_odd_faces": [
+        2,
+        0
+      ]
+    },
+    {
+      "id": "R077",
+      "model": "v9c",
+      "suite": "T4",
+      "group": "G09",
+      "control": "R029",
+      "t_max": 12,
+      "events": [
+        [
+          2,
+          "b",
+          0,
+          0,
+          "n"
+        ],
+        [
+          2,
+          "c",
+          0,
+          0,
+          "n"
+        ]
+      ],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": [
+        0,
+        0,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "d_H_min": 0,
+      "d_H_max": 2,
+      "d_H_unique": [
+        0,
+        2
+      ],
+      "ties_total": 0,
+      "ties_seq": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "probes_count": 41,
+      "probes_a_eq_q": 41,
+      "probes_a_ne_q": 0,
+      "probes_diff": [],
+      "final_weights": [
+        8,
+        13,
+        17
+      ],
+      "init_weights": [
+        8,
+        8,
+        12
+      ],
+      "init_odd_faces": [
+        0,
+        0
+      ],
+      "final_odd_faces": [
+        0,
+        2
+      ]
+    },
+    {
+      "id": "R078",
+      "model": "v9c",
+      "suite": "T4",
+      "group": "G09",
+      "control": "R029",
+      "t_max": 12,
+      "events": [
+        [
+          2,
+          "c",
+          0,
+          0,
+          "n"
+        ],
+        [
+          2,
+          "c",
+          0,
+          -1,
+          "n"
+        ]
+      ],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": [
+        0,
+        0,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "d_H_min": 0,
+      "d_H_max": 2,
+      "d_H_unique": [
+        0,
+        2
+      ],
+      "ties_total": 0,
+      "ties_seq": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "probes_count": 42,
+      "probes_a_eq_q": 42,
+      "probes_a_ne_q": 0,
+      "probes_diff": [],
+      "final_weights": [
+        8,
+        14,
+        16
+      ],
+      "init_weights": [
+        8,
+        8,
+        12
+      ],
+      "init_odd_faces": [
+        0,
+        0
+      ],
+      "final_odd_faces": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R079",
+      "model": "v9c",
+      "suite": "T4",
+      "group": "G09",
+      "control": "R027",
+      "t_max": 12,
+      "events": [
+        [
+          0,
+          "a",
+          -1,
+          0,
+          "h"
+        ],
+        [
+          0,
+          "b",
+          -1,
+          0,
+          "h"
+        ]
+      ],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "d_H_min": 2,
+      "d_H_max": 2,
+      "d_H_unique": [
+        2
+      ],
+      "ties_total": 0,
+      "ties_seq": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "probes_count": 41,
+      "probes_a_eq_q": 35,
+      "probes_a_ne_q": 6,
+      "probes_diff": [
+        {
+          "t": 0,
+          "edge": [
+            -1,
+            0,
+            "h"
+          ],
+          "a": 0,
+          "q": 1
+        },
+        {
+          "t": 2,
+          "edge": [
+            -1,
+            0,
+            "h"
+          ],
+          "a": 0,
+          "q": 1
+        },
+        {
+          "t": 3,
+          "edge": [
+            -1,
+            0,
+            "h"
+          ],
+          "a": 1,
+          "q": 0
+        },
+        {
+          "t": 5,
+          "edge": [
+            -1,
+            0,
+            "h"
+          ],
+          "a": 1,
+          "q": 0
+        },
+        {
+          "t": 6,
+          "edge": [
+            -1,
+            0,
+            "h"
+          ],
+          "a": 0,
+          "q": 1
+        },
+        {
+          "t": 8,
+          "edge": [
+            -1,
+            0,
+            "h"
+          ],
+          "a": 0,
+          "q": 1
+        }
+      ],
+      "final_weights": [
+        5,
+        1,
+        6
+      ],
+      "init_weights": [
+        5,
+        1,
+        6
+      ],
+      "init_odd_faces": [
+        2,
+        2
+      ],
+      "final_odd_faces": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "R080",
+      "model": "v9c",
+      "suite": "T4",
+      "group": "G09",
+      "control": "R027",
+      "t_max": 12,
+      "events": [
+        [
+          0,
+          "a",
+          -1,
+          0,
+          "h"
+        ],
+        [
+          0,
+          "c",
+          -1,
+          0,
+          "h"
+        ]
+      ],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "d_H_min": 2,
+      "d_H_max": 2,
+      "d_H_unique": [
+        2
+      ],
+      "ties_total": 0,
+      "ties_seq": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "probes_count": 41,
+      "probes_a_eq_q": 37,
+      "probes_a_ne_q": 4,
+      "probes_diff": [
+        {
+          "t": 0,
+          "edge": [
+            -1,
+            0,
+            "h"
+          ],
+          "a": 0,
+          "q": 1
+        },
+        {
+          "t": 2,
+          "edge": [
+            -1,
+            0,
+            "h"
+          ],
+          "a": 0,
+          "q": 1
+        },
+        {
+          "t": 6,
+          "edge": [
+            -1,
+            0,
+            "h"
+          ],
+          "a": 0,
+          "q": 1
+        },
+        {
+          "t": 8,
+          "edge": [
+            -1,
+            0,
+            "h"
+          ],
+          "a": 0,
+          "q": 1
+        }
+      ],
+      "final_weights": [
+        5,
+        0,
+        5
+      ],
+      "init_weights": [
+        5,
+        0,
+        5
+      ],
+      "init_odd_faces": [
+        2,
+        0
+      ],
+      "final_odd_faces": [
+        2,
+        0
+      ]
+    },
+    {
+      "id": "R081",
+      "model": "v9c",
+      "suite": "T4",
+      "group": "G09",
+      "control": "R027",
+      "t_max": 12,
+      "events": [
+        [
+          0,
+          "b",
+          -1,
+          0,
+          "h"
+        ],
+        [
+          0,
+          "c",
+          -1,
+          0,
+          "h"
+        ]
+      ],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "d_H_min": 2,
+      "d_H_max": 2,
+      "d_H_unique": [
+        2
+      ],
+      "ties_total": 0,
+      "ties_seq": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "probes_count": 41,
+      "probes_a_eq_q": 39,
+      "probes_a_ne_q": 2,
+      "probes_diff": [
+        {
+          "t": 3,
+          "edge": [
+            -1,
+            0,
+            "h"
+          ],
+          "a": 1,
+          "q": 0
+        },
+        {
+          "t": 5,
+          "edge": [
+            -1,
+            0,
+            "h"
+          ],
+          "a": 1,
+          "q": 0
+        }
+      ],
+      "final_weights": [
+        6,
+        1,
+        5
+      ],
+      "init_weights": [
+        6,
+        1,
+        5
+      ],
+      "init_odd_faces": [
+        0,
+        2
+      ],
+      "final_odd_faces": [
+        0,
+        2
+      ]
+    },
+    {
+      "id": "R082",
+      "model": "v9c",
+      "suite": "T4",
+      "group": "G09",
+      "control": "R027",
+      "t_max": 12,
+      "events": [
+        [
+          0,
+          "c",
+          -1,
+          0,
+          "h"
+        ],
+        [
+          0,
+          "c",
+          0,
+          -1,
+          "n"
+        ]
+      ],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "d_H_min": 2,
+      "d_H_max": 2,
+      "d_H_unique": [
+        2
+      ],
+      "ties_total": 0,
+      "ties_seq": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "probes_count": 42,
+      "probes_a_eq_q": 42,
+      "probes_a_ne_q": 0,
+      "probes_diff": [],
+      "final_weights": [
+        6,
+        0,
+        4
+      ],
+      "init_weights": [
+        6,
+        0,
+        4
+      ],
+      "init_odd_faces": [
+        0,
+        0
+      ],
+      "final_odd_faces": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R083",
+      "model": "v9c",
+      "suite": "T5",
+      "group": "G10",
+      "control": "R026",
+      "t_max": 8,
+      "events": [
+        [
+          0,
+          "a",
+          -1,
+          0,
+          "h"
+        ],
+        [
+          0,
+          "a",
+          0,
+          0,
+          "n"
+        ],
+        [
+          0,
+          "a",
+          0,
+          -1,
+          "n"
+        ]
+      ],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": [
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ],
+      "d_H_min": 3,
+      "d_H_max": 3,
+      "d_H_unique": [
+        3
+      ],
+      "ties_total": 9,
+      "ties_seq": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "probes_count": 43,
+      "probes_a_eq_q": 37,
+      "probes_a_ne_q": 6,
+      "probes_diff": [
+        {
+          "t": 0,
+          "edge": [
+            -1,
+            0,
+            "h"
+          ],
+          "a": 1,
+          "q": 0
+        },
+        {
+          "t": 0,
+          "edge": [
+            0,
+            -1,
+            "n"
+          ],
+          "a": 1,
+          "q": 0
+        },
+        {
+          "t": 0,
+          "edge": [
+            0,
+            0,
+            "n"
+          ],
+          "a": 1,
+          "q": 0
+        },
+        {
+          "t": 2,
+          "edge": [
+            -1,
+            0,
+            "h"
+          ],
+          "a": 1,
+          "q": 0
+        },
+        {
+          "t": 6,
+          "edge": [
+            -1,
+            0,
+            "h"
+          ],
+          "a": 1,
+          "q": 0
+        },
+        {
+          "t": 8,
+          "edge": [
+            -1,
+            0,
+            "h"
+          ],
+          "a": 1,
+          "q": 0
+        }
+      ],
+      "final_weights": [
+        3,
+        0,
+        0
+      ],
+      "init_weights": [
+        3,
+        0,
+        0
+      ],
+      "init_odd_faces": [
+        2,
+        0
+      ],
+      "final_odd_faces": [
+        2,
+        0
+      ]
+    },
+    {
+      "id": "R084",
+      "model": "v9c",
+      "suite": "T5",
+      "group": "G10",
+      "control": "R027",
+      "t_max": 8,
+      "events": [
+        [
+          0,
+          "a",
+          -1,
+          0,
+          "h"
+        ],
+        [
+          0,
+          "a",
+          0,
+          0,
+          "n"
+        ],
+        [
+          0,
+          "a",
+          0,
+          -1,
+          "n"
+        ]
+      ],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": [
+        3,
+        15,
+        9,
+        9,
+        15,
+        3,
+        3,
+        15,
+        9
+      ],
+      "d_H_min": 3,
+      "d_H_max": 15,
+      "d_H_unique": [
+        3,
+        9,
+        15
+      ],
+      "ties_total": 9,
+      "ties_seq": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "probes_count": 43,
+      "probes_a_eq_q": 38,
+      "probes_a_ne_q": 5,
+      "probes_diff": [
+        {
+          "t": 0,
+          "edge": [
+            0,
+            -1,
+            "n"
+          ],
+          "a": 0,
+          "q": 1
+        },
+        {
+          "t": 0,
+          "edge": [
+            0,
+            0,
+            "n"
+          ],
+          "a": 0,
+          "q": 1
+        },
+        {
+          "t": 2,
+          "edge": [
+            -1,
+            0,
+            "h"
+          ],
+          "a": 1,
+          "q": 0
+        },
+        {
+          "t": 3,
+          "edge": [
+            -1,
+            0,
+            "h"
+          ],
+          "a": 1,
+          "q": 0
+        },
+        {
+          "t": 8,
+          "edge": [
+            -1,
+            0,
+            "h"
+          ],
+          "a": 1,
+          "q": 0
+        }
+      ],
+      "final_weights": [
+        3,
+        6,
+        6
+      ],
+      "init_weights": [
+        3,
+        0,
+        6
+      ],
+      "init_odd_faces": [
+        2,
+        0
+      ],
+      "final_odd_faces": [
+        2,
+        0
+      ]
+    },
+    {
+      "id": "R085",
+      "model": "v9c",
+      "suite": "T5",
+      "group": "G10",
+      "control": "R027",
+      "t_max": 8,
+      "events": [
+        [
+          0,
+          "c",
+          -1,
+          0,
+          "h"
+        ],
+        [
+          0,
+          "c",
+          0,
+          0,
+          "n"
+        ],
+        [
+          0,
+          "c",
+          0,
+          -1,
+          "n"
+        ]
+      ],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": [
+        3,
+        9,
+        15,
+        15,
+        9,
+        3,
+        3,
+        9,
+        15
+      ],
+      "d_H_min": 3,
+      "d_H_max": 15,
+      "d_H_unique": [
+        3,
+        9,
+        15
+      ],
+      "ties_total": 9,
+      "ties_seq": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "probes_count": 43,
+      "probes_a_eq_q": 40,
+      "probes_a_ne_q": 3,
+      "probes_diff": [
+        {
+          "t": 0,
+          "edge": [
+            -1,
+            0,
+            "h"
+          ],
+          "a": 1,
+          "q": 0
+        },
+        {
+          "t": 3,
+          "edge": [
+            -1,
+            0,
+            "h"
+          ],
+          "a": 1,
+          "q": 0
+        },
+        {
+          "t": 6,
+          "edge": [
+            -1,
+            0,
+            "h"
+          ],
+          "a": 1,
+          "q": 0
+        }
+      ],
+      "final_weights": [
+        0,
+        6,
+        3
+      ],
+      "init_weights": [
+        6,
+        0,
+        3
+      ],
+      "init_odd_faces": [
+        0,
+        0
+      ],
+      "final_odd_faces": [
+        0,
+        0
+      ]
+    },
+    {
+      "id": "R086",
+      "model": "v9c",
+      "suite": "T5",
+      "group": "G10",
+      "control": "R027",
+      "t_max": 8,
+      "events": [
+        [
+          0,
+          "a",
+          -1,
+          0,
+          "h"
+        ],
+        [
+          0,
+          "b",
+          0,
+          0,
+          "n"
+        ],
+        [
+          0,
+          "c",
+          0,
+          -1,
+          "n"
+        ]
+      ],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": [
+        3,
+        11,
+        11,
+        11,
+        11,
+        3,
+        3,
+        11,
+        11
+      ],
+      "d_H_min": 3,
+      "d_H_max": 11,
+      "d_H_unique": [
+        3,
+        11
+      ],
+      "ties_total": 9,
+      "ties_seq": [
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "probes_count": 43,
+      "probes_a_eq_q": 40,
+      "probes_a_ne_q": 3,
+      "probes_diff": [
+        {
+          "t": 2,
+          "edge": [
+            -1,
+            0,
+            "h"
+          ],
+          "a": 1,
+          "q": 0
+        },
+        {
+          "t": 3,
+          "edge": [
+            -1,
+            0,
+            "h"
+          ],
+          "a": 1,
+          "q": 0
+        },
+        {
+          "t": 8,
+          "edge": [
+            -1,
+            0,
+            "h"
+          ],
+          "a": 1,
+          "q": 0
+        }
+      ],
+      "final_weights": [
+        1,
+        5,
+        5
+      ],
+      "init_weights": [
+        5,
+        1,
+        5
+      ],
+      "init_odd_faces": [
+        2,
+        2
+      ],
+      "final_odd_faces": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "R087",
+      "model": "v9c",
+      "suite": "T5",
+      "group": "G10",
+      "control": "R028",
+      "t_max": 8,
+      "events": [
+        [
+          2,
+          "a",
+          -2,
+          1,
+          "h"
+        ],
+        [
+          2,
+          "a",
+          -1,
+          0,
+          "n"
+        ],
+        [
+          2,
+          "a",
+          -1,
+          1,
+          "n"
+        ]
+      ],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": [
+        0,
+        0,
+        3,
+        11,
+        11,
+        3,
+        13,
+        23,
+        25
+      ],
+      "d_H_min": 0,
+      "d_H_max": 25,
+      "d_H_unique": [
+        0,
+        3,
+        11,
+        13,
+        23,
+        25
+      ],
+      "ties_total": 7,
+      "ties_seq": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "probes_count": 41,
+      "probes_a_eq_q": 35,
+      "probes_a_ne_q": 6,
+      "probes_diff": [
+        {
+          "t": 2,
+          "edge": [
+            -1,
+            0,
+            "n"
+          ],
+          "a": 0,
+          "q": 1
+        },
+        {
+          "t": 2,
+          "edge": [
+            -1,
+            1,
+            "n"
+          ],
+          "a": 0,
+          "q": 1
+        },
+        {
+          "t": 3,
+          "edge": [
+            -2,
+            1,
+            "h"
+          ],
+          "a": 1,
+          "q": 0
+        },
+        {
+          "t": 5,
+          "edge": [
+            -2,
+            1,
+            "h"
+          ],
+          "a": 1,
+          "q": 0
+        },
+        {
+          "t": 6,
+          "edge": [
+            -1,
+            0,
+            "n"
+          ],
+          "a": 0,
+          "q": 1
+        },
+        {
+          "t": 8,
+          "edge": [
+            -1,
+            0,
+            "n"
+          ],
+          "a": 0,
+          "q": 1
+        }
+      ],
+      "final_weights": [
+        7,
+        4,
+        12
+      ],
+      "init_weights": [
+        10,
+        4,
+        12
+      ],
+      "init_odd_faces": [
+        0,
+        0
+      ],
+      "final_odd_faces": [
+        2,
+        0
+      ]
+    },
+    {
+      "id": "R088",
+      "model": "v9c",
+      "suite": "T5",
+      "group": "G10",
+      "control": "R028",
+      "t_max": 8,
+      "events": [
+        [
+          2,
+          "a",
+          0,
+          0,
+          "n"
+        ],
+        [
+          2,
+          "a",
+          -1,
+          0,
+          "h"
+        ],
+        [
+          2,
+          "a",
+          0,
+          1,
+          "h"
+        ]
+      ],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": [
+        0,
+        0,
+        3,
+        11,
+        21,
+        29,
+        31,
+        31,
+        31
+      ],
+      "d_H_min": 0,
+      "d_H_max": 31,
+      "d_H_unique": [
+        0,
+        3,
+        11,
+        21,
+        29,
+        31
+      ],
+      "ties_total": 7,
+      "ties_seq": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "probes_count": 41,
+      "probes_a_eq_q": 35,
+      "probes_a_ne_q": 6,
+      "probes_diff": [
+        {
+          "t": 2,
+          "edge": [
+            -1,
+            0,
+            "h"
+          ],
+          "a": 0,
+          "q": 1
+        },
+        {
+          "t": 2,
+          "edge": [
+            0,
+            1,
+            "h"
+          ],
+          "a": 1,
+          "q": 0
+        },
+        {
+          "t": 6,
+          "edge": [
+            -1,
+            0,
+            "h"
+          ],
+          "a": 0,
+          "q": 1
+        },
+        {
+          "t": 6,
+          "edge": [
+            0,
+            1,
+            "h"
+          ],
+          "a": 1,
+          "q": 0
+        },
+        {
+          "t": 8,
+          "edge": [
+            -1,
+            0,
+            "h"
+          ],
+          "a": 0,
+          "q": 1
+        },
+        {
+          "t": 8,
+          "edge": [
+            0,
+            1,
+            "h"
+          ],
+          "a": 1,
+          "q": 0
+        }
+      ],
+      "final_weights": [
+        9,
+        4,
+        12
+      ],
+      "init_weights": [
+        10,
+        4,
+        12
+      ],
+      "init_odd_faces": [
+        0,
+        0
+      ],
+      "final_odd_faces": [
+        2,
+        0
+      ]
+    },
+    {
+      "id": "R089",
+      "model": "v9c",
+      "suite": "T5",
+      "group": "G10",
+      "control": "R029",
+      "t_max": 8,
+      "events": [
+        [
+          2,
+          "a",
+          0,
+          0,
+          "n"
+        ],
+        [
+          2,
+          "a",
+          -1,
+          1,
+          "h"
+        ],
+        [
+          2,
+          "a",
+          0,
+          1,
+          "h"
+        ]
+      ],
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "d_H_seq": [
+        0,
+        0,
+        3,
+        15,
+        15,
+        15,
+        15,
+        15,
+        15
+      ],
+      "d_H_min": 0,
+      "d_H_max": 15,
+      "d_H_unique": [
+        0,
+        3,
+        15
+      ],
+      "ties_total": 7,
+      "ties_seq": [
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "probes_count": 42,
+      "probes_a_eq_q": 38,
+      "probes_a_ne_q": 4,
+      "probes_diff": [
+        {
+          "t": 2,
+          "edge": [
+            -1,
+            1,
+            "h"
+          ],
+          "a": 0,
+          "q": 1
+        },
+        {
+          "t": 2,
+          "edge": [
+            0,
+            1,
+            "h"
+          ],
+          "a": 0,
+          "q": 1
+        },
+        {
+          "t": 6,
+          "edge": [
+            0,
+            1,
+            "h"
+          ],
+          "a": 1,
+          "q": 0
+        },
+        {
+          "t": 8,
+          "edge": [
+            0,
+            1,
+            "h"
+          ],
+          "a": 1,
+          "q": 0
+        }
+      ],
+      "final_weights": [
+        11,
+        8,
+        12
+      ],
+      "init_weights": [
+        8,
+        8,
+        12
+      ],
+      "init_odd_faces": [
+        0,
+        0
+      ],
+      "final_odd_faces": [
+        2,
+        0
+      ]
+    }
+  ]
+}

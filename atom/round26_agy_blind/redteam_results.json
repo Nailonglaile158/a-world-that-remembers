@@ -1,0 +1,540 @@
+{
+  "seed": 20261226,
+  "total": 20,
+  "passed": 20,
+  "failed": 0,
+  "results": [
+    {
+      "id": "RT01",
+      "group": "wild_random_schedule",
+      "model": "v9",
+      "protocol": "phase5_full",
+      "pattern": "osc_pair",
+      "target_depth": 6,
+      "domain_size": 1060,
+      "passed": true,
+      "counterexample": null,
+      "attempts": 5318,
+      "commits_ok": 1754,
+      "commits_blocked": 3564,
+      "reached_target_depth": true,
+      "min_k_core": 6,
+      "max_k_core": 6,
+      "cross_frame_misreads": 0,
+      "distances": {
+        "curr_bits_diff": 0,
+        "curr_nodes_diff": 0,
+        "prev_bits_diff": 0,
+        "phase_flag_bits_diff": 0,
+        "total_phys_diff": 0
+      },
+      "injected": null,
+      "phase_recovered_after_next_commit": null
+    },
+    {
+      "id": "RT02",
+      "group": "wild_random_schedule",
+      "model": "v9",
+      "protocol": "phase5_full",
+      "pattern": "headon_stars",
+      "target_depth": 6,
+      "domain_size": 1060,
+      "passed": true,
+      "counterexample": null,
+      "attempts": 5410,
+      "commits_ok": 1754,
+      "commits_blocked": 3656,
+      "reached_target_depth": true,
+      "min_k_core": 6,
+      "max_k_core": 6,
+      "cross_frame_misreads": 0,
+      "distances": {
+        "curr_bits_diff": 0,
+        "curr_nodes_diff": 0,
+        "prev_bits_diff": 0,
+        "phase_flag_bits_diff": 0,
+        "total_phys_diff": 0
+      },
+      "injected": null,
+      "phase_recovered_after_next_commit": null
+    },
+    {
+      "id": "RT03",
+      "group": "wild_random_schedule",
+      "model": "v9",
+      "protocol": "phase5_zero_prev",
+      "pattern": "osc_pair",
+      "target_depth": 6,
+      "domain_size": 1060,
+      "passed": true,
+      "counterexample": null,
+      "attempts": 4946,
+      "commits_ok": 1754,
+      "commits_blocked": 3192,
+      "reached_target_depth": true,
+      "min_k_core": 6,
+      "max_k_core": 6,
+      "cross_frame_misreads": 0,
+      "distances": {
+        "curr_bits_diff": 0,
+        "curr_nodes_diff": 0,
+        "prev_bits_diff": 0,
+        "phase_flag_bits_diff": 0,
+        "total_phys_diff": 0
+      },
+      "injected": null,
+      "phase_recovered_after_next_commit": null
+    },
+    {
+      "id": "RT04",
+      "group": "wild_random_schedule",
+      "model": "v9",
+      "protocol": "phase5_zero_prev",
+      "pattern": "headon_stars",
+      "target_depth": 6,
+      "domain_size": 1060,
+      "passed": true,
+      "counterexample": null,
+      "attempts": 5481,
+      "commits_ok": 1754,
+      "commits_blocked": 3727,
+      "reached_target_depth": true,
+      "min_k_core": 6,
+      "max_k_core": 6,
+      "cross_frame_misreads": 0,
+      "distances": {
+        "curr_bits_diff": 0,
+        "curr_nodes_diff": 0,
+        "prev_bits_diff": 0,
+        "phase_flag_bits_diff": 0,
+        "total_phys_diff": 0
+      },
+      "injected": null,
+      "phase_recovered_after_next_commit": null
+    },
+    {
+      "id": "RT05",
+      "group": "wild_random_schedule",
+      "model": "v9c",
+      "protocol": "phase5_full",
+      "pattern": "osc_pair",
+      "target_depth": 6,
+      "domain_size": 1060,
+      "passed": true,
+      "counterexample": null,
+      "attempts": 5103,
+      "commits_ok": 1754,
+      "commits_blocked": 3349,
+      "reached_target_depth": true,
+      "min_k_core": 6,
+      "max_k_core": 6,
+      "cross_frame_misreads": 0,
+      "distances": {
+        "curr_bits_diff": 0,
+        "curr_nodes_diff": 0,
+        "prev_bits_diff": 0,
+        "phase_flag_bits_diff": 0,
+        "total_phys_diff": 0
+      },
+      "injected": null,
+      "phase_recovered_after_next_commit": null
+    },
+    {
+      "id": "RT06",
+      "group": "wild_random_schedule",
+      "model": "v9c",
+      "protocol": "phase5_full",
+      "pattern": "headon_stars",
+      "target_depth": 6,
+      "domain_size": 1060,
+      "passed": true,
+      "counterexample": null,
+      "attempts": 5021,
+      "commits_ok": 1754,
+      "commits_blocked": 3267,
+      "reached_target_depth": true,
+      "min_k_core": 6,
+      "max_k_core": 6,
+      "cross_frame_misreads": 0,
+      "distances": {
+        "curr_bits_diff": 0,
+        "curr_nodes_diff": 0,
+        "prev_bits_diff": 0,
+        "phase_flag_bits_diff": 0,
+        "total_phys_diff": 0
+      },
+      "injected": null,
+      "phase_recovered_after_next_commit": null
+    },
+    {
+      "id": "RT07",
+      "group": "wild_random_schedule",
+      "model": "v9c",
+      "protocol": "phase5_zero_prev",
+      "pattern": "osc_pair",
+      "target_depth": 6,
+      "domain_size": 1060,
+      "passed": true,
+      "counterexample": null,
+      "attempts": 4670,
+      "commits_ok": 1754,
+      "commits_blocked": 2916,
+      "reached_target_depth": true,
+      "min_k_core": 6,
+      "max_k_core": 6,
+      "cross_frame_misreads": 0,
+      "distances": {
+        "curr_bits_diff": 0,
+        "curr_nodes_diff": 0,
+        "prev_bits_diff": 0,
+        "phase_flag_bits_diff": 0,
+        "total_phys_diff": 0
+      },
+      "injected": null,
+      "phase_recovered_after_next_commit": null
+    },
+    {
+      "id": "RT08",
+      "group": "wild_random_schedule",
+      "model": "v9c",
+      "protocol": "phase5_zero_prev",
+      "pattern": "headon_stars",
+      "target_depth": 6,
+      "domain_size": 1060,
+      "passed": true,
+      "counterexample": null,
+      "attempts": 5752,
+      "commits_ok": 1754,
+      "commits_blocked": 3998,
+      "reached_target_depth": true,
+      "min_k_core": 6,
+      "max_k_core": 6,
+      "cross_frame_misreads": 0,
+      "distances": {
+        "curr_bits_diff": 0,
+        "curr_nodes_diff": 0,
+        "prev_bits_diff": 0,
+        "phase_flag_bits_diff": 0,
+        "total_phys_diff": 0
+      },
+      "injected": null,
+      "phase_recovered_after_next_commit": null
+    },
+    {
+      "id": "RT09",
+      "group": "wild_fault_phase_1bit",
+      "model": "v9",
+      "protocol": "phase5_full",
+      "passed": true,
+      "counterexample": null,
+      "attempts": 5066,
+      "commits_ok": 1754,
+      "commits_blocked": 3312,
+      "reached_target_depth": true,
+      "min_k_core": 6,
+      "max_k_core": 6,
+      "cross_frame_misreads": 0,
+      "distances": {
+        "curr_bits_diff": 0,
+        "curr_nodes_diff": 0,
+        "prev_bits_diff": 0,
+        "phase_flag_bits_diff": 0,
+        "total_phys_diff": 0
+      },
+      "injected": {
+        "attempt": 180,
+        "kind": "flip_phase",
+        "node": [
+          0,
+          0,
+          "h"
+        ],
+        "bit": 0
+      },
+      "phase_recovered_after_next_commit": true
+    },
+    {
+      "id": "RT10",
+      "group": "wild_fault_phase_1bit",
+      "model": "v9c",
+      "protocol": "phase5_zero_prev",
+      "passed": true,
+      "counterexample": null,
+      "attempts": 5092,
+      "commits_ok": 1754,
+      "commits_blocked": 3338,
+      "reached_target_depth": true,
+      "min_k_core": 6,
+      "max_k_core": 6,
+      "cross_frame_misreads": 0,
+      "distances": {
+        "curr_bits_diff": 0,
+        "curr_nodes_diff": 0,
+        "prev_bits_diff": 0,
+        "phase_flag_bits_diff": 0,
+        "total_phys_diff": 0
+      },
+      "injected": {
+        "attempt": 180,
+        "kind": "flip_phase",
+        "node": [
+          0,
+          0,
+          "h"
+        ],
+        "bit": 1
+      },
+      "phase_recovered_after_next_commit": true
+    },
+    {
+      "id": "RT11",
+      "group": "wild_fault_prev_1bit",
+      "model": "v9",
+      "protocol": "phase5_full",
+      "passed": true,
+      "counterexample": null,
+      "attempts": 5368,
+      "commits_ok": 1754,
+      "commits_blocked": 3614,
+      "reached_target_depth": true,
+      "min_k_core": 6,
+      "max_k_core": 6,
+      "cross_frame_misreads": 0,
+      "distances": {
+        "curr_bits_diff": 0,
+        "curr_nodes_diff": 0,
+        "prev_bits_diff": 0,
+        "phase_flag_bits_diff": 0,
+        "total_phys_diff": 0
+      },
+      "injected": {
+        "attempt": 200,
+        "kind": "flip_prev",
+        "node": [
+          1,
+          0,
+          "h"
+        ],
+        "layer": "a"
+      },
+      "phase_recovered_after_next_commit": null
+    },
+    {
+      "id": "RT12",
+      "group": "wild_fault_prev_1bit",
+      "model": "v9c",
+      "protocol": "phase5_full",
+      "passed": true,
+      "counterexample": null,
+      "attempts": 5208,
+      "commits_ok": 1754,
+      "commits_blocked": 3454,
+      "reached_target_depth": true,
+      "min_k_core": 6,
+      "max_k_core": 6,
+      "cross_frame_misreads": 0,
+      "distances": {
+        "curr_bits_diff": 0,
+        "curr_nodes_diff": 0,
+        "prev_bits_diff": 0,
+        "phase_flag_bits_diff": 0,
+        "total_phys_diff": 0
+      },
+      "injected": {
+        "attempt": 200,
+        "kind": "flip_prev",
+        "node": [
+          0,
+          0,
+          "n"
+        ],
+        "layer": "c"
+      },
+      "phase_recovered_after_next_commit": null
+    },
+    {
+      "id": "RT13",
+      "group": "wild_fault_curr_1bit_paired",
+      "model": "v9",
+      "protocol": "phase5_full vs phase5_zero_prev",
+      "passed": true,
+      "reached_target_depth": true,
+      "attempts": 5014,
+      "commits_ok": 1754,
+      "commits_blocked": 3260,
+      "paired_mismatches": 0,
+      "injected": {
+        "attempt": 150,
+        "node": [
+          1,
+          0,
+          "n"
+        ],
+        "layer": "a"
+      },
+      "max_curr_bits_diff": 1,
+      "max_curr_nodes_diff": 1,
+      "final_distances_full": {
+        "curr_bits_diff": 1,
+        "curr_nodes_diff": 1,
+        "prev_bits_diff": 1,
+        "phase_flag_bits_diff": 0,
+        "total_phys_diff": 2
+      },
+      "final_distances_zero_prev": {
+        "curr_bits_diff": 1,
+        "curr_nodes_diff": 1,
+        "prev_bits_diff": 0,
+        "phase_flag_bits_diff": 0,
+        "total_phys_diff": 1
+      },
+      "counterexample": null
+    },
+    {
+      "id": "RT14",
+      "group": "wild_fault_curr_1bit_paired",
+      "model": "v9c",
+      "protocol": "phase5_full vs phase5_zero_prev",
+      "passed": true,
+      "reached_target_depth": true,
+      "attempts": 5553,
+      "commits_ok": 1754,
+      "commits_blocked": 3799,
+      "paired_mismatches": 0,
+      "injected": {
+        "attempt": 150,
+        "node": [
+          0,
+          0,
+          "h"
+        ],
+        "layer": "c"
+      },
+      "max_curr_bits_diff": 1,
+      "max_curr_nodes_diff": 1,
+      "final_distances_full": {
+        "curr_bits_diff": 1,
+        "curr_nodes_diff": 1,
+        "prev_bits_diff": 1,
+        "phase_flag_bits_diff": 0,
+        "total_phys_diff": 2
+      },
+      "final_distances_zero_prev": {
+        "curr_bits_diff": 1,
+        "curr_nodes_diff": 1,
+        "prev_bits_diff": 0,
+        "phase_flag_bits_diff": 0,
+        "total_phys_diff": 1
+      },
+      "counterexample": null
+    },
+    {
+      "id": "RT15",
+      "group": "boundary_mechanism",
+      "protocol": "edge_flag",
+      "description": "shared flag flipped to 11 permanently blocks both endpoints",
+      "passed": true,
+      "attempts": 20,
+      "commits_ok": 0,
+      "commits_blocked": 20,
+      "flag_after": "11",
+      "counterexample": null
+    },
+    {
+      "id": "RT16",
+      "group": "boundary_mechanism",
+      "protocol": "bare_phase",
+      "description": "3-node cyclic wait (0,1,2) deadlocks ring while far-away outside node advances to k=3",
+      "passed": true,
+      "attempts": 257,
+      "commits_ok": 157,
+      "commits_blocked": 100,
+      "ring_ok": 0,
+      "ring_blocked": 30,
+      "outside_k": 3,
+      "counterexample": null
+    },
+    {
+      "id": "RT17",
+      "group": "boundary_mechanism",
+      "protocol": "phase5_full",
+      "description": "2-bit phase flips mapping 0->1 (11000) and 0->2 (10010) create 3-node cyclic deadlock",
+      "passed": true,
+      "attempts": 30,
+      "commits_ok": 0,
+      "commits_blocked": 30,
+      "counterexample": null
+    },
+    {
+      "id": "RT18",
+      "group": "boundary_mechanism",
+      "protocol": "phase5_perm",
+      "description": "single-bit phase error mask persists across 6 commits of target node under wild async cone",
+      "passed": true,
+      "attempts": 4372,
+      "commits_ok": 1556,
+      "commits_blocked": 2816,
+      "target_commits": 6,
+      "cross_frame_misreads": 0,
+      "expected_xor_mask": "00100",
+      "final_xor_mask": "00100",
+      "mask_preserved": true,
+      "curr_zero_diff": true,
+      "counterexample": null
+    },
+    {
+      "id": "RT19",
+      "group": "high_density_equivalence",
+      "model": "v9",
+      "protocol": "phase5_full vs phase5_zero_prev",
+      "passed": true,
+      "reached_target_depth": true,
+      "attempts": 2622,
+      "commits_ok": 1000,
+      "commits_blocked": 1622,
+      "paired_mismatches": 0,
+      "final_distances_full": {
+        "curr_bits_diff": 0,
+        "curr_nodes_diff": 0,
+        "prev_bits_diff": 0,
+        "phase_flag_bits_diff": 0,
+        "total_phys_diff": 0
+      },
+      "final_distances_zero_prev": {
+        "curr_bits_diff": 0,
+        "curr_nodes_diff": 0,
+        "prev_bits_diff": 0,
+        "phase_flag_bits_diff": 0,
+        "total_phys_diff": 0
+      },
+      "counterexample": null
+    },
+    {
+      "id": "RT20",
+      "group": "high_density_equivalence",
+      "model": "v9c",
+      "protocol": "phase5_full vs phase5_zero_prev",
+      "passed": true,
+      "reached_target_depth": true,
+      "attempts": 2757,
+      "commits_ok": 1000,
+      "commits_blocked": 1757,
+      "paired_mismatches": 0,
+      "final_distances_full": {
+        "curr_bits_diff": 0,
+        "curr_nodes_diff": 0,
+        "prev_bits_diff": 0,
+        "phase_flag_bits_diff": 0,
+        "total_phys_diff": 0
+      },
+      "final_distances_zero_prev": {
+        "curr_bits_diff": 0,
+        "curr_nodes_diff": 0,
+        "prev_bits_diff": 0,
+        "phase_flag_bits_diff": 0,
+        "total_phys_diff": 0
+      },
+      "counterexample": null
+    }
+  ]
+}

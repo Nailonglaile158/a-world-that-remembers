@@ -1,0 +1,1920 @@
+{
+  "cases": [
+    {
+      "actions": 3,
+      "bg": "box",
+      "blocked": 0,
+      "checkpoints": 3,
+      "compare_full": null,
+      "data_reads": {
+        "current": 52
+      },
+      "depth": 0,
+      "final": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "flips": 1,
+      "id": "R001",
+      "kind": "cross",
+      "model": "v9",
+      "order_descents": 0,
+      "peak": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "protocol": "edge_flag",
+      "success": 2,
+      "suite": "T1",
+      "wrong_data_slots": 1,
+      "wrong_data_versions": 1
+    },
+    {
+      "actions": 12,
+      "bg": "box",
+      "blocked": 10,
+      "checkpoints": 4,
+      "compare_full": null,
+      "data_reads": {
+        "current": 26
+      },
+      "depth": 0,
+      "final": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "flips": 1,
+      "id": "R002",
+      "kind": "illegal",
+      "model": "v9",
+      "order_descents": 0,
+      "peak": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "protocol": "edge_flag",
+      "success": 1,
+      "suite": "T1",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 3,
+      "bg": "box",
+      "blocked": 0,
+      "checkpoints": 3,
+      "compare_full": null,
+      "data_reads": {
+        "current": 52
+      },
+      "depth": 0,
+      "final": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "flips": 1,
+      "id": "R003",
+      "kind": "cross",
+      "model": "v9c",
+      "order_descents": 0,
+      "peak": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "protocol": "edge_flag",
+      "success": 2,
+      "suite": "T1",
+      "wrong_data_slots": 1,
+      "wrong_data_versions": 1
+    },
+    {
+      "actions": 12,
+      "bg": "box",
+      "blocked": 10,
+      "checkpoints": 4,
+      "compare_full": null,
+      "data_reads": {
+        "current": 26
+      },
+      "depth": 0,
+      "final": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "flips": 1,
+      "id": "R004",
+      "kind": "illegal",
+      "model": "v9c",
+      "order_descents": 0,
+      "peak": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "protocol": "edge_flag",
+      "success": 1,
+      "suite": "T1",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 247,
+      "bg": "box",
+      "blocked": 231,
+      "checkpoints": 4,
+      "compare_full": null,
+      "data_reads": {
+        "current": 393,
+        "previous": 29
+      },
+      "depth": 0,
+      "final": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "flips": 1,
+      "id": "R005",
+      "kind": "cycle",
+      "model": "v9c",
+      "order_descents": 0,
+      "peak": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "protocol": "bare_phase",
+      "success": 15,
+      "suite": "T2",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 36,
+      "bg": "east",
+      "blocked": 0,
+      "checkpoints": 3,
+      "compare_full": null,
+      "data_reads": {
+        "current": 679,
+        "previous": 291
+      },
+      "depth": 0,
+      "final": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "flips": 1,
+      "id": "R006",
+      "kind": "word",
+      "model": "v9",
+      "order_descents": 0,
+      "peak": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "protocol": "bare_phase",
+      "success": 35,
+      "suite": "T2",
+      "wrong_data_slots": 56,
+      "wrong_data_versions": 30
+    },
+    {
+      "actions": 36,
+      "bg": "east",
+      "blocked": 0,
+      "checkpoints": 3,
+      "compare_full": null,
+      "data_reads": {
+        "current": 676,
+        "previous": 294
+      },
+      "depth": 0,
+      "final": [
+        2,
+        0,
+        2,
+        4
+      ],
+      "flips": 1,
+      "id": "R007",
+      "kind": "word",
+      "model": "v9c",
+      "order_descents": 0,
+      "peak": [
+        2,
+        0,
+        2,
+        4
+      ],
+      "protocol": "bare_phase",
+      "success": 35,
+      "suite": "T2",
+      "wrong_data_slots": 56,
+      "wrong_data_versions": 30
+    },
+    {
+      "actions": 652,
+      "bg": "box",
+      "blocked": 0,
+      "checkpoints": 3,
+      "compare_full": null,
+      "data_reads": {
+        "current": 10648,
+        "previous": 7600
+      },
+      "depth": 4,
+      "final": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "flips": 0,
+      "id": "R008",
+      "kind": "clean",
+      "model": "v9",
+      "order_descents": 29,
+      "peak": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "protocol": "phase5_full",
+      "success": 652,
+      "suite": "T3",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 2102,
+      "bg": "read",
+      "blocked": 0,
+      "checkpoints": 3,
+      "compare_full": null,
+      "data_reads": {
+        "current": 32777,
+        "previous": 26067
+      },
+      "depth": 6,
+      "final": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "flips": 0,
+      "id": "R009",
+      "kind": "clean",
+      "model": "v9",
+      "order_descents": 182,
+      "peak": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "protocol": "phase5_full",
+      "success": 2102,
+      "suite": "T3",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 2102,
+      "bg": "write",
+      "blocked": 0,
+      "checkpoints": 3,
+      "compare_full": null,
+      "data_reads": {
+        "current": 32766,
+        "previous": 26078
+      },
+      "depth": 6,
+      "final": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "flips": 0,
+      "id": "R010",
+      "kind": "clean",
+      "model": "v9",
+      "order_descents": 178,
+      "peak": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "protocol": "phase5_full",
+      "success": 2102,
+      "suite": "T3",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 652,
+      "bg": "box",
+      "blocked": 0,
+      "checkpoints": 3,
+      "compare_full": null,
+      "data_reads": {
+        "current": 10628,
+        "previous": 7620
+      },
+      "depth": 4,
+      "final": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "flips": 0,
+      "id": "R011",
+      "kind": "clean",
+      "model": "v9c",
+      "order_descents": 39,
+      "peak": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "protocol": "phase5_full",
+      "success": 652,
+      "suite": "T3",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 2102,
+      "bg": "read",
+      "blocked": 0,
+      "checkpoints": 3,
+      "compare_full": null,
+      "data_reads": {
+        "current": 32728,
+        "previous": 26116
+      },
+      "depth": 6,
+      "final": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "flips": 0,
+      "id": "R012",
+      "kind": "clean",
+      "model": "v9c",
+      "order_descents": 174,
+      "peak": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "protocol": "phase5_full",
+      "success": 2102,
+      "suite": "T3",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 2102,
+      "bg": "write",
+      "blocked": 0,
+      "checkpoints": 3,
+      "compare_full": null,
+      "data_reads": {
+        "current": 32849,
+        "previous": 25995
+      },
+      "depth": 6,
+      "final": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "flips": 0,
+      "id": "R013",
+      "kind": "clean",
+      "model": "v9c",
+      "order_descents": 139,
+      "peak": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "protocol": "phase5_full",
+      "success": 2102,
+      "suite": "T3",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 37,
+      "bg": "box",
+      "blocked": 0,
+      "checkpoints": 4,
+      "compare_full": null,
+      "data_reads": {
+        "current": 718,
+        "previous": 298
+      },
+      "depth": 0,
+      "final": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "flips": 1,
+      "id": "R014",
+      "kind": "phase",
+      "model": "v9",
+      "order_descents": 0,
+      "peak": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "protocol": "phase5_full",
+      "success": 36,
+      "suite": "T3",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 37,
+      "bg": "box",
+      "blocked": 0,
+      "checkpoints": 4,
+      "compare_full": null,
+      "data_reads": {
+        "current": 718,
+        "previous": 298
+      },
+      "depth": 0,
+      "final": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "flips": 1,
+      "id": "R015",
+      "kind": "phase",
+      "model": "v9c",
+      "order_descents": 0,
+      "peak": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "protocol": "phase5_full",
+      "success": 36,
+      "suite": "T3",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 37,
+      "bg": "box",
+      "blocked": 0,
+      "checkpoints": 4,
+      "compare_full": null,
+      "data_reads": {
+        "current": 717,
+        "previous": 299
+      },
+      "depth": 0,
+      "final": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "flips": 1,
+      "id": "R016",
+      "kind": "phase",
+      "model": "v9",
+      "order_descents": 0,
+      "peak": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "protocol": "phase5_full",
+      "success": 36,
+      "suite": "T3",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 37,
+      "bg": "box",
+      "blocked": 0,
+      "checkpoints": 4,
+      "compare_full": null,
+      "data_reads": {
+        "current": 719,
+        "previous": 297
+      },
+      "depth": 0,
+      "final": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "flips": 1,
+      "id": "R017",
+      "kind": "phase",
+      "model": "v9c",
+      "order_descents": 0,
+      "peak": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "protocol": "phase5_full",
+      "success": 36,
+      "suite": "T3",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 37,
+      "bg": "box",
+      "blocked": 0,
+      "checkpoints": 4,
+      "compare_full": null,
+      "data_reads": {
+        "current": 719,
+        "previous": 297
+      },
+      "depth": 0,
+      "final": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "flips": 1,
+      "id": "R018",
+      "kind": "phase",
+      "model": "v9",
+      "order_descents": 0,
+      "peak": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "protocol": "phase5_full",
+      "success": 36,
+      "suite": "T3",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 2117,
+      "bg": "read",
+      "blocked": 0,
+      "checkpoints": 33,
+      "compare_full": null,
+      "data_reads": {
+        "current": 32777,
+        "previous": 26067
+      },
+      "depth": 6,
+      "final": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "flips": 15,
+      "id": "R019",
+      "kind": "phase",
+      "model": "v9",
+      "order_descents": 182,
+      "peak": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "protocol": "phase5_full",
+      "success": 2102,
+      "suite": "T3",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 37,
+      "bg": "box",
+      "blocked": 0,
+      "checkpoints": 4,
+      "compare_full": null,
+      "data_reads": {
+        "current": 721,
+        "previous": 295
+      },
+      "depth": 0,
+      "final": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "flips": 1,
+      "id": "R020",
+      "kind": "prev",
+      "model": "v9",
+      "order_descents": 0,
+      "peak": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "protocol": "phase5_full",
+      "success": 36,
+      "suite": "T3",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 653,
+      "bg": "box",
+      "blocked": 0,
+      "checkpoints": 4,
+      "compare_full": null,
+      "data_reads": {
+        "current": 10648,
+        "previous": 7600
+      },
+      "depth": 4,
+      "final": [
+        1,
+        1,
+        0,
+        2
+      ],
+      "flips": 1,
+      "id": "R021",
+      "kind": "curr_a",
+      "model": "v9",
+      "order_descents": 29,
+      "peak": [
+        1,
+        1,
+        0,
+        2
+      ],
+      "protocol": "phase5_full",
+      "success": 652,
+      "suite": "T3",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 653,
+      "bg": "box",
+      "blocked": 0,
+      "checkpoints": 4,
+      "compare_full": null,
+      "data_reads": {
+        "current": 10648,
+        "previous": 7600
+      },
+      "depth": 4,
+      "final": [
+        1,
+        1,
+        0,
+        2
+      ],
+      "flips": 1,
+      "id": "R022",
+      "kind": "curr_b",
+      "model": "v9",
+      "order_descents": 29,
+      "peak": [
+        1,
+        1,
+        0,
+        2
+      ],
+      "protocol": "phase5_full",
+      "success": 652,
+      "suite": "T3",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 2103,
+      "bg": "read",
+      "blocked": 0,
+      "checkpoints": 4,
+      "compare_full": null,
+      "data_reads": {
+        "current": 32777,
+        "previous": 26067
+      },
+      "depth": 6,
+      "final": [
+        1,
+        1,
+        0,
+        2
+      ],
+      "flips": 1,
+      "id": "R023",
+      "kind": "curr_a",
+      "model": "v9",
+      "order_descents": 182,
+      "peak": [
+        1,
+        1,
+        0,
+        2
+      ],
+      "protocol": "phase5_full",
+      "success": 2102,
+      "suite": "T3",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 2103,
+      "bg": "read",
+      "blocked": 0,
+      "checkpoints": 4,
+      "compare_full": null,
+      "data_reads": {
+        "current": 32777,
+        "previous": 26067
+      },
+      "depth": 6,
+      "final": [
+        1,
+        1,
+        0,
+        2
+      ],
+      "flips": 1,
+      "id": "R024",
+      "kind": "curr_b",
+      "model": "v9",
+      "order_descents": 182,
+      "peak": [
+        1,
+        1,
+        0,
+        2
+      ],
+      "protocol": "phase5_full",
+      "success": 2102,
+      "suite": "T3",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 2117,
+      "bg": "read",
+      "blocked": 0,
+      "checkpoints": 33,
+      "compare_full": null,
+      "data_reads": {
+        "current": 32728,
+        "previous": 26116
+      },
+      "depth": 6,
+      "final": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "flips": 15,
+      "id": "R025",
+      "kind": "phase",
+      "model": "v9c",
+      "order_descents": 174,
+      "peak": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "protocol": "phase5_full",
+      "success": 2102,
+      "suite": "T3",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 37,
+      "bg": "box",
+      "blocked": 0,
+      "checkpoints": 4,
+      "compare_full": null,
+      "data_reads": {
+        "current": 719,
+        "previous": 297
+      },
+      "depth": 0,
+      "final": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "flips": 1,
+      "id": "R026",
+      "kind": "prev",
+      "model": "v9c",
+      "order_descents": 0,
+      "peak": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "protocol": "phase5_full",
+      "success": 36,
+      "suite": "T3",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 653,
+      "bg": "box",
+      "blocked": 0,
+      "checkpoints": 4,
+      "compare_full": null,
+      "data_reads": {
+        "current": 10628,
+        "previous": 7620
+      },
+      "depth": 4,
+      "final": [
+        1,
+        1,
+        0,
+        2
+      ],
+      "flips": 1,
+      "id": "R027",
+      "kind": "curr_a",
+      "model": "v9c",
+      "order_descents": 39,
+      "peak": [
+        1,
+        1,
+        0,
+        2
+      ],
+      "protocol": "phase5_full",
+      "success": 652,
+      "suite": "T3",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 653,
+      "bg": "box",
+      "blocked": 0,
+      "checkpoints": 4,
+      "compare_full": null,
+      "data_reads": {
+        "current": 10628,
+        "previous": 7620
+      },
+      "depth": 4,
+      "final": [
+        1,
+        1,
+        0,
+        2
+      ],
+      "flips": 1,
+      "id": "R028",
+      "kind": "curr_b",
+      "model": "v9c",
+      "order_descents": 39,
+      "peak": [
+        1,
+        1,
+        0,
+        2
+      ],
+      "protocol": "phase5_full",
+      "success": 652,
+      "suite": "T3",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 653,
+      "bg": "box",
+      "blocked": 0,
+      "checkpoints": 4,
+      "compare_full": null,
+      "data_reads": {
+        "current": 10628,
+        "previous": 7620
+      },
+      "depth": 4,
+      "final": [
+        1,
+        1,
+        0,
+        2
+      ],
+      "flips": 1,
+      "id": "R029",
+      "kind": "curr_c",
+      "model": "v9c",
+      "order_descents": 39,
+      "peak": [
+        1,
+        1,
+        0,
+        2
+      ],
+      "protocol": "phase5_full",
+      "success": 652,
+      "suite": "T3",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 2103,
+      "bg": "read",
+      "blocked": 0,
+      "checkpoints": 4,
+      "compare_full": null,
+      "data_reads": {
+        "current": 32728,
+        "previous": 26116
+      },
+      "depth": 6,
+      "final": [
+        1,
+        1,
+        0,
+        2
+      ],
+      "flips": 1,
+      "id": "R030",
+      "kind": "curr_a",
+      "model": "v9c",
+      "order_descents": 174,
+      "peak": [
+        1,
+        1,
+        0,
+        2
+      ],
+      "protocol": "phase5_full",
+      "success": 2102,
+      "suite": "T3",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 2103,
+      "bg": "read",
+      "blocked": 0,
+      "checkpoints": 4,
+      "compare_full": null,
+      "data_reads": {
+        "current": 32728,
+        "previous": 26116
+      },
+      "depth": 6,
+      "final": [
+        1,
+        1,
+        0,
+        2
+      ],
+      "flips": 1,
+      "id": "R031",
+      "kind": "curr_b",
+      "model": "v9c",
+      "order_descents": 174,
+      "peak": [
+        1,
+        1,
+        0,
+        2
+      ],
+      "protocol": "phase5_full",
+      "success": 2102,
+      "suite": "T3",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 2103,
+      "bg": "read",
+      "blocked": 0,
+      "checkpoints": 4,
+      "compare_full": null,
+      "data_reads": {
+        "current": 32728,
+        "previous": 26116
+      },
+      "depth": 6,
+      "final": [
+        1,
+        1,
+        0,
+        2
+      ],
+      "flips": 1,
+      "id": "R032",
+      "kind": "curr_c",
+      "model": "v9c",
+      "order_descents": 174,
+      "peak": [
+        1,
+        1,
+        0,
+        2
+      ],
+      "protocol": "phase5_full",
+      "success": 2102,
+      "suite": "T3",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 248,
+      "bg": "box",
+      "blocked": 231,
+      "checkpoints": 5,
+      "compare_full": null,
+      "data_reads": {
+        "current": 393,
+        "previous": 29
+      },
+      "depth": 0,
+      "final": [
+        0,
+        0,
+        2,
+        2
+      ],
+      "flips": 2,
+      "id": "R033",
+      "kind": "cycle",
+      "model": "v9c",
+      "order_descents": 0,
+      "peak": [
+        0,
+        0,
+        2,
+        2
+      ],
+      "protocol": "phase5_full",
+      "success": 15,
+      "suite": "T3",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 652,
+      "bg": "box",
+      "blocked": 0,
+      "checkpoints": 3,
+      "compare_full": "R008",
+      "data_reads": {
+        "current": 10648,
+        "previous": 7600
+      },
+      "depth": 4,
+      "final": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "flips": 0,
+      "id": "R034",
+      "kind": "clean",
+      "model": "v9",
+      "order_descents": 29,
+      "peak": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "protocol": "phase5_zero_prev",
+      "success": 652,
+      "suite": "T4",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 2102,
+      "bg": "read",
+      "blocked": 0,
+      "checkpoints": 3,
+      "compare_full": "R009",
+      "data_reads": {
+        "current": 32777,
+        "previous": 26067
+      },
+      "depth": 6,
+      "final": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "flips": 0,
+      "id": "R035",
+      "kind": "clean",
+      "model": "v9",
+      "order_descents": 182,
+      "peak": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "protocol": "phase5_zero_prev",
+      "success": 2102,
+      "suite": "T4",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 652,
+      "bg": "box",
+      "blocked": 0,
+      "checkpoints": 3,
+      "compare_full": "R011",
+      "data_reads": {
+        "current": 10628,
+        "previous": 7620
+      },
+      "depth": 4,
+      "final": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "flips": 0,
+      "id": "R036",
+      "kind": "clean",
+      "model": "v9c",
+      "order_descents": 39,
+      "peak": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "protocol": "phase5_zero_prev",
+      "success": 652,
+      "suite": "T4",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 2102,
+      "bg": "read",
+      "blocked": 0,
+      "checkpoints": 3,
+      "compare_full": "R012",
+      "data_reads": {
+        "current": 32728,
+        "previous": 26116
+      },
+      "depth": 6,
+      "final": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "flips": 0,
+      "id": "R037",
+      "kind": "clean",
+      "model": "v9c",
+      "order_descents": 174,
+      "peak": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "protocol": "phase5_zero_prev",
+      "success": 2102,
+      "suite": "T4",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 37,
+      "bg": "box",
+      "blocked": 0,
+      "checkpoints": 4,
+      "compare_full": "R018",
+      "data_reads": {
+        "current": 719,
+        "previous": 297
+      },
+      "depth": 0,
+      "final": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "flips": 1,
+      "id": "R038",
+      "kind": "phase",
+      "model": "v9",
+      "order_descents": 0,
+      "peak": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "protocol": "phase5_zero_prev",
+      "success": 36,
+      "suite": "T4",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 37,
+      "bg": "box",
+      "blocked": 0,
+      "checkpoints": 4,
+      "compare_full": "R017",
+      "data_reads": {
+        "current": 719,
+        "previous": 297
+      },
+      "depth": 0,
+      "final": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "flips": 1,
+      "id": "R039",
+      "kind": "phase",
+      "model": "v9c",
+      "order_descents": 0,
+      "peak": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "protocol": "phase5_zero_prev",
+      "success": 36,
+      "suite": "T4",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 2117,
+      "bg": "read",
+      "blocked": 0,
+      "checkpoints": 33,
+      "compare_full": "R019",
+      "data_reads": {
+        "current": 32777,
+        "previous": 26067
+      },
+      "depth": 6,
+      "final": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "flips": 15,
+      "id": "R040",
+      "kind": "phase",
+      "model": "v9",
+      "order_descents": 182,
+      "peak": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "protocol": "phase5_zero_prev",
+      "success": 2102,
+      "suite": "T4",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 653,
+      "bg": "box",
+      "blocked": 0,
+      "checkpoints": 4,
+      "compare_full": "R021",
+      "data_reads": {
+        "current": 10648,
+        "previous": 7600
+      },
+      "depth": 4,
+      "final": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "flips": 1,
+      "id": "R041",
+      "kind": "curr_a",
+      "model": "v9",
+      "order_descents": 29,
+      "peak": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "protocol": "phase5_zero_prev",
+      "success": 652,
+      "suite": "T4",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 2103,
+      "bg": "read",
+      "blocked": 0,
+      "checkpoints": 4,
+      "compare_full": "R023",
+      "data_reads": {
+        "current": 32777,
+        "previous": 26067
+      },
+      "depth": 6,
+      "final": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "flips": 1,
+      "id": "R042",
+      "kind": "curr_a",
+      "model": "v9",
+      "order_descents": 182,
+      "peak": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "protocol": "phase5_zero_prev",
+      "success": 2102,
+      "suite": "T4",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 2117,
+      "bg": "read",
+      "blocked": 0,
+      "checkpoints": 33,
+      "compare_full": "R025",
+      "data_reads": {
+        "current": 32728,
+        "previous": 26116
+      },
+      "depth": 6,
+      "final": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "flips": 15,
+      "id": "R043",
+      "kind": "phase",
+      "model": "v9c",
+      "order_descents": 174,
+      "peak": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "protocol": "phase5_zero_prev",
+      "success": 2102,
+      "suite": "T4",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 653,
+      "bg": "box",
+      "blocked": 0,
+      "checkpoints": 4,
+      "compare_full": "R027",
+      "data_reads": {
+        "current": 10628,
+        "previous": 7620
+      },
+      "depth": 4,
+      "final": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "flips": 1,
+      "id": "R044",
+      "kind": "curr_a",
+      "model": "v9c",
+      "order_descents": 39,
+      "peak": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "protocol": "phase5_zero_prev",
+      "success": 652,
+      "suite": "T4",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 2103,
+      "bg": "read",
+      "blocked": 0,
+      "checkpoints": 4,
+      "compare_full": "R030",
+      "data_reads": {
+        "current": 32728,
+        "previous": 26116
+      },
+      "depth": 6,
+      "final": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "flips": 1,
+      "id": "R045",
+      "kind": "curr_a",
+      "model": "v9c",
+      "order_descents": 174,
+      "peak": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "protocol": "phase5_zero_prev",
+      "success": 2102,
+      "suite": "T4",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 653,
+      "bg": "box",
+      "blocked": 0,
+      "checkpoints": 4,
+      "compare_full": null,
+      "data_reads": {
+        "current": 10628,
+        "previous": 7620
+      },
+      "depth": 4,
+      "final": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "flips": 1,
+      "id": "R046",
+      "kind": "perm",
+      "model": "v9c",
+      "order_descents": 39,
+      "peak": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "protocol": "phase5_perm",
+      "success": 652,
+      "suite": "T4",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    }
+  ],
+  "closed_waits": {
+    "R002": [
+      {
+        "needs": [
+          0,
+          0,
+          "h"
+        ],
+        "reason": "invalid",
+        "site": [
+          -1,
+          0,
+          "h"
+        ]
+      },
+      {
+        "needs": [
+          -1,
+          0,
+          "h"
+        ],
+        "reason": "invalid",
+        "site": [
+          0,
+          0,
+          "h"
+        ]
+      }
+    ],
+    "R004": [
+      {
+        "needs": [
+          0,
+          0,
+          "h"
+        ],
+        "reason": "invalid",
+        "site": [
+          -1,
+          0,
+          "h"
+        ]
+      },
+      {
+        "needs": [
+          -1,
+          0,
+          "h"
+        ],
+        "reason": "invalid",
+        "site": [
+          0,
+          0,
+          "h"
+        ]
+      }
+    ],
+    "R005": [
+      {
+        "needs": [
+          1,
+          0,
+          "h"
+        ],
+        "reason": "behind",
+        "site": [
+          -1,
+          0,
+          "h"
+        ]
+      },
+      {
+        "needs": [
+          0,
+          0,
+          "h"
+        ],
+        "reason": "behind",
+        "site": [
+          1,
+          0,
+          "h"
+        ]
+      },
+      {
+        "needs": [
+          -1,
+          0,
+          "h"
+        ],
+        "reason": "behind",
+        "site": [
+          0,
+          0,
+          "h"
+        ]
+      }
+    ],
+    "R033": [
+      {
+        "needs": [
+          1,
+          0,
+          "h"
+        ],
+        "reason": "behind",
+        "site": [
+          -1,
+          0,
+          "h"
+        ]
+      },
+      {
+        "needs": [
+          0,
+          0,
+          "h"
+        ],
+        "reason": "behind",
+        "site": [
+          1,
+          0,
+          "h"
+        ]
+      },
+      {
+        "needs": [
+          -1,
+          0,
+          "h"
+        ],
+        "reason": "behind",
+        "site": [
+          0,
+          0,
+          "h"
+        ]
+      }
+    ]
+  },
+  "core": [
+    [
+      -2,
+      1,
+      "h"
+    ],
+    [
+      -1,
+      0,
+      "h"
+    ],
+    [
+      -1,
+      0,
+      "n"
+    ],
+    [
+      -1,
+      1,
+      "h"
+    ],
+    [
+      0,
+      -1,
+      "n"
+    ],
+    [
+      0,
+      0,
+      "h"
+    ],
+    [
+      0,
+      0,
+      "n"
+    ],
+    [
+      0,
+      1,
+      "h"
+    ],
+    [
+      1,
+      -1,
+      "n"
+    ],
+    [
+      1,
+      0,
+      "h"
+    ],
+    [
+      1,
+      0,
+      "n"
+    ],
+    [
+      1,
+      1,
+      "n"
+    ]
+  ],
+  "cost_bits_per_cell": {
+    "bare_phase": {
+      "v9": {
+        "curr": 4,
+        "prev": 4,
+        "progress": 4,
+        "r": 3,
+        "total": 12
+      },
+      "v9c": {
+        "curr": 6,
+        "prev": 6,
+        "progress": 4,
+        "r": 3,
+        "total": 16
+      }
+    },
+    "edge_flag": {
+      "v9": {
+        "curr": 4,
+        "prev": 4,
+        "progress": 68,
+        "r": 3,
+        "total": 76
+      },
+      "v9c": {
+        "curr": 6,
+        "prev": 6,
+        "progress": 68,
+        "r": 3,
+        "total": 80
+      }
+    },
+    "phase5_full": {
+      "v9": {
+        "curr": 4,
+        "prev": 4,
+        "progress": 10,
+        "r": 3,
+        "total": 18
+      },
+      "v9c": {
+        "curr": 6,
+        "prev": 6,
+        "progress": 10,
+        "r": 3,
+        "total": 22
+      }
+    },
+    "phase5_perm": {
+      "v9": {
+        "curr": 4,
+        "prev": 4,
+        "progress": 10,
+        "r": 3,
+        "total": 18
+      },
+      "v9c": {
+        "curr": 6,
+        "prev": 6,
+        "progress": 10,
+        "r": 3,
+        "total": 22
+      }
+    },
+    "phase5_zero_prev": {
+      "v9": {
+        "curr": 4,
+        "prev": 0,
+        "progress": 10,
+        "r": 3,
+        "total": 14
+      },
+      "v9c": {
+        "curr": 6,
+        "prev": 0,
+        "progress": 10,
+        "r": 3,
+        "total": 16
+      }
+    }
+  },
+  "distance_order": [
+    "curr_logical",
+    "prev",
+    "phase_or_flags",
+    "total_physical"
+  ],
+  "full_zero_pairs": {
+    "R034": "R008",
+    "R035": "R009",
+    "R036": "R011",
+    "R037": "R012",
+    "R038": "R018",
+    "R039": "R017",
+    "R040": "R019",
+    "R041": "R021",
+    "R042": "R023",
+    "R043": "R025",
+    "R044": "R027",
+    "R045": "R030"
+  },
+  "suites": {
+    "T1": {
+      "actions": 30,
+      "blocked": 20,
+      "cases": 4,
+      "checkpoints": 14,
+      "flips": 4,
+      "success": 6,
+      "wrong_data_slots": 2,
+      "wrong_data_versions": 2
+    },
+    "T2": {
+      "actions": 319,
+      "blocked": 231,
+      "cases": 3,
+      "checkpoints": 10,
+      "flips": 3,
+      "success": 85,
+      "wrong_data_slots": 112,
+      "wrong_data_versions": 60
+    },
+    "T3": {
+      "actions": 28233,
+      "blocked": 231,
+      "cases": 26,
+      "checkpoints": 157,
+      "flips": 49,
+      "success": 27953,
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    "T4": {
+      "actions": 15981,
+      "blocked": 0,
+      "cases": 13,
+      "checkpoints": 106,
+      "flips": 37,
+      "success": 15944,
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    }
+  },
+  "totals": {
+    "actions": 44563,
+    "blocked": 482,
+    "cases": 46,
+    "checkpoints": 287,
+    "flips": 93,
+    "success": 43988,
+    "wrong_data_slots": 114,
+    "wrong_data_versions": 62
+  }
+}

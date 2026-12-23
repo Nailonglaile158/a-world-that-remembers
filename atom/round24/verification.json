@@ -1,0 +1,125 @@
+{
+  "archive": {
+    "cases": 89,
+    "control_checked": true,
+    "crc_checked": true,
+    "design_prefix_exact": true,
+    "design_sha256": "03d9cbc58bbe1f0c1a74717a672f34347a68fec410f30efd95b6036af8bb3a6f",
+    "fields": [
+      "id",
+      "model",
+      "suite",
+      "group",
+      "control",
+      "t_max"
+    ],
+    "frames": 1501,
+    "input_schema_checked": true,
+    "members": [
+      "DESIGN.md",
+      "cases.csv",
+      "inputs.json"
+    ],
+    "neutral_indices": true,
+    "spoiler_filter_checked": true,
+    "zero_spoiler_self_check": true,
+    "zip_sha256": "72376c836de905ae239b0d1d6ca10f3c8ddf4a1cb866295f794ce5c6ca5ba614"
+  },
+  "case_count": 89,
+  "cases_sha256": "80a5219565df3a16e9e128bd05f1b380671aadf499c459cb678d0f44ca6cdf06",
+  "checks": {
+    "T1.free": 66,
+    "T1.memory": 260,
+    "T1.not_period_two": 62,
+    "T1.period": 4,
+    "T2.adjacent": 2,
+    "T2.delay": 1,
+    "T2.empty_train": 100,
+    "T2.fixed_ports": 1,
+    "T2.late_return": 26,
+    "T2.observed_gaps": 1,
+    "T2.return_exists": 1,
+    "T2.shifted_full": 31,
+    "T2.single_full": 51,
+    "T2.stripped": 33,
+    "T3.clear": 7,
+    "T3.erase_ports": 1,
+    "T3.exit": 9,
+    "T3.hold": 12,
+    "T3.reverse_write": 7,
+    "T3.single": 26,
+    "T3.write": 17,
+    "T3.write_ports": 1,
+    "T4.before": 90,
+    "T4.contact": 4,
+    "T4.equivalence": 65,
+    "T4.events": 46,
+    "T4.outside": 6,
+    "T4.port": 1707,
+    "T4.tie": 6,
+    "T4.v9.distance": 170,
+    "T4.v9.location": 170,
+    "T4.v9.read": 170,
+    "T4.v9c.distance": 338,
+    "T4.v9c.location": 338,
+    "T4.v9c.read": 338,
+    "T5.before": 6,
+    "T5.events": 7,
+    "T5.tie_zero": 57,
+    "T5.witness": 1,
+    "all.check_invariant": 560,
+    "all.clean": 894,
+    "all.faces": 1501,
+    "all.inverse": 1501,
+    "replay.distance": 1501,
+    "replay.faces": 1501,
+    "replay.file": 1,
+    "replay.hash": 1501,
+    "replay.inverse": 1501,
+    "replay.length": 1,
+    "replay.ports": 1501,
+    "replay.reads": 1501,
+    "replay.ties": 1501
+  },
+  "failures": [],
+  "frame_count": 1501,
+  "frames_sha256": "342c3f5d6858a2531ea9b16e4c00828dc726b9115f3944c6a4189318069b9fc6",
+  "hash_mismatches": 0,
+  "inverse_failures": 0,
+  "replay_failures": 0,
+  "status": "R24_PASS",
+  "suites": {
+    "T1": {
+      "cases": 6,
+      "frames": 326,
+      "status": "PASS"
+    },
+    "T2": {
+      "cases": 15,
+      "frames": 351,
+      "status": "PASS"
+    },
+    "T3": {
+      "cases": 4,
+      "frames": 56,
+      "status": "PASS"
+    },
+    "T4": {
+      "cases": 57,
+      "frames": 705,
+      "status": "PASS"
+    },
+    "T5": {
+      "cases": 7,
+      "frames": 63,
+      "status": "PASS"
+    }
+  },
+  "tie_total": 270,
+  "tie_total_T4": 213,
+  "two_west_gaps": [
+    "11",
+    "13"
+  ],
+  "unshifted_gaps": []
+}

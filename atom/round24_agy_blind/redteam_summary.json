@@ -1,0 +1,1830 @@
+{
+  "seed": 20261224,
+  "total_cases": 20,
+  "passed": 20,
+  "failed": 0,
+  "by_category": {
+    "reversibility_v9c_nonlegal": {
+      "total": 5,
+      "passed": 5,
+      "failed": 0
+    },
+    "single_injury_multistar_v9": {
+      "total": 5,
+      "passed": 5,
+      "failed": 0
+    },
+    "double_injury_multistar_v9c": {
+      "total": 6,
+      "passed": 6,
+      "failed": 0
+    },
+    "boundary_interference_v9": {
+      "total": 4,
+      "passed": 4,
+      "failed": 0
+    }
+  },
+  "cases": [
+    {
+      "id": "RT01",
+      "category": "reversibility_v9c_nonlegal",
+      "model": "v9c",
+      "steps": 16,
+      "passed": true,
+      "init_odd_faces_ab": [
+        18,
+        16
+      ],
+      "init_c_xor_ab_diff": 24,
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "ties_total": 197,
+      "ties_max": 13,
+      "ties_min": 10,
+      "ties_seq": [
+        13,
+        10,
+        13,
+        10,
+        13,
+        10,
+        13,
+        10,
+        13,
+        10,
+        13,
+        10,
+        13,
+        10,
+        13,
+        10,
+        13
+      ],
+      "init_weights": [
+        17,
+        16,
+        21
+      ],
+      "final_weights": [
+        23,
+        32,
+        31
+      ],
+      "counterexamples": []
+    },
+    {
+      "id": "RT02",
+      "category": "reversibility_v9c_nonlegal",
+      "model": "v9c",
+      "steps": 16,
+      "passed": true,
+      "init_odd_faces_ab": [
+        22,
+        18
+      ],
+      "init_c_xor_ab_diff": 35,
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "ties_total": 305,
+      "ties_max": 19,
+      "ties_min": 17,
+      "ties_seq": [
+        17,
+        19,
+        17,
+        19,
+        17,
+        19,
+        17,
+        19,
+        17,
+        19,
+        17,
+        19,
+        17,
+        19,
+        17,
+        19,
+        17
+      ],
+      "init_weights": [
+        32,
+        25,
+        30
+      ],
+      "final_weights": [
+        40,
+        51,
+        50
+      ],
+      "counterexamples": []
+    },
+    {
+      "id": "RT03",
+      "category": "reversibility_v9c_nonlegal",
+      "model": "v9c",
+      "steps": 15,
+      "passed": true,
+      "init_odd_faces_ab": [
+        28,
+        30
+      ],
+      "init_c_xor_ab_diff": 50,
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "ties_total": 536,
+      "ties_max": 38,
+      "ties_min": 29,
+      "ties_seq": [
+        29,
+        38,
+        29,
+        38,
+        29,
+        38,
+        29,
+        38,
+        29,
+        38,
+        29,
+        38,
+        29,
+        38,
+        29,
+        38
+      ],
+      "init_weights": [
+        21,
+        47,
+        38
+      ],
+      "final_weights": [
+        47,
+        39,
+        52
+      ],
+      "counterexamples": []
+    },
+    {
+      "id": "RT04",
+      "category": "reversibility_v9c_nonlegal",
+      "model": "v9c",
+      "steps": 20,
+      "passed": true,
+      "init_odd_faces_ab": [
+        18,
+        14
+      ],
+      "init_c_xor_ab_diff": 34,
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "ties_total": 358,
+      "ties_max": 18,
+      "ties_min": 16,
+      "ties_seq": [
+        18,
+        16,
+        18,
+        16,
+        18,
+        16,
+        18,
+        16,
+        18,
+        16,
+        18,
+        16,
+        18,
+        16,
+        18,
+        16,
+        18,
+        16,
+        18,
+        16,
+        18
+      ],
+      "init_weights": [
+        31,
+        19,
+        22
+      ],
+      "final_weights": [
+        47,
+        35,
+        46
+      ],
+      "counterexamples": []
+    },
+    {
+      "id": "RT05",
+      "category": "reversibility_v9c_nonlegal",
+      "model": "v9c",
+      "steps": 15,
+      "passed": true,
+      "init_odd_faces_ab": [
+        26,
+        34
+      ],
+      "init_c_xor_ab_diff": 39,
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "cross_check_failures": 0,
+      "ties_total": 512,
+      "ties_max": 33,
+      "ties_min": 31,
+      "ties_seq": [
+        31,
+        33,
+        31,
+        33,
+        31,
+        33,
+        31,
+        33,
+        31,
+        33,
+        31,
+        33,
+        31,
+        33,
+        31,
+        33
+      ],
+      "init_weights": [
+        28,
+        39,
+        38
+      ],
+      "final_weights": [
+        45,
+        42,
+        40
+      ],
+      "counterexamples": []
+    },
+    {
+      "id": "RT06",
+      "category": "single_injury_multistar_v9",
+      "model": "v9",
+      "steps": 20,
+      "n_stars": 5,
+      "placements": [
+        {
+          "kind": "right",
+          "x": -3,
+          "y": 2
+        },
+        {
+          "kind": "left",
+          "x": 4,
+          "y": 1
+        },
+        {
+          "kind": "osc",
+          "x": 1,
+          "y": -1
+        },
+        {
+          "kind": "osc",
+          "x": 0,
+          "y": -1
+        },
+        {
+          "kind": "osc",
+          "x": 0,
+          "y": -1
+        }
+      ],
+      "injection": {
+        "t": 9,
+        "layer": "b",
+        "edge": [
+          1,
+          -1,
+          "n"
+        ]
+      },
+      "passed": true,
+      "d_H_failures": 0,
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "d_H_seq": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "ctrl_final_weights": [
+        28,
+        24
+      ],
+      "counterexamples": []
+    },
+    {
+      "id": "RT07",
+      "category": "single_injury_multistar_v9",
+      "model": "v9",
+      "steps": 15,
+      "n_stars": 5,
+      "placements": [
+        {
+          "kind": "right",
+          "x": -1,
+          "y": 2
+        },
+        {
+          "kind": "left",
+          "x": 2,
+          "y": 2
+        },
+        {
+          "kind": "osc",
+          "x": -2,
+          "y": 0
+        },
+        {
+          "kind": "left",
+          "x": 6,
+          "y": -2
+        },
+        {
+          "kind": "left",
+          "x": 6,
+          "y": 0
+        }
+      ],
+      "injection": {
+        "t": 1,
+        "layer": "a",
+        "edge": [
+          7,
+          -2,
+          "h"
+        ]
+      },
+      "passed": true,
+      "d_H_failures": 0,
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "d_H_seq": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "ctrl_final_weights": [
+        40,
+        38
+      ],
+      "counterexamples": []
+    },
+    {
+      "id": "RT08",
+      "category": "single_injury_multistar_v9",
+      "model": "v9",
+      "steps": 17,
+      "n_stars": 5,
+      "placements": [
+        {
+          "kind": "right",
+          "x": -5,
+          "y": 0
+        },
+        {
+          "kind": "left",
+          "x": 4,
+          "y": 1
+        },
+        {
+          "kind": "osc",
+          "x": 2,
+          "y": 1
+        },
+        {
+          "kind": "left",
+          "x": 3,
+          "y": 0
+        },
+        {
+          "kind": "osc",
+          "x": 0,
+          "y": 1
+        }
+      ],
+      "injection": {
+        "t": 11,
+        "layer": "b",
+        "edge": [
+          3,
+          -2,
+          "n"
+        ]
+      },
+      "passed": true,
+      "d_H_failures": 0,
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "d_H_seq": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "ctrl_final_weights": [
+        24,
+        16
+      ],
+      "counterexamples": []
+    },
+    {
+      "id": "RT09",
+      "category": "single_injury_multistar_v9",
+      "model": "v9",
+      "steps": 17,
+      "n_stars": 4,
+      "placements": [
+        {
+          "kind": "right",
+          "x": -4,
+          "y": 1
+        },
+        {
+          "kind": "left",
+          "x": 4,
+          "y": 1
+        },
+        {
+          "kind": "osc",
+          "x": 0,
+          "y": 1
+        },
+        {
+          "kind": "left",
+          "x": 2,
+          "y": -1
+        }
+      ],
+      "injection": {
+        "t": 5,
+        "layer": "a",
+        "edge": [
+          4,
+          0,
+          "n"
+        ]
+      },
+      "passed": true,
+      "d_H_failures": 0,
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "d_H_seq": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "ctrl_final_weights": [
+        24,
+        24
+      ],
+      "counterexamples": []
+    },
+    {
+      "id": "RT10",
+      "category": "single_injury_multistar_v9",
+      "model": "v9",
+      "steps": 15,
+      "n_stars": 5,
+      "placements": [
+        {
+          "kind": "right",
+          "x": -6,
+          "y": -1
+        },
+        {
+          "kind": "left",
+          "x": 2,
+          "y": 2
+        },
+        {
+          "kind": "osc",
+          "x": 1,
+          "y": 0
+        },
+        {
+          "kind": "osc",
+          "x": -2,
+          "y": 2
+        },
+        {
+          "kind": "left",
+          "x": 2,
+          "y": 0
+        }
+      ],
+      "injection": {
+        "t": 1,
+        "layer": "a",
+        "edge": [
+          1,
+          3,
+          "h"
+        ]
+      },
+      "passed": true,
+      "d_H_failures": 0,
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "d_H_seq": [
+        0,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ],
+      "ctrl_final_weights": [
+        26,
+        30
+      ],
+      "counterexamples": []
+    },
+    {
+      "id": "RT11",
+      "category": "double_injury_multistar_v9c",
+      "mode": "same_edge_diff_layers",
+      "model": "v9c",
+      "steps": 18,
+      "n_stars": 4,
+      "placements": [
+        {
+          "kind": "right",
+          "x": -2,
+          "y": -2
+        },
+        {
+          "kind": "left",
+          "x": 1,
+          "y": -1
+        },
+        {
+          "kind": "osc",
+          "x": 0,
+          "y": -2
+        },
+        {
+          "kind": "right",
+          "x": -4,
+          "y": 2
+        }
+      ],
+      "injection": {
+        "t": 9,
+        "flips": [
+          [
+            "a",
+            -1,
+            -1,
+            "h"
+          ],
+          [
+            "b",
+            -1,
+            -1,
+            "h"
+          ]
+        ]
+      },
+      "passed": true,
+      "d_H_failures": 0,
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "ties_total": 0,
+      "d_H_seq": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "counterexamples": []
+    },
+    {
+      "id": "RT12",
+      "category": "double_injury_multistar_v9c",
+      "mode": "same_face_adj_edges",
+      "model": "v9c",
+      "steps": 18,
+      "n_stars": 4,
+      "placements": [
+        {
+          "kind": "right",
+          "x": -2,
+          "y": 0
+        },
+        {
+          "kind": "left",
+          "x": 2,
+          "y": 2
+        },
+        {
+          "kind": "osc",
+          "x": -1,
+          "y": 0
+        },
+        {
+          "kind": "right",
+          "x": -2,
+          "y": 2
+        }
+      ],
+      "injection": {
+        "t": 8,
+        "flips": [
+          [
+            "a",
+            0,
+            -1,
+            "h"
+          ],
+          [
+            "c",
+            0,
+            -2,
+            "n"
+          ]
+        ]
+      },
+      "passed": true,
+      "d_H_failures": 0,
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "ties_total": 0,
+      "d_H_seq": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "counterexamples": []
+    },
+    {
+      "id": "RT13",
+      "category": "double_injury_multistar_v9c",
+      "mode": "diff_layers_diff_edges",
+      "model": "v9c",
+      "steps": 17,
+      "n_stars": 5,
+      "placements": [
+        {
+          "kind": "right",
+          "x": -3,
+          "y": 1
+        },
+        {
+          "kind": "left",
+          "x": 4,
+          "y": 2
+        },
+        {
+          "kind": "osc",
+          "x": -1,
+          "y": 0
+        },
+        {
+          "kind": "osc",
+          "x": 2,
+          "y": 0
+        },
+        {
+          "kind": "right",
+          "x": -1,
+          "y": 0
+        }
+      ],
+      "injection": {
+        "t": 7,
+        "flips": [
+          [
+            "b",
+            -5,
+            1,
+            "h"
+          ],
+          [
+            "a",
+            -3,
+            -1,
+            "n"
+          ]
+        ]
+      },
+      "passed": true,
+      "d_H_failures": 0,
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "ties_total": 0,
+      "d_H_seq": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "counterexamples": []
+    },
+    {
+      "id": "RT14",
+      "category": "double_injury_multistar_v9c",
+      "mode": "same_layer_diff_edges",
+      "model": "v9c",
+      "steps": 17,
+      "n_stars": 3,
+      "placements": [
+        {
+          "kind": "right",
+          "x": -6,
+          "y": 2
+        },
+        {
+          "kind": "left",
+          "x": 1,
+          "y": -1
+        },
+        {
+          "kind": "osc",
+          "x": 1,
+          "y": 2
+        }
+      ],
+      "injection": {
+        "t": 9,
+        "flips": [
+          [
+            "c",
+            -5,
+            -1,
+            "h"
+          ],
+          [
+            "c",
+            -2,
+            1,
+            "n"
+          ]
+        ]
+      },
+      "passed": true,
+      "d_H_failures": 0,
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "ties_total": 0,
+      "d_H_seq": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "counterexamples": []
+    },
+    {
+      "id": "RT15",
+      "category": "double_injury_multistar_v9c",
+      "mode": "arbitrary_active",
+      "model": "v9c",
+      "steps": 20,
+      "n_stars": 4,
+      "placements": [
+        {
+          "kind": "right",
+          "x": -2,
+          "y": 1
+        },
+        {
+          "kind": "left",
+          "x": 6,
+          "y": 2
+        },
+        {
+          "kind": "osc",
+          "x": -1,
+          "y": -2
+        },
+        {
+          "kind": "right",
+          "x": -3,
+          "y": -1
+        }
+      ],
+      "injection": {
+        "t": 5,
+        "flips": [
+          [
+            "b",
+            -1,
+            -1,
+            "n"
+          ],
+          [
+            "a",
+            -1,
+            -2,
+            "h"
+          ]
+        ]
+      },
+      "passed": true,
+      "d_H_failures": 0,
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "ties_total": 0,
+      "d_H_seq": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "counterexamples": []
+    },
+    {
+      "id": "RT16",
+      "category": "double_injury_multistar_v9c",
+      "mode": "same_edge_diff_layers_ac",
+      "model": "v9c",
+      "steps": 15,
+      "n_stars": 3,
+      "placements": [
+        {
+          "kind": "right",
+          "x": -3,
+          "y": 1
+        },
+        {
+          "kind": "left",
+          "x": 6,
+          "y": -1
+        },
+        {
+          "kind": "osc",
+          "x": -2,
+          "y": 1
+        }
+      ],
+      "injection": {
+        "t": 1,
+        "flips": [
+          [
+            "a",
+            -1,
+            1,
+            "n"
+          ],
+          [
+            "c",
+            -1,
+            1,
+            "n"
+          ]
+        ]
+      },
+      "passed": true,
+      "d_H_failures": 0,
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "ties_total": 0,
+      "d_H_seq": [
+        0,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      "counterexamples": []
+    },
+    {
+      "id": "RT17",
+      "category": "boundary_interference_v9",
+      "name": "adjacent_double_crosses_gap1",
+      "model": "v9",
+      "steps": 20,
+      "passed": true,
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "init_weights": [
+        12,
+        0
+      ],
+      "final_weights": [
+        4,
+        12
+      ],
+      "max_total_weight": 20,
+      "min_total_weight": 12,
+      "weights_seq": [
+        [
+          12,
+          0
+        ],
+        [
+          4,
+          12
+        ],
+        [
+          10,
+          4
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          10,
+          8
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          10,
+          8
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          10,
+          10
+        ],
+        [
+          4,
+          10
+        ],
+        [
+          12,
+          4
+        ],
+        [
+          0,
+          12
+        ],
+        [
+          12,
+          0
+        ],
+        [
+          4,
+          12
+        ]
+      ],
+      "odd_faces_seq": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "RT18",
+      "category": "boundary_interference_v9",
+      "name": "headon_collision_dy0",
+      "model": "v9",
+      "steps": 20,
+      "passed": true,
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "init_weights": [
+        8,
+        8
+      ],
+      "final_weights": [
+        4,
+        10
+      ],
+      "max_total_weight": 20,
+      "min_total_weight": 12,
+      "weights_seq": [
+        [
+          8,
+          8
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          10,
+          4
+        ],
+        [
+          4,
+          10
+        ],
+        [
+          12,
+          4
+        ],
+        [
+          8,
+          12
+        ],
+        [
+          4,
+          8
+        ],
+        [
+          10,
+          4
+        ],
+        [
+          8,
+          10
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          8,
+          6
+        ],
+        [
+          10,
+          8
+        ],
+        [
+          4,
+          10
+        ],
+        [
+          8,
+          4
+        ],
+        [
+          12,
+          8
+        ],
+        [
+          4,
+          12
+        ],
+        [
+          10,
+          4
+        ],
+        [
+          4,
+          10
+        ]
+      ],
+      "odd_faces_seq": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "RT19",
+      "category": "boundary_interference_v9",
+      "name": "grazing_collision_dy1",
+      "model": "v9",
+      "steps": 20,
+      "passed": true,
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "init_weights": [
+        8,
+        8
+      ],
+      "final_weights": [
+        8,
+        8
+      ],
+      "max_total_weight": 16,
+      "min_total_weight": 14,
+      "weights_seq": [
+        [
+          8,
+          8
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          8,
+          6
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          8,
+          8
+        ],
+        [
+          8,
+          8
+        ]
+      ],
+      "odd_faces_seq": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "id": "RT20",
+      "category": "boundary_interference_v9",
+      "name": "ring_4cross_plus_headon_stars",
+      "model": "v9",
+      "steps": 20,
+      "passed": true,
+      "roundtrip_failures": 0,
+      "swap_failures": 0,
+      "init_weights": [
+        24,
+        8
+      ],
+      "final_weights": [
+        52,
+        64
+      ],
+      "max_total_weight": 116,
+      "min_total_weight": 32,
+      "weights_seq": [
+        [
+          24,
+          8
+        ],
+        [
+          30,
+          24
+        ],
+        [
+          24,
+          30
+        ],
+        [
+          24,
+          24
+        ],
+        [
+          26,
+          24
+        ],
+        [
+          30,
+          26
+        ],
+        [
+          34,
+          30
+        ],
+        [
+          32,
+          34
+        ],
+        [
+          28,
+          32
+        ],
+        [
+          38,
+          28
+        ],
+        [
+          30,
+          38
+        ],
+        [
+          34,
+          30
+        ],
+        [
+          40,
+          34
+        ],
+        [
+          42,
+          40
+        ],
+        [
+          40,
+          42
+        ],
+        [
+          52,
+          40
+        ],
+        [
+          44,
+          52
+        ],
+        [
+          46,
+          44
+        ],
+        [
+          44,
+          46
+        ],
+        [
+          64,
+          44
+        ],
+        [
+          52,
+          64
+        ]
+      ],
+      "odd_faces_seq": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    }
+  ]
+}

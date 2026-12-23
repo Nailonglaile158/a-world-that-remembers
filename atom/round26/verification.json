@@ -1,0 +1,8496 @@
+{
+  "blind": {
+    "all_attempts_have_34_internal_neighbors": true,
+    "crc_ok": true,
+    "design_exact_prefix": true,
+    "exact_schema": true,
+    "members": [
+      "DESIGN.md",
+      "cases.csv",
+      "inputs.json"
+    ],
+    "neutral_ids": true,
+    "no_extra_metadata": true,
+    "sha256": "532eaa9d526d35d78e88f902eeddadd87d44f270fbff40d395beb1a1b7d78d7f",
+    "spoiler_scan": "pass"
+  },
+  "cases": [
+    {
+      "actions": 3,
+      "bg": "box",
+      "blocked": 0,
+      "checkpoint_distances": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          2,
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "checkpoints": 3,
+      "compare_full": null,
+      "data_reads": {
+        "current": 52
+      },
+      "depth": 0,
+      "distance_changes": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "evidence": {
+        "clean": "00",
+        "flag": [
+          "01",
+          "00",
+          "10"
+        ],
+        "output": "00",
+        "read_log": [
+          {
+            "actual": 1,
+            "selected": "curr",
+            "source": [
+              -1,
+              0,
+              "h"
+            ],
+            "value": "01",
+            "wanted": 0
+          }
+        ]
+      },
+      "final": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "flips": 1,
+      "id": "R001",
+      "kind": "cross",
+      "model": "v9",
+      "order_descents": 0,
+      "peak": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "phase_events": [],
+      "protocol": "edge_flag",
+      "success": 2,
+      "suite": "T1",
+      "wrong_data_slots": 1,
+      "wrong_data_versions": 1
+    },
+    {
+      "actions": 12,
+      "bg": "box",
+      "blocked": 10,
+      "checkpoint_distances": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          6,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          11,
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "checkpoints": 4,
+      "compare_full": null,
+      "data_reads": {
+        "current": 26
+      },
+      "depth": 0,
+      "distance_changes": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "evidence": {
+        "blocks_by_point": {
+          "(-1, 0, 'h')": 5,
+          "(0, 0, 'h')": 5
+        },
+        "closed_wait": [
+          {
+            "needs": [
+              0,
+              0,
+              "h"
+            ],
+            "reason": "invalid",
+            "site": [
+              -1,
+              0,
+              "h"
+            ]
+          },
+          {
+            "needs": [
+              -1,
+              0,
+              "h"
+            ],
+            "reason": "invalid",
+            "site": [
+              0,
+              0,
+              "h"
+            ]
+          }
+        ],
+        "final_k_xyz": [
+          1,
+          0,
+          0
+        ]
+      },
+      "final": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "flips": 1,
+      "id": "R002",
+      "kind": "illegal",
+      "model": "v9",
+      "order_descents": 0,
+      "peak": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "phase_events": [],
+      "protocol": "edge_flag",
+      "success": 1,
+      "suite": "T1",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 3,
+      "bg": "box",
+      "blocked": 0,
+      "checkpoint_distances": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          2,
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "checkpoints": 3,
+      "compare_full": null,
+      "data_reads": {
+        "current": 52
+      },
+      "depth": 0,
+      "distance_changes": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "evidence": {
+        "clean": "000",
+        "flag": [
+          "01",
+          "00",
+          "10"
+        ],
+        "output": "000",
+        "read_log": [
+          {
+            "actual": 1,
+            "selected": "curr",
+            "source": [
+              -1,
+              0,
+              "h"
+            ],
+            "value": "011",
+            "wanted": 0
+          }
+        ]
+      },
+      "final": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "flips": 1,
+      "id": "R003",
+      "kind": "cross",
+      "model": "v9c",
+      "order_descents": 0,
+      "peak": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "phase_events": [],
+      "protocol": "edge_flag",
+      "success": 2,
+      "suite": "T1",
+      "wrong_data_slots": 1,
+      "wrong_data_versions": 1
+    },
+    {
+      "actions": 12,
+      "bg": "box",
+      "blocked": 10,
+      "checkpoint_distances": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          6,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          11,
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "checkpoints": 4,
+      "compare_full": null,
+      "data_reads": {
+        "current": 26
+      },
+      "depth": 0,
+      "distance_changes": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "evidence": {
+        "blocks_by_point": {
+          "(-1, 0, 'h')": 5,
+          "(0, 0, 'h')": 5
+        },
+        "closed_wait": [
+          {
+            "needs": [
+              0,
+              0,
+              "h"
+            ],
+            "reason": "invalid",
+            "site": [
+              -1,
+              0,
+              "h"
+            ]
+          },
+          {
+            "needs": [
+              -1,
+              0,
+              "h"
+            ],
+            "reason": "invalid",
+            "site": [
+              0,
+              0,
+              "h"
+            ]
+          }
+        ],
+        "final_k_xyz": [
+          1,
+          0,
+          0
+        ]
+      },
+      "final": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "flips": 1,
+      "id": "R004",
+      "kind": "illegal",
+      "model": "v9c",
+      "order_descents": 0,
+      "peak": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "phase_events": [],
+      "protocol": "edge_flag",
+      "success": 1,
+      "suite": "T1",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 247,
+      "bg": "box",
+      "blocked": 231,
+      "checkpoint_distances": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          123,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          246,
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "checkpoints": 4,
+      "compare_full": null,
+      "data_reads": {
+        "current": 393,
+        "previous": 29
+      },
+      "depth": 0,
+      "distance_changes": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "evidence": {
+        "blocks_by_point": {
+          "(-1, 0, 'h')": 5,
+          "(0, 0, 'h')": 5,
+          "(1, 0, 'h')": 5
+        },
+        "closed_wait": [
+          {
+            "needs": [
+              1,
+              0,
+              "h"
+            ],
+            "reason": "behind",
+            "site": [
+              -1,
+              0,
+              "h"
+            ]
+          },
+          {
+            "needs": [
+              0,
+              0,
+              "h"
+            ],
+            "reason": "behind",
+            "site": [
+              1,
+              0,
+              "h"
+            ]
+          },
+          {
+            "needs": [
+              -1,
+              0,
+              "h"
+            ],
+            "reason": "behind",
+            "site": [
+              0,
+              0,
+              "h"
+            ]
+          }
+        ],
+        "final_k_xyz": [
+          1,
+          0,
+          0
+        ],
+        "phase_xyz": [
+          "01",
+          "10",
+          "00"
+        ]
+      },
+      "final": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "flips": 1,
+      "id": "R005",
+      "kind": "cycle",
+      "model": "v9c",
+      "order_descents": 0,
+      "peak": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "phase_events": [],
+      "protocol": "bare_phase",
+      "success": 15,
+      "suite": "T2",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 36,
+      "bg": "east",
+      "blocked": 0,
+      "checkpoint_distances": [
+        [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          18,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          35,
+          1,
+          0,
+          2,
+          3
+        ]
+      ],
+      "checkpoints": 3,
+      "compare_full": null,
+      "data_reads": {
+        "current": 679,
+        "previous": 291
+      },
+      "depth": 0,
+      "distance_changes": [
+        [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          35,
+          1,
+          0,
+          2,
+          3
+        ]
+      ],
+      "evidence": {
+        "clean": "01",
+        "output": "11",
+        "read_log": [
+          {
+            "actual": 1,
+            "selected": "curr",
+            "source": [
+              -2,
+              -1,
+              "h"
+            ],
+            "value": "00",
+            "wanted": 0
+          },
+          {
+            "actual": 1,
+            "selected": "curr",
+            "source": [
+              -2,
+              -1,
+              "n"
+            ],
+            "value": "00",
+            "wanted": 0
+          },
+          {
+            "actual": 1,
+            "selected": "curr",
+            "source": [
+              -2,
+              0,
+              "h"
+            ],
+            "value": "00",
+            "wanted": 0
+          },
+          {
+            "actual": 1,
+            "selected": "curr",
+            "source": [
+              -2,
+              0,
+              "n"
+            ],
+            "value": "00",
+            "wanted": 0
+          },
+          {
+            "actual": 1,
+            "selected": "curr",
+            "source": [
+              -2,
+              1,
+              "h"
+            ],
+            "value": "00",
+            "wanted": 0
+          },
+          {
+            "actual": 1,
+            "selected": "curr",
+            "source": [
+              -2,
+              1,
+              "n"
+            ],
+            "value": "00",
+            "wanted": 0
+          },
+          {
+            "actual": 1,
+            "selected": "curr",
+            "source": [
+              -2,
+              2,
+              "h"
+            ],
+            "value": "00",
+            "wanted": 0
+          },
+          {
+            "actual": 1,
+            "selected": "curr",
+            "source": [
+              -1,
+              -1,
+              "h"
+            ],
+            "value": "00",
+            "wanted": 0
+          },
+          {
+            "actual": 1,
+            "selected": "curr",
+            "source": [
+              -1,
+              -1,
+              "n"
+            ],
+            "value": "00",
+            "wanted": 0
+          },
+          {
+            "actual": 1,
+            "selected": "curr",
+            "source": [
+              -1,
+              0,
+              "h"
+            ],
+            "value": "01",
+            "wanted": 0
+          },
+          {
+            "actual": 1,
+            "selected": "curr",
+            "source": [
+              -1,
+              0,
+              "n"
+            ],
+            "value": "00",
+            "wanted": 0
+          },
+          {
+            "actual": 1,
+            "selected": "curr",
+            "source": [
+              -1,
+              1,
+              "h"
+            ],
+            "value": "00",
+            "wanted": 0
+          },
+          {
+            "actual": 1,
+            "selected": "curr",
+            "source": [
+              -1,
+              1,
+              "n"
+            ],
+            "value": "00",
+            "wanted": 0
+          },
+          {
+            "actual": 1,
+            "selected": "curr",
+            "source": [
+              -1,
+              2,
+              "h"
+            ],
+            "value": "00",
+            "wanted": 0
+          },
+          {
+            "actual": 1,
+            "selected": "curr",
+            "source": [
+              0,
+              -1,
+              "h"
+            ],
+            "value": "00",
+            "wanted": 0
+          },
+          {
+            "actual": 1,
+            "selected": "curr",
+            "source": [
+              0,
+              -1,
+              "n"
+            ],
+            "value": "01",
+            "wanted": 0
+          },
+          {
+            "actual": 1,
+            "selected": "curr",
+            "source": [
+              0,
+              0,
+              "h"
+            ],
+            "value": "11",
+            "wanted": 0
+          },
+          {
+            "actual": 1,
+            "selected": "curr",
+            "source": [
+              0,
+              1,
+              "h"
+            ],
+            "value": "00",
+            "wanted": 0
+          },
+          {
+            "actual": 1,
+            "selected": "curr",
+            "source": [
+              0,
+              1,
+              "n"
+            ],
+            "value": "00",
+            "wanted": 0
+          },
+          {
+            "actual": 1,
+            "selected": "curr",
+            "source": [
+              0,
+              2,
+              "h"
+            ],
+            "value": "00",
+            "wanted": 0
+          },
+          {
+            "actual": 1,
+            "selected": "curr",
+            "source": [
+              1,
+              -1,
+              "h"
+            ],
+            "value": "00",
+            "wanted": 0
+          },
+          {
+            "actual": 1,
+            "selected": "curr",
+            "source": [
+              1,
+              -1,
+              "n"
+            ],
+            "value": "10",
+            "wanted": 0
+          },
+          {
+            "actual": 1,
+            "selected": "curr",
+            "source": [
+              1,
+              0,
+              "h"
+            ],
+            "value": "10",
+            "wanted": 0
+          },
+          {
+            "actual": 1,
+            "selected": "curr",
+            "source": [
+              1,
+              0,
+              "n"
+            ],
+            "value": "10",
+            "wanted": 0
+          },
+          {
+            "actual": 1,
+            "selected": "curr",
+            "source": [
+              1,
+              1,
+              "h"
+            ],
+            "value": "00",
+            "wanted": 0
+          },
+          {
+            "actual": 1,
+            "selected": "curr",
+            "source": [
+              1,
+              1,
+              "n"
+            ],
+            "value": "00",
+            "wanted": 0
+          },
+          {
+            "actual": 1,
+            "selected": "curr",
+            "source": [
+              1,
+              2,
+              "h"
+            ],
+            "value": "00",
+            "wanted": 0
+          },
+          {
+            "actual": 1,
+            "selected": "curr",
+            "source": [
+              2,
+              -1,
+              "n"
+            ],
+            "value": "00",
+            "wanted": 0
+          },
+          {
+            "actual": 1,
+            "selected": "curr",
+            "source": [
+              2,
+              0,
+              "n"
+            ],
+            "value": "00",
+            "wanted": 0
+          },
+          {
+            "actual": 1,
+            "selected": "curr",
+            "source": [
+              2,
+              1,
+              "n"
+            ],
+            "value": "00",
+            "wanted": 0
+          }
+        ]
+      },
+      "final": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "flips": 1,
+      "id": "R006",
+      "kind": "word",
+      "model": "v9",
+      "order_descents": 0,
+      "peak": [
+        1,
+        0,
+        2,
+        3
+      ],
+      "phase_events": [],
+      "protocol": "bare_phase",
+      "success": 35,
+      "suite": "T2",
+      "wrong_data_slots": 56,
+      "wrong_data_versions": 30
+    },
+    {
+      "actions": 36,
+      "bg": "east",
+      "blocked": 0,
+      "checkpoint_distances": [
+        [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          18,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          35,
+          2,
+          0,
+          2,
+          4
+        ]
+      ],
+      "checkpoints": 3,
+      "compare_full": null,
+      "data_reads": {
+        "current": 676,
+        "previous": 294
+      },
+      "depth": 0,
+      "distance_changes": [
+        [
+          0,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          35,
+          2,
+          0,
+          2,
+          4
+        ]
+      ],
+      "evidence": {
+        "clean": "011",
+        "output": "110",
+        "read_log": [
+          {
+            "actual": 1,
+            "selected": "curr",
+            "source": [
+              -2,
+              -1,
+              "h"
+            ],
+            "value": "000",
+            "wanted": 0
+          },
+          {
+            "actual": 1,
+            "selected": "curr",
+            "source": [
+              -2,
+              -1,
+              "n"
+            ],
+            "value": "000",
+            "wanted": 0
+          },
+          {
+            "actual": 1,
+            "selected": "curr",
+            "source": [
+              -2,
+              0,
+              "h"
+            ],
+            "value": "000",
+            "wanted": 0
+          },
+          {
+            "actual": 1,
+            "selected": "curr",
+            "source": [
+              -2,
+              0,
+              "n"
+            ],
+            "value": "000",
+            "wanted": 0
+          },
+          {
+            "actual": 1,
+            "selected": "curr",
+            "source": [
+              -2,
+              1,
+              "h"
+            ],
+            "value": "000",
+            "wanted": 0
+          },
+          {
+            "actual": 1,
+            "selected": "curr",
+            "source": [
+              -2,
+              1,
+              "n"
+            ],
+            "value": "000",
+            "wanted": 0
+          },
+          {
+            "actual": 1,
+            "selected": "curr",
+            "source": [
+              -2,
+              2,
+              "h"
+            ],
+            "value": "000",
+            "wanted": 0
+          },
+          {
+            "actual": 1,
+            "selected": "curr",
+            "source": [
+              -1,
+              -1,
+              "h"
+            ],
+            "value": "000",
+            "wanted": 0
+          },
+          {
+            "actual": 1,
+            "selected": "curr",
+            "source": [
+              -1,
+              -1,
+              "n"
+            ],
+            "value": "000",
+            "wanted": 0
+          },
+          {
+            "actual": 1,
+            "selected": "curr",
+            "source": [
+              -1,
+              0,
+              "h"
+            ],
+            "value": "011",
+            "wanted": 0
+          },
+          {
+            "actual": 1,
+            "selected": "curr",
+            "source": [
+              -1,
+              0,
+              "n"
+            ],
+            "value": "000",
+            "wanted": 0
+          },
+          {
+            "actual": 1,
+            "selected": "curr",
+            "source": [
+              -1,
+              1,
+              "h"
+            ],
+            "value": "000",
+            "wanted": 0
+          },
+          {
+            "actual": 1,
+            "selected": "curr",
+            "source": [
+              -1,
+              1,
+              "n"
+            ],
+            "value": "000",
+            "wanted": 0
+          },
+          {
+            "actual": 1,
+            "selected": "curr",
+            "source": [
+              -1,
+              2,
+              "h"
+            ],
+            "value": "000",
+            "wanted": 0
+          },
+          {
+            "actual": 1,
+            "selected": "curr",
+            "source": [
+              0,
+              -1,
+              "h"
+            ],
+            "value": "000",
+            "wanted": 0
+          },
+          {
+            "actual": 1,
+            "selected": "curr",
+            "source": [
+              0,
+              -1,
+              "n"
+            ],
+            "value": "011",
+            "wanted": 0
+          },
+          {
+            "actual": 1,
+            "selected": "curr",
+            "source": [
+              0,
+              0,
+              "h"
+            ],
+            "value": "110",
+            "wanted": 0
+          },
+          {
+            "actual": 1,
+            "selected": "curr",
+            "source": [
+              0,
+              1,
+              "h"
+            ],
+            "value": "000",
+            "wanted": 0
+          },
+          {
+            "actual": 1,
+            "selected": "curr",
+            "source": [
+              0,
+              1,
+              "n"
+            ],
+            "value": "000",
+            "wanted": 0
+          },
+          {
+            "actual": 1,
+            "selected": "curr",
+            "source": [
+              0,
+              2,
+              "h"
+            ],
+            "value": "000",
+            "wanted": 0
+          },
+          {
+            "actual": 1,
+            "selected": "curr",
+            "source": [
+              1,
+              -1,
+              "h"
+            ],
+            "value": "000",
+            "wanted": 0
+          },
+          {
+            "actual": 1,
+            "selected": "curr",
+            "source": [
+              1,
+              -1,
+              "n"
+            ],
+            "value": "101",
+            "wanted": 0
+          },
+          {
+            "actual": 1,
+            "selected": "curr",
+            "source": [
+              1,
+              0,
+              "h"
+            ],
+            "value": "101",
+            "wanted": 0
+          },
+          {
+            "actual": 1,
+            "selected": "curr",
+            "source": [
+              1,
+              0,
+              "n"
+            ],
+            "value": "101",
+            "wanted": 0
+          },
+          {
+            "actual": 1,
+            "selected": "curr",
+            "source": [
+              1,
+              1,
+              "h"
+            ],
+            "value": "000",
+            "wanted": 0
+          },
+          {
+            "actual": 1,
+            "selected": "curr",
+            "source": [
+              1,
+              1,
+              "n"
+            ],
+            "value": "000",
+            "wanted": 0
+          },
+          {
+            "actual": 1,
+            "selected": "curr",
+            "source": [
+              1,
+              2,
+              "h"
+            ],
+            "value": "000",
+            "wanted": 0
+          },
+          {
+            "actual": 1,
+            "selected": "curr",
+            "source": [
+              2,
+              -1,
+              "n"
+            ],
+            "value": "000",
+            "wanted": 0
+          },
+          {
+            "actual": 1,
+            "selected": "curr",
+            "source": [
+              2,
+              0,
+              "n"
+            ],
+            "value": "000",
+            "wanted": 0
+          },
+          {
+            "actual": 1,
+            "selected": "curr",
+            "source": [
+              2,
+              1,
+              "n"
+            ],
+            "value": "000",
+            "wanted": 0
+          }
+        ]
+      },
+      "final": [
+        2,
+        0,
+        2,
+        4
+      ],
+      "flips": 1,
+      "id": "R007",
+      "kind": "word",
+      "model": "v9c",
+      "order_descents": 0,
+      "peak": [
+        2,
+        0,
+        2,
+        4
+      ],
+      "phase_events": [],
+      "protocol": "bare_phase",
+      "success": 35,
+      "suite": "T2",
+      "wrong_data_slots": 56,
+      "wrong_data_versions": 30
+    },
+    {
+      "actions": 652,
+      "bg": "box",
+      "blocked": 0,
+      "checkpoint_distances": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          326,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          651,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "checkpoints": 3,
+      "compare_full": null,
+      "data_reads": {
+        "current": 10648,
+        "previous": 7600
+      },
+      "depth": 4,
+      "distance_changes": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "evidence": {
+        "final_core_k": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "final": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "flips": 0,
+      "id": "R008",
+      "kind": "clean",
+      "model": "v9",
+      "order_descents": 29,
+      "peak": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "phase_events": [],
+      "protocol": "phase5_full",
+      "success": 652,
+      "suite": "T3",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 2102,
+      "bg": "read",
+      "blocked": 0,
+      "checkpoint_distances": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1051,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2101,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "checkpoints": 3,
+      "compare_full": null,
+      "data_reads": {
+        "current": 32777,
+        "previous": 26067
+      },
+      "depth": 6,
+      "distance_changes": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "evidence": {
+        "final_core_k": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "final": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "flips": 0,
+      "id": "R009",
+      "kind": "clean",
+      "model": "v9",
+      "order_descents": 182,
+      "peak": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "phase_events": [],
+      "protocol": "phase5_full",
+      "success": 2102,
+      "suite": "T3",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 2102,
+      "bg": "write",
+      "blocked": 0,
+      "checkpoint_distances": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1051,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2101,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "checkpoints": 3,
+      "compare_full": null,
+      "data_reads": {
+        "current": 32766,
+        "previous": 26078
+      },
+      "depth": 6,
+      "distance_changes": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "evidence": {
+        "final_core_k": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "final": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "flips": 0,
+      "id": "R010",
+      "kind": "clean",
+      "model": "v9",
+      "order_descents": 178,
+      "peak": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "phase_events": [],
+      "protocol": "phase5_full",
+      "success": 2102,
+      "suite": "T3",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 652,
+      "bg": "box",
+      "blocked": 0,
+      "checkpoint_distances": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          326,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          651,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "checkpoints": 3,
+      "compare_full": null,
+      "data_reads": {
+        "current": 10628,
+        "previous": 7620
+      },
+      "depth": 4,
+      "distance_changes": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "evidence": {
+        "final_core_k": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "final": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "flips": 0,
+      "id": "R011",
+      "kind": "clean",
+      "model": "v9c",
+      "order_descents": 39,
+      "peak": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "phase_events": [],
+      "protocol": "phase5_full",
+      "success": 652,
+      "suite": "T3",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 2102,
+      "bg": "read",
+      "blocked": 0,
+      "checkpoint_distances": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1051,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2101,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "checkpoints": 3,
+      "compare_full": null,
+      "data_reads": {
+        "current": 32728,
+        "previous": 26116
+      },
+      "depth": 6,
+      "distance_changes": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "evidence": {
+        "final_core_k": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "final": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "flips": 0,
+      "id": "R012",
+      "kind": "clean",
+      "model": "v9c",
+      "order_descents": 174,
+      "peak": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "phase_events": [],
+      "protocol": "phase5_full",
+      "success": 2102,
+      "suite": "T3",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 2102,
+      "bg": "write",
+      "blocked": 0,
+      "checkpoint_distances": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1051,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2101,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "checkpoints": 3,
+      "compare_full": null,
+      "data_reads": {
+        "current": 32849,
+        "previous": 25995
+      },
+      "depth": 6,
+      "distance_changes": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "evidence": {
+        "final_core_k": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "final": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "flips": 0,
+      "id": "R013",
+      "kind": "clean",
+      "model": "v9c",
+      "order_descents": 139,
+      "peak": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "phase_events": [],
+      "protocol": "phase5_full",
+      "success": 2102,
+      "suite": "T3",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 37,
+      "bg": "box",
+      "blocked": 0,
+      "checkpoint_distances": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          18,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          36,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "checkpoints": 4,
+      "compare_full": null,
+      "data_reads": {
+        "current": 718,
+        "previous": 298
+      },
+      "depth": 0,
+      "distance_changes": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          36,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "evidence": {},
+      "final": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "flips": 1,
+      "id": "R014",
+      "kind": "phase",
+      "model": "v9",
+      "order_descents": 0,
+      "peak": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "phase_events": [
+        {
+          "bit": 0,
+          "neighbor_reads": 34,
+          "phase": 1,
+          "point": [
+            -1,
+            0,
+            "h"
+          ],
+          "raw": "01100",
+          "repair": 36,
+          "step": 1
+        }
+      ],
+      "protocol": "phase5_full",
+      "success": 36,
+      "suite": "T3",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 37,
+      "bg": "box",
+      "blocked": 0,
+      "checkpoint_distances": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          18,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          36,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "checkpoints": 4,
+      "compare_full": null,
+      "data_reads": {
+        "current": 718,
+        "previous": 298
+      },
+      "depth": 0,
+      "distance_changes": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          36,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "evidence": {},
+      "final": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "flips": 1,
+      "id": "R015",
+      "kind": "phase",
+      "model": "v9c",
+      "order_descents": 0,
+      "peak": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "phase_events": [
+        {
+          "bit": 1,
+          "neighbor_reads": 34,
+          "phase": 1,
+          "point": [
+            -1,
+            0,
+            "h"
+          ],
+          "raw": "10100",
+          "repair": 36,
+          "step": 1
+        }
+      ],
+      "protocol": "phase5_full",
+      "success": 36,
+      "suite": "T3",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 37,
+      "bg": "box",
+      "blocked": 0,
+      "checkpoint_distances": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          18,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          36,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "checkpoints": 4,
+      "compare_full": null,
+      "data_reads": {
+        "current": 717,
+        "previous": 299
+      },
+      "depth": 0,
+      "distance_changes": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          36,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "evidence": {},
+      "final": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "flips": 1,
+      "id": "R016",
+      "kind": "phase",
+      "model": "v9",
+      "order_descents": 0,
+      "peak": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "phase_events": [
+        {
+          "bit": 2,
+          "neighbor_reads": 34,
+          "phase": 1,
+          "point": [
+            -1,
+            0,
+            "h"
+          ],
+          "raw": "11000",
+          "repair": 36,
+          "step": 1
+        }
+      ],
+      "protocol": "phase5_full",
+      "success": 36,
+      "suite": "T3",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 37,
+      "bg": "box",
+      "blocked": 0,
+      "checkpoint_distances": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          18,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          36,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "checkpoints": 4,
+      "compare_full": null,
+      "data_reads": {
+        "current": 719,
+        "previous": 297
+      },
+      "depth": 0,
+      "distance_changes": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          36,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "evidence": {},
+      "final": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "flips": 1,
+      "id": "R017",
+      "kind": "phase",
+      "model": "v9c",
+      "order_descents": 0,
+      "peak": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "phase_events": [
+        {
+          "bit": 3,
+          "neighbor_reads": 34,
+          "phase": 1,
+          "point": [
+            -1,
+            0,
+            "h"
+          ],
+          "raw": "11110",
+          "repair": 36,
+          "step": 1
+        }
+      ],
+      "protocol": "phase5_full",
+      "success": 36,
+      "suite": "T3",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 37,
+      "bg": "box",
+      "blocked": 0,
+      "checkpoint_distances": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          18,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          36,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "checkpoints": 4,
+      "compare_full": null,
+      "data_reads": {
+        "current": 719,
+        "previous": 297
+      },
+      "depth": 0,
+      "distance_changes": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          36,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "evidence": {},
+      "final": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "flips": 1,
+      "id": "R018",
+      "kind": "phase",
+      "model": "v9",
+      "order_descents": 0,
+      "peak": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "phase_events": [
+        {
+          "bit": 4,
+          "neighbor_reads": 34,
+          "phase": 1,
+          "point": [
+            -1,
+            0,
+            "h"
+          ],
+          "raw": "11101",
+          "repair": 36,
+          "step": 1
+        }
+      ],
+      "protocol": "phase5_full",
+      "success": 36,
+      "suite": "T3",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 2117,
+      "bg": "read",
+      "blocked": 0,
+      "checkpoint_distances": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          30,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          113,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          155,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          184,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          185,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          243,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          265,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          334,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          341,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          403,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          743,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          849,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          857,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          869,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          873,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          893,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          895,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          903,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          958,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          983,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1058,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1264,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1367,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1372,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1393,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1451,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1460,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1467,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1478,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1501,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1520,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2116,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "checkpoints": 33,
+      "compare_full": null,
+      "data_reads": {
+        "current": 32777,
+        "previous": 26067
+      },
+      "depth": 6,
+      "distance_changes": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          30,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          113,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          155,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          184,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          185,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          243,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          265,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          334,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          341,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          403,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          743,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          849,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          857,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          869,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          873,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          893,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          895,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          903,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          958,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          983,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1264,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1367,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1372,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1393,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1451,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1460,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1467,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1478,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1501,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1520,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "evidence": {
+        "final_core_k": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "final": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "flips": 15,
+      "id": "R019",
+      "kind": "phase",
+      "model": "v9",
+      "order_descents": 182,
+      "peak": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "phase_events": [
+        {
+          "bit": 4,
+          "neighbor_reads": 3,
+          "phase": 0,
+          "point": [
+            10,
+            2,
+            "n"
+          ],
+          "raw": "00001",
+          "repair": 113,
+          "step": 30
+        },
+        {
+          "bit": 2,
+          "neighbor_reads": 1,
+          "phase": 0,
+          "point": [
+            4,
+            8,
+            "h"
+          ],
+          "raw": "00100",
+          "repair": 184,
+          "step": 155
+        },
+        {
+          "bit": 1,
+          "neighbor_reads": 1,
+          "phase": 0,
+          "point": [
+            -4,
+            5,
+            "h"
+          ],
+          "raw": "01000",
+          "repair": 243,
+          "step": 185
+        },
+        {
+          "bit": 3,
+          "neighbor_reads": 4,
+          "phase": 0,
+          "point": [
+            11,
+            6,
+            "n"
+          ],
+          "raw": "00010",
+          "repair": 334,
+          "step": 265
+        },
+        {
+          "bit": 0,
+          "neighbor_reads": 1,
+          "phase": 0,
+          "point": [
+            -4,
+            -4,
+            "h"
+          ],
+          "raw": "10000",
+          "repair": 403,
+          "step": 341
+        },
+        {
+          "bit": 2,
+          "neighbor_reads": 7,
+          "phase": 1,
+          "point": [
+            -5,
+            5,
+            "n"
+          ],
+          "raw": "11000",
+          "repair": 849,
+          "step": 743
+        },
+        {
+          "bit": 1,
+          "neighbor_reads": 2,
+          "phase": 1,
+          "point": [
+            -2,
+            1,
+            "h"
+          ],
+          "raw": "10100",
+          "repair": 869,
+          "step": 857
+        },
+        {
+          "bit": 4,
+          "neighbor_reads": 1,
+          "phase": 1,
+          "point": [
+            -3,
+            -1,
+            "h"
+          ],
+          "raw": "11101",
+          "repair": 893,
+          "step": 873
+        },
+        {
+          "bit": 0,
+          "neighbor_reads": 1,
+          "phase": 1,
+          "point": [
+            -5,
+            3,
+            "n"
+          ],
+          "raw": "01100",
+          "repair": 903,
+          "step": 895
+        },
+        {
+          "bit": 3,
+          "neighbor_reads": 1,
+          "phase": 1,
+          "point": [
+            -1,
+            5,
+            "h"
+          ],
+          "raw": "11110",
+          "repair": 983,
+          "step": 958
+        },
+        {
+          "bit": 0,
+          "neighbor_reads": 4,
+          "phase": 2,
+          "point": [
+            -6,
+            2,
+            "n"
+          ],
+          "raw": "00011",
+          "repair": 1367,
+          "step": 1264
+        },
+        {
+          "bit": 2,
+          "neighbor_reads": 4,
+          "phase": 2,
+          "point": [
+            -6,
+            2,
+            "h"
+          ],
+          "raw": "10111",
+          "repair": 1393,
+          "step": 1372
+        },
+        {
+          "bit": 3,
+          "neighbor_reads": 2,
+          "phase": 2,
+          "point": [
+            8,
+            1,
+            "n"
+          ],
+          "raw": "10001",
+          "repair": 1460,
+          "step": 1451
+        },
+        {
+          "bit": 4,
+          "neighbor_reads": 1,
+          "phase": 2,
+          "point": [
+            -5,
+            -1,
+            "n"
+          ],
+          "raw": "10010",
+          "repair": 1478,
+          "step": 1467
+        },
+        {
+          "bit": 1,
+          "neighbor_reads": 2,
+          "phase": 2,
+          "point": [
+            6,
+            4,
+            "h"
+          ],
+          "raw": "11011",
+          "repair": 1520,
+          "step": 1501
+        }
+      ],
+      "protocol": "phase5_full",
+      "success": 2102,
+      "suite": "T3",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 37,
+      "bg": "box",
+      "blocked": 0,
+      "checkpoint_distances": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          18,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          36,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "checkpoints": 4,
+      "compare_full": null,
+      "data_reads": {
+        "current": 721,
+        "previous": 295
+      },
+      "depth": 0,
+      "distance_changes": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          36,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "evidence": {
+        "distinct_prev_readers": [
+          [
+            -3,
+            -1,
+            "h"
+          ],
+          [
+            -3,
+            0,
+            "h"
+          ],
+          [
+            -3,
+            1,
+            "h"
+          ],
+          [
+            -2,
+            -2,
+            "n"
+          ],
+          [
+            -2,
+            -1,
+            "h"
+          ],
+          [
+            -2,
+            -1,
+            "n"
+          ],
+          [
+            -2,
+            0,
+            "h"
+          ],
+          [
+            -2,
+            0,
+            "n"
+          ],
+          [
+            -2,
+            1,
+            "h"
+          ],
+          [
+            -2,
+            1,
+            "n"
+          ],
+          [
+            -1,
+            -2,
+            "n"
+          ],
+          [
+            -1,
+            -1,
+            "h"
+          ],
+          [
+            -1,
+            -1,
+            "n"
+          ],
+          [
+            -1,
+            0,
+            "n"
+          ],
+          [
+            -1,
+            1,
+            "h"
+          ],
+          [
+            -1,
+            1,
+            "n"
+          ],
+          [
+            0,
+            -2,
+            "n"
+          ],
+          [
+            0,
+            -1,
+            "h"
+          ],
+          [
+            0,
+            -1,
+            "n"
+          ],
+          [
+            0,
+            0,
+            "h"
+          ],
+          [
+            0,
+            0,
+            "n"
+          ],
+          [
+            0,
+            1,
+            "h"
+          ],
+          [
+            0,
+            1,
+            "n"
+          ],
+          [
+            1,
+            -2,
+            "n"
+          ],
+          [
+            1,
+            -1,
+            "h"
+          ],
+          [
+            1,
+            -1,
+            "n"
+          ],
+          [
+            1,
+            0,
+            "h"
+          ],
+          [
+            1,
+            0,
+            "n"
+          ],
+          [
+            1,
+            1,
+            "h"
+          ],
+          [
+            1,
+            1,
+            "n"
+          ]
+        ]
+      },
+      "final": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "flips": 1,
+      "id": "R020",
+      "kind": "prev",
+      "model": "v9",
+      "order_descents": 0,
+      "peak": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "phase_events": [],
+      "protocol": "phase5_full",
+      "success": 36,
+      "suite": "T3",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 653,
+      "bg": "box",
+      "blocked": 0,
+      "checkpoint_distances": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          326,
+          1,
+          1,
+          0,
+          2
+        ],
+        [
+          652,
+          1,
+          1,
+          0,
+          2
+        ]
+      ],
+      "checkpoints": 4,
+      "compare_full": null,
+      "data_reads": {
+        "current": 10648,
+        "previous": 7600
+      },
+      "depth": 4,
+      "distance_changes": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          308,
+          1,
+          1,
+          0,
+          2
+        ]
+      ],
+      "evidence": {
+        "final_core_k": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "flip_step": 99,
+        "layer": "a",
+        "level": 0,
+        "same_level_readers_before_after": [
+          9,
+          13
+        ],
+        "site": [
+          -1,
+          0,
+          "h"
+        ]
+      },
+      "final": [
+        1,
+        1,
+        0,
+        2
+      ],
+      "flips": 1,
+      "id": "R021",
+      "kind": "curr_a",
+      "model": "v9",
+      "order_descents": 29,
+      "peak": [
+        1,
+        1,
+        0,
+        2
+      ],
+      "phase_events": [],
+      "protocol": "phase5_full",
+      "success": 652,
+      "suite": "T3",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 653,
+      "bg": "box",
+      "blocked": 0,
+      "checkpoint_distances": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          222,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          326,
+          1,
+          1,
+          0,
+          2
+        ],
+        [
+          652,
+          1,
+          1,
+          0,
+          2
+        ]
+      ],
+      "checkpoints": 4,
+      "compare_full": null,
+      "data_reads": {
+        "current": 10648,
+        "previous": 7600
+      },
+      "depth": 4,
+      "distance_changes": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          222,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          308,
+          1,
+          1,
+          0,
+          2
+        ]
+      ],
+      "evidence": {
+        "final_core_k": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "flip_step": 222,
+        "layer": "b",
+        "level": 0,
+        "same_level_readers_before_after": [
+          17,
+          5
+        ],
+        "site": [
+          -1,
+          0,
+          "h"
+        ]
+      },
+      "final": [
+        1,
+        1,
+        0,
+        2
+      ],
+      "flips": 1,
+      "id": "R022",
+      "kind": "curr_b",
+      "model": "v9",
+      "order_descents": 29,
+      "peak": [
+        1,
+        1,
+        0,
+        2
+      ],
+      "phase_events": [],
+      "protocol": "phase5_full",
+      "success": 652,
+      "suite": "T3",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 2103,
+      "bg": "read",
+      "blocked": 0,
+      "checkpoint_distances": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1051,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1653,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          2102,
+          1,
+          1,
+          0,
+          2
+        ]
+      ],
+      "checkpoints": 4,
+      "compare_full": null,
+      "data_reads": {
+        "current": 32777,
+        "previous": 26067
+      },
+      "depth": 6,
+      "distance_changes": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1653,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1753,
+          1,
+          1,
+          0,
+          2
+        ]
+      ],
+      "evidence": {
+        "final_core_k": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "flip_step": 1653,
+        "layer": "a",
+        "level": 2,
+        "same_level_readers_before_after": [
+          8,
+          10
+        ],
+        "site": [
+          -2,
+          1,
+          "h"
+        ]
+      },
+      "final": [
+        1,
+        1,
+        0,
+        2
+      ],
+      "flips": 1,
+      "id": "R023",
+      "kind": "curr_a",
+      "model": "v9",
+      "order_descents": 182,
+      "peak": [
+        1,
+        1,
+        0,
+        2
+      ],
+      "phase_events": [],
+      "protocol": "phase5_full",
+      "success": 2102,
+      "suite": "T3",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 2103,
+      "bg": "read",
+      "blocked": 0,
+      "checkpoint_distances": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1051,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1605,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          2102,
+          1,
+          1,
+          0,
+          2
+        ]
+      ],
+      "checkpoints": 4,
+      "compare_full": null,
+      "data_reads": {
+        "current": 32777,
+        "previous": 26067
+      },
+      "depth": 6,
+      "distance_changes": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1605,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1753,
+          1,
+          1,
+          0,
+          2
+        ]
+      ],
+      "evidence": {
+        "final_core_k": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "flip_step": 1605,
+        "layer": "b",
+        "level": 2,
+        "same_level_readers_before_after": [
+          6,
+          12
+        ],
+        "site": [
+          -2,
+          1,
+          "h"
+        ]
+      },
+      "final": [
+        1,
+        1,
+        0,
+        2
+      ],
+      "flips": 1,
+      "id": "R024",
+      "kind": "curr_b",
+      "model": "v9",
+      "order_descents": 182,
+      "peak": [
+        1,
+        1,
+        0,
+        2
+      ],
+      "phase_events": [],
+      "protocol": "phase5_full",
+      "success": 2102,
+      "suite": "T3",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 2117,
+      "bg": "read",
+      "blocked": 0,
+      "checkpoint_distances": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          73,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          91,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          93,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          162,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          165,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          220,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          290,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          314,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          316,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          362,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          444,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          873,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          877,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          928,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          956,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          972,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          973,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          979,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1014,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1046,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1058,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1149,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1403,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1455,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1463,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1506,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1519,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1521,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1551,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1574,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1591,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2116,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "checkpoints": 33,
+      "compare_full": null,
+      "data_reads": {
+        "current": 32728,
+        "previous": 26116
+      },
+      "depth": 6,
+      "distance_changes": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          73,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          91,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          93,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          162,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          165,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          220,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          290,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          314,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          316,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          362,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          444,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          873,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          877,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          928,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          956,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          972,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          973,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          979,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1014,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1046,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1149,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1403,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1455,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1463,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1506,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1519,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1521,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1551,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1574,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1591,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "evidence": {
+        "final_core_k": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "final": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "flips": 15,
+      "id": "R025",
+      "kind": "phase",
+      "model": "v9c",
+      "order_descents": 174,
+      "peak": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "phase_events": [
+        {
+          "bit": 3,
+          "neighbor_reads": 1,
+          "phase": 0,
+          "point": [
+            7,
+            -7,
+            "h"
+          ],
+          "raw": "00010",
+          "repair": 91,
+          "step": 73
+        },
+        {
+          "bit": 0,
+          "neighbor_reads": 3,
+          "phase": 0,
+          "point": [
+            -2,
+            4,
+            "n"
+          ],
+          "raw": "10000",
+          "repair": 162,
+          "step": 93
+        },
+        {
+          "bit": 1,
+          "neighbor_reads": 2,
+          "phase": 0,
+          "point": [
+            -4,
+            -5,
+            "h"
+          ],
+          "raw": "01000",
+          "repair": 220,
+          "step": 165
+        },
+        {
+          "bit": 2,
+          "neighbor_reads": 1,
+          "phase": 0,
+          "point": [
+            7,
+            4,
+            "h"
+          ],
+          "raw": "00100",
+          "repair": 314,
+          "step": 290
+        },
+        {
+          "bit": 4,
+          "neighbor_reads": 1,
+          "phase": 0,
+          "point": [
+            -7,
+            8,
+            "h"
+          ],
+          "raw": "00001",
+          "repair": 362,
+          "step": 316
+        },
+        {
+          "bit": 0,
+          "neighbor_reads": 25,
+          "phase": 1,
+          "point": [
+            -6,
+            0,
+            "h"
+          ],
+          "raw": "01100",
+          "repair": 873,
+          "step": 444
+        },
+        {
+          "bit": 4,
+          "neighbor_reads": 4,
+          "phase": 1,
+          "point": [
+            2,
+            3,
+            "n"
+          ],
+          "raw": "11101",
+          "repair": 928,
+          "step": 877
+        },
+        {
+          "bit": 1,
+          "neighbor_reads": 2,
+          "phase": 1,
+          "point": [
+            9,
+            0,
+            "h"
+          ],
+          "raw": "10100",
+          "repair": 972,
+          "step": 956
+        },
+        {
+          "bit": 3,
+          "neighbor_reads": 2,
+          "phase": 1,
+          "point": [
+            -7,
+            -3,
+            "n"
+          ],
+          "raw": "11110",
+          "repair": 979,
+          "step": 973
+        },
+        {
+          "bit": 2,
+          "neighbor_reads": 5,
+          "phase": 1,
+          "point": [
+            4,
+            1,
+            "h"
+          ],
+          "raw": "11000",
+          "repair": 1046,
+          "step": 1014
+        },
+        {
+          "bit": 2,
+          "neighbor_reads": 15,
+          "phase": 2,
+          "point": [
+            -4,
+            -3,
+            "h"
+          ],
+          "raw": "10111",
+          "repair": 1403,
+          "step": 1149
+        },
+        {
+          "bit": 4,
+          "neighbor_reads": 3,
+          "phase": 2,
+          "point": [
+            0,
+            5,
+            "h"
+          ],
+          "raw": "10010",
+          "repair": 1463,
+          "step": 1455
+        },
+        {
+          "bit": 3,
+          "neighbor_reads": 2,
+          "phase": 2,
+          "point": [
+            -3,
+            4,
+            "n"
+          ],
+          "raw": "10001",
+          "repair": 1519,
+          "step": 1506
+        },
+        {
+          "bit": 0,
+          "neighbor_reads": 8,
+          "phase": 2,
+          "point": [
+            0,
+            3,
+            "n"
+          ],
+          "raw": "00011",
+          "repair": 1551,
+          "step": 1521
+        },
+        {
+          "bit": 1,
+          "neighbor_reads": 8,
+          "phase": 2,
+          "point": [
+            0,
+            -3,
+            "n"
+          ],
+          "raw": "11011",
+          "repair": 1591,
+          "step": 1574
+        }
+      ],
+      "protocol": "phase5_full",
+      "success": 2102,
+      "suite": "T3",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 37,
+      "bg": "box",
+      "blocked": 0,
+      "checkpoint_distances": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          18,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          36,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "checkpoints": 4,
+      "compare_full": null,
+      "data_reads": {
+        "current": 719,
+        "previous": 297
+      },
+      "depth": 0,
+      "distance_changes": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          36,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "evidence": {
+        "distinct_prev_readers": [
+          [
+            -3,
+            -1,
+            "h"
+          ],
+          [
+            -3,
+            0,
+            "h"
+          ],
+          [
+            -3,
+            1,
+            "h"
+          ],
+          [
+            -2,
+            -2,
+            "n"
+          ],
+          [
+            -2,
+            -1,
+            "h"
+          ],
+          [
+            -2,
+            -1,
+            "n"
+          ],
+          [
+            -2,
+            0,
+            "h"
+          ],
+          [
+            -2,
+            0,
+            "n"
+          ],
+          [
+            -2,
+            1,
+            "h"
+          ],
+          [
+            -2,
+            1,
+            "n"
+          ],
+          [
+            -1,
+            -2,
+            "n"
+          ],
+          [
+            -1,
+            -1,
+            "h"
+          ],
+          [
+            -1,
+            -1,
+            "n"
+          ],
+          [
+            -1,
+            0,
+            "n"
+          ],
+          [
+            -1,
+            1,
+            "h"
+          ],
+          [
+            -1,
+            1,
+            "n"
+          ],
+          [
+            0,
+            -2,
+            "n"
+          ],
+          [
+            0,
+            -1,
+            "h"
+          ],
+          [
+            0,
+            -1,
+            "n"
+          ],
+          [
+            0,
+            0,
+            "h"
+          ],
+          [
+            0,
+            0,
+            "n"
+          ],
+          [
+            0,
+            1,
+            "h"
+          ],
+          [
+            0,
+            1,
+            "n"
+          ],
+          [
+            1,
+            -2,
+            "n"
+          ],
+          [
+            1,
+            -1,
+            "h"
+          ],
+          [
+            1,
+            -1,
+            "n"
+          ],
+          [
+            1,
+            0,
+            "h"
+          ],
+          [
+            1,
+            0,
+            "n"
+          ],
+          [
+            1,
+            1,
+            "h"
+          ],
+          [
+            1,
+            1,
+            "n"
+          ]
+        ]
+      },
+      "final": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "flips": 1,
+      "id": "R026",
+      "kind": "prev",
+      "model": "v9c",
+      "order_descents": 0,
+      "peak": [
+        0,
+        1,
+        0,
+        1
+      ],
+      "phase_events": [],
+      "protocol": "phase5_full",
+      "success": 36,
+      "suite": "T3",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 653,
+      "bg": "box",
+      "blocked": 0,
+      "checkpoint_distances": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          166,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          326,
+          1,
+          1,
+          0,
+          2
+        ],
+        [
+          652,
+          1,
+          1,
+          0,
+          2
+        ]
+      ],
+      "checkpoints": 4,
+      "compare_full": null,
+      "data_reads": {
+        "current": 10628,
+        "previous": 7620
+      },
+      "depth": 4,
+      "distance_changes": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          166,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          216,
+          1,
+          1,
+          0,
+          2
+        ]
+      ],
+      "evidence": {
+        "final_core_k": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "flip_step": 166,
+        "layer": "a",
+        "level": 0,
+        "same_level_readers_before_after": [
+          18,
+          3
+        ],
+        "site": [
+          -1,
+          0,
+          "h"
+        ]
+      },
+      "final": [
+        1,
+        1,
+        0,
+        2
+      ],
+      "flips": 1,
+      "id": "R027",
+      "kind": "curr_a",
+      "model": "v9c",
+      "order_descents": 39,
+      "peak": [
+        1,
+        1,
+        0,
+        2
+      ],
+      "phase_events": [],
+      "protocol": "phase5_full",
+      "success": 652,
+      "suite": "T3",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 653,
+      "bg": "box",
+      "blocked": 0,
+      "checkpoint_distances": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          118,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          326,
+          1,
+          1,
+          0,
+          2
+        ],
+        [
+          652,
+          1,
+          1,
+          0,
+          2
+        ]
+      ],
+      "checkpoints": 4,
+      "compare_full": null,
+      "data_reads": {
+        "current": 10628,
+        "previous": 7620
+      },
+      "depth": 4,
+      "distance_changes": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          118,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          216,
+          1,
+          1,
+          0,
+          2
+        ]
+      ],
+      "evidence": {
+        "final_core_k": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "flip_step": 118,
+        "layer": "b",
+        "level": 0,
+        "same_level_readers_before_after": [
+          15,
+          6
+        ],
+        "site": [
+          -1,
+          0,
+          "h"
+        ]
+      },
+      "final": [
+        1,
+        1,
+        0,
+        2
+      ],
+      "flips": 1,
+      "id": "R028",
+      "kind": "curr_b",
+      "model": "v9c",
+      "order_descents": 39,
+      "peak": [
+        1,
+        1,
+        0,
+        2
+      ],
+      "phase_events": [],
+      "protocol": "phase5_full",
+      "success": 652,
+      "suite": "T3",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 653,
+      "bg": "box",
+      "blocked": 0,
+      "checkpoint_distances": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          113,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          326,
+          1,
+          1,
+          0,
+          2
+        ],
+        [
+          652,
+          1,
+          1,
+          0,
+          2
+        ]
+      ],
+      "checkpoints": 4,
+      "compare_full": null,
+      "data_reads": {
+        "current": 10628,
+        "previous": 7620
+      },
+      "depth": 4,
+      "distance_changes": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          113,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          216,
+          1,
+          1,
+          0,
+          2
+        ]
+      ],
+      "evidence": {
+        "final_core_k": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "flip_step": 113,
+        "layer": "c",
+        "level": 0,
+        "same_level_readers_before_after": [
+          13,
+          8
+        ],
+        "site": [
+          -1,
+          0,
+          "h"
+        ]
+      },
+      "final": [
+        1,
+        1,
+        0,
+        2
+      ],
+      "flips": 1,
+      "id": "R029",
+      "kind": "curr_c",
+      "model": "v9c",
+      "order_descents": 39,
+      "peak": [
+        1,
+        1,
+        0,
+        2
+      ],
+      "phase_events": [],
+      "protocol": "phase5_full",
+      "success": 652,
+      "suite": "T3",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 2103,
+      "bg": "read",
+      "blocked": 0,
+      "checkpoint_distances": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1051,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1511,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          2102,
+          1,
+          1,
+          0,
+          2
+        ]
+      ],
+      "checkpoints": 4,
+      "compare_full": null,
+      "data_reads": {
+        "current": 32728,
+        "previous": 26116
+      },
+      "depth": 6,
+      "distance_changes": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1511,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1535,
+          1,
+          1,
+          0,
+          2
+        ]
+      ],
+      "evidence": {
+        "final_core_k": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "flip_step": 1511,
+        "layer": "a",
+        "level": 2,
+        "same_level_readers_before_after": [
+          10,
+          3
+        ],
+        "site": [
+          -2,
+          1,
+          "h"
+        ]
+      },
+      "final": [
+        1,
+        1,
+        0,
+        2
+      ],
+      "flips": 1,
+      "id": "R030",
+      "kind": "curr_a",
+      "model": "v9c",
+      "order_descents": 174,
+      "peak": [
+        1,
+        1,
+        0,
+        2
+      ],
+      "phase_events": [],
+      "protocol": "phase5_full",
+      "success": 2102,
+      "suite": "T3",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 2103,
+      "bg": "read",
+      "blocked": 0,
+      "checkpoint_distances": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1051,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1463,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          2102,
+          1,
+          1,
+          0,
+          2
+        ]
+      ],
+      "checkpoints": 4,
+      "compare_full": null,
+      "data_reads": {
+        "current": 32728,
+        "previous": 26116
+      },
+      "depth": 6,
+      "distance_changes": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1463,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1535,
+          1,
+          1,
+          0,
+          2
+        ]
+      ],
+      "evidence": {
+        "final_core_k": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "flip_step": 1463,
+        "layer": "b",
+        "level": 2,
+        "same_level_readers_before_after": [
+          2,
+          11
+        ],
+        "site": [
+          -2,
+          1,
+          "h"
+        ]
+      },
+      "final": [
+        1,
+        1,
+        0,
+        2
+      ],
+      "flips": 1,
+      "id": "R031",
+      "kind": "curr_b",
+      "model": "v9c",
+      "order_descents": 174,
+      "peak": [
+        1,
+        1,
+        0,
+        2
+      ],
+      "phase_events": [],
+      "protocol": "phase5_full",
+      "success": 2102,
+      "suite": "T3",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 2103,
+      "bg": "read",
+      "blocked": 0,
+      "checkpoint_distances": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1051,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1458,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          2102,
+          1,
+          1,
+          0,
+          2
+        ]
+      ],
+      "checkpoints": 4,
+      "compare_full": null,
+      "data_reads": {
+        "current": 32728,
+        "previous": 26116
+      },
+      "depth": 6,
+      "distance_changes": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1458,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          1535,
+          1,
+          1,
+          0,
+          2
+        ]
+      ],
+      "evidence": {
+        "final_core_k": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "flip_step": 1458,
+        "layer": "c",
+        "level": 2,
+        "same_level_readers_before_after": [
+          2,
+          11
+        ],
+        "site": [
+          -2,
+          1,
+          "h"
+        ]
+      },
+      "final": [
+        1,
+        1,
+        0,
+        2
+      ],
+      "flips": 1,
+      "id": "R032",
+      "kind": "curr_c",
+      "model": "v9c",
+      "order_descents": 174,
+      "peak": [
+        1,
+        1,
+        0,
+        2
+      ],
+      "phase_events": [],
+      "protocol": "phase5_full",
+      "success": 2102,
+      "suite": "T3",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 248,
+      "bg": "box",
+      "blocked": 231,
+      "checkpoint_distances": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          2,
+          0,
+          0,
+          2,
+          2
+        ],
+        [
+          124,
+          0,
+          0,
+          2,
+          2
+        ],
+        [
+          247,
+          0,
+          0,
+          2,
+          2
+        ]
+      ],
+      "checkpoints": 5,
+      "compare_full": null,
+      "data_reads": {
+        "current": 393,
+        "previous": 29
+      },
+      "depth": 0,
+      "distance_changes": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          2,
+          0,
+          0,
+          2,
+          2
+        ]
+      ],
+      "evidence": {
+        "blocks_by_point": {
+          "(-1, 0, 'h')": 5,
+          "(0, 0, 'h')": 5,
+          "(1, 0, 'h')": 5
+        },
+        "closed_wait": [
+          {
+            "needs": [
+              1,
+              0,
+              "h"
+            ],
+            "reason": "behind",
+            "site": [
+              -1,
+              0,
+              "h"
+            ]
+          },
+          {
+            "needs": [
+              0,
+              0,
+              "h"
+            ],
+            "reason": "behind",
+            "site": [
+              1,
+              0,
+              "h"
+            ]
+          },
+          {
+            "needs": [
+              -1,
+              0,
+              "h"
+            ],
+            "reason": "behind",
+            "site": [
+              0,
+              0,
+              "h"
+            ]
+          }
+        ],
+        "final_k_xyz": [
+          1,
+          0,
+          0
+        ],
+        "phase_xyz": [
+          "11100",
+          "10010",
+          "00000"
+        ]
+      },
+      "final": [
+        0,
+        0,
+        2,
+        2
+      ],
+      "flips": 2,
+      "id": "R033",
+      "kind": "cycle",
+      "model": "v9c",
+      "order_descents": 0,
+      "peak": [
+        0,
+        0,
+        2,
+        2
+      ],
+      "phase_events": [],
+      "protocol": "phase5_full",
+      "success": 15,
+      "suite": "T3",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 652,
+      "bg": "box",
+      "blocked": 0,
+      "checkpoint_distances": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          326,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          651,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "checkpoints": 3,
+      "compare_full": "R008",
+      "data_reads": {
+        "current": 10648,
+        "previous": 7600
+      },
+      "depth": 4,
+      "distance_changes": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "evidence": {
+        "final_core_k": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "final": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "flips": 0,
+      "id": "R034",
+      "kind": "clean",
+      "model": "v9",
+      "order_descents": 29,
+      "peak": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "phase_events": [],
+      "protocol": "phase5_zero_prev",
+      "success": 652,
+      "suite": "T4",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 2102,
+      "bg": "read",
+      "blocked": 0,
+      "checkpoint_distances": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1051,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2101,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "checkpoints": 3,
+      "compare_full": "R009",
+      "data_reads": {
+        "current": 32777,
+        "previous": 26067
+      },
+      "depth": 6,
+      "distance_changes": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "evidence": {
+        "final_core_k": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "final": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "flips": 0,
+      "id": "R035",
+      "kind": "clean",
+      "model": "v9",
+      "order_descents": 182,
+      "peak": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "phase_events": [],
+      "protocol": "phase5_zero_prev",
+      "success": 2102,
+      "suite": "T4",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 652,
+      "bg": "box",
+      "blocked": 0,
+      "checkpoint_distances": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          326,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          651,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "checkpoints": 3,
+      "compare_full": "R011",
+      "data_reads": {
+        "current": 10628,
+        "previous": 7620
+      },
+      "depth": 4,
+      "distance_changes": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "evidence": {
+        "final_core_k": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "final": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "flips": 0,
+      "id": "R036",
+      "kind": "clean",
+      "model": "v9c",
+      "order_descents": 39,
+      "peak": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "phase_events": [],
+      "protocol": "phase5_zero_prev",
+      "success": 652,
+      "suite": "T4",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 2102,
+      "bg": "read",
+      "blocked": 0,
+      "checkpoint_distances": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1051,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2101,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "checkpoints": 3,
+      "compare_full": "R012",
+      "data_reads": {
+        "current": 32728,
+        "previous": 26116
+      },
+      "depth": 6,
+      "distance_changes": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "evidence": {
+        "final_core_k": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "final": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "flips": 0,
+      "id": "R037",
+      "kind": "clean",
+      "model": "v9c",
+      "order_descents": 174,
+      "peak": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "phase_events": [],
+      "protocol": "phase5_zero_prev",
+      "success": 2102,
+      "suite": "T4",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 37,
+      "bg": "box",
+      "blocked": 0,
+      "checkpoint_distances": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          18,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          36,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "checkpoints": 4,
+      "compare_full": "R018",
+      "data_reads": {
+        "current": 719,
+        "previous": 297
+      },
+      "depth": 0,
+      "distance_changes": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          36,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "evidence": {},
+      "final": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "flips": 1,
+      "id": "R038",
+      "kind": "phase",
+      "model": "v9",
+      "order_descents": 0,
+      "peak": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "phase_events": [
+        {
+          "bit": 4,
+          "neighbor_reads": 34,
+          "phase": 1,
+          "point": [
+            -1,
+            0,
+            "h"
+          ],
+          "raw": "11101",
+          "repair": 36,
+          "step": 1
+        }
+      ],
+      "protocol": "phase5_zero_prev",
+      "success": 36,
+      "suite": "T4",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 37,
+      "bg": "box",
+      "blocked": 0,
+      "checkpoint_distances": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          18,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          36,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "checkpoints": 4,
+      "compare_full": "R017",
+      "data_reads": {
+        "current": 719,
+        "previous": 297
+      },
+      "depth": 0,
+      "distance_changes": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          36,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "evidence": {},
+      "final": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "flips": 1,
+      "id": "R039",
+      "kind": "phase",
+      "model": "v9c",
+      "order_descents": 0,
+      "peak": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "phase_events": [
+        {
+          "bit": 3,
+          "neighbor_reads": 34,
+          "phase": 1,
+          "point": [
+            -1,
+            0,
+            "h"
+          ],
+          "raw": "11110",
+          "repair": 36,
+          "step": 1
+        }
+      ],
+      "protocol": "phase5_zero_prev",
+      "success": 36,
+      "suite": "T4",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 2117,
+      "bg": "read",
+      "blocked": 0,
+      "checkpoint_distances": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          30,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          113,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          155,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          184,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          185,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          243,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          265,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          334,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          341,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          403,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          743,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          849,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          857,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          869,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          873,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          893,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          895,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          903,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          958,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          983,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1058,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1264,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1367,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1372,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1393,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1451,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1460,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1467,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1478,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1501,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1520,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2116,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "checkpoints": 33,
+      "compare_full": "R019",
+      "data_reads": {
+        "current": 32777,
+        "previous": 26067
+      },
+      "depth": 6,
+      "distance_changes": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          30,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          113,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          155,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          184,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          185,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          243,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          265,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          334,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          341,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          403,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          743,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          849,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          857,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          869,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          873,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          893,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          895,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          903,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          958,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          983,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1264,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1367,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1372,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1393,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1451,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1460,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1467,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1478,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1501,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1520,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "evidence": {
+        "final_core_k": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "final": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "flips": 15,
+      "id": "R040",
+      "kind": "phase",
+      "model": "v9",
+      "order_descents": 182,
+      "peak": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "phase_events": [
+        {
+          "bit": 4,
+          "neighbor_reads": 3,
+          "phase": 0,
+          "point": [
+            10,
+            2,
+            "n"
+          ],
+          "raw": "00001",
+          "repair": 113,
+          "step": 30
+        },
+        {
+          "bit": 2,
+          "neighbor_reads": 1,
+          "phase": 0,
+          "point": [
+            4,
+            8,
+            "h"
+          ],
+          "raw": "00100",
+          "repair": 184,
+          "step": 155
+        },
+        {
+          "bit": 1,
+          "neighbor_reads": 1,
+          "phase": 0,
+          "point": [
+            -4,
+            5,
+            "h"
+          ],
+          "raw": "01000",
+          "repair": 243,
+          "step": 185
+        },
+        {
+          "bit": 3,
+          "neighbor_reads": 4,
+          "phase": 0,
+          "point": [
+            11,
+            6,
+            "n"
+          ],
+          "raw": "00010",
+          "repair": 334,
+          "step": 265
+        },
+        {
+          "bit": 0,
+          "neighbor_reads": 1,
+          "phase": 0,
+          "point": [
+            -4,
+            -4,
+            "h"
+          ],
+          "raw": "10000",
+          "repair": 403,
+          "step": 341
+        },
+        {
+          "bit": 2,
+          "neighbor_reads": 7,
+          "phase": 1,
+          "point": [
+            -5,
+            5,
+            "n"
+          ],
+          "raw": "11000",
+          "repair": 849,
+          "step": 743
+        },
+        {
+          "bit": 1,
+          "neighbor_reads": 2,
+          "phase": 1,
+          "point": [
+            -2,
+            1,
+            "h"
+          ],
+          "raw": "10100",
+          "repair": 869,
+          "step": 857
+        },
+        {
+          "bit": 4,
+          "neighbor_reads": 1,
+          "phase": 1,
+          "point": [
+            -3,
+            -1,
+            "h"
+          ],
+          "raw": "11101",
+          "repair": 893,
+          "step": 873
+        },
+        {
+          "bit": 0,
+          "neighbor_reads": 1,
+          "phase": 1,
+          "point": [
+            -5,
+            3,
+            "n"
+          ],
+          "raw": "01100",
+          "repair": 903,
+          "step": 895
+        },
+        {
+          "bit": 3,
+          "neighbor_reads": 1,
+          "phase": 1,
+          "point": [
+            -1,
+            5,
+            "h"
+          ],
+          "raw": "11110",
+          "repair": 983,
+          "step": 958
+        },
+        {
+          "bit": 0,
+          "neighbor_reads": 4,
+          "phase": 2,
+          "point": [
+            -6,
+            2,
+            "n"
+          ],
+          "raw": "00011",
+          "repair": 1367,
+          "step": 1264
+        },
+        {
+          "bit": 2,
+          "neighbor_reads": 4,
+          "phase": 2,
+          "point": [
+            -6,
+            2,
+            "h"
+          ],
+          "raw": "10111",
+          "repair": 1393,
+          "step": 1372
+        },
+        {
+          "bit": 3,
+          "neighbor_reads": 2,
+          "phase": 2,
+          "point": [
+            8,
+            1,
+            "n"
+          ],
+          "raw": "10001",
+          "repair": 1460,
+          "step": 1451
+        },
+        {
+          "bit": 4,
+          "neighbor_reads": 1,
+          "phase": 2,
+          "point": [
+            -5,
+            -1,
+            "n"
+          ],
+          "raw": "10010",
+          "repair": 1478,
+          "step": 1467
+        },
+        {
+          "bit": 1,
+          "neighbor_reads": 2,
+          "phase": 2,
+          "point": [
+            6,
+            4,
+            "h"
+          ],
+          "raw": "11011",
+          "repair": 1520,
+          "step": 1501
+        }
+      ],
+      "protocol": "phase5_zero_prev",
+      "success": 2102,
+      "suite": "T4",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 653,
+      "bg": "box",
+      "blocked": 0,
+      "checkpoint_distances": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          326,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          652,
+          1,
+          0,
+          0,
+          1
+        ]
+      ],
+      "checkpoints": 4,
+      "compare_full": "R021",
+      "data_reads": {
+        "current": 10648,
+        "previous": 7600
+      },
+      "depth": 4,
+      "distance_changes": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          99,
+          1,
+          0,
+          0,
+          1
+        ]
+      ],
+      "evidence": {
+        "final_core_k": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "flip_step": 99,
+        "layer": "a",
+        "level": 0,
+        "same_level_readers_before_after": [
+          9,
+          13
+        ],
+        "site": [
+          -1,
+          0,
+          "h"
+        ]
+      },
+      "final": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "flips": 1,
+      "id": "R041",
+      "kind": "curr_a",
+      "model": "v9",
+      "order_descents": 29,
+      "peak": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "phase_events": [],
+      "protocol": "phase5_zero_prev",
+      "success": 652,
+      "suite": "T4",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 2103,
+      "bg": "read",
+      "blocked": 0,
+      "checkpoint_distances": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1051,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1653,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          2102,
+          1,
+          0,
+          0,
+          1
+        ]
+      ],
+      "checkpoints": 4,
+      "compare_full": "R023",
+      "data_reads": {
+        "current": 32777,
+        "previous": 26067
+      },
+      "depth": 6,
+      "distance_changes": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1653,
+          1,
+          0,
+          0,
+          1
+        ]
+      ],
+      "evidence": {
+        "final_core_k": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "flip_step": 1653,
+        "layer": "a",
+        "level": 2,
+        "same_level_readers_before_after": [
+          8,
+          10
+        ],
+        "site": [
+          -2,
+          1,
+          "h"
+        ]
+      },
+      "final": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "flips": 1,
+      "id": "R042",
+      "kind": "curr_a",
+      "model": "v9",
+      "order_descents": 182,
+      "peak": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "phase_events": [],
+      "protocol": "phase5_zero_prev",
+      "success": 2102,
+      "suite": "T4",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 2117,
+      "bg": "read",
+      "blocked": 0,
+      "checkpoint_distances": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          73,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          91,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          93,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          162,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          165,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          220,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          290,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          314,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          316,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          362,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          444,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          873,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          877,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          928,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          956,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          972,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          973,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          979,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1014,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1046,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1058,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1149,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1403,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1455,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1463,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1506,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1519,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1521,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1551,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1574,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1591,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          2116,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "checkpoints": 33,
+      "compare_full": "R025",
+      "data_reads": {
+        "current": 32728,
+        "previous": 26116
+      },
+      "depth": 6,
+      "distance_changes": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          73,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          91,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          93,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          162,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          165,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          220,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          290,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          314,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          316,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          362,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          444,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          873,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          877,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          928,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          956,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          972,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          973,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          979,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1014,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1046,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1149,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1403,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1455,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1463,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1506,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1519,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1521,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1551,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1574,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          1591,
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "evidence": {
+        "final_core_k": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ]
+      },
+      "final": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "flips": 15,
+      "id": "R043",
+      "kind": "phase",
+      "model": "v9c",
+      "order_descents": 174,
+      "peak": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "phase_events": [
+        {
+          "bit": 3,
+          "neighbor_reads": 1,
+          "phase": 0,
+          "point": [
+            7,
+            -7,
+            "h"
+          ],
+          "raw": "00010",
+          "repair": 91,
+          "step": 73
+        },
+        {
+          "bit": 0,
+          "neighbor_reads": 3,
+          "phase": 0,
+          "point": [
+            -2,
+            4,
+            "n"
+          ],
+          "raw": "10000",
+          "repair": 162,
+          "step": 93
+        },
+        {
+          "bit": 1,
+          "neighbor_reads": 2,
+          "phase": 0,
+          "point": [
+            -4,
+            -5,
+            "h"
+          ],
+          "raw": "01000",
+          "repair": 220,
+          "step": 165
+        },
+        {
+          "bit": 2,
+          "neighbor_reads": 1,
+          "phase": 0,
+          "point": [
+            7,
+            4,
+            "h"
+          ],
+          "raw": "00100",
+          "repair": 314,
+          "step": 290
+        },
+        {
+          "bit": 4,
+          "neighbor_reads": 1,
+          "phase": 0,
+          "point": [
+            -7,
+            8,
+            "h"
+          ],
+          "raw": "00001",
+          "repair": 362,
+          "step": 316
+        },
+        {
+          "bit": 0,
+          "neighbor_reads": 25,
+          "phase": 1,
+          "point": [
+            -6,
+            0,
+            "h"
+          ],
+          "raw": "01100",
+          "repair": 873,
+          "step": 444
+        },
+        {
+          "bit": 4,
+          "neighbor_reads": 4,
+          "phase": 1,
+          "point": [
+            2,
+            3,
+            "n"
+          ],
+          "raw": "11101",
+          "repair": 928,
+          "step": 877
+        },
+        {
+          "bit": 1,
+          "neighbor_reads": 2,
+          "phase": 1,
+          "point": [
+            9,
+            0,
+            "h"
+          ],
+          "raw": "10100",
+          "repair": 972,
+          "step": 956
+        },
+        {
+          "bit": 3,
+          "neighbor_reads": 2,
+          "phase": 1,
+          "point": [
+            -7,
+            -3,
+            "n"
+          ],
+          "raw": "11110",
+          "repair": 979,
+          "step": 973
+        },
+        {
+          "bit": 2,
+          "neighbor_reads": 5,
+          "phase": 1,
+          "point": [
+            4,
+            1,
+            "h"
+          ],
+          "raw": "11000",
+          "repair": 1046,
+          "step": 1014
+        },
+        {
+          "bit": 2,
+          "neighbor_reads": 15,
+          "phase": 2,
+          "point": [
+            -4,
+            -3,
+            "h"
+          ],
+          "raw": "10111",
+          "repair": 1403,
+          "step": 1149
+        },
+        {
+          "bit": 4,
+          "neighbor_reads": 3,
+          "phase": 2,
+          "point": [
+            0,
+            5,
+            "h"
+          ],
+          "raw": "10010",
+          "repair": 1463,
+          "step": 1455
+        },
+        {
+          "bit": 3,
+          "neighbor_reads": 2,
+          "phase": 2,
+          "point": [
+            -3,
+            4,
+            "n"
+          ],
+          "raw": "10001",
+          "repair": 1519,
+          "step": 1506
+        },
+        {
+          "bit": 0,
+          "neighbor_reads": 8,
+          "phase": 2,
+          "point": [
+            0,
+            3,
+            "n"
+          ],
+          "raw": "00011",
+          "repair": 1551,
+          "step": 1521
+        },
+        {
+          "bit": 1,
+          "neighbor_reads": 8,
+          "phase": 2,
+          "point": [
+            0,
+            -3,
+            "n"
+          ],
+          "raw": "11011",
+          "repair": 1591,
+          "step": 1574
+        }
+      ],
+      "protocol": "phase5_zero_prev",
+      "success": 2102,
+      "suite": "T4",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 653,
+      "bg": "box",
+      "blocked": 0,
+      "checkpoint_distances": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          166,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          326,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          652,
+          1,
+          0,
+          0,
+          1
+        ]
+      ],
+      "checkpoints": 4,
+      "compare_full": "R027",
+      "data_reads": {
+        "current": 10628,
+        "previous": 7620
+      },
+      "depth": 4,
+      "distance_changes": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          166,
+          1,
+          0,
+          0,
+          1
+        ]
+      ],
+      "evidence": {
+        "final_core_k": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ],
+        "flip_step": 166,
+        "layer": "a",
+        "level": 0,
+        "same_level_readers_before_after": [
+          18,
+          3
+        ],
+        "site": [
+          -1,
+          0,
+          "h"
+        ]
+      },
+      "final": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "flips": 1,
+      "id": "R044",
+      "kind": "curr_a",
+      "model": "v9c",
+      "order_descents": 39,
+      "peak": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "phase_events": [],
+      "protocol": "phase5_zero_prev",
+      "success": 652,
+      "suite": "T4",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 2103,
+      "bg": "read",
+      "blocked": 0,
+      "checkpoint_distances": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1051,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1511,
+          1,
+          0,
+          0,
+          1
+        ],
+        [
+          2102,
+          1,
+          0,
+          0,
+          1
+        ]
+      ],
+      "checkpoints": 4,
+      "compare_full": "R030",
+      "data_reads": {
+        "current": 32728,
+        "previous": 26116
+      },
+      "depth": 6,
+      "distance_changes": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          1511,
+          1,
+          0,
+          0,
+          1
+        ]
+      ],
+      "evidence": {
+        "final_core_k": [
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6,
+          6
+        ],
+        "flip_step": 1511,
+        "layer": "a",
+        "level": 2,
+        "same_level_readers_before_after": [
+          10,
+          3
+        ],
+        "site": [
+          -2,
+          1,
+          "h"
+        ]
+      },
+      "final": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "flips": 1,
+      "id": "R045",
+      "kind": "curr_a",
+      "model": "v9c",
+      "order_descents": 174,
+      "peak": [
+        1,
+        0,
+        0,
+        1
+      ],
+      "phase_events": [],
+      "protocol": "phase5_zero_prev",
+      "success": 2102,
+      "suite": "T4",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    {
+      "actions": 653,
+      "bg": "box",
+      "blocked": 0,
+      "checkpoint_distances": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          216,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          326,
+          0,
+          0,
+          1,
+          1
+        ],
+        [
+          652,
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "checkpoints": 4,
+      "compare_full": null,
+      "data_reads": {
+        "current": 10628,
+        "previous": 7620
+      },
+      "depth": 4,
+      "distance_changes": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          216,
+          0,
+          0,
+          1,
+          1
+        ]
+      ],
+      "evidence": {
+        "final_core_k": [
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4,
+          4
+        ]
+      },
+      "final": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "flips": 1,
+      "id": "R046",
+      "kind": "perm",
+      "model": "v9c",
+      "order_descents": 39,
+      "peak": [
+        0,
+        0,
+        1,
+        1
+      ],
+      "phase_events": [
+        {
+          "bit": 2,
+          "kept": [
+            494,
+            601,
+            648
+          ],
+          "neighbor_reads": 90,
+          "phase": 1,
+          "point": [
+            -1,
+            0,
+            "h"
+          ],
+          "raw": "11000",
+          "step": 216
+        }
+      ],
+      "protocol": "phase5_perm",
+      "success": 652,
+      "suite": "T4",
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    }
+  ],
+  "closed_waits": {
+    "R002": [
+      {
+        "needs": [
+          0,
+          0,
+          "h"
+        ],
+        "reason": "invalid",
+        "site": [
+          -1,
+          0,
+          "h"
+        ]
+      },
+      {
+        "needs": [
+          -1,
+          0,
+          "h"
+        ],
+        "reason": "invalid",
+        "site": [
+          0,
+          0,
+          "h"
+        ]
+      }
+    ],
+    "R004": [
+      {
+        "needs": [
+          0,
+          0,
+          "h"
+        ],
+        "reason": "invalid",
+        "site": [
+          -1,
+          0,
+          "h"
+        ]
+      },
+      {
+        "needs": [
+          -1,
+          0,
+          "h"
+        ],
+        "reason": "invalid",
+        "site": [
+          0,
+          0,
+          "h"
+        ]
+      }
+    ],
+    "R005": [
+      {
+        "needs": [
+          1,
+          0,
+          "h"
+        ],
+        "reason": "behind",
+        "site": [
+          -1,
+          0,
+          "h"
+        ]
+      },
+      {
+        "needs": [
+          0,
+          0,
+          "h"
+        ],
+        "reason": "behind",
+        "site": [
+          1,
+          0,
+          "h"
+        ]
+      },
+      {
+        "needs": [
+          -1,
+          0,
+          "h"
+        ],
+        "reason": "behind",
+        "site": [
+          0,
+          0,
+          "h"
+        ]
+      }
+    ],
+    "R033": [
+      {
+        "needs": [
+          1,
+          0,
+          "h"
+        ],
+        "reason": "behind",
+        "site": [
+          -1,
+          0,
+          "h"
+        ]
+      },
+      {
+        "needs": [
+          0,
+          0,
+          "h"
+        ],
+        "reason": "behind",
+        "site": [
+          1,
+          0,
+          "h"
+        ]
+      },
+      {
+        "needs": [
+          -1,
+          0,
+          "h"
+        ],
+        "reason": "behind",
+        "site": [
+          0,
+          0,
+          "h"
+        ]
+      }
+    ]
+  },
+  "core": [
+    [
+      -2,
+      1,
+      "h"
+    ],
+    [
+      -1,
+      0,
+      "h"
+    ],
+    [
+      -1,
+      0,
+      "n"
+    ],
+    [
+      -1,
+      1,
+      "h"
+    ],
+    [
+      0,
+      -1,
+      "n"
+    ],
+    [
+      0,
+      0,
+      "h"
+    ],
+    [
+      0,
+      0,
+      "n"
+    ],
+    [
+      0,
+      1,
+      "h"
+    ],
+    [
+      1,
+      -1,
+      "n"
+    ],
+    [
+      1,
+      0,
+      "h"
+    ],
+    [
+      1,
+      0,
+      "n"
+    ],
+    [
+      1,
+      1,
+      "n"
+    ]
+  ],
+  "cost_bits_per_cell": {
+    "bare_phase": {
+      "v9": {
+        "curr": 4,
+        "prev": 4,
+        "progress": 4,
+        "r": 3,
+        "total": 12
+      },
+      "v9c": {
+        "curr": 6,
+        "prev": 6,
+        "progress": 4,
+        "r": 3,
+        "total": 16
+      }
+    },
+    "edge_flag": {
+      "v9": {
+        "curr": 4,
+        "prev": 4,
+        "progress": 68,
+        "r": 3,
+        "total": 76
+      },
+      "v9c": {
+        "curr": 6,
+        "prev": 6,
+        "progress": 68,
+        "r": 3,
+        "total": 80
+      }
+    },
+    "phase5_full": {
+      "v9": {
+        "curr": 4,
+        "prev": 4,
+        "progress": 10,
+        "r": 3,
+        "total": 18
+      },
+      "v9c": {
+        "curr": 6,
+        "prev": 6,
+        "progress": 10,
+        "r": 3,
+        "total": 22
+      }
+    },
+    "phase5_perm": {
+      "v9": {
+        "curr": 4,
+        "prev": 4,
+        "progress": 10,
+        "r": 3,
+        "total": 18
+      },
+      "v9c": {
+        "curr": 6,
+        "prev": 6,
+        "progress": 10,
+        "r": 3,
+        "total": 22
+      }
+    },
+    "phase5_zero_prev": {
+      "v9": {
+        "curr": 4,
+        "prev": 0,
+        "progress": 10,
+        "r": 3,
+        "total": 14
+      },
+      "v9c": {
+        "curr": 6,
+        "prev": 0,
+        "progress": 10,
+        "r": 3,
+        "total": 16
+      }
+    }
+  },
+  "distance_order": [
+    "curr_logical",
+    "prev",
+    "phase_or_flags",
+    "total_physical"
+  ],
+  "full_register_recounts": 287,
+  "full_zero_pairs": {
+    "R034": "R008",
+    "R035": "R009",
+    "R036": "R011",
+    "R037": "R012",
+    "R038": "R018",
+    "R039": "R017",
+    "R040": "R019",
+    "R041": "R021",
+    "R042": "R023",
+    "R043": "R025",
+    "R044": "R027",
+    "R045": "R030"
+  },
+  "full_zero_trace_differences": 0,
+  "replay": {
+    "actions": 44563,
+    "byte_identical": true,
+    "cases": 46,
+    "checkpoints": 287,
+    "hash_mismatches": 0,
+    "rule": "two direct three-edge bypasses per edge",
+    "sha256": "3eabf216570bcb171d0839d328a53ae5f039f9a73536f4fe85eff491a0e5c898",
+    "source": "AGY-blind.zip",
+    "status_mismatches": 0
+  },
+  "suites": {
+    "T1": {
+      "actions": 30,
+      "blocked": 20,
+      "cases": 4,
+      "checkpoints": 14,
+      "flips": 4,
+      "success": 6,
+      "wrong_data_slots": 2,
+      "wrong_data_versions": 2
+    },
+    "T2": {
+      "actions": 319,
+      "blocked": 231,
+      "cases": 3,
+      "checkpoints": 10,
+      "flips": 3,
+      "success": 85,
+      "wrong_data_slots": 112,
+      "wrong_data_versions": 60
+    },
+    "T3": {
+      "actions": 28233,
+      "blocked": 231,
+      "cases": 26,
+      "checkpoints": 157,
+      "flips": 49,
+      "success": 27953,
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    },
+    "T4": {
+      "actions": 15981,
+      "blocked": 0,
+      "cases": 13,
+      "checkpoints": 106,
+      "flips": 37,
+      "success": 15944,
+      "wrong_data_slots": 0,
+      "wrong_data_versions": 0
+    }
+  },
+  "sync_anchors_both_models": [
+    [
+      "box",
+      4
+    ],
+    [
+      "read",
+      3
+    ],
+    [
+      "read",
+      6
+    ],
+    [
+      "write",
+      3
+    ],
+    [
+      "write",
+      5
+    ],
+    [
+      "write",
+      6
+    ]
+  ],
+  "totals": {
+    "actions": 44563,
+    "blocked": 482,
+    "cases": 46,
+    "checkpoints": 287,
+    "flips": 93,
+    "success": 43988,
+    "wrong_data_slots": 114,
+    "wrong_data_versions": 62
+  }
+}
