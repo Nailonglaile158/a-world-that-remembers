@@ -1,0 +1,108 @@
+{
+  "S1": {
+    "bad": 264,
+    "heal_safe": 348
+  },
+  "S2": {
+    "5": {
+      "cycle": 144,
+      "flat": 4,
+      "invalid": 168,
+      "recoded": 72
+    },
+    "8": {
+      "cycle": 160,
+      "flat": 4,
+      "invalid": 512,
+      "recoded": 444
+    }
+  },
+  "S3": {
+    "attempts": 41596320,
+    "end_dH": 0
+  },
+  "S4": {
+    "attempts": 114333216000,
+    "counts": {
+      "censored": 2411,
+      "memory": 459,
+      "stall": 330
+    },
+    "denied": 931952496,
+    "flips": 32365,
+    "intervals": 200,
+    "outside": [
+      {
+        "bit": "0",
+        "channel": "E",
+        "covered": "False",
+        "exact": "0.6736609780548217",
+        "hi": "0.6636911713067252",
+        "lo": "0.33630882869327483",
+        "mode": "0",
+        "n": "128",
+        "p": "0.01",
+        "rate": "0.5",
+        "survivors": "16",
+        "w": "3",
+        "wire": "zero"
+      },
+      {
+        "bit": "0",
+        "channel": "E+P5",
+        "covered": "False",
+        "exact": "0.9215704175339203",
+        "hi": "0.9111045531043405",
+        "lo": "0.6469084479862404",
+        "mode": "0",
+        "n": "32",
+        "p": "0.01",
+        "rate": "0.8125",
+        "survivors": "26",
+        "w": "3",
+        "wire": "zero"
+      },
+      {
+        "bit": "1",
+        "channel": "E",
+        "covered": "False",
+        "exact": "0.13337994626497113",
+        "hi": "0.1071791982550706",
+        "lo": "0.0",
+        "mode": "0",
+        "n": "128",
+        "p": "0.01",
+        "rate": "0.0",
+        "survivors": "0",
+        "w": "3",
+        "wire": "full"
+      }
+    ],
+    "simultaneous": 0,
+    "spot_requests": 301860
+  },
+  "blind_sha": "8ffcc79e4fc0667d3a353ca0d122fa7ba81d577703bd8d6da65f17585fefa70c",
+  "cases": {
+    "S1": 960,
+    "S2": 1508,
+    "S3": 24,
+    "S4": 3200
+  },
+  "checkpoints": {
+    "S1": 3840,
+    "S2": 6032,
+    "S3": 120,
+    "S4": 12800
+  },
+  "frames": 22792,
+  "index_sha": "f6fb8dd5c1045c0a94864f778a2a0a4e8f0e7f8dfae3b51ff39ddebfc4fed3eb",
+  "long": {
+    "N": 20000,
+    "max_error": [
+      0.01653359004191768,
+      "v9c/M0/zero/keep/E+P8",
+      0.0003
+    ],
+    "review": []
+  }
+}

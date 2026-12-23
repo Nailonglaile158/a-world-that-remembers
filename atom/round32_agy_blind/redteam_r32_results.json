@@ -1,0 +1,309 @@
+{
+  "seed": 20261232,
+  "total_tests": 20,
+  "passed": 20,
+  "failed": 0,
+  "counterexamples": 0,
+  "tests": [
+    {
+      "id": "RT01",
+      "name": "Topological order invariance: fwd vs rev vs shuffled (full, w=3, mode=1)",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Verify single uniform round yields identical state regardless of commit order.",
+      "detail": {
+        "pool_size": 242,
+        "all_equal": true
+      }
+    },
+    {
+      "id": "RT02",
+      "name": "Topological order invariance: fwd vs rev vs shuffled (zero, w=3, mode=1)",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Verify zero-wiring delta=1 g_j reconstruction is strictly order-independent on clean data.",
+      "detail": {
+        "pool_size": 242,
+        "all_equal": true
+      }
+    },
+    {
+      "id": "RT03",
+      "name": "Order sensitivity probe under 2-edge fault (zero, mode=1)",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Probe whether faulty non-codeword states yield order-sensitive results in zero wiring.",
+      "detail": {
+        "order_a_eq_b": true,
+        "curr_a": [
+          6,
+          3
+        ],
+        "curr_b": [
+          6,
+          3
+        ]
+      }
+    },
+    {
+      "id": "RT04",
+      "name": "Random async skew bound |k[u]-k[v]| <= 1 (full, 4000 attempts)",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Verify handshake enforces bounded skew across all Gamma pairs under random scheduling.",
+      "detail": {
+        "max_skew": 1,
+        "rc": [
+          210,
+          0,
+          0,
+          3790
+        ]
+      }
+    },
+    {
+      "id": "RT05",
+      "name": "Random async skew bound |k[u]-k[v]| <= 1 (zero, 4000 attempts)",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Verify handshake enforces bounded skew across all Gamma+ pairs under random scheduling.",
+      "detail": {
+        "max_skew": 1,
+        "rc": [
+          200,
+          0,
+          0,
+          3800
+        ]
+      }
+    },
+    {
+      "id": "RT06",
+      "name": "3-edge same-face simultaneous curr.a fault interaction",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Observe cross-edge majority vote outcome when 3 of 4 edges on F(0,0) are flipped.",
+      "detail": {
+        "clean_cn": 3,
+        "pert_cn": 3,
+        "diverged": false
+      }
+    },
+    {
+      "id": "RT07",
+      "name": "Residual parity damage: mode=0 bypass vs mode=1 repack (w=3)",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Verify mode=0 propagates parity violation into b while mode=1 restores a^b^c=0.",
+      "detail": {
+        "mode0_abc_par": 1,
+        "mode1_abc_par": 0
+      }
+    },
+    {
+      "id": "RT08",
+      "name": "Multi-edge fault outward diffusion across 2 sweeps (zero, mode=1)",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Measure exact spatial footprint of a 3-edge burst fault after 2 sweeps.",
+      "detail": {
+        "diff_sites": 12
+      }
+    },
+    {
+      "id": "RT09",
+      "name": "bpc=5 radius-1 decode spheres & 2-bit silent mis-decode (0->2)",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Confirm exact bpc=5 decode table and minimal 2-bit phase jump witness.",
+      "detail": {
+        "counts": {
+          "-1": 14,
+          "0": 6,
+          "1": 6,
+          "2": 6
+        },
+        "raw_10010_decodes_to": 2
+      }
+    },
+    {
+      "id": "RT10",
+      "name": "bpc=8 radius-2 decode spheres & all-2-bit exact correction",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Verify bpc=8 corrects every weight-2 phase flip from center 0.",
+      "detail": {
+        "counts": {
+          "-1": 145,
+          "0": 37,
+          "1": 37,
+          "2": 37
+        },
+        "all_2bit_ok": true
+      }
+    },
+    {
+      "id": "RT11",
+      "name": "bpc=8 3-bit silent mis-decode witness enumeration",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Enumerate all weight-3 flips from 0 that silently mis-decode to phase 1 or 2.",
+      "detail": {
+        "misdecode_count": 20,
+        "sample": [
+          [
+            0,
+            1,
+            2,
+            2
+          ],
+          [
+            0,
+            1,
+            6,
+            2
+          ],
+          [
+            0,
+            1,
+            7,
+            2
+          ]
+        ]
+      }
+    },
+    {
+      "id": "RT12",
+      "name": "Silent 0-1-2 deadlock ring (bpc=5, zero invalid alarms)",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Verify legal/radius-1 mis-decoded phases form an unbreakable δ=2 deadlock cycle.",
+      "detail": {
+        "rc": [
+          0,
+          0,
+          0,
+          12
+        ],
+        "k_abc": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "RT13",
+      "name": "Concurrent multi-address phase flips (HD=1, invalid, δ=2)",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Verify atomic concurrent fault injection and invalid-neighbor priority blocking.",
+      "detail": {
+        "rc": [
+          0,
+          1,
+          2,
+          0
+        ],
+        "k": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "RT14",
+      "name": "Duplicate fault XOR self-cancellation & zero-mask count",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Verify identical masks at the same (j, site) cancel cleanly and zero masks are counted.",
+      "detail": {
+        "merged": {},
+        "zero_count": 2
+      }
+    },
+    {
+      "id": "RT15",
+      "name": "Gamma+ \\ Gamma neighbor blocks zero only (full commits)",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Verify exact handshake neighborhood separation between full (34) and zero (48).",
+      "detail": {
+        "full_rc": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "zero_rc": [
+          0,
+          0,
+          1,
+          0
+        ]
+      }
+    },
+    {
+      "id": "RT16",
+      "name": "Fault mask bit-field alignment (w=3, full/zero, bpc=8)",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Verify LSB-to-MSB packing of curr, prev, and phase fields in fault mask.",
+      "detail": {
+        "full": [
+          6,
+          3,
+          199
+        ],
+        "zero": [
+          6,
+          199
+        ]
+      }
+    },
+    {
+      "id": "RT17",
+      "name": "full vs zero exact equivalence on clean shuffled round (w=2, mode=0)",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Confirm both wirings produce byte-identical (curr, k) on clean data.",
+      "detail": {
+        "equal": true
+      }
+    },
+    {
+      "id": "RT18",
+      "name": "Snapshot binary encoding <BIB and <BIBB byte alignment",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Verify exact little-endian u32 k, u8 phase/curr/prev, zero padding/header.",
+      "detail": {
+        "full_len": 28,
+        "zero_len": 24,
+        "site2_full": "c7443322110705"
+      }
+    },
+    {
+      "id": "RT19",
+      "name": "Deterministic replay under concurrent fault injection",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Verify repeated runs with identical inputs and faults yield identical SHA-256.",
+      "detail": {
+        "digest_a": "2cf26f21a47333d9",
+        "digest_b": "2cf26f21a47333d9"
+      }
+    },
+    {
+      "id": "RT20",
+      "name": "All-zero state stability across all 4 (wire, mode) combos",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Verify empty state stays identically zero under arbitrary async orderings.",
+      "detail": {
+        "all_zero_preserved": true
+      }
+    }
+  ]
+}

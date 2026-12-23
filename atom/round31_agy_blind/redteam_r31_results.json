@@ -1,0 +1,332 @@
+{
+  "seed": 20261223,
+  "total_tests": 20,
+  "passed": 20,
+  "failed": 0,
+  "counterexamples": 0,
+  "tests": [
+    {
+      "id": "RT01",
+      "name": "Gamma cardinality & symmetry (full 34/34, zero 48/44)",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Verify exact handshake neighborhood sizes and symmetry for both wirings.",
+      "detail": {
+        "card_ok": true,
+        "sym_ok": true
+      }
+    },
+    {
+      "id": "RT02",
+      "name": "Phase codebook decode spheres (bpc=5 r=1, bpc=8 r=2)",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Verify exact Hamming ball sizes and non-overlapping decode regions.",
+      "detail": {
+        "bpc5_counts": {
+          "-1": 14,
+          "0": 6,
+          "1": 6,
+          "2": 6
+        },
+        "bpc8_counts": {
+          "-1": 145,
+          "0": 37,
+          "1": 37,
+          "2": 37
+        }
+      }
+    },
+    {
+      "id": "RT03",
+      "name": "bpc=5 2-bit mis-decode (0->2) vs bpc=8 all-2-bit exact correction",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Attack decoding critical boundary at Hamming weight 2.",
+      "detail": {
+        "bpc5_0_xor_10010_decodes_to": 2,
+        "bpc8_all_2bit_decode_to_0": true
+      }
+    },
+    {
+      "id": "RT04",
+      "name": "bpc=8 3-bit flip partition (invalid vs silent mis-decode)",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Map exact 3-bit fault outcomes for radius-2 8-bit codebook.",
+      "detail": {
+        "bpc8_3bit_from_0": {
+          "-1": 36,
+          "0": 0,
+          "1": 10,
+          "2": 10
+        }
+      }
+    },
+    {
+      "id": "RT05",
+      "name": "Extra Gamma+ \\ Gamma neighbor blocks zero but not full",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Verify wider handshake radius of zero wiring (48 vs 34) is strictly enforced.",
+      "detail": {
+        "extra_count_h": 14,
+        "full_rc": {
+          "0": 1,
+          "1": 0,
+          "2": 0,
+          "3": 0
+        },
+        "zero_rc": {
+          "0": 0,
+          "1": 0,
+          "2": 1,
+          "3": 0
+        }
+      }
+    },
+    {
+      "id": "RT06",
+      "name": "Handshake δ=2 block followed by release on neighbor repair",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Check block-then-release boundary when δ changes from 2 to 0.",
+      "detail": {
+        "rc_counts": {
+          "0": 1,
+          "1": 0,
+          "2": 0,
+          "3": 1
+        },
+        "k_center": 1
+      }
+    },
+    {
+      "id": "RT07",
+      "name": "Concurrent faults, zero mask, duplicate XOR cancellation",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Verify atomic XOR merge, zero-mask consumption, and self-cancelling duplicate edits.",
+      "detail": {
+        "merged": {
+          "0": {
+            "441": 2,
+            "440": 64
+          }
+        },
+        "curr_ch": 0,
+        "curr_cn": 2,
+        "phase_ch": 28,
+        "rc": {
+          "0": 1,
+          "1": 0,
+          "2": 0,
+          "3": 0
+        }
+      }
+    },
+    {
+      "id": "RT08",
+      "name": "Fault timing boundary: j=0 (before att 1) vs j=1 (after att 1)",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Verify exact SPEC execution order: attempt -> fault(j) -> checkpoint(j).",
+      "detail": {
+        "j0_k": 0,
+        "j0_rc": {
+          "0": 0,
+          "1": 1,
+          "2": 0,
+          "3": 0
+        },
+        "j1_k": 1,
+        "j1_rc": {
+          "0": 1,
+          "1": 0,
+          "2": 0,
+          "3": 0
+        }
+      }
+    },
+    {
+      "id": "RT09",
+      "name": "Random async full vs zero (w=2, mode=0, bpc=5, 5000 attempts)",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Verify both wirings advance cleanly under heavy out-of-order δ=2 blocking.",
+      "detail": {
+        "full_rc": {
+          "0": 210,
+          "1": 0,
+          "2": 0,
+          "3": 4790
+        },
+        "zero_rc": {
+          "0": 200,
+          "1": 0,
+          "2": 0,
+          "3": 4800
+        },
+        "curr_equal_note": false
+      }
+    },
+    {
+      "id": "RT10",
+      "name": "Random async full vs zero (w=3, mode=1, bpc=8, 3000 attempts)",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Stress mode=1 with 6-vote A/B channels, g_j reconstruction, and 8-bit phases.",
+      "detail": {
+        "full_rc": {
+          "0": 210,
+          "1": 0,
+          "2": 0,
+          "3": 2790
+        },
+        "zero_rc": {
+          "0": 200,
+          "1": 0,
+          "2": 0,
+          "3": 2800
+        },
+        "max_k_full": 2,
+        "max_k_zero": 2
+      }
+    },
+    {
+      "id": "RT11",
+      "name": "Replay determinism across repeated invocations",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Verify zero hidden state or non-determinism in replay engine.",
+      "detail": {
+        "digest_a": "43ffe7ce18ba8c1a",
+        "digest_b": "43ffe7ce18ba8c1a"
+      }
+    },
+    {
+      "id": "RT12",
+      "name": "mode=1 w=3 pack invariant (a^b^c == 0) across all sites",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Verify parity-preserving pack(B_i+g_i, A_i) encoding for both full and zero.",
+      "detail": {
+        "bad_full": 0,
+        "bad_zero": 0
+      }
+    },
+    {
+      "id": "RT13",
+      "name": "mode=0 bypass vs mode=1 vote-repair on single-bit curr.a fault",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Contrast direct self-bypass (mode=0) against majority-packed publish (mode=1).",
+      "detail": {
+        "mode0_abc_parity": 1,
+        "mode1_abc_parity": 0,
+        "mode0_curr": 1,
+        "mode1_curr": 3
+      }
+    },
+    {
+      "id": "RT14",
+      "name": "Silent 0-1-2 phase deadlock cycle (zero invalid-codeword alarms)",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Construct a self-sustaining δ=2 deadlock using only legal/radius-1 codewords.",
+      "detail": {
+        "rc_counts": {
+          "0": 0,
+          "1": 0,
+          "2": 0,
+          "3": 15
+        },
+        "k_abc": [
+          0,
+          0,
+          0
+        ]
+      }
+    },
+    {
+      "id": "RT15",
+      "name": "bpc=8 invalid phase local stall while far site advances",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Verify invalid 8-bit codeword halts self + Gamma+ neighbors while distant site runs.",
+      "detail": {
+        "raw_invalid": 14,
+        "decoded": -1,
+        "rc": {
+          "0": 1,
+          "1": 1,
+          "2": 1,
+          "3": 1
+        },
+        "k_far": 1
+      }
+    },
+    {
+      "id": "RT16",
+      "name": "Fault mask bit-layout alignment (curr/prev/phase, w=3, bpc=8)",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Verify LSB-to-MSB packing of fault masks for both full and zero.",
+      "detail": {
+        "full": [
+          5,
+          3,
+          248
+        ],
+        "zero": [
+          5,
+          248
+        ]
+      }
+    },
+    {
+      "id": "RT17",
+      "name": "Snapshot binary encoding <BIB and <BIBB exact byte layout",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Verify little-endian u32 k, raw u8 phase/curr/prev, zero padding/headers.",
+      "detail": {
+        "full_len": 28,
+        "zero_len": 24,
+        "site1_full_hex": "1c040302010503",
+        "site1_zero_hex": "1c0403020105"
+      }
+    },
+    {
+      "id": "RT18",
+      "name": "Bounded Gamma+ neighbor skew |k[u]-k[v]| <= 1 (zero wiring)",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Verify asynchronous handshake prevents any neighbor from running >1 step ahead.",
+      "detail": {
+        "max_skew": 1
+      }
+    },
+    {
+      "id": "RT19",
+      "name": "Prefix-cache vs naive replay cross-check on T01 cases",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Cross-check accelerated prefix-cached digests against strictly naive replay.",
+      "detail": {
+        "checked_cases": 2,
+        "mismatches": 0
+      }
+    },
+    {
+      "id": "RT20",
+      "name": "All-zero state stability across all 4 (wire, mode) combinations",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Verify zero state stays strictly zero under arbitrary async orderings.",
+      "detail": {
+        "all_zero_preserved": true
+      }
+    }
+  ]
+}

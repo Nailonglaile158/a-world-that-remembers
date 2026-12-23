@@ -1,0 +1,278 @@
+{
+  "seed": 20261234,
+  "total_tests": 20,
+  "passed": 20,
+  "failed": 0,
+  "counterexamples": 0,
+  "tests": [
+    {
+      "id": "RT01",
+      "name": "Interior Gamma/Gamma+ degrees (34/34 vs 48/44) & boundary truncation",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Verify exact infinite-lattice degrees indoors and strict clipping at patch boundary.",
+      "detail": {
+        "full_h_n": [
+          34,
+          34
+        ],
+        "zero_h_n": [
+          48,
+          44
+        ],
+        "corner_full_zero": [
+          12,
+          16
+        ]
+      }
+    },
+    {
+      "id": "RT02",
+      "name": "8-bit phase decode sphere (u=0,1 radius=2)",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Exhaustively verify 256 8-bit words decode to disjoint radius-2 balls.",
+      "detail": {
+        "counts": {
+          "-1": 145,
+          "0": 37,
+          "1": 37,
+          "2": 37
+        }
+      }
+    },
+    {
+      "id": "RT03",
+      "name": "18-bit phase codebook distances (12) & radius-5 critical boundary",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Test weight 5 (corrected), weight 6 (invalid), and weight 7 (silent mis-decode) on u=2.",
+      "detail": {
+        "pairwise_d": [
+          12,
+          12,
+          12
+        ],
+        "dec_w5_w6_w7": [
+          0,
+          -1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "RT04",
+      "name": "u=0 op=1 is strictly a no-op",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Verify u=0 op=1 never rewrites even a decodable noisy phase word.",
+      "detail": {
+        "changed": false,
+        "phase_after": 1,
+        "k_after": 0
+      }
+    },
+    {
+      "id": "RT05",
+      "name": "u=2 op=1 canonicalizes decodable word and skips invalid",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Verify u=2 op=1 repairs radius-5 word to center, leaves invalid untouched, k unchanged.",
+      "detail": {
+        "repaired_ok": true,
+        "center_match": true,
+        "invalid_skipped": true
+      }
+    },
+    {
+      "id": "RT06",
+      "name": "u=1 op=1 succeeds with 2 disjoint directed paths & no 3-color triangle",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Verify positive witness of u=1 op=1 repair to midpoint remainder s=1.",
+      "detail": {
+        "tri_at_center": false,
+        "repaired": true,
+        "new_phase": 248,
+        "k": 0
+      }
+    },
+    {
+      "id": "RT07",
+      "name": "u=1 op=1 rejects standard codeword even if different from s",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Verify BLIND_SPEC rule: u=1 op=1 requires center phase to be non-standard.",
+      "detail": {
+        "repaired": false
+      }
+    },
+    {
+      "id": "RT08",
+      "name": "u=1 op=1 rejects non-standard word that already decodes to s",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Verify BLIND_SPEC rule: original decoded value must be ⊥ or != s.",
+      "detail": {
+        "repaired": false
+      }
+    },
+    {
+      "id": "RT09",
+      "name": "u=1 op=1 rejects when any neighbor in N(i) is invalid",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Verify all neighbors in N(i) must be decodable for u=1 op=1.",
+      "detail": {
+        "repaired": false
+      }
+    },
+    {
+      "id": "RT10",
+      "name": "u=1 op=1 3-color triangle guard blocks trial fill s",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Verify trial fill s=1 is rejected when adjacent neighbors hold (0, 2).",
+      "detail": {
+        "guard_pair": [
+          128,
+          130
+        ],
+        "repaired": false
+      }
+    },
+    {
+      "id": "RT11",
+      "name": "u=1 op=0 blocked by external 3-color triangle touching N(i); u=0 commits",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Verify closed-neighborhood triangle guard applies exclusively to u=1.",
+      "detail": {
+        "external_tri": [
+          107,
+          78,
+          79
+        ],
+        "u1_committed": false,
+        "u0_committed": true
+      }
+    },
+    {
+      "id": "RT12",
+      "name": "Fault mask bit-field alignment (curr, prev, 18-bit phase)",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Verify LSB-to-MSB packing for wire=1/0 and 18-bit phase mask.",
+      "detail": {
+        "wire1": [
+          5,
+          3,
+          "0x3f8f8"
+        ],
+        "wire0": [
+          5,
+          "0x3c7c7"
+        ]
+      }
+    },
+    {
+      "id": "RT13",
+      "name": "Fault atomic XOR merge, zero mask, duplicate cancellation",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Verify <IHI fault parsing merges same-j masks via XOR and ignores zero masks cleanly.",
+      "detail": {
+        "merged": {
+          "2": {
+            "3": 5
+          }
+        },
+        "zero_count": 2
+      }
+    },
+    {
+      "id": "RT14",
+      "name": "Fault timing boundary j=0 (before att 1) vs j=1 (after att 1)",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Verify j=0 applies prior to first attempt and j=1 applies after first attempt.",
+      "detail": {
+        "j0_ok": false,
+        "j0_k": 0,
+        "j1_ok": true,
+        "j1_k": 1
+      }
+    },
+    {
+      "id": "RT15",
+      "name": "Snapshot binary encoding (1B/3B phase, u32 LE k, optional prev)",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Verify exact headerless, unpadded byte serialization for all (u, wire) widths.",
+      "detail": {
+        "len_8f_8z_18f_18z": [
+          14,
+          12,
+          18,
+          16
+        ]
+      }
+    },
+    {
+      "id": "RT16",
+      "name": "Out-of-patch zero-fill equivalence on corner edge (wire=1 vs wire=0)",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Verify out-of-patch inputs default to zero and non-leading with identical formula expansion.",
+      "detail": {
+        "curr_full": 0,
+        "curr_zero": 0
+      }
+    },
+    {
+      "id": "RT17",
+      "name": "Extra Gamma+ \\ Gamma neighbor blocks wire=0 only (wire=1 commits)",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Verify wider handshake neighborhood of wire=0 (48) vs wire=1 (34).",
+      "detail": {
+        "wire1_ok": true,
+        "wire0_ok": false
+      }
+    },
+    {
+      "id": "RT18",
+      "name": "Random async u=2 bounded neighbor skew |k[u]-k[v]| <= 1 (1500 steps)",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Verify handshake invariant across full L=8 patch for both wire=1 and wire=0.",
+      "detail": {
+        "max_skew_full": 1,
+        "max_skew_zero": 1,
+        "max_k_full": 4,
+        "max_k_zero": 4
+      }
+    },
+    {
+      "id": "RT19",
+      "name": "op=0 pack(s,t)=(s,t,s^t) parity invariant a^b^c == 0",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Verify clean random async op=0 updates preserve even 3-bit word parity everywhere.",
+      "detail": {
+        "bad_sites": 0
+      }
+    },
+    {
+      "id": "RT20",
+      "name": "Initial snapshot parse/encode byte-identity across all 104 blind cases",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Verify zero loss or padding/endianness bugs on all real blind-package initial frames.",
+      "detail": {
+        "cases_checked": 104,
+        "mismatches": 0
+      }
+    }
+  ]
+}

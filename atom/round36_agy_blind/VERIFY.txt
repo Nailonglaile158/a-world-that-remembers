@@ -1,0 +1,9 @@
+R36 · 归档校验说明（主仓附注）
+
+SHA256SUMS.txt 为 AGY 冻结原件。输入包只保存在相邻主实验目录，不在此重复存放。
+在本目录运行以下命令，校验时仅在管道中改写 ZIP 的查找路径，保留原摘要与所有条目。
+
+sed 's|  AGY-blind[.]zip$|  ../round36/AGY-blind.zip|' SHA256SUMS.txt | shasum -a 256 -c -
+diff -q ../round36/frames.sha256 blind_frames.sha256
+
+本说明在归档时添加，不属于 AGY 原清单。原报告的绝对路径指向当时的隔离环境。

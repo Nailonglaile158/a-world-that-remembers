@@ -1,0 +1,282 @@
+{
+  "seed": 20261236,
+  "total_tests": 20,
+  "passed": 20,
+  "failed": 0,
+  "counterexamples": 0,
+  "tests": [
+    {
+      "id": "RT01",
+      "name": "pack_word(A, B, w) exact bit patterns for w=3, 5, 6",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Verify low-to-high packing of (A,B,A+B,A,B,A+B)[:w].",
+      "detail": {
+        "p3": [
+          0,
+          6,
+          5,
+          3
+        ],
+        "p5": [
+          0,
+          22,
+          13,
+          27
+        ],
+        "p6": [
+          0,
+          54,
+          45,
+          27
+        ]
+      }
+    },
+    {
+      "id": "RT02",
+      "name": "extract_ST returns constant (A^m, B^m) on clean packed words",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Verify S=(a,b+c,d,e+f)[:m] and T=(b,a+c,e,d+f)[:m] for all w in {3,5,6}.",
+      "detail": {
+        "all_clean_constant": true
+      }
+    },
+    {
+      "id": "RT03",
+      "name": "extract_ST zero-extension of uninstalled high bits (w=3, 5)",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Verify missing high bits default to zero in S/T component XORs.",
+      "detail": {
+        "S5_T5": [
+          [
+            1,
+            0,
+            1
+          ],
+          [
+            1,
+            0,
+            1
+          ]
+        ],
+        "S3_T3": [
+          [
+            1,
+            0
+          ],
+          [
+            1,
+            0
+          ]
+        ]
+      }
+    },
+    {
+      "id": "RT04",
+      "name": "3m-vote strict majority threshold (ties->0 for m=2,4; odd for m=3)",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Confirm 3/6->0, 4/6->1, 4/9->0, 5/9->1, 6/12->0, 7/12->1.",
+      "detail": {
+        "checks": [
+          true,
+          true,
+          true
+        ],
+        "tie_ok": true
+      }
+    },
+    {
+      "id": "RT05",
+      "name": "w=6 operational 6-6 tie witness (A_i=0)",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Verify exact 6/12 vote count at center resolves strictly to 0.",
+      "detail": {
+        "A_i_out": 0,
+        "prev_ci": "0b0"
+      }
+    },
+    {
+      "id": "RT06",
+      "name": "w=5 single-bit error correction across all 5 bit positions",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Verify any 1-bit flip in curr/prev on w=5 clean star still recovers A_i=1, B_i=0.",
+      "detail": {
+        "all_5_bits_corrected": true
+      }
+    },
+    {
+      "id": "RT07",
+      "name": "wire=0 δ=1 matches wire=1 on non-zero gradient state (w=6)",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Verify wire=0 'A then g then B' reconstruction matches full prev slot exactly.",
+      "detail": {
+        "curr_full": 45,
+        "curr_zero": 45
+      }
+    },
+    {
+      "id": "RT08",
+      "name": "wire=0 δ=1 matches wire=1 on w=3 and w=5",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Verify leading-neighbor g_j reconstruction across remaining widths.",
+      "detail": {
+        "exact_match_w3_w5": true
+      }
+    },
+    {
+      "id": "RT09",
+      "name": "18-bit phase codebook 5/6/7-bit flip critical boundary",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Verify radius-5 correction, weight-6 invalid, and weight-7 silent mis-decode.",
+      "detail": {
+        "pairwise_d": [
+          12,
+          12,
+          12
+        ],
+        "dec_w5_w6_w7": [
+          0,
+          -1,
+          1
+        ]
+      }
+    },
+    {
+      "id": "RT10",
+      "name": "op=1 ignores invalid neighbor, keeps data & k unchanged",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Verify BLIND_SPEC op=1 contract: local self-canonicalization only.",
+      "detail": {
+        "repaired": true,
+        "k": 0,
+        "curr": 5,
+        "prev": 3
+      }
+    },
+    {
+      "id": "RT11",
+      "name": "op=1 leaves undecodable (⊥) phase word untouched",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Verify no write on invalid phase during op=1.",
+      "detail": {
+        "repaired": false,
+        "phase_after": "0x8f8"
+      }
+    },
+    {
+      "id": "RT12",
+      "name": "Invalid 18-bit phase stalls self & N(i), far site advances",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Verify localized fault containment without global stall.",
+      "detail": {
+        "self_ok": false,
+        "nb_ok": false,
+        "far_ok": true
+      }
+    },
+    {
+      "id": "RT13",
+      "name": "Gamma+ \\ Gamma neighbor blocks wire=0 only (wire=1 commits)",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Verify exact handshake degree difference (48 vs 34).",
+      "detail": {
+        "wire1_ok": true,
+        "wire0_ok": false
+      }
+    },
+    {
+      "id": "RT14",
+      "name": "Fault mask bit-field alignment across w=3,5,6 and wire=0,1",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Verify LSB-to-MSB packing of curr(w), prev(w if wire=1), phase(18).",
+      "detail": {
+        "all_widths_ok": true
+      }
+    },
+    {
+      "id": "RT15",
+      "name": "Atomic XOR merge, zero mask consumption, duplicate cancellation",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Verify <IHI fault parsing merges same-j records atomically.",
+      "detail": {
+        "merged": {
+          "3": {
+            "2": 10
+          }
+        },
+        "zero_count": 2
+      }
+    },
+    {
+      "id": "RT16",
+      "name": "Out-of-patch zero-fill equivalence on corner edge (wire=1 vs 0)",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Verify out-of-patch reads default to zero and non-leading.",
+      "detail": {
+        "curr_full": 0,
+        "curr_zero": 0
+      }
+    },
+    {
+      "id": "RT17",
+      "name": "3-byte LE phase snapshot exact byte layout (8B/9B per site)",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Verify headerless, unpadded little-endian encoding with top 6 bits zero.",
+      "detail": {
+        "full_hex": "f8f803040302012d15",
+        "zero_hex": "f8f803040302012d"
+      }
+    },
+    {
+      "id": "RT18",
+      "name": "Random async bounded skew |k[u]-k[v]| <= 1 (w=3,5,6, wire=0)",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Verify handshake progress bound holds for all three word widths.",
+      "detail": {
+        "max_skews": {
+          "3": 1,
+          "5": 1,
+          "6": 1
+        }
+      }
+    },
+    {
+      "id": "RT19",
+      "name": "Clean async pack invariant across w=3,5,6 (curr & prev)",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Verify every site stays inside the 4 valid pack(A,B) codewords.",
+      "detail": {
+        "bad_sites": 0
+      }
+    },
+    {
+      "id": "RT20",
+      "name": "Initial snapshot parse/encode byte-identity across all 198 blind cases",
+      "status": "PASS",
+      "counterexample": false,
+      "purpose": "Verify lossless parsing and encoding on every blind-package initial frame.",
+      "detail": {
+        "cases_checked": 198,
+        "mismatches": 0
+      }
+    }
+  ]
+}

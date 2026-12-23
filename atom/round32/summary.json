@@ -1,0 +1,21 @@
+{
+  "cases": 184,
+  "censored": 0,
+  "crosscheck": [
+    384,
+    16000
+  ],
+  "frames": 864,
+  "frames_sha": "5f69d0fe00a1551fcbff137c30b1b7105332289b5e674c0fdaf315a4b2cb462d",
+  "phase": {
+    "clean": 50952,
+    "cycle": 1680,
+    "invalid": 5376
+  },
+  "primary_windows": 11365962,
+  "protected_masks": 6093,
+  "requests": 2051168,
+  "samples": 40960,
+  "windows": 57485257,
+  "zip_sha": "7d618fc9413aa2eea4c24398c4667b139041c00515204dd8e0124cf9729f7a81"
+}
