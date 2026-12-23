@@ -1,0 +1,56 @@
+{
+  "archive": {
+    "cases": 71,
+    "crc_checked": true,
+    "design_sha256": "4d122f11c9ceff5036a1f641df251cd9c7bebf172de5c74806d7580c0dbe8a0c",
+    "fields": [
+      "id",
+      "suite",
+      "group",
+      "branch",
+      "control",
+      "t_max"
+    ],
+    "frames": 1265,
+    "input_schema_checked": true,
+    "members": [
+      "DESIGN.md",
+      "inputs.json",
+      "cases.csv"
+    ],
+    "spoiler_filter_checked": true,
+    "zip_sha256": "05e56f91ecac1970c4fe69e560bca599689237ec058653cebaab8c603d0ee5c4"
+  },
+  "cases_sha256": "7bd6ad0ffb3bdc3ec5ca85bc516d4835dd066bb60d68fc4e268168f10acaf173",
+  "checks": {
+    "T1.blind_port": 19,
+    "T1.blind_replay": 1265,
+    "T1.closed": 446,
+    "T1.frame_index": 1,
+    "T1.inverse": 1265,
+    "T1.paper": 446,
+    "T1.swap": 1265,
+    "T2.period2_excluded": 38,
+    "T2.port": 2,
+    "T2.scatter": 1,
+    "T2.travel": 42,
+    "T3.before": 19,
+    "T3.control": 4,
+    "T3.distance": 609,
+    "T3.edge": 609,
+    "T3.faces": 609,
+    "T3.port": 5,
+    "T3.travel": 116,
+    "T4.distance": 21,
+    "T4.edges": 21,
+    "T4.faces": 21,
+    "T5.coupling": 10,
+    "T5.coverage": 1,
+    "T5.distance": 170,
+    "T5.edge": 170,
+    "T5.faces": 170
+  },
+  "failures": [],
+  "frames_sha256": "91db120ec2cc011b0606df7aff8a4632b0d0ea6b3fd8c4530c6640ba25d7bf38",
+  "verdict": "R20_PASS"
+}
