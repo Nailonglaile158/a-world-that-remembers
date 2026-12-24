@@ -1,0 +1,232 @@
+\documentclass[11pt]{article}
+\usepackage[letterpaper,margin=0.93in]{geometry}
+\usepackage{amsmath,amssymb,booktabs,graphicx}
+\usepackage[colorlinks=true,linkcolor=blue,citecolor=blue,urlcolor=blue]{hyperref}
+\input{generated_tables.tex}
+\setlength{\emergencystretch}{2em}
+\setlength{\tabcolsep}{4pt}
+\renewcommand{\arraystretch}{1.08}
+\newcommand{\tab}[2]{\begin{table}[!htbp]\centering\small #1\par\caption{#2}\end{table}}
+\newcommand{\plotfig}[2]{\begin{figure}[!htbp]\centering\small
+\ifdefined\PlotsReady\includegraphics[width=.95\linewidth]{figures/#1.pdf}\else
+\fbox{Figure unavailable. See the numerical tables and build record.}\fi
+\caption{#2}\label{fig:#1}\end{figure}}
+\newcommand{\code}[1]{\texttt{#1}}
+\newcommand{\hold}{\mathrm{hold}}
+\title{\textbf{A World That Remembers}\\[4pt]
+\large Finite-horizon reliability of a single-write asynchronous NAND loop\\under continuous bit flips}
+\author{Nailonglaile158}
+\date{Research manuscript}
+\begin{document}
+\maketitle
+\begin{abstract}
+How long can a noisy array maintain the order and data of a recurring computation when each asynchronous service writes just one word? Classical results range from Toom's synchronous planar rule to G\'acs's hierarchical one-dimensional construction. We study a finite, explicitly wired task. Each site stores twelve noisy bits. The update uses no absolute address, global clock, internal size limit or auxiliary supply of clean state. A joint code and a local vote propagate a phase and two data bits around a folded NAND loop.
+
+Two preregistered comparisons used a frozen multi-write baseline and a majority receiver with bounded-distance decoding. Round 53 met \ScoreOld{} requirements and retained the baseline. Round 54 used fresh streams and increased replication only for the challenger at the two narrowest widths under high noise. It met \ScoreNew{}, qualifying the single-write system under the specified protocol. At width 18, \CoreNew{} core decoded endpoints reached 25 laps and \LongNew{} long-run endpoints reached 100. Exact-word readout failed early under severe slowing. Fixed schedules also produce absorption or out-of-order signals. Independent replays matched the selected records in both audits, extending the project-reported sequence to \NBoth{}/\NBoth{}. The result concerns a finite computation with a specified receiver. Infinite-volume stability and general fault-tolerant computation remain open for this rule.
+\end{abstract}
+
+\section{Introduction}
+A stored bit can remain legible while a computation has already lost its place. In a recurrent circuit, an early signal at a downstream section can be just as damaging as a wrong bit. We therefore score a sequence of alternating, data-bearing crossings. The observable records how much of that sequence is correct before its first error.
+
+Toom's stability theory supplies a canonical example of error removal in a synchronous planar system \cite{toom}. Berman and Simon examined fault tolerance in networks of computers \cite{berman}. Wang gave an asynchronous two-dimensional construction for reliable computation \cite{wang}. G\'acs used hierarchically organized simulations to obtain reliability in one dimension with a highly structured state space \cite{gacs}. These works address different noise assumptions, resources and guarantees. In particular, asynchrony itself has a substantial prior literature. Our question concerns the empirical trade between coding, spatial voting and write access in a small fixed word budget. The array has a distinguished gate type and open edges. It is a locally wired stochastic system rather than a translation-invariant automaton on an infinite lattice.
+
+We compare two frozen systems. A baseline service can repair parents while updating its child. The challenger assigns distance to the phase as well as the payload and can change only its own slot. A local dispute can then resolve without overwriting the evidence seen by other children. The receiver matters twice. It determines which noisy words count and when a premature crossing ends a run. We report the exact-word receiver alongside the registered decoded receiver and keep an unsuccessful first confirmation in the record.
+
+\section{Model and axioms}
+\subsection{Wiring, state and resources}
+A physical $B\times B$ grid carries fourteen slots per cell, $D=14B^2$ in all. Unfold layer $\ell$ and column $i$ as $x=\ell B+i$ modulo $14B$. The physical column is $u=i$ on even layers and $B-1-i$ on odd layers. Slot $xB+y$ lies in cell $uB+y$, $0\le y<B$. A missing pin at an open $y$ edge has the distinct symbol $\bot$. For a service at $(x,y)$ define
+\[
+ P_k=w_{x-1,y+k},\qquad U_k=w_{x-2,y+k}\quad(-3\le k\le3),
+ \qquad H_{\pm2}=w_{x,y\pm2}.
+\]
+Only the junction wired at $x=0$ transforms a decoded triple by
+$T(q,a,c)=(1-q,1-ac,a)$. Write $T_g=T$ there and $T_g=\mathrm{id}$ elsewhere. All slots start with phase zero and the same input $ac\in\{00,01,10,11\}$, before damage. The data map sends both 00 and 01 to 10 and then cycles through $10,11,01$. With phase it has a six-step recurrent orbit. The information sustained is progress along this short orbit. An observer cannot recover all four original inputs from a late state.
+
+The four constraints apply to the local kernel. (i) It receives a gate type and pin values, without absolute coordinates. (ii) It reads no global time or sweep number. (iii) Its fixed fan-in and branch logic contain no board-size ceiling. (iv) It receives no extra clean bits, external refresh data, free auxiliary repair process or observer feedback. Services and noise attempts remain chargeable even on locked slots. Timing, graph construction, locks and scoring belong to the experimental apparatus. The fourth constraint concerns accounting in a stochastic model. The scheduler still supplies work and the experiment measures no energy in joules.
+
+\subsection{Single-write rule C (2.0-B3)}
+In increasing binary order $qac$, the hexadecimal codebook is
+\[
+\mathcal L=(\mathtt{000},\mathtt{3D2},\mathtt{C33},\mathtt{FE1},
+             \mathtt{CDC},\mathtt{F0E},\mathtt{0EF},\mathtt{33D}).
+\]
+The minimum Hamming distance is six. Each radius-two ball contains $1+12+66=79$ words. The eight balls cover 632 words without overlap. The hole $E=\mathtt{AAA}$ and marker $M=\mathtt{ABA}$ lie outside and require exact equality. A bit flip can interconvert them. The implementation fixes \code{-DVERSION=3}. A service takes a single snapshot and returns one word by value. Denote the encoding of $T_g(j)$ by $G(j)$, and the old self by $\hold$. A mixed window contains at least two distinct exact codewords. Let $n$ count present parents and $t$ exclude $E,M$ from these. Off-ball words still count toward $t$. Among the $t$ pins let $h_j,s_j,c_j$ count distances at most $0,1,2$ from center $j$, respectively, and $h=\sum h_j$.
+
+Apply the first applicable return in this order.
+\begin{enumerate}
+\item If $n=7$ and for some $e\in\{-1,1\}$ all of $P_{2e},P_{3e},U_{2e},U_{3e}$ equal $E$, $H_{2e}\ne E$, and $P_{ke}\in\mathcal L$ for every $-3\le k\le1$, return $M$.
+\item Return $\hold$ if $P$ contains $M$ and $U$ is mixed, or if $U$ contains $M$ and $P$ is mixed.
+\item If $h=0$ and $t\le1$, return $M$.
+\item In codebook order, if some $h_j>0$ satisfies $h_j\ge t-1$ and either $h=h_j$ or $n=t$, return $G(j)$. Otherwise, if $h=t<n$, return $\hold$.
+\item If $h=n$, require $h_j>n/2$ with no adjacent dissenting pair in the original pin positions. Return $G(j)$ on success and $\hold$ otherwise.
+\item Require a unique maximizer of $2c_j+s_j+h_j$ with $c_j\ge2$ and, when $t<n$, $s_j\ge1$. Return $G(j)$ on success and $\hold$ otherwise.
+\end{enumerate}
+The final branch gives weights $4,3,2$ at distances $0,1,2$. Both sides enter symmetrically. With frozen pins the action is constant or the identity, hence idempotent. Only $P$ supplies a legal target. No call writes a parent or leaves private state. Exact, tightly clustered dissent can still block a majority. Conversely, a noisy near-majority can pass, and a wrong ball can be copied.
+
+\subsection{Multi-write reference R (1.0)}
+Number bits from zero at the least significant bit. R encodes
+$9q+194a+784c+3072(a\mathbin{\mathrm{xor}}c)$, with decimal erasure mask 36. Its decoder for service treats either mask bit as erased, accepts other exact centers and labels the rest invalid. The following specifies the normal seven-pin rule with edge clipping. If a parent has both erasure bits set, discard all erased parents. Hold on any invalid survivor or disagreement. With no survivor set the child's mask bits, otherwise write the common center after $T_g$. This branch makes no repairs.
+
+In the remaining case the phase proxy of word $w$ is bit 0 when bit 2 is clear and bit 3 otherwise. Take the majority of the first three present proxies in increasing offset order. Hold if two dissenters are within distance two. For the $m'$ agreeing pins, minimize the sum of Hamming distances on decimal mask 4050 to each of the four data centers, breaking ties by increasing $ac$. Require cost strictly below $5m'-8$. Flag an agreeing pin if its winning-center cost exceeds two and another center is cheaper there by more than two. Hold if two flags lie within distance two.
+
+Write the resulting center after $T_g$ to the child. A dissenter is repairable when each side has two more pin positions or that side of the window is clipped by the board. Only if the child's bit 0 differs from the output phase, repair up to the first two eligible dissenters. If none is selected, repair the first agreeing noncanonical pin in offsets $-1,0,1$ if present. Repairs write the selected pre-gate center. The child and all permitted repairs commit atomically, with locks suppressing writes. Thus equal service rates do not imply equal numbers of writes.
+
+\subsection{Receivers and controls}
+P2 watches the first columns of layers $(0,7)$ and P3 those of $(3,10)$. Each pair has independent monitors $s,m,d$. Each side starts with previous phase zero and looks for its complement after a committed event. For $m$ a strict majority of all $B$ slots must equal the same legal word in that phase. For $d$ the same test follows stateless decoding. C uses its full balls. R requires bits 2 and 5 clear, bits 0 and 3 equal, and a unique center within two errors on mask 4050, covering 296 words overall. Abstentions never shrink the denominator. For $s$, at shifts $k=0,3$ separately, require at least $\lceil3B/4\rceil$ votes satisfying $((w\gg k)\mathbin{\&}5)=q$ for the expected phase $q$. Majority bit $k+1$ supplies that component. A tie is an error. This historical projection has no privileged interpretation for C.
+
+After each action check touched sections in layer order $0,7,3,10$. Each emitted edge advances that side's phase. The required side order is $0,1,0,1,\ldots$ with both sides carrying the same successor data before side 1 updates the source. The first correct side 0 starts scoring. Later correct side 0 edges increment $K$. Stop that monitor at the first order, tie or data error, a gap of $1024D$ service attempts since start or the last correct edge, or the cap (25 or 100). Edges take precedence over timeout. The safety ceilings of $65536D$ and $262144D$ services would invalidate an unfinished run. A capped observation gives a lower bound on the uncapped lifetime. We analyze the restricted count $K$ directly.
+
+NegB (NB) retains the full junction but replaces every relay by an aligned single-parent copy, without parent repair. Copy the decoded center on $d$ acceptance and hold on failure. NegN (NN) uses $m$ acceptance instead. In either control C transmits $M$ from $E$ or $M$, and R sets the child's mask bits if the parent has either. C-only NB0 applies the NB rule at the junction too, transforming a successful center there. PNB is C's NB at high pressure. Clocks, noise, scoring and initialization stay fixed.
+
+\section{Deterministic verification and adversarial boundaries}
+Gate 1 used each round's production build. G0 checked wiring, address relabeling, locks, reflection, idempotence and agreement between reference and fast paths. G1 classified all $2^{12}$ inputs for both receivers and exercised controls, error ties and atomic bursts. In two-center exact windows the adjacency rule admits $10/35$ placements at $4{:}3$ and $15/21$ at $5{:}2$. Flipping the least significant bit of every pin routes the same placements to the soft branch, where all pass. Thus increasing local corruption can remove an exact-window veto.
+
+G2 covered \GateA{} mirrored delay cases, controlled erasures and stuck words, composite damage and \GateC{} periodic layouts. In width order $6,10,14,18$ the tested erasure distances were \Erase. The single-lock checks passed and two locks suffice for failure. These are schedule-specific checks. G3 exercised \Services{} active services over \SkewCases{} schedules with no required error. G4 tested \PairCount{} local two-slot configurations over \Shapes{} pin geometries. Subsequent scans closed \Loops{} release tests on advancing six-sweep cycles. R32 matched \RegOld{} historical endpoints and \RegNew{} six-monitor endpoints with zero reported discrepancies. The same fixtures were rerun in both rounds. Repetition here checks builds, without adding independent evidence about random environments.
+
+\tab{\Boundary}{Five reproducible failures from the all-zero state. The last column for ordering errors gives the number supporting \texttt{0EF} out of the full width. Slots are zero-based. The complete action lists, including the reduced second row, are in the gate receipts.}
+At width six, lock slots 0 and 1 to \code{000} and service slots \Locked{} in order. No active update remains. None of the \Shorter{} proper subsequences or single-lock deletions reproduced absorption. This establishes deletion minimality for the witness, without proving global shortest length. For the other rows lock all layers of the indicated western cells as holes and defer the listed $y$ positions at $x=0$ on the first scan. Use the recorded service subsequence for the reduced case. P2 side 1 fires before its expected turn, for both $m$ and $d$. Any such finite prefix can be followed by a fair infinite schedule. Fairness alone cannot guarantee order.
+
+\section{Preregistered protocol and non-asymptotic inference}
+\subsection{Noise, intervention and sampling}
+Time is in mean attempted services per slot. In S independent Poisson flips have rate $p=0.11$ per bit and total service rate $D$. Thus 110k denotes a rate in parts per million per time unit. X preserves expected flip volume using single flips at $0.66D$ and bursts at $0.165D$. A burst flips four distinct bits sampled uniformly within one uniformly chosen 168-bit physical cell and commits once. E fixes three distinct random cells as holes. IE additionally fixes a disjoint cell to a uniformly drawn R-invalid word shared by both arms across its layers, without conditioning on C's decoder. Both conditions draw the same damage variables. W slows the west column, H the union of that column and both transverse boundaries. Service weights there are $1/s$ for $s=2,3,5$ and one elsewhere, normalized to mean one. Flip rates remain uniform. High pressure P and PNB use $p=0.4$ (400k). LS, LE, LW3 and LH3 repeat their short counterparts with the longer cap on fresh streams.
+
+An environment drives four input boards, the relevant arms and all six monitors. Let $j=0,\ldots,8$ index S, X, E/IE, W2/H2, W3/H3, W5/H5, P/PNB, long tasks and standard controls, in order. With round $R_0$ and stage $t=1,2$, its key is
+\[
+ (10R_0+4)10^{10}+10^9t+10^7j+10^4 B+10r,\qquad r=0,\ldots,n-1 .
+\]
+Offsets 0 through 5 drive separate SplitMix64 streams for single flips, service, event type, time, bursts and damage. The prefixes are 5341/5342 and 5441/5442. The simulator uses the high 53 bits for uniforms, exponential waiting times and rate-proportional event types. Service sampling uses an alias table where needed. Matched tasks share draws up to their common stopping prefix. Inference assumes independent environment keys. Distinct pseudorandom keys alone cannot prove this assumption.
+
+The first gate is deterministic. The second uses four environments per cell (\PoolN{} jobs per round) for screening, with identical negative vetoes at both stages. At width 18 the core decoded means must reach 12 and S/X differences must reach $-6$. Pressure must improve from width 6 to 18, reach six and beat PNB there. Each long task needs one fully successful environment. Integrity and budget checks precede release. Gate 3 uses only the new Stage 2 sample, with no in-run scientific stopping. The independent replay is a further requirement. A job covers one task, arm, width and environment. Table~\ref{tab:matrix} specifies replication.
+
+\begin{table}[!htbp]\centering\small
+\begin{tabular}{@{}llrr@{}}
+\toprule Task & Arms & Width & Stage 2 environments per arm and width\\\midrule
+S & R,C & all & 32,32,32,80\\
+X & R,C & all & 8,8,8,80\\
+E, IE, W3, H3 & R,C & 18 & 40\\
+W2, H2 & R,C & 18 & 80\\
+W5, H5 & R,C & 18 & 12\\
+P & C & all & 96 each (R54: 256,256,96,96)\\
+P / PNB & R / C & all & 16,16,16,96\\
+LS, LE, LW3, LH3 & C & 18 & 16\\
+NB & C & all & 96\\
+NB (R), NN (both) & as shown & all & 64\\
+NB0 & C & all & 16\\\bottomrule
+\end{tabular}
+\caption{Registered design, with widths in ascending order. A listed sample size applies to each task separately. Only C.P at widths 6 and 10 changed replication.}\label{tab:matrix}
+\end{table}
+
+\subsection{Decision rule}
+Average $K$ over the four inputs within an environment, then over environments, to obtain $\mu$. Define $Q$ analogously for reaching the cap. Write $\delta$ for C minus R with matched keys. Each P2d and P3d requirement is separate. For width contrasts pair independent widths by the prespecified index $r$, with no outcome sorting. At 400k the first contrast uses every narrow pair. The next uses only indices $0,\ldots,95$ of width 10 and all of width 14. The last and the width-18 PNB comparison each use 96 pairs.
+
+For a family with $m_f$ requirements set $\alpha_f=0.05/m_f$. F1--F3 use bounded observations $X_r$ (means or paired differences), with lower support $\ell=0$ or $-25$ respectively. For $H_0:\mathbb E X_r\le\theta$ and $\theta>\ell$, use the fixed betting mixture \cite{bet}
+\[
+ V(\theta)=\sum_{j=1}^3 w_j\prod_{r=1}^n
+ \left(1+\lambda_j\frac{X_r-\theta}{\theta-\ell}\right),\qquad
+ w=(.2,.3,.5),\quad\lambda=(.5,.9,1).
+\]
+Each factor is nonnegative and has expectation at most one under the null. Independence within a contrast gives $\mathbb E V\le1$. Markov's inequality controls rejection at $V>1/\alpha_f$. Each factor decreases weakly in $\theta$, so inversion gives a lower limit $L$ as the supremum of rejected thresholds together with $\ell$. This protects against an empirical bootstrap assigning zero spread to a capped sample. The test uses exact rationals, including for constant samples.
+
+F4 and F5 use binomial tails inverted for one-sided Clopper--Pearson bounds \cite{cp}. For $x$ successes among $n$, the lower endpoint solves $\Pr_L(X\ge x)=\alpha_f$ and the upper solves $\Pr_U(X\le x)=\alpha_f$, with the usual zero and one boundary conventions. For NB let $Z$ be the maximum $K$ over four inputs and four main monitors (both $m$ and $d$ pairs). Compare the counts $x,y$ of $Z>0$ at width six and each larger width by Fisher's one-sided conditional tail \cite{fisher},
+\[
+ p_F=\sum_{i=x}^{\min(n,x+y)}
+ \frac{\binom ni\binom n{x+y-i}}{\binom{2n}{x+y}},\quad n=96.
+\]
+The equal-probability null is least favorable. Reject for $p_F<\alpha_f$. A conditional odds-ratio lower limit follows by reweighting the entire support by $\omega^i$, normalizing, and inverting the tail.
+
+\begin{description}
+\item[F1a (4)] S and X require $L(\delta\mu)>-2$, $\delta\mu\ge-1$ and $\delta Q\ge-.05$.
+\item[F1b (4)] E and IE require $L(\delta\mu)>0$ and $\delta\mu\ge2$.
+\item[F2 (16)] Each twofold and threefold slow task requires $L(\mu_C)>12$. Twofold tasks also require $L(\delta\mu)>-2$ and $\delta\mu\ge-1$. Threefold tasks require $L(\delta\mu)>0$.
+\item[F3 (8)] Each adjacent width gain and the final C.P minus C.PNB contrast requires $L>0$. At width 18 also require $\mu_C\ge12$ and $\delta\mu\ge-1$.
+\item[F4 (4)] For each long task, $L>.50$ for the probability that all eight decoded endpoints complete 100 laps in the same environment.
+\item[F5 (11)] For each width, S requires $L>.50$ for all eight decoded endpoints to complete 25 laps and C.NB requires $U<.06$ for $Z=25$. All three Fisher tests must pass.
+\end{description}
+
+At the fixed design, F1a and the twofold paired tests are non-inferiority comparisons. Positive point estimates alone cannot change their registered interpretation. Both rounds additionally require $\delta\mu\ge0$ on each fivefold decoded monitor. All controls forbid any main monitor reaching 25. NN in both arms, R.NB at all widths and C.NB at 18 require zero positive main endpoints. The old Round 52 rule vetoed any positive NB or NN endpoint. Its verdict is retained separately.
+
+The global decision is an intersection--union test. If any necessary null is true, advancement requires falsely rejecting it. Bonferroni control within each listed family therefore suffices for the registered per-round level. This gives neither a simultaneous 95\% band over all items nor a 5\% guarantee for a program allowed repeated fresh attempts.
+
+\subsection{Replication decision, blinding and audits}
+Round 53 failed one requirement. Its pressure observations informed the next design only. The designers preserved paired monitor vectors within environments and examined both the product of the two width-specific empirical distributions and the historical paired differences. These plug-in models omit unseen failures. A sensitivity model concentrated each observed mean gain on $\{0,25\}$, assigning the upper value probability $\widehat{\Delta}/25$. Eight high observations suffice for $V(0)>160$ and seven do not. For P3d the resulting exact binomial power rose from \PowerOld{} at 96 to \PowerNew{} at 256, with joint power at least \PowerPair{} by the union bound at 256. Negative differences remain possible in real data. The calculation motivates replication and supplies no distribution-free power guarantee. The pressure rate, rejection rules, kernels and other sample sizes stayed fixed.
+
+Both rounds used separate processes on one host with per-stage salts, mappings and commitments. This arrangement was authorized by a pre-run amendment in Round 53 and written directly into Round 54. Raw records, structural recomputation and anonymized bidirectional tables were sealed before a single key opening per stage. The account could access both sides and outcome distributions could reveal identities. Independent third-party custody was absent.
+
+Round 53 corrected a P2 witness extraction that had picked a P3 edge, and a stream check for LE before formal runs. A Stage 1 parser variable collision and a missing replay decoder were fixed while blinded. An auxiliary R.NB sample-size check was corrected before sealing. After Stage 2 opening, a reused binomial-cache object had left only \UniqueOld{} distinct labels for \NLabs{} rows. Investigators recovered the \Aliases{} constant rows by sealed input order and reran without caching. Numerical decisions agreed. Round 54 forbade such cache reuse and had \UniqueNew{} distinct identifiers. A duplicate sample-size argument stopped its first post-opening assembly before a verdict. An adapter checked all sizes and removed the duplicate field. Neither correction occasioned another opening, an additional sample or a changed test.
+
+For AGY audits \#38 and \#39 the handoff contained only a specification, format, case list, structural verifier and checksum manifest. It excluded host code and expected outputs. A separate implementation returned trajectories as digests, every observed edge and raw terminal boards. The frozen index used 40 task-width cells, cell number modulo common replication and modulo four for environment and input, expanding paired arms. Each audit covered \BlindN{} cases and \BlindPorts{} monitors. The two audit workspaces were kept outside the host project tree. The protocol separates files and excludes answer access through the verifier. It cannot establish operator independence from directory layout alone. Our reconciliation matched the ordered edge records, counts, terminal bytes and trajectory digests exactly. Full event streams were compared by digest. This is selected implementation replication, with no additional statistical sample.
+
+\clearpage
+\setlength{\textfloatsep}{10pt plus 2pt minus 2pt}
+\setlength{\floatsep}{9pt plus 2pt minus 2pt}
+\setlength{\intextsep}{9pt plus 2pt minus 2pt}
+\setlength{\abovecaptionskip}{5pt}
+\section{Results}
+\subsection{Two separate decisions}
+\tab{\Topline}{Necessary items passed and C's decoded core endpoints reaching the cap. A round succeeds only at the intersection of all requirements.}
+\tab{\footnotesize\Runs}{Stage 2 work and external replay. Events count the shared job stream to its last stop, once per job. Minutes are the conservative whole-round local settlement including reserves, excluding external audit time. The audit column identifies a subset replayed separately.}
+Round 53 retained 1.0. The only failed comparison was the P3d gain from width 6 to 10 at 400k. Its observed gain was \GapOld{} laps, yet $V(0)=\ValueOld$ fell below 160 and $L=\BoundOld$. No Round 53 observations enter Round 54 inference. In Round 54 the corresponding mean gain was \GapNew{}, with $V(0)\simeq\ValueNew$ and $L=\BoundNew$. A similar point estimate became more precisely resolved. The two first-contrast limits in monitor order were \BothPorts. Round 54 qualified 2.0-B3 under the registered criteria. The appendix lists every test.
+
+\subsection{Core conditions and slow regions}
+\tab{\Core}{Width-18 decoded means in P2 / P3 order, capped at 25. Each mean spans all four inputs in each of $n$ environments. The last two rows carry a sample non-regression requirement only.}
+At 110k (Fig.~\ref{fig:core}) the largest separation appears with permanent holes. Almost all baseline runs there stopped before completing a lap. Both candidate monitors reached the cap throughout E and IE. A single H2 environment ($r=\Henv$) accounts for every Round 54 core shortfall. P3d stopped on order at $K=\Hlap$ for all inputs. Counting these as independent breakdowns would exaggerate the number of observed failing environments. The fivefold decoded cap counts were \SlowOld{} in Round 53 and \SlowNew{} in Round 54. W5 and H5 passed their safeguards in both rounds. There is no registered fivefold superiority claim.
+\plotfig{core}{Round 54 decoded means at width 18. Dashed dividers separate the fivefold safeguards. The ceiling conceals any additional lifetime.}
+
+\subsection{Finite width at 400k}
+\tab{\Pressure}{Candidate decoded means. The shorter width-10 row belongs exclusively to the second adjacent comparison. The full sample belongs to the first.}
+\plotfig{pressure}{High-pressure scaling of C. Each segment uses its registered endpoints. At width 10 the open diamond and square nearly coincide. The prefix is nested within the full sample. Lines only connect prespecified contrasts.}
+Both rounds (Fig.~\ref{fig:pressure}) show a small absolute increase at narrow widths and a much larger one toward width 14. Round 54 supports all three positive adjacent differences at both decoded pairs, as well as the separation from width-18 PNB. At width 18 both R.P decoded means and both C.PNB decoded means were zero in each round. These are four finite widths at one rate. Widening also lengthens the circuit, increases its number of sites and changes the crossing threshold. Fitting a critical exponent to these points would conflate those changes.
+
+\subsection{Short transients and persistent controls}
+\tab{\Control}{Stage 2 C controls. NB environment counts use $Z>0$. Port counts are positive endpoints across all inputs and both $m,d$ pairs. Maxima refer to NB. The S column instead requires every decoded endpoint to finish.}
+\tab{\Legacy}{Old and current decisions side by side. The original endpoint veto covers NB and NN. The expanded diagnostic includes NB0 and PNB. The current column counts violations of the layered hard rules only.}
+\plotfig{controls}{The denominators differ by task. S requires sustained success at every decoded endpoint. NB needs only one positive main endpoint for an environment to count. The tests compare width six with each larger width.}
+In Round 54 (Fig.~\ref{fig:controls}) the NB positive-environment counts were \NBnew{} out of 96 at each width. All registered Fisher contrasts passed. The design makes no pairwise claim between widths 14 and 18. Neither arm had an NN hit, R had no NB hit, and PNB produced none. Zero observed full NB runs gives a one-sided upper bound of \CapBound{} per width for the environment event. A nonzero probability remains compatible with this result.
+
+Short NB runs are physically plausible. A relay decodes one parent and can refresh a correct center until an erroneous center is copied or a hold prolongs exposure. Nearby histories can share correct initial data and the intact junction can regenerate consensus. At small width only a few coincident successes can cross the threshold. NB0 also exhibits short runs, so junction voting is insufficient as a sole explanation. As width increases, a strict majority can suppress such transients when individual success is sufficiently rare and dependence weak. These conditions are heuristic here. The measured contrast, rather than an independent-site approximation, supports the attenuation claim.
+
+\subsection{Long runs and receiver dependence}
+\tab{\Separation}{Exact and decoded means for C in P2 / P3 order. P denotes 400k at width 18. Long tasks have a different cap. All monitors observe the same physical run until their own stops.}
+\plotfig{long}{Round 54. (a) Reciprocal mean service cost per lap in consecutive quarters, combining both decoded pairs and all inputs. A service sweep here means $D$ attempts, with no synchronous pass. The ordinate is expanded. (b) The two monitor means averaged for display. Inference always treats the monitors separately.}
+\tab{\Costs}{Round 54 decoded laps per thousand service sweeps, by interval. The cost of reaching the first counted lap includes start-up.}
+The long tasks yielded \LongOld{} capped decoded endpoints in Round 53 and \LongNew{} in Round 54. The Round 53 exception was an LS order stop at $K=\Llap$ on P2d. The exact LS monitor completed that run. A more permissive receiver can also admit an earlier wrong crossing. The quarter rates in Fig.~\ref{fig:long} show no sustained decline over the observed window. All Round 54 long lifetimes are right-censored. No post-cap survival probability follows from these data.
+
+\subsection{Local accounting}
+\tab{\footnotesize\Flux}{Marker balance over all Stage 2 C boards, including controls and long runs, to their individual stops. Rule births combine edge and empty-source cases. Control births come from single-parent transmission. Noise combines singles and atomic bursts. Clear denotes service removal.}
+\tab{\Windows}{Opposite-phase two-center windows among instrumented services. Codes 43 and 52 mean $4{:}3$ and $5{:}2$. Ball counts include their exact (hard) subsets. Larger and smaller denote selected vote sides before gate transformation.}
+For every recorded board the final minus initial marker count equalled births minus exits. The same identity held over common observation prefixes. This is a balance of flows. The marker population varies. Exact split windows often held. Including noisy ball members changed the distribution of outcomes, with a substantial minority-side contribution at $4{:}3$. In a $5{:}2$ soft vote the five supporters carry at least ten points and two opponents at most eight. At $4{:}3$ those bounds overlap. A winning side need not be the newer wave. Frequencies are exposure-weighted diagnostics, without a causal ablation.
+
+\clearpage
+\section{Discussion, limitations and reproducibility}
+\paragraph{What the comparison establishes.}
+A single-site update can maintain an ordered recurrent computation on these finite boards under the registered disturbances when it is assessed through the specified decoded receiver. This is a system-level result against a historical comparator with parent repair. The new design changes coding, pin use, transition logic and reception together. A factorial experiment with matched receivers and ablations would be needed to identify the marginal contribution of each change. The exact-word deficit under pressure shows why receiver choice belongs in the claim itself.
+
+\paragraph{A local calculation and its limits.}
+Suppose a slot were always reset to the right center by an independent rate-$w$ service. At age $t$ each bit is wrong with probability $z(t)=(1-e^{-2pt})/2$. Under stationary Poisson ages the intended ball has probability
+\[
+ \int_0^\infty we^{-wt}\sum_{j=0}^{r}\binom{12}{j}z(t)^j(1-z(t))^{12-j}\,dt .
+\]
+For $r=0$ this counts exact words and for $r=2$ it includes correctable damage. Shared ages already correlate bit errors after marginalization. Real services can hold, reset to a different center or propagate outdated data. Neighbors also share ancestry. The integral therefore illustrates a decoding advantage without predicting lap survival. A wrong receiver decision can be fatal even if almost every site is locally decodable.
+
+\paragraph{Scope.}
+The loop has short periodic dynamics, known initial states and a prewired gate. Reliability on a diverse set of programs, logical memory capacity and recovery of arbitrary messages remain untested. Local reflection and idempotence do not prevent the exhibited schedule failures. The fivefold evidence is descriptive beyond its safeguard. The old negative veto fails. Neither the apparent width trend nor the observed hundred laps proves a thermodynamic transition, indefinite survival or a threshold theorem. Future work should vary path length independently of cross-section, test higher-dimensional graphs with fixed local degree, and bound correlations and phase slips as width grows. A proof would need to control both false crossings and prolonged silence.
+
+\paragraph{Reproducibility and availability.}
+The project tree contains the numbered contracts and plans, frozen kernel dependencies, run ledgers and build records, and the selected host cases. The paper's \code{scripts/verify\_and\_plot.py} reads these records and the separate AGY return packages. It verifies manifests, reconstructs clusters and exact decisions from exported endpoints, checks conservative limit grids, and generates the figures, tables and a JSON provenance ledger. It does not resimulate every event. The project reports \NBoth{}/\NBoth{}{} consecutive zero-discrepancy blind audits in its methodology Skill, \code{preregistered-blind-research}. This manuscript rechecks the two returns pertinent to these rounds. The Skill documents workflow and is separate from the scientific evidence.
+
+The companion \code{formal/lean4/GodAtomB3.lean} formalizes local value semantics, including disjoint decoding balls, locality, reflection, frozen-view idempotence and exclusion of newly written holes. A held old hole can remain. The scope excludes compiled-code equivalence and stochastic reliability. The project identifies \href{https://github.com/Nailonglaile158/a-world-that-remembers}{A World That Remembers} as its repository and assigns CC BY 4.0 to original writing. Software and third-party materials require their own terms. Reproduction from the supplied research tree requires the separate audit packages and the recorded dependencies. A complete, versioned public archive with explicit code reuse terms has yet to be verified.
+
+\bibliographystyle{plain}
+\bibliography{refs}
+\clearpage
+\appendix
+\section{All registered Stage 2 decisions}
+\label{app:tests}
+\newcommand{\testnote}{The estimate is the four-input mean or paired difference for F1--F3, an environment count for binary items, and two counts for Fisher. The statistic is $V$ for F1--F3 and the exact one-sided tail otherwise. Limits are lower, except for F5.cap (upper). Fisher limits are odds ratios. Values are rounded for display only.}
+\subsection*{Round 53 \hfill \ScoreOld}
+\testnote
+\begin{center}\renewcommand{\arraystretch}{.94}\footnotesize\OldTests\end{center}
+\subsection*{Round 54 \hfill \ScoreNew}
+\testnote
+\begin{center}\renewcommand{\arraystretch}{.94}\footnotesize\NewTests\end{center}
+\end{document}

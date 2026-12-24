@@ -39,3 +39,11 @@ build/
 
 # Local post-push receipt refers to the final commit.
 /atom/HANDOVER_V2_RELEASE.md
+
+# Local private-name paper copy (never push to GitHub)
+/atom/paper/main_private_*.pdf
+
+# Keep historical Round 1-50 blind packages tracked for Stage 1-8 verification
+!/atom/round[1-9]/AGY-blind.zip
+!/atom/round[1-4][0-9]/AGY-blind.zip
+!/atom/round50/AGY-blind.zip

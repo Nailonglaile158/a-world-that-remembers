@@ -1,0 +1,276 @@
+\def\PlotsReady{1}
+% Generated from sealed run data. Edit scripts/verify_and_plot.py, not this file.
+\newcommand{\SlowOld}{189/192}
+\newcommand{\SlowNew}{192/192}
+\newcommand{\ScoreOld}{46/47}
+\newcommand{\ScoreNew}{47/47}
+\newcommand{\CoreOld}{3840/3840}
+\newcommand{\CoreNew}{3836/3840}
+\newcommand{\LongOld}{511/512}
+\newcommand{\LongNew}{512/512}
+\newcommand{\NBnew}{60/33/1/0}
+\newcommand{\NBoth}{39}
+\newcommand{\Services}{285,599,793}
+\newcommand{\SkewCases}{8,258}
+\newcommand{\Loops}{8,856}
+\newcommand{\PairCount}{238,323,600}
+\newcommand{\Shapes}{402}
+\newcommand{\Shorter}{63}
+\newcommand{\GateA}{256}
+\newcommand{\GateC}{12}
+\newcommand{\Erase}{3/5/7/9}
+\newcommand{\Locked}{2, 3, 4, 5, 10, 11}
+\newcommand{\RegOld}{512}
+\newcommand{\RegNew}{768}
+\newcommand{\GapOld}{1.3333}
+\newcommand{\ValueOld}{91.62}
+\newcommand{\BoundOld}{-0.1502}
+\newcommand{\GapNew}{1.3135}
+\newcommand{\ValueNew}{218,055}
+\newcommand{\BoundNew}{0.7314}
+\newcommand{\Henv}{47}
+\newcommand{\Hlap}{5}
+\newcommand{\Llap}{75}
+\newcommand{\NLabs}{90}
+\newcommand{\Aliases}{10}
+\newcommand{\UniqueOld}{80}
+\newcommand{\UniqueNew}{90}
+\newcommand{\BlindN}{68}
+\newcommand{\BlindPorts}{408}
+\newcommand{\PoolN}{272}
+\newcommand{\CapBound}{0.054634469}
+\newcommand{\PowerOld}{0.140}
+\newcommand{\PowerNew}{0.965}
+\newcommand{\PowerPair}{0.963}
+\newcommand{\BothPorts}{0.8666, 0.7314}
+\newcommand{\Boundary}{\begin{tabular}{@{}rllrrl@{}}
+\toprule
+$B$ & Fixed damage & Delay & Steps & Last slot & Outcome \\
+\midrule
+6 & slots 0, 1 & -- & 6 & 11 & absorbed \\
+14 & $y=0,1,2,3,4,6$ & 12 & 809 & 1,379 & P2, 8/14 \\
+14 & $y=0,1,2,3,4,6$ & 13 & 1,337 & 1,379 & P2, 8/14 \\
+18 & $y=0,1,2,3,4,5,6,7$ & 17 & 2,221 & 2,277 & P2, 10/18 \\
+18 & $y=0,1,2,3,4,5,6$ & 15,17 & 2,227 & 2,277 & P2, 10/18 \\
+\bottomrule
+\end{tabular}}
+\newcommand{\Runs}{\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+Round & Jobs & Boards & Ports & Events & Min. & Audit & Audit events \\
+\midrule
+53 & 3,200 & 12,800 & 76,800 & 90,396,151,378 & 60.05 & \#38 & 1,846,521,121 \\
+54 & 3,520 & 14,080 & 84,480 & 91,619,218,516 & 61.98 & \#39 & 1,880,494,139 \\
+\bottomrule
+\end{tabular}}
+\newcommand{\Topline}{\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+Round & F1a & F1b & F2 & F3 & F4 & F5 & All & Core full \\
+\midrule
+53 & 4/4 & 4/4 & 16/16 & 7/8 & 4/4 & 11/11 & 46/47 & 3840/3840 \\
+54 & 4/4 & 4/4 & 16/16 & 8/8 & 4/4 & 11/11 & 47/47 & 3836/3840 \\
+\bottomrule
+\end{tabular}}
+\newcommand{\Core}{\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+Task & $n$ & R53 R.d & R53 C.d & R54 R.d & R54 C.d \\
+\midrule
+S & 80 & 21.103 / 21.328 & 25.000 / 25.000 & 19.981 / 20.391 & 25.000 / 25.000 \\
+X & 80 & 19.241 / 19.441 & 25.000 / 25.000 & 18.962 / 19.762 & 25.000 / 25.000 \\
+E & 40 & 0.025 / 0.044 & 25.000 / 25.000 & 0.119 / 0.113 & 25.000 / 25.000 \\
+IE & 40 & 0.031 / 0.006 & 25.000 / 25.000 & 0.087 / 0.119 & 25.000 / 25.000 \\
+W2 & 80 & 11.206 / 12.266 & 25.000 / 25.000 & 10.706 / 11.247 & 25.000 / 25.000 \\
+H2 & 80 & 15.356 / 15.091 & 25.000 / 25.000 & 15.081 / 14.172 & 25.000 / 24.750 \\
+W3 & 40 & 0.675 / 0.506 & 25.000 / 25.000 & 0.863 / 0.662 & 25.000 / 25.000 \\
+H3 & 40 & 1.844 / 1.681 & 25.000 / 25.000 & 1.544 / 1.194 & 25.000 / 25.000 \\
+W5 & 12 & 0.000 / 0.000 & 24.292 / 24.854 & 0.000 / 0.000 & 25.000 / 25.000 \\
+H5 & 12 & 0.000 / 0.000 & 25.000 / 25.000 & 0.000 / 0.000 & 25.000 / 25.000 \\
+\bottomrule
+\end{tabular}}
+\newcommand{\Separation}{\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Task & R53 C.m & R53 C.d & R54 C.m & R54 C.d \\
+\midrule
+W3 & 0.575 / 1.931 & 25.000 / 25.000 & 1.137 / 1.325 & 25.000 / 25.000 \\
+H3 & 2.069 / 2.900 & 25.000 / 25.000 & 3.094 / 3.681 & 25.000 / 25.000 \\
+W5 & 0.000 / 0.083 & 24.292 / 24.854 & 0.000 / 0.083 & 25.000 / 25.000 \\
+H5 & 0.000 / 0.083 & 25.000 / 25.000 & 0.000 / 0.083 & 25.000 / 25.000 \\
+P & 0.062 / 0.039 & 22.380 / 22.708 & 0.091 / 0.055 & 22.240 / 21.888 \\
+LS & 100.000 / 100.000 & 99.609 / 100.000 & 100.000 / 100.000 & 100.000 / 100.000 \\
+LE & 100.000 / 100.000 & 100.000 / 100.000 & 100.000 / 100.000 & 100.000 / 100.000 \\
+LW3 & 0.750 / 1.250 & 100.000 / 100.000 & 0.438 / 1.500 & 100.000 / 100.000 \\
+LH3 & 3.594 / 2.391 & 100.000 / 100.000 & 2.422 / 1.797 & 100.000 / 100.000 \\
+\bottomrule
+\end{tabular}}
+\newcommand{\Pressure}{\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Width & $n_{53}$ & R53 P2d & R53 P3d & $n_{54}$ & R54 P2d & R54 P3d \\
+\midrule
+6 & 96 & 0.044271 & 0.018229 & 256 & 0.032227 & 0.014648 \\
+10 & 96 & 1.770833 & 1.351562 & 256 & 1.481445 & 1.328125 \\
+10 prefix & -- & -- & -- & 96 & 1.502604 & 1.247396 \\
+14 & 96 & 13.968750 & 13.596354 & 96 & 12.757812 & 11.888021 \\
+18 & 96 & 22.380208 & 22.708333 & 96 & 22.239583 & 21.888021 \\
+\bottomrule
+\end{tabular}}
+\newcommand{\Control}{\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Round & $B$ & NB env. & NB ports & Max $K$ & NB0 ports & S full env. \\
+\midrule
+53 & 6 & 72/96 & 374/1536 & 3 & 24/256 & 32/32 \\
+53 & 10 & 22/96 & 31/1536 & 1 & 5/256 & 31/32 \\
+53 & 14 & 0/96 & 0/1536 & 0 & 1/256 & 32/32 \\
+53 & 18 & 0/96 & 0/1536 & 0 & 0/256 & 80/80 \\
+54 & 6 & 60/96 & 265/1536 & 2 & 30/256 & 30/32 \\
+54 & 10 & 33/96 & 69/1536 & 1 & 4/256 & 32/32 \\
+54 & 14 & 1/96 & 2/1536 & 1 & 0/256 & 32/32 \\
+54 & 18 & 0/96 & 0/1536 & 0 & 0/256 & 80/80 \\
+\bottomrule
+\end{tabular}}
+\newcommand{\Legacy}{\begin{tabular}{@{}llrrrr@{}}
+\toprule
+Round & Stage & NB/NN hits & Expanded hits & Old veto & Current violations \\
+\midrule
+53 & 1 & 20 & 26 & Fail & 0 \\
+53 & 2 & 405 & 435 & Fail & 0 \\
+54 & 1 & 24 & 32 & Fail & 0 \\
+54 & 2 & 336 & 370 & Fail & 0 \\
+\bottomrule
+\end{tabular}}
+\newcommand{\Windows}{\begin{tabular}{@{}llrrrr@{}}
+\toprule
+Round & Split & Windows & Larger & Smaller & Hold \\
+\midrule
+53 & 43 ball & 42,300,831 & 35,216,128 & 3,463,576 & 3,621,127 \\
+53 & 43 hard & 293,810 & 44,809 & 0 & 249,001 \\
+53 & 52 ball & 51,277,829 & 51,110,873 & 0 & 166,956 \\
+53 & 52 hard & 351,169 & 186,089 & 0 & 165,080 \\
+54 & 43 ball & 42,294,518 & 35,205,103 & 3,461,721 & 3,627,694 \\
+54 & 43 hard & 297,723 & 44,823 & 0 & 252,900 \\
+54 & 52 ball & 51,293,632 & 51,124,192 & 0 & 169,440 \\
+54 & 52 hard & 354,026 & 186,605 & 0 & 167,421 \\
+\bottomrule
+\end{tabular}}
+\newcommand{\Flux}{\begin{tabular}{@{}lrrrrrrr@{}}
+\toprule
+Round & Start & Rule $+$ & Ctrl $+$ & Noise $+$ & Clear & Noise $-$ & End \\
+\midrule
+53 & 0 & 8 & 3,337,174 & 8,289,781 & 1,249,782 & 10,373,576 & 3,605 \\
+54 & 0 & 0 & 3,350,558 & 9,071,413 & 1,307,688 & 11,110,444 & 3,839 \\
+\bottomrule
+\end{tabular}}
+\newcommand{\Costs}{\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Task & 1--25 & 26--50 & 51--75 & 76--100 \\
+\midrule
+LS & 6.5745 & 6.5994 & 6.6199 & 6.5988 \\
+LE & 6.5558 & 6.5787 & 6.5899 & 6.5790 \\
+LW3 & 6.3452 & 6.3831 & 6.3777 & 6.3841 \\
+LH3 & 6.5831 & 6.6054 & 6.6073 & 6.6021 \\
+\bottomrule
+\end{tabular}}
+\newcommand{\OldTests}{\begin{tabular}{@{}lllrrrrl@{}}
+\toprule
+Family & Task & Unit & $n$ & Mean or count & $V$ or tail & Limit & Decision \\
+\midrule
+F1a & S & P2d & 80 & 3.89688 & $1.4104\cdot10^{7}$ & 1.834263 & pass \\
+F1a & S & P3d & 80 & 3.67188 & $9.3985\cdot10^{6}$ & 1.695495 & pass \\
+F1a & X & P2d & 80 & 5.75938 & $1.7861\cdot10^{9}$ & 3.524626 & pass \\
+F1a & X & P3d & 80 & 5.55938 & $7.5987\cdot10^{8}$ & 3.222371 & pass \\
+F1b & E & P2d & 40 & 24.97500 & $5.8042\cdot10^{11}$ & 19.410497 & pass \\
+F1b & E & P3d & 40 & 24.95625 & $5.7159\cdot10^{11}$ & 19.393420 & pass \\
+F1b & IE & P2d & 40 & 24.96875 & $5.7753\cdot10^{11}$ & 19.404933 & pass \\
+F1b & IE & P3d & 40 & 24.99375 & $5.892\cdot10^{11}$ & 19.427222 & pass \\
+F2.abs2 & W2 & P2d & 80 & 25.00000 & $1.597\cdot10^{25}$ & 23.146931 & pass \\
+F2.pair2 & W2 & P2d & 80 & 13.79375 & $1.3322\cdot10^{17}$ & 10.174640 & pass \\
+F2.abs2 & W2 & P3d & 80 & 25.00000 & $1.597\cdot10^{25}$ & 23.146931 & pass \\
+F2.pair2 & W2 & P3d & 80 & 12.73438 & $1.7596\cdot10^{16}$ & 9.291491 & pass \\
+F2.abs2 & H2 & P2d & 80 & 25.00000 & $1.597\cdot10^{25}$ & 23.146931 & pass \\
+F2.pair2 & H2 & P2d & 80 & 9.64375 & $1.7216\cdot10^{13}$ & 6.439275 & pass \\
+F2.abs2 & H2 & P3d & 80 & 25.00000 & $1.597\cdot10^{25}$ & 23.146931 & pass \\
+F2.pair2 & H2 & P3d & 80 & 9.90938 & $2.1805\cdot10^{13}$ & 6.536538 & pass \\
+F2.abs3 & W3 & P2d & 40 & 25.00000 & $3.0134\cdot10^{12}$ & 21.434434 & pass \\
+F2.pair3 & W3 & P2d & 40 & 24.32500 & $3.4251\cdot10^{11}$ & 17.284053 & pass \\
+F2.abs3 & W3 & P3d & 40 & 25.00000 & $3.0134\cdot10^{12}$ & 21.434434 & pass \\
+F2.pair3 & W3 & P3d & 40 & 24.49375 & $3.9332\cdot10^{11}$ & 17.431036 & pass \\
+F2.abs3 & H3 & P2d & 40 & 25.00000 & $3.0134\cdot10^{12}$ & 21.434434 & pass \\
+F2.pair3 & H3 & P2d & 40 & 23.15625 & $1.2765\cdot10^{11}$ & 16.250012 & pass \\
+F2.abs3 & H3 & P3d & 40 & 25.00000 & $3.0134\cdot10^{12}$ & 21.434434 & pass \\
+F2.pair3 & H3 & P3d & 40 & 23.31875 & $1.4848\cdot10^{11}$ & 16.406396 & pass \\
+F3.gap & P10-6 & P2d & 96 & 1.72656 & $344.69$ & 0.207383 & pass \\
+F3.gap & P14-10 & P2d & 96 & 12.19792 & $2.709\cdot10^{15}$ & 9.462284 & pass \\
+F3.gap & P18-14 & P2d & 96 & 8.41146 & $3.1135\cdot10^{10}$ & 5.612282 & pass \\
+F3.pnb & P-PNB & P2d & 96 & 22.38021 & $1.2359\cdot10^{26}$ & 19.493421 & pass \\
+F3.gap & P10-6 & P3d & 96 & 1.33333 & $91.62$ & -0.150206 & \textbf{FAIL} \\
+F3.gap & P14-10 & P3d & 96 & 12.24479 & $3.0188\cdot10^{15}$ & 9.501318 & pass \\
+F3.gap & P18-14 & P3d & 96 & 9.11198 & $6.1381\cdot10^{10}$ & 5.886685 & pass \\
+F3.pnb & P-PNB & P3d & 96 & 22.70833 & $2.5877\cdot10^{26}$ & 19.836202 & pass \\
+F4 & LS & env & 16 & 15/16 & $0.0002594$ & 0.662097 & pass \\
+F4 & LE & env & 16 & 16/16 & $1.5259\cdot10^{-5}$ & 0.760426 & pass \\
+F4 & LW3 & env & 16 & 16/16 & $1.5259\cdot10^{-5}$ & 0.760426 & pass \\
+F4 & LH3 & env & 16 & 16/16 & $1.5259\cdot10^{-5}$ & 0.760426 & pass \\
+F5.S & S6 & env & 32 & 32/32 & $2.3283\cdot10^{-10}$ & 0.844888 & pass \\
+F5.cap & NB6 & env & 96 & 0/96 & $0.0026319$ & 0.054634 & pass \\
+F5.S & S10 & env & 32 & 31/32 & $7.6834\cdot10^{-9}$ & 0.787090 & pass \\
+F5.cap & NB10 & env & 96 & 0/96 & $0.0026319$ & 0.054634 & pass \\
+F5.S & S14 & env & 32 & 32/32 & $2.3283\cdot10^{-10}$ & 0.844888 & pass \\
+F5.cap & NB14 & env & 96 & 0/96 & $0.0026319$ & 0.054634 & pass \\
+F5.S & S18 & env & 80 & 80/80 & $8.2718\cdot10^{-25}$ & 0.934802 & pass \\
+F5.cap & NB18 & env & 96 & 0/96 & $0.0026319$ & 0.054634 & pass \\
+F5.fisher & NB6$>$10 & env & 96 & 72 vs 22 & $2.2221\cdot10^{-13}$ & 4.039625 & pass \\
+F5.fisher & NB6$>$14 & env & 96 & 72 vs 0 & $3.0119\cdot10^{-32}$ & 44.022307 & pass \\
+F5.fisher & NB6$>$18 & env & 96 & 72 vs 0 & $3.0119\cdot10^{-32}$ & 44.022307 & pass \\
+\bottomrule
+\end{tabular}}
+\newcommand{\NewTests}{\begin{tabular}{@{}lllrrrrl@{}}
+\toprule
+Family & Task & Unit & $n$ & Mean or count & $V$ or tail & Limit & Decision \\
+\midrule
+F1a & S & P2d & 80 & 5.01875 & $2.2332\cdot10^{8}$ & 2.788528 & pass \\
+F1a & S & P3d & 80 & 4.60938 & $1.0434\cdot10^{8}$ & 2.520122 & pass \\
+F1a & X & P2d & 80 & 6.03750 & $2.6252\cdot10^{9}$ & 3.666247 & pass \\
+F1a & X & P3d & 80 & 5.23750 & $3.4056\cdot10^{8}$ & 2.937887 & pass \\
+F1b & E & P2d & 40 & 24.88125 & $5.3798\cdot10^{11}$ & 19.325991 & pass \\
+F1b & E & P3d & 40 & 24.88750 & $5.4078\cdot10^{11}$ & 19.331748 & pass \\
+F1b & IE & P2d & 40 & 24.91250 & $5.52\cdot10^{11}$ & 19.354582 & pass \\
+F1b & IE & P3d & 40 & 24.88125 & $5.3788\cdot10^{11}$ & 19.325771 & pass \\
+F2.abs2 & W2 & P2d & 80 & 25.00000 & $1.597\cdot10^{25}$ & 23.146931 & pass \\
+F2.pair2 & W2 & P2d & 80 & 14.29375 & $4.7656\cdot10^{17}$ & 10.737086 & pass \\
+F2.abs2 & W2 & P3d & 80 & 25.00000 & $1.597\cdot10^{25}$ & 23.146931 & pass \\
+F2.pair2 & W2 & P3d & 80 & 13.75313 & $1.547\cdot10^{17}$ & 10.237768 & pass \\
+F2.abs2 & H2 & P2d & 80 & 25.00000 & $1.597\cdot10^{25}$ & 23.146931 & pass \\
+F2.pair2 & H2 & P2d & 80 & 9.91875 & $2.3744\cdot10^{13}$ & 6.569418 & pass \\
+F2.abs2 & H2 & P3d & 80 & 24.75000 & $3.1993\cdot10^{24}$ & 22.699827 & pass \\
+F2.pair2 & H2 & P3d & 80 & 10.57812 & $8.2135\cdot10^{13}$ & 7.071720 & pass \\
+F2.abs3 & W3 & P2d & 40 & 25.00000 & $3.0134\cdot10^{12}$ & 21.434434 & pass \\
+F2.pair3 & W3 & P2d & 40 & 24.13750 & $2.9402\cdot10^{11}$ & 17.122375 & pass \\
+F2.abs3 & W3 & P3d & 40 & 25.00000 & $3.0134\cdot10^{12}$ & 21.434434 & pass \\
+F2.pair3 & W3 & P3d & 40 & 24.33750 & $3.4678\cdot10^{11}$ & 17.297139 & pass \\
+F2.abs3 & H3 & P2d & 40 & 25.00000 & $3.0134\cdot10^{12}$ & 21.434434 & pass \\
+F2.pair3 & H3 & P2d & 40 & 23.45625 & $1.6504\cdot10^{11}$ & 16.516671 & pass \\
+F2.abs3 & H3 & P3d & 40 & 25.00000 & $3.0134\cdot10^{12}$ & 21.434434 & pass \\
+F2.pair3 & H3 & P3d & 40 & 23.80625 & $2.2329\cdot10^{11}$ & 16.832536 & pass \\
+F3.gap & P10-6 & P2d & 256 & 1.44922 & $8.1875\cdot10^{5}$ & 0.866588 & pass \\
+F3.gap & P14-10 & P2d & 96 & 11.25521 & $1.9103\cdot10^{14}$ & 8.522782 & pass \\
+F3.gap & P18-14 & P2d & 96 & 9.48177 & $3.7906\cdot10^{11}$ & 6.434894 & pass \\
+F3.pnb & P-PNB & P2d & 96 & 22.23958 & $8.823\cdot10^{25}$ & 19.338495 & pass \\
+F3.gap & P10-6 & P3d & 256 & 1.31348 & $2.1805\cdot10^{5}$ & 0.731443 & pass \\
+F3.gap & P14-10 & P3d & 96 & 10.64062 & $3.6717\cdot10^{13}$ & 7.950166 & pass \\
+F3.gap & P18-14 & P3d & 96 & 10.00000 & $6.3523\cdot10^{11}$ & 6.631895 & pass \\
+F3.pnb & P-PNB & P3d & 96 & 21.88802 & $3.5328\cdot10^{25}$ & 18.920814 & pass \\
+F4 & LS & env & 16 & 16/16 & $1.5259\cdot10^{-5}$ & 0.760426 & pass \\
+F4 & LE & env & 16 & 16/16 & $1.5259\cdot10^{-5}$ & 0.760426 & pass \\
+F4 & LW3 & env & 16 & 16/16 & $1.5259\cdot10^{-5}$ & 0.760426 & pass \\
+F4 & LH3 & env & 16 & 16/16 & $1.5259\cdot10^{-5}$ & 0.760426 & pass \\
+F5.S & S6 & env & 32 & 30/32 & $1.2317\cdot10^{-7}$ & 0.738370 & pass \\
+F5.cap & NB6 & env & 96 & 0/96 & $0.0026319$ & 0.054634 & pass \\
+F5.S & S10 & env & 32 & 32/32 & $2.3283\cdot10^{-10}$ & 0.844888 & pass \\
+F5.cap & NB10 & env & 96 & 0/96 & $0.0026319$ & 0.054634 & pass \\
+F5.S & S14 & env & 32 & 32/32 & $2.3283\cdot10^{-10}$ & 0.844888 & pass \\
+F5.cap & NB14 & env & 96 & 0/96 & $0.0026319$ & 0.054634 & pass \\
+F5.S & S18 & env & 80 & 80/80 & $8.2718\cdot10^{-25}$ & 0.934802 & pass \\
+F5.cap & NB18 & env & 96 & 0/96 & $0.0026319$ & 0.054634 & pass \\
+F5.fisher & NB6$>$10 & env & 96 & 60 vs 33 & $7.9499\cdot10^{-5}$ & 1.402259 & pass \\
+F5.fisher & NB6$>$14 & env & 96 & 60 vs 1 & $3.7483\cdot10^{-23}$ & 17.461380 & pass \\
+F5.fisher & NB6$>$18 & env & 96 & 60 vs 0 & $8.3975\cdot10^{-25}$ & 25.274642 & pass \\
+\bottomrule
+\end{tabular}}
