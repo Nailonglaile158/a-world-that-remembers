@@ -1,0 +1,1 @@
+{"bytes": 3142086, "destination": "/Users/wang/Documents/agy_blind_sandbox/round40/AGY-blind.zip", "destination_sha256": "637022bc5cefce4eb86d91ee7087885336d627d581efc419231fd0b530938c88", "members": ["BLIND_SPEC.md", "index.json", "attempts.bin", "faults.bin"], "only_zip": true, "source_sha256": "637022bc5cefce4eb86d91ee7087885336d627d581efc419231fd0b530938c88"}

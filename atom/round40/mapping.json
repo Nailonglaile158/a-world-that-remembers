@@ -1,0 +1,4414 @@
+{
+ "10041843": {
+  "details": {
+   "K_pre": 25,
+   "Ksuccess": 25,
+   "first": 0,
+   "status": {
+    "1": 824,
+    "2": 5548,
+    "3": 3228
+   },
+   "success": 824
+  },
+  "group": "clean",
+  "label": 17,
+  "track": {
+   "C": 9600,
+   "D": 0,
+   "F": 0,
+   "H1_changes": 0,
+   "H2s_writes": 3228,
+   "K_before_event": 25,
+   "K_pre": 25,
+   "K_refresh": 0,
+   "Ksuccess": 25,
+   "L_full": 96,
+   "NAR_changes": 0,
+   "any_bad": 0,
+   "cause": null,
+   "clean_damaged": 0,
+   "final": 96,
+   "first_refresh": null,
+   "first_turn": null,
+   "footer": "2e980f3df0b89837e0bc5b2c2bf16d7b98048c8cd042580fd20ccc1ebb0f86b5",
+   "max_X_denied": 33,
+   "max_logic_denied": 39,
+   "max_resource_lost": 43,
+   "model": "H2s",
+   "out": 0,
+   "ppm": 0,
+   "projection": null,
+   "rep": 0,
+   "repeat_grant": 0,
+   "scenario": "pair",
+   "seed": 401003000,
+   "skew": 0,
+   "success": 824,
+   "ticket_errors": 0,
+   "ticket_first": 0,
+   "ticket_writes": 0,
+   "wrong_refresh": 0
+  }
+ },
+ "10106818": {
+  "details": {
+   "K_pre": 5,
+   "Ksuccess": 5,
+   "first": 5,
+   "status": {
+    "1": 404,
+    "2": 19001
+   },
+   "success": 404
+  },
+  "group": "noise",
+  "label": 10,
+  "track": {
+   "C": 19405,
+   "D": 0,
+   "F": 5,
+   "H1_changes": 0,
+   "H2s_writes": 0,
+   "K_before_event": 5,
+   "K_pre": 5,
+   "K_refresh": 0,
+   "Ksuccess": 5,
+   "L_full": 5,
+   "NAR_changes": 0,
+   "any_bad": 0,
+   "cause": "invalid",
+   "clean_damaged": 0,
+   "final": 96,
+   "first_refresh": null,
+   "first_turn": null,
+   "footer": null,
+   "max_X_denied": 383,
+   "max_logic_denied": 383,
+   "max_resource_lost": 0,
+   "model": "base",
+   "out": 5,
+   "ppm": 26000,
+   "projection": null,
+   "rep": 17,
+   "repeat_grant": 0,
+   "scenario": "hot",
+   "seed": 401101017,
+   "skew": 0,
+   "success": 404,
+   "ticket_errors": 0,
+   "ticket_first": 0,
+   "ticket_writes": 0,
+   "wrong_refresh": 0
+  }
+ },
+ "10373041": {
+  "details": {
+   "K_pre": 1,
+   "Ksuccess": 1,
+   "first": 0,
+   "status": {
+    "1": 2,
+    "3": 1
+   },
+   "success": 2
+  },
+  "group": "data",
+  "label": "mask4",
+  "track": null
+ },
+ "10482599": {
+  "details": {
+   "K_pre": 0,
+   "Ksuccess": 0,
+   "first": 0,
+   "status": {
+    "1": 5,
+    "2": 1
+   },
+   "success": 5
+  },
+  "group": "token",
+  "label": "two4",
+  "track": null
+ },
+ "10569346": {
+  "details": {
+   "K_pre": 1,
+   "Ksuccess": 1,
+   "first": 0,
+   "status": {
+    "1": 2,
+    "3": 1
+   },
+   "success": 2
+  },
+  "group": "data",
+  "label": "mask9",
+  "track": null
+ },
+ "12513699": {
+  "details": {
+   "K_pre": 83,
+   "Ksuccess": 83,
+   "first": 0,
+   "status": {
+    "1": 3004,
+    "2": 10762,
+    "3": 5639
+   },
+   "success": 3004
+  },
+  "group": "clean",
+  "label": 7,
+  "track": {
+   "C": 19405,
+   "D": 0,
+   "F": 0,
+   "H1_changes": 0,
+   "H2s_writes": 5639,
+   "K_before_event": 83,
+   "K_pre": 83,
+   "K_refresh": 0,
+   "Ksuccess": 83,
+   "L_full": 96,
+   "NAR_changes": 0,
+   "any_bad": 0,
+   "cause": null,
+   "clean_damaged": 0,
+   "final": 96,
+   "first_refresh": null,
+   "first_turn": null,
+   "footer": "824c5318afa9347d5e21400832a41159f02cb7e60cd9f79037515c3b25960bd3",
+   "max_X_denied": 54,
+   "max_logic_denied": 54,
+   "max_resource_lost": 0,
+   "model": "H2s",
+   "out": 0,
+   "ppm": 0,
+   "projection": null,
+   "rep": 1,
+   "repeat_grant": 0,
+   "scenario": "hot",
+   "seed": 401103001,
+   "skew": 0,
+   "success": 3004,
+   "ticket_errors": 0,
+   "ticket_first": 0,
+   "ticket_writes": 0,
+   "wrong_refresh": 0
+  }
+ },
+ "14381718": {
+  "details": {
+   "K_pre": 23,
+   "Ksuccess": 23,
+   "first": 0,
+   "status": {
+    "1": 759,
+    "2": 8841
+   },
+   "success": 759
+  },
+  "group": "clean",
+  "label": 25,
+  "track": {
+   "C": 9600,
+   "D": 0,
+   "F": 0,
+   "H1_changes": 0,
+   "H2s_writes": 0,
+   "K_before_event": 23,
+   "K_pre": 23,
+   "K_refresh": 0,
+   "Ksuccess": 23,
+   "L_full": 96,
+   "NAR_changes": 0,
+   "any_bad": 0,
+   "cause": null,
+   "clean_damaged": 0,
+   "final": 96,
+   "first_refresh": null,
+   "first_turn": null,
+   "footer": "569a9e5920beed32e663185f5928d6937e66a906ada7928e3fa5cf9c9e43a153",
+   "max_X_denied": 31,
+   "max_logic_denied": 46,
+   "max_resource_lost": 59,
+   "model": "base",
+   "out": 0,
+   "ppm": 0,
+   "projection": null,
+   "rep": 1,
+   "repeat_grant": 0,
+   "scenario": "pair",
+   "seed": 401003001,
+   "skew": 0,
+   "success": 759,
+   "ticket_errors": 0,
+   "ticket_first": 0,
+   "ticket_writes": 0,
+   "wrong_refresh": 0
+  }
+ },
+ "16180574": {
+  "details": {
+   "K_pre": 1,
+   "Ksuccess": 2,
+   "first": 2,
+   "status": {
+    "1": 2,
+    "5": 1,
+    "8": 1
+   },
+   "success": 2
+  },
+  "group": "side",
+  "label": "local1",
+  "track": null
+ },
+ "18026605": {
+  "details": {
+   "K_pre": 288,
+   "Ksuccess": 288,
+   "first": 0,
+   "status": {
+    "1": 9600
+   },
+   "success": 9600
+  },
+  "group": "clean",
+  "label": 21,
+  "track": {
+   "C": 9600,
+   "D": 0,
+   "F": 0,
+   "H1_changes": 0,
+   "H2s_writes": 0,
+   "K_before_event": 288,
+   "K_pre": 288,
+   "K_refresh": 0,
+   "Ksuccess": 288,
+   "L_full": 96,
+   "NAR_changes": 0,
+   "any_bad": 0,
+   "cause": null,
+   "clean_damaged": 0,
+   "final": 96,
+   "first_refresh": null,
+   "first_turn": null,
+   "footer": "561c71ffedff7211f0acf88301bf15338e46b8c3bd62b368d95429e79d0bd5b8",
+   "max_X_denied": 0,
+   "max_logic_denied": 0,
+   "max_resource_lost": 1,
+   "model": "T11+H1",
+   "out": 0,
+   "ppm": 0,
+   "projection": null,
+   "rep": 0,
+   "repeat_grant": 0,
+   "scenario": "pair",
+   "seed": 401003000,
+   "skew": 0,
+   "success": 9600,
+   "ticket_errors": 0,
+   "ticket_first": 0,
+   "ticket_writes": 9600,
+   "wrong_refresh": 0
+  }
+ },
+ "18231510": {
+  "details": {
+   "K_pre": 32,
+   "Ksuccess": 744,
+   "first": 9,
+   "status": {
+    "1": 24887,
+    "2": 13178,
+    "4": 38065
+   },
+   "success": 24887
+  },
+  "group": "noise",
+  "label": 5,
+  "track": {
+   "C": 38065,
+   "D": 26,
+   "F": 0,
+   "K_before_event": 32,
+   "K_pre": 32,
+   "Ksuccess": 744,
+   "L_full": 9,
+   "any_bad": 9,
+   "cause": null,
+   "final": 192,
+   "out": 0,
+   "plan": "P7",
+   "ppm": 32000,
+   "rep": 17,
+   "seed": 400001017,
+   "success": 24887
+  }
+ },
+ "18988781": {
+  "details": {
+   "K_pre": 5,
+   "Ksuccess": 83,
+   "first": 7,
+   "status": {
+    "1": 3004,
+    "2": 10718,
+    "3": 5683
+   },
+   "success": 3004
+  },
+  "group": "noise",
+  "label": 11,
+  "track": {
+   "C": 19405,
+   "D": 24,
+   "F": 0,
+   "H1_changes": 3082,
+   "H2s_writes": 5683,
+   "K_before_event": 5,
+   "K_pre": 5,
+   "K_refresh": 26,
+   "Ksuccess": 83,
+   "L_full": 7,
+   "NAR_changes": 3714,
+   "any_bad": 12,
+   "cause": null,
+   "clean_damaged": 18,
+   "final": 96,
+   "first_refresh": [
+    7,
+    [
+     3,
+     3,
+     0
+    ],
+    6,
+    8,
+    45,
+    0
+   ],
+   "first_turn": null,
+   "footer": null,
+   "max_X_denied": 78,
+   "max_logic_denied": 78,
+   "max_resource_lost": 0,
+   "model": "both",
+   "out": 0,
+   "ppm": 26000,
+   "projection": null,
+   "rep": 17,
+   "repeat_grant": 0,
+   "scenario": "hot",
+   "seed": 401101017,
+   "skew": 0,
+   "success": 3004,
+   "ticket_errors": 0,
+   "ticket_first": 0,
+   "ticket_writes": 0,
+   "wrong_refresh": 7
+  }
+ },
+ "19007888": {
+  "details": {
+   "K_pre": 23,
+   "Ksuccess": 23,
+   "first": 0,
+   "status": {
+    "1": 759,
+    "2": 5524,
+    "3": 3317
+   },
+   "success": 759
+  },
+  "group": "clean",
+  "label": 27,
+  "track": {
+   "C": 9600,
+   "D": 0,
+   "F": 0,
+   "H1_changes": 0,
+   "H2s_writes": 3317,
+   "K_before_event": 23,
+   "K_pre": 23,
+   "K_refresh": 0,
+   "Ksuccess": 23,
+   "L_full": 96,
+   "NAR_changes": 0,
+   "any_bad": 0,
+   "cause": null,
+   "clean_damaged": 0,
+   "final": 96,
+   "first_refresh": null,
+   "first_turn": null,
+   "footer": "569a9e5920beed32e663185f5928d6937e66a906ada7928e3fa5cf9c9e43a153",
+   "max_X_denied": 31,
+   "max_logic_denied": 46,
+   "max_resource_lost": 59,
+   "model": "H2s",
+   "out": 0,
+   "ppm": 0,
+   "projection": null,
+   "rep": 1,
+   "repeat_grant": 0,
+   "scenario": "pair",
+   "seed": 401003001,
+   "skew": 0,
+   "success": 759,
+   "ticket_errors": 0,
+   "ticket_first": 0,
+   "ticket_writes": 0,
+   "wrong_refresh": 0
+  }
+ },
+ "19059074": {
+  "details": {
+   "K_pre": 1,
+   "Ksuccess": 1,
+   "first": 0,
+   "status": {
+    "1": 1,
+    "2": 1,
+    "5": 1,
+    "7": 1
+   },
+   "success": 1
+  },
+  "group": "side",
+  "label": "local0",
+  "track": null
+ },
+ "20526792": {
+  "details": {
+   "K_pre": 25,
+   "Ksuccess": 25,
+   "first": 0,
+   "status": {
+    "1": 824,
+    "2": 8776
+   },
+   "success": 824
+  },
+  "group": "clean",
+  "label": 18,
+  "track": {
+   "C": 9600,
+   "D": 0,
+   "F": 0,
+   "H1_changes": 0,
+   "H2s_writes": 0,
+   "K_before_event": 25,
+   "K_pre": 25,
+   "K_refresh": 0,
+   "Ksuccess": 25,
+   "L_full": 96,
+   "NAR_changes": 0,
+   "any_bad": 0,
+   "cause": null,
+   "clean_damaged": 0,
+   "final": 96,
+   "first_refresh": null,
+   "first_turn": null,
+   "footer": "2e980f3df0b89837e0bc5b2c2bf16d7b98048c8cd042580fd20ccc1ebb0f86b5",
+   "max_X_denied": 33,
+   "max_logic_denied": 39,
+   "max_resource_lost": 43,
+   "model": "NAR",
+   "out": 0,
+   "ppm": 0,
+   "projection": "d6fb943962b211e9f29b656cc16b07e012d4a3a71fec9c1b252b772980462831",
+   "rep": 0,
+   "repeat_grant": 0,
+   "scenario": "pair",
+   "seed": 401003000,
+   "skew": 0,
+   "success": 824,
+   "ticket_errors": 0,
+   "ticket_first": 0,
+   "ticket_writes": 0,
+   "wrong_refresh": 0
+  }
+ },
+ "21795712": {
+  "details": {
+   "K_pre": 288,
+   "Ksuccess": 288,
+   "first": 0,
+   "status": {
+    "1": 9600
+   },
+   "success": 9600
+  },
+  "group": "clean",
+  "label": 31,
+  "track": {
+   "C": 9600,
+   "D": 0,
+   "F": 0,
+   "H1_changes": 0,
+   "H2s_writes": 0,
+   "K_before_event": 288,
+   "K_pre": 288,
+   "K_refresh": 0,
+   "Ksuccess": 288,
+   "L_full": 96,
+   "NAR_changes": 0,
+   "any_bad": 0,
+   "cause": null,
+   "clean_damaged": 0,
+   "final": 96,
+   "first_refresh": null,
+   "first_turn": null,
+   "footer": "561c71ffedff7211f0acf88301bf15338e46b8c3bd62b368d95429e79d0bd5b8",
+   "max_X_denied": 0,
+   "max_logic_denied": 0,
+   "max_resource_lost": 1,
+   "model": "T11+H1",
+   "out": 0,
+   "ppm": 0,
+   "projection": null,
+   "rep": 1,
+   "repeat_grant": 0,
+   "scenario": "pair",
+   "seed": 401003001,
+   "skew": 0,
+   "success": 9600,
+   "ticket_errors": 0,
+   "ticket_first": 0,
+   "ticket_writes": 9600,
+   "wrong_refresh": 0
+  }
+ },
+ "25594425": {
+  "details": {
+   "K_pre": 1,
+   "Ksuccess": 1,
+   "first": 0,
+   "status": {
+    "1": 2,
+    "3": 1
+   },
+   "success": 2
+  },
+  "group": "data",
+  "label": "mask5",
+  "track": null
+ },
+ "26921933": {
+  "details": {
+   "K_pre": 0,
+   "Ksuccess": 0,
+   "first": 0,
+   "status": {
+    "1": 5,
+    "2": 1
+   },
+   "success": 5
+  },
+  "group": "token",
+  "label": "two9",
+  "track": null
+ },
+ "26955058": {
+  "details": {
+   "K_pre": 0,
+   "Ksuccess": 0,
+   "first": 0,
+   "status": {
+    "1": 5,
+    "2": 1
+   },
+   "success": 5
+  },
+  "group": "token",
+  "label": "two11",
+  "track": null
+ },
+ "27550164": {
+  "details": {
+   "K_pre": 25,
+   "Ksuccess": 25,
+   "first": 0,
+   "status": {
+    "1": 849,
+    "2": 5826,
+    "3": 2925
+   },
+   "success": 849
+  },
+  "group": "clean",
+  "label": 39,
+  "track": {
+   "C": 9600,
+   "D": 0,
+   "F": 0,
+   "H1_changes": 0,
+   "H2s_writes": 2925,
+   "K_before_event": 25,
+   "K_pre": 25,
+   "K_refresh": 0,
+   "Ksuccess": 25,
+   "L_full": 96,
+   "NAR_changes": 0,
+   "any_bad": 0,
+   "cause": null,
+   "clean_damaged": 0,
+   "final": 96,
+   "first_refresh": null,
+   "first_turn": null,
+   "footer": "fbc133bad0857d42fe28e6912a4f224b4fc4e59bcb064064c870fb0b04960a81",
+   "max_X_denied": 18,
+   "max_logic_denied": 55,
+   "max_resource_lost": 49,
+   "model": "both",
+   "out": 0,
+   "ppm": 0,
+   "projection": null,
+   "rep": 2,
+   "repeat_grant": 0,
+   "scenario": "pair",
+   "seed": 401003002,
+   "skew": 0,
+   "success": 849,
+   "ticket_errors": 0,
+   "ticket_first": 0,
+   "ticket_writes": 0,
+   "wrong_refresh": 0
+  }
+ },
+ "27710197": {
+  "details": {
+   "K_pre": 0,
+   "Ksuccess": 0,
+   "first": 0,
+   "status": {
+    "1": 5,
+    "2": 1
+   },
+   "success": 5
+  },
+  "group": "token",
+  "label": "two7",
+  "track": null
+ },
+ "28428972": {
+  "details": {
+   "K_pre": 71,
+   "Ksuccess": 71,
+   "first": 0,
+   "status": {
+    "1": 2604,
+    "2": 16799
+   },
+   "success": 2604
+  },
+  "group": "clean",
+  "label": 10,
+  "track": {
+   "C": 19403,
+   "D": 0,
+   "F": 0,
+   "H1_changes": 0,
+   "H2s_writes": 0,
+   "K_before_event": 71,
+   "K_pre": 71,
+   "K_refresh": 0,
+   "Ksuccess": 71,
+   "L_full": 96,
+   "NAR_changes": 0,
+   "any_bad": 0,
+   "cause": null,
+   "clean_damaged": 0,
+   "final": 96,
+   "first_refresh": null,
+   "first_turn": null,
+   "footer": "40fcc251f440abfb058d09edf1f54e7e0c0f558ad21f1b3c0e5078c12a6aa5d2",
+   "max_X_denied": 81,
+   "max_logic_denied": 81,
+   "max_resource_lost": 0,
+   "model": "base",
+   "out": 0,
+   "ppm": 0,
+   "projection": null,
+   "rep": 2,
+   "repeat_grant": 0,
+   "scenario": "hot",
+   "seed": 401103002,
+   "skew": 0,
+   "success": 2604,
+   "ticket_errors": 0,
+   "ticket_first": 0,
+   "ticket_writes": 0,
+   "wrong_refresh": 0
+  }
+ },
+ "28631910": {
+  "details": {
+   "K_pre": 71,
+   "Ksuccess": 71,
+   "first": 0,
+   "status": {
+    "1": 2604,
+    "2": 16799
+   },
+   "success": 2604
+  },
+  "group": "clean",
+  "label": 11,
+  "track": {
+   "C": 19403,
+   "D": 0,
+   "F": 0,
+   "H1_changes": 0,
+   "H2s_writes": 0,
+   "K_before_event": 71,
+   "K_pre": 71,
+   "K_refresh": 0,
+   "Ksuccess": 71,
+   "L_full": 96,
+   "NAR_changes": 0,
+   "any_bad": 0,
+   "cause": null,
+   "clean_damaged": 0,
+   "final": 96,
+   "first_refresh": null,
+   "first_turn": null,
+   "footer": "40fcc251f440abfb058d09edf1f54e7e0c0f558ad21f1b3c0e5078c12a6aa5d2",
+   "max_X_denied": 81,
+   "max_logic_denied": 81,
+   "max_resource_lost": 0,
+   "model": "H1",
+   "out": 0,
+   "ppm": 0,
+   "projection": null,
+   "rep": 2,
+   "repeat_grant": 0,
+   "scenario": "hot",
+   "seed": 401103002,
+   "skew": 0,
+   "success": 2604,
+   "ticket_errors": 0,
+   "ticket_first": 0,
+   "ticket_writes": 0,
+   "wrong_refresh": 0
+  }
+ },
+ "29394228": {
+  "details": {
+   "K_pre": 25,
+   "Ksuccess": 25,
+   "first": 0,
+   "status": {
+    "1": 849,
+    "2": 8751
+   },
+   "success": 849
+  },
+  "group": "clean",
+  "label": 38,
+  "track": {
+   "C": 9600,
+   "D": 0,
+   "F": 0,
+   "H1_changes": 0,
+   "H2s_writes": 0,
+   "K_before_event": 25,
+   "K_pre": 25,
+   "K_refresh": 0,
+   "Ksuccess": 25,
+   "L_full": 96,
+   "NAR_changes": 0,
+   "any_bad": 0,
+   "cause": null,
+   "clean_damaged": 0,
+   "final": 96,
+   "first_refresh": null,
+   "first_turn": null,
+   "footer": "fbc133bad0857d42fe28e6912a4f224b4fc4e59bcb064064c870fb0b04960a81",
+   "max_X_denied": 18,
+   "max_logic_denied": 55,
+   "max_resource_lost": 49,
+   "model": "NAR",
+   "out": 0,
+   "ppm": 0,
+   "projection": "d88bf90e75fc20a5dd5d9acf52ba83b6e1f4d0b7ef8ccdf008b7e11b7c8a134d",
+   "rep": 2,
+   "repeat_grant": 0,
+   "scenario": "pair",
+   "seed": 401003002,
+   "skew": 0,
+   "success": 849,
+   "ticket_errors": 0,
+   "ticket_first": 0,
+   "ticket_writes": 0,
+   "wrong_refresh": 0
+  }
+ },
+ "29432891": {
+  "details": {
+   "K_pre": 1,
+   "Ksuccess": 1,
+   "first": 0,
+   "status": {
+    "1": 2,
+    "3": 1
+   },
+   "success": 2
+  },
+  "group": "data",
+  "label": "mask7",
+  "track": null
+ },
+ "29435389": {
+  "details": {
+   "K_pre": 288,
+   "Ksuccess": 288,
+   "first": 0,
+   "status": {
+    "1": 9600
+   },
+   "success": 9600
+  },
+  "group": "noise",
+  "label": 18,
+  "track": {
+   "C": 9600,
+   "D": 0,
+   "F": 0,
+   "H1_changes": 0,
+   "H2s_writes": 0,
+   "K_before_event": 288,
+   "K_pre": 288,
+   "K_refresh": 0,
+   "Ksuccess": 288,
+   "L_full": 96,
+   "NAR_changes": 3633,
+   "any_bad": 0,
+   "cause": null,
+   "clean_damaged": 0,
+   "final": 96,
+   "first_refresh": null,
+   "first_turn": null,
+   "footer": null,
+   "max_X_denied": 0,
+   "max_logic_denied": 0,
+   "max_resource_lost": 1,
+   "model": "T11+both",
+   "out": 0,
+   "ppm": 26000,
+   "projection": null,
+   "rep": 17,
+   "repeat_grant": 0,
+   "scenario": "pair",
+   "seed": 401001017,
+   "skew": 0,
+   "success": 9600,
+   "ticket_errors": 0,
+   "ticket_first": 0,
+   "ticket_writes": 9600,
+   "wrong_refresh": 0
+  }
+ },
+ "29724102": {
+  "details": {
+   "K_pre": 288,
+   "Ksuccess": 288,
+   "first": 0,
+   "status": {
+    "1": 9600
+   },
+   "success": 9600
+  },
+  "group": "clean",
+  "label": 20,
+  "track": {
+   "C": 9600,
+   "D": 0,
+   "F": 0,
+   "H1_changes": 0,
+   "H2s_writes": 0,
+   "K_before_event": 288,
+   "K_pre": 288,
+   "K_refresh": 0,
+   "Ksuccess": 288,
+   "L_full": 96,
+   "NAR_changes": 0,
+   "any_bad": 0,
+   "cause": null,
+   "clean_damaged": 0,
+   "final": 96,
+   "first_refresh": null,
+   "first_turn": null,
+   "footer": "561c71ffedff7211f0acf88301bf15338e46b8c3bd62b368d95429e79d0bd5b8",
+   "max_X_denied": 0,
+   "max_logic_denied": 0,
+   "max_resource_lost": 1,
+   "model": "T11",
+   "out": 0,
+   "ppm": 0,
+   "projection": null,
+   "rep": 0,
+   "repeat_grant": 0,
+   "scenario": "pair",
+   "seed": 401003000,
+   "skew": 0,
+   "success": 9600,
+   "ticket_errors": 0,
+   "ticket_first": 0,
+   "ticket_writes": 9600,
+   "wrong_refresh": 0
+  }
+ },
+ "30224093": {
+  "details": {
+   "K_pre": 0,
+   "Ksuccess": 0,
+   "first": 0,
+   "status": {
+    "1": 5,
+    "2": 1
+   },
+   "success": 5
+  },
+  "group": "token",
+  "label": "two6",
+  "track": null
+ },
+ "30761298": {
+  "details": {
+   "K_pre": 0,
+   "Ksuccess": 1,
+   "first": 1,
+   "status": {
+    "1": 1,
+    "3": 2
+   },
+   "success": 1
+  },
+  "group": "data",
+  "label": "cut8",
+  "track": null
+ },
+ "30838370": {
+  "details": {
+   "K_pre": 0,
+   "Ksuccess": 0,
+   "first": 1,
+   "status": {
+    "2": 5
+   },
+   "success": 0
+  },
+  "group": "data",
+  "label": "repeat6",
+  "track": null
+ },
+ "32006716": {
+  "details": {
+   "K_pre": 41,
+   "Ksuccess": 41,
+   "first": 0,
+   "status": {
+    "1": 1604,
+    "2": 11872,
+    "3": 5922
+   },
+   "success": 1604
+  },
+  "group": "clean",
+  "label": 2,
+  "track": {
+   "C": 19398,
+   "D": 0,
+   "F": 0,
+   "H1_changes": 0,
+   "H2s_writes": 5922,
+   "K_before_event": 41,
+   "K_pre": 41,
+   "K_refresh": 0,
+   "Ksuccess": 41,
+   "L_full": 96,
+   "NAR_changes": 0,
+   "any_bad": 0,
+   "cause": null,
+   "clean_damaged": 0,
+   "final": 96,
+   "first_refresh": null,
+   "first_turn": null,
+   "footer": "03abd7384b5a2646489d56e9ca86eb9bd1d08f799cfaa5956b5c2ae403580cdb",
+   "max_X_denied": 90,
+   "max_logic_denied": 90,
+   "max_resource_lost": 0,
+   "model": "H2s",
+   "out": 0,
+   "ppm": 0,
+   "projection": null,
+   "rep": 0,
+   "repeat_grant": 0,
+   "scenario": "hot",
+   "seed": 401103000,
+   "skew": 0,
+   "success": 1604,
+   "ticket_errors": 0,
+   "ticket_first": 0,
+   "ticket_writes": 0,
+   "wrong_refresh": 0
+  }
+ },
+ "32086574": {
+  "details": {
+   "K_pre": 23,
+   "Ksuccess": 23,
+   "first": 0,
+   "status": {
+    "1": 759,
+    "2": 8841
+   },
+   "success": 759
+  },
+  "group": "clean",
+  "label": 26,
+  "track": {
+   "C": 9600,
+   "D": 0,
+   "F": 0,
+   "H1_changes": 0,
+   "H2s_writes": 0,
+   "K_before_event": 23,
+   "K_pre": 23,
+   "K_refresh": 0,
+   "Ksuccess": 23,
+   "L_full": 96,
+   "NAR_changes": 0,
+   "any_bad": 0,
+   "cause": null,
+   "clean_damaged": 0,
+   "final": 96,
+   "first_refresh": null,
+   "first_turn": null,
+   "footer": "569a9e5920beed32e663185f5928d6937e66a906ada7928e3fa5cf9c9e43a153",
+   "max_X_denied": 31,
+   "max_logic_denied": 46,
+   "max_resource_lost": 59,
+   "model": "H1",
+   "out": 0,
+   "ppm": 0,
+   "projection": null,
+   "rep": 1,
+   "repeat_grant": 0,
+   "scenario": "pair",
+   "seed": 401003001,
+   "skew": 0,
+   "success": 759,
+   "ticket_errors": 0,
+   "ticket_first": 0,
+   "ticket_writes": 0,
+   "wrong_refresh": 0
+  }
+ },
+ "32668732": {
+  "details": {
+   "K_pre": 25,
+   "Ksuccess": 25,
+   "first": 0,
+   "status": {
+    "1": 849,
+    "2": 8751
+   },
+   "success": 849
+  },
+  "group": "clean",
+  "label": 35,
+  "track": {
+   "C": 9600,
+   "D": 0,
+   "F": 0,
+   "H1_changes": 0,
+   "H2s_writes": 0,
+   "K_before_event": 25,
+   "K_pre": 25,
+   "K_refresh": 0,
+   "Ksuccess": 25,
+   "L_full": 96,
+   "NAR_changes": 0,
+   "any_bad": 0,
+   "cause": null,
+   "clean_damaged": 0,
+   "final": 96,
+   "first_refresh": null,
+   "first_turn": null,
+   "footer": "fbc133bad0857d42fe28e6912a4f224b4fc4e59bcb064064c870fb0b04960a81",
+   "max_X_denied": 18,
+   "max_logic_denied": 55,
+   "max_resource_lost": 49,
+   "model": "base",
+   "out": 0,
+   "ppm": 0,
+   "projection": null,
+   "rep": 2,
+   "repeat_grant": 0,
+   "scenario": "pair",
+   "seed": 401003002,
+   "skew": 0,
+   "success": 849,
+   "ticket_errors": 0,
+   "ticket_first": 0,
+   "ticket_writes": 0,
+   "wrong_refresh": 0
+  }
+ },
+ "32856293": {
+  "details": {
+   "K_pre": 0,
+   "Ksuccess": 1,
+   "first": 1,
+   "status": {
+    "1": 2,
+    "3": 1
+   },
+   "success": 2
+  },
+  "group": "data",
+  "label": "mask0",
+  "track": null
+ },
+ "35612124": {
+  "details": {
+   "K_pre": 666,
+   "Ksuccess": 666,
+   "first": 0,
+   "status": {
+    "1": 22282,
+    "2": 15486,
+    "4": 37768
+   },
+   "success": 22282
+  },
+  "group": "clean",
+  "label": 50,
+  "track": {
+   "C": 37768,
+   "D": 0,
+   "F": 0,
+   "K_before_event": 666,
+   "K_pre": 666,
+   "Ksuccess": 666,
+   "L_full": 192,
+   "any_bad": 0,
+   "cause": null,
+   "final": 192,
+   "out": 0,
+   "plan": "P6",
+   "ppm": 0,
+   "rep": 0,
+   "seed": 400003000,
+   "success": 22282
+  }
+ },
+ "36017810": {
+  "details": {
+   "K_pre": 54,
+   "Ksuccess": 288,
+   "first": 19,
+   "status": {
+    "1": 9600
+   },
+   "success": 9600
+  },
+  "group": "noise",
+  "label": "repeat",
+  "track": {
+   "C": 9600,
+   "D": 19,
+   "F": 0,
+   "H1_changes": 0,
+   "H2s_writes": 0,
+   "K_before_event": 55,
+   "K_pre": 54,
+   "K_refresh": 0,
+   "Ksuccess": 288,
+   "L_full": 19,
+   "NAR_changes": 4669,
+   "any_bad": 19,
+   "cause": null,
+   "clean_damaged": 0,
+   "final": 96,
+   "first_refresh": null,
+   "first_turn": [
+    [
+     -5,
+     -3,
+     0
+    ],
+    627,
+    1,
+    0
+   ],
+   "footer": null,
+   "max_X_denied": 0,
+   "max_logic_denied": 0,
+   "max_resource_lost": 2,
+   "model": "T11+NAR",
+   "out": 0,
+   "ppm": 36000,
+   "projection": null,
+   "rep": 35,
+   "repeat_grant": 87,
+   "scenario": "pair",
+   "seed": 391002035,
+   "skew": 0,
+   "success": 9600,
+   "ticket_errors": 1,
+   "ticket_first": 87,
+   "ticket_writes": 9600,
+   "wrong_refresh": 0
+  }
+ },
+ "37025112": {
+  "details": {
+   "K_pre": 0,
+   "Ksuccess": 0,
+   "first": 0,
+   "status": {
+    "1": 5,
+    "2": 1
+   },
+   "success": 5
+  },
+  "group": "token",
+  "label": "two0",
+  "track": null
+ },
+ "37364447": {
+  "details": {
+   "K_pre": 25,
+   "Ksuccess": 25,
+   "first": 0,
+   "status": {
+    "1": 849,
+    "2": 5826,
+    "3": 2925
+   },
+   "success": 849
+  },
+  "group": "clean",
+  "label": 37,
+  "track": {
+   "C": 9600,
+   "D": 0,
+   "F": 0,
+   "H1_changes": 0,
+   "H2s_writes": 2925,
+   "K_before_event": 25,
+   "K_pre": 25,
+   "K_refresh": 0,
+   "Ksuccess": 25,
+   "L_full": 96,
+   "NAR_changes": 0,
+   "any_bad": 0,
+   "cause": null,
+   "clean_damaged": 0,
+   "final": 96,
+   "first_refresh": null,
+   "first_turn": null,
+   "footer": "fbc133bad0857d42fe28e6912a4f224b4fc4e59bcb064064c870fb0b04960a81",
+   "max_X_denied": 18,
+   "max_logic_denied": 55,
+   "max_resource_lost": 49,
+   "model": "H2s",
+   "out": 0,
+   "ppm": 0,
+   "projection": null,
+   "rep": 2,
+   "repeat_grant": 0,
+   "scenario": "pair",
+   "seed": 401003002,
+   "skew": 0,
+   "success": 849,
+   "ticket_errors": 0,
+   "ticket_first": 0,
+   "ticket_writes": 0,
+   "wrong_refresh": 0
+  }
+ },
+ "37688729": {
+  "details": {
+   "K_pre": 4,
+   "Ksuccess": 21,
+   "first": 7,
+   "status": {
+    "1": 793,
+    "2": 8807
+   },
+   "success": 793
+  },
+  "group": "noise",
+  "label": 14,
+  "track": {
+   "C": 9600,
+   "D": 8,
+   "F": 0,
+   "H1_changes": 3330,
+   "H2s_writes": 0,
+   "K_before_event": 4,
+   "K_pre": 4,
+   "K_refresh": 0,
+   "Ksuccess": 21,
+   "L_full": 7,
+   "NAR_changes": 3695,
+   "any_bad": 7,
+   "cause": null,
+   "clean_damaged": 0,
+   "final": 96,
+   "first_refresh": null,
+   "first_turn": null,
+   "footer": null,
+   "max_X_denied": 33,
+   "max_logic_denied": 44,
+   "max_resource_lost": 55,
+   "model": "NAR",
+   "out": 0,
+   "ppm": 26000,
+   "projection": "776b2ea7846a4a10473cafee9d12130d02499d12ede060410584d411411b46fe",
+   "rep": 17,
+   "repeat_grant": 0,
+   "scenario": "pair",
+   "seed": 401001017,
+   "skew": 0,
+   "success": 793,
+   "ticket_errors": 0,
+   "ticket_first": 0,
+   "ticket_writes": 0,
+   "wrong_refresh": 0
+  }
+ },
+ "39762089": {
+  "details": {
+   "K_pre": 5,
+   "Ksuccess": 52,
+   "first": 12,
+   "status": {
+    "1": 2003,
+    "2": 17402
+   },
+   "success": 2003
+  },
+  "group": "noise",
+  "label": 7,
+  "track": {
+   "C": 19405,
+   "D": 12,
+   "F": 55,
+   "H1_changes": 6486,
+   "H2s_writes": 0,
+   "K_before_event": 5,
+   "K_pre": 5,
+   "K_refresh": 0,
+   "Ksuccess": 52,
+   "L_full": 12,
+   "NAR_changes": 0,
+   "any_bad": 12,
+   "cause": "invalid",
+   "clean_damaged": 0,
+   "final": 96,
+   "first_refresh": null,
+   "first_turn": null,
+   "footer": null,
+   "max_X_denied": 135,
+   "max_logic_denied": 135,
+   "max_resource_lost": 0,
+   "model": "H1",
+   "out": 55,
+   "ppm": 26000,
+   "projection": null,
+   "rep": 17,
+   "repeat_grant": 0,
+   "scenario": "hot",
+   "seed": 401101017,
+   "skew": 63,
+   "success": 2003,
+   "ticket_errors": 0,
+   "ticket_first": 0,
+   "ticket_writes": 0,
+   "wrong_refresh": 0
+  }
+ },
+ "40020787": {
+  "details": {
+   "K_pre": 0,
+   "Ksuccess": 0,
+   "first": 2,
+   "status": {
+    "4": 2
+   },
+   "success": 0
+  },
+  "group": "side",
+  "label": "local9",
+  "track": null
+ },
+ "40293682": {
+  "details": {
+   "K_pre": 288,
+   "Ksuccess": 288,
+   "first": 0,
+   "status": {
+    "1": 9600
+   },
+   "success": 9600
+  },
+  "group": "clean",
+  "label": 32,
+  "track": {
+   "C": 9600,
+   "D": 0,
+   "F": 0,
+   "H1_changes": 0,
+   "H2s_writes": 0,
+   "K_before_event": 288,
+   "K_pre": 288,
+   "K_refresh": 0,
+   "Ksuccess": 288,
+   "L_full": 96,
+   "NAR_changes": 0,
+   "any_bad": 0,
+   "cause": null,
+   "clean_damaged": 0,
+   "final": 96,
+   "first_refresh": null,
+   "first_turn": null,
+   "footer": "561c71ffedff7211f0acf88301bf15338e46b8c3bd62b368d95429e79d0bd5b8",
+   "max_X_denied": 0,
+   "max_logic_denied": 0,
+   "max_resource_lost": 1,
+   "model": "T11+NAR",
+   "out": 0,
+   "ppm": 0,
+   "projection": null,
+   "rep": 1,
+   "repeat_grant": 0,
+   "scenario": "pair",
+   "seed": 401003001,
+   "skew": 0,
+   "success": 9600,
+   "ticket_errors": 0,
+   "ticket_first": 0,
+   "ticket_writes": 9600,
+   "wrong_refresh": 0
+  }
+ },
+ "40440133": {
+  "details": {
+   "K_pre": 25,
+   "Ksuccess": 25,
+   "first": 0,
+   "status": {
+    "1": 824,
+    "2": 5548,
+    "3": 3228
+   },
+   "success": 824
+  },
+  "group": "clean",
+  "label": 19,
+  "track": {
+   "C": 9600,
+   "D": 0,
+   "F": 0,
+   "H1_changes": 0,
+   "H2s_writes": 3228,
+   "K_before_event": 25,
+   "K_pre": 25,
+   "K_refresh": 0,
+   "Ksuccess": 25,
+   "L_full": 96,
+   "NAR_changes": 0,
+   "any_bad": 0,
+   "cause": null,
+   "clean_damaged": 0,
+   "final": 96,
+   "first_refresh": null,
+   "first_turn": null,
+   "footer": "2e980f3df0b89837e0bc5b2c2bf16d7b98048c8cd042580fd20ccc1ebb0f86b5",
+   "max_X_denied": 33,
+   "max_logic_denied": 39,
+   "max_resource_lost": 43,
+   "model": "both",
+   "out": 0,
+   "ppm": 0,
+   "projection": null,
+   "rep": 0,
+   "repeat_grant": 0,
+   "scenario": "pair",
+   "seed": 401003000,
+   "skew": 0,
+   "success": 824,
+   "ticket_errors": 0,
+   "ticket_first": 0,
+   "ticket_writes": 0,
+   "wrong_refresh": 0
+  }
+ },
+ "40788158": {
+  "details": {
+   "K_pre": 0,
+   "Ksuccess": 0,
+   "first": 0,
+   "status": {
+    "1": 5,
+    "2": 1
+   },
+   "success": 5
+  },
+  "group": "token",
+  "label": "two3",
+  "track": null
+ },
+ "40840926": {
+  "details": {
+   "K_pre": 288,
+   "Ksuccess": 288,
+   "first": 0,
+   "status": {
+    "1": 9600
+   },
+   "success": 9600
+  },
+  "group": "clean",
+  "label": 42,
+  "track": {
+   "C": 9600,
+   "D": 0,
+   "F": 0,
+   "H1_changes": 0,
+   "H2s_writes": 0,
+   "K_before_event": 288,
+   "K_pre": 288,
+   "K_refresh": 0,
+   "Ksuccess": 288,
+   "L_full": 96,
+   "NAR_changes": 0,
+   "any_bad": 0,
+   "cause": null,
+   "clean_damaged": 0,
+   "final": 96,
+   "first_refresh": null,
+   "first_turn": null,
+   "footer": "561c71ffedff7211f0acf88301bf15338e46b8c3bd62b368d95429e79d0bd5b8",
+   "max_X_denied": 0,
+   "max_logic_denied": 0,
+   "max_resource_lost": 1,
+   "model": "T11+NAR",
+   "out": 0,
+   "ppm": 0,
+   "projection": null,
+   "rep": 2,
+   "repeat_grant": 0,
+   "scenario": "pair",
+   "seed": 401003002,
+   "skew": 0,
+   "success": 9600,
+   "ticket_errors": 0,
+   "ticket_first": 0,
+   "ticket_writes": 9600,
+   "wrong_refresh": 0
+  }
+ },
+ "40973230": {
+  "details": {
+   "K_pre": 5,
+   "Ksuccess": 41,
+   "first": 8,
+   "status": {
+    "1": 1604,
+    "2": 11877,
+    "3": 5917
+   },
+   "success": 1604
+  },
+  "group": "noise",
+  "label": "damage",
+  "track": {
+   "C": 19398,
+   "D": 22,
+   "F": 0,
+   "H1_changes": 3343,
+   "H2s_writes": 5917,
+   "K_before_event": 5,
+   "K_pre": 5,
+   "K_refresh": 39,
+   "Ksuccess": 41,
+   "L_full": 8,
+   "NAR_changes": 3588,
+   "any_bad": 22,
+   "cause": null,
+   "clean_damaged": 8,
+   "final": 96,
+   "first_refresh": [
+    8,
+    [
+     -1,
+     -5,
+     1
+    ],
+    7,
+    0,
+    54,
+    0
+   ],
+   "first_turn": null,
+   "footer": null,
+   "max_X_denied": 141,
+   "max_logic_denied": 141,
+   "max_resource_lost": 0,
+   "model": "both",
+   "out": 0,
+   "ppm": 26000,
+   "projection": null,
+   "rep": 5,
+   "repeat_grant": 0,
+   "scenario": "hot",
+   "seed": 391101005,
+   "skew": 0,
+   "success": 1604,
+   "ticket_errors": 0,
+   "ticket_first": 0,
+   "ticket_writes": 0,
+   "wrong_refresh": 8
+  }
+ },
+ "41860269": {
+  "details": {
+   "K_pre": 41,
+   "Ksuccess": 41,
+   "first": 0,
+   "status": {
+    "1": 1604,
+    "2": 17794
+   },
+   "success": 1604
+  },
+  "group": "clean",
+  "label": 0,
+  "track": {
+   "C": 19398,
+   "D": 0,
+   "F": 0,
+   "H1_changes": 0,
+   "H2s_writes": 0,
+   "K_before_event": 41,
+   "K_pre": 41,
+   "K_refresh": 0,
+   "Ksuccess": 41,
+   "L_full": 96,
+   "NAR_changes": 0,
+   "any_bad": 0,
+   "cause": null,
+   "clean_damaged": 0,
+   "final": 96,
+   "first_refresh": null,
+   "first_turn": null,
+   "footer": "03abd7384b5a2646489d56e9ca86eb9bd1d08f799cfaa5956b5c2ae403580cdb",
+   "max_X_denied": 90,
+   "max_logic_denied": 90,
+   "max_resource_lost": 0,
+   "model": "base",
+   "out": 0,
+   "ppm": 0,
+   "projection": null,
+   "rep": 0,
+   "repeat_grant": 0,
+   "scenario": "hot",
+   "seed": 401103000,
+   "skew": 0,
+   "success": 1604,
+   "ticket_errors": 0,
+   "ticket_first": 0,
+   "ticket_writes": 0,
+   "wrong_refresh": 0
+  }
+ },
+ "42720194": {
+  "details": {
+   "K_pre": 18,
+   "Ksuccess": 654,
+   "first": 5,
+   "status": {
+    "1": 21913,
+    "2": 15802,
+    "4": 37715
+   },
+   "success": 21913
+  },
+  "group": "noise",
+  "label": 3,
+  "track": {
+   "C": 37715,
+   "D": 99,
+   "F": 0,
+   "K_before_event": 23,
+   "K_pre": 18,
+   "Ksuccess": 654,
+   "L_full": 5,
+   "any_bad": 5,
+   "cause": null,
+   "final": 192,
+   "out": 0,
+   "plan": "P6",
+   "ppm": 32000,
+   "rep": 17,
+   "seed": 400001017,
+   "success": 21913
+  }
+ },
+ "43315267": {
+  "details": {
+   "K_pre": 41,
+   "Ksuccess": 41,
+   "first": 0,
+   "status": {
+    "1": 1604,
+    "2": 17794
+   },
+   "success": 1604
+  },
+  "group": "clean",
+  "label": 1,
+  "track": {
+   "C": 19398,
+   "D": 0,
+   "F": 0,
+   "H1_changes": 0,
+   "H2s_writes": 0,
+   "K_before_event": 41,
+   "K_pre": 41,
+   "K_refresh": 0,
+   "Ksuccess": 41,
+   "L_full": 96,
+   "NAR_changes": 0,
+   "any_bad": 0,
+   "cause": null,
+   "clean_damaged": 0,
+   "final": 96,
+   "first_refresh": null,
+   "first_turn": null,
+   "footer": "03abd7384b5a2646489d56e9ca86eb9bd1d08f799cfaa5956b5c2ae403580cdb",
+   "max_X_denied": 90,
+   "max_logic_denied": 90,
+   "max_resource_lost": 0,
+   "model": "H1",
+   "out": 0,
+   "ppm": 0,
+   "projection": null,
+   "rep": 0,
+   "repeat_grant": 0,
+   "scenario": "hot",
+   "seed": 401103000,
+   "skew": 0,
+   "success": 1604,
+   "ticket_errors": 0,
+   "ticket_first": 0,
+   "ticket_writes": 0,
+   "wrong_refresh": 0
+  }
+ },
+ "43518912": {
+  "details": {
+   "K_pre": 23,
+   "Ksuccess": 23,
+   "first": 0,
+   "status": {
+    "1": 759,
+    "2": 5524,
+    "3": 3317
+   },
+   "success": 759
+  },
+  "group": "clean",
+  "label": 29,
+  "track": {
+   "C": 9600,
+   "D": 0,
+   "F": 0,
+   "H1_changes": 0,
+   "H2s_writes": 3317,
+   "K_before_event": 23,
+   "K_pre": 23,
+   "K_refresh": 0,
+   "Ksuccess": 23,
+   "L_full": 96,
+   "NAR_changes": 0,
+   "any_bad": 0,
+   "cause": null,
+   "clean_damaged": 0,
+   "final": 96,
+   "first_refresh": null,
+   "first_turn": null,
+   "footer": "569a9e5920beed32e663185f5928d6937e66a906ada7928e3fa5cf9c9e43a153",
+   "max_X_denied": 31,
+   "max_logic_denied": 46,
+   "max_resource_lost": 59,
+   "model": "both",
+   "out": 0,
+   "ppm": 0,
+   "projection": null,
+   "rep": 1,
+   "repeat_grant": 0,
+   "scenario": "pair",
+   "seed": 401003001,
+   "skew": 0,
+   "success": 759,
+   "ticket_errors": 0,
+   "ticket_first": 0,
+   "ticket_writes": 0,
+   "wrong_refresh": 0
+  }
+ },
+ "43617257": {
+  "details": {
+   "K_pre": 834,
+   "Ksuccess": 834,
+   "first": 0,
+   "status": {
+    "1": 27874,
+    "2": 10341,
+    "4": 38215
+   },
+   "success": 27874
+  },
+  "group": "clean",
+  "label": 53,
+  "track": {
+   "C": 38215,
+   "D": 0,
+   "F": 0,
+   "K_before_event": 834,
+   "K_pre": 834,
+   "Ksuccess": 834,
+   "L_full": 192,
+   "any_bad": 0,
+   "cause": null,
+   "final": 192,
+   "out": 0,
+   "plan": "P8",
+   "ppm": 0,
+   "rep": 0,
+   "seed": 400003000,
+   "success": 27874
+  }
+ },
+ "44070222": {
+  "details": {
+   "K_pre": 288,
+   "Ksuccess": 288,
+   "first": 0,
+   "status": {
+    "1": 9600
+   },
+   "success": 9600
+  },
+  "group": "clean",
+  "label": 30,
+  "track": {
+   "C": 9600,
+   "D": 0,
+   "F": 0,
+   "H1_changes": 0,
+   "H2s_writes": 0,
+   "K_before_event": 288,
+   "K_pre": 288,
+   "K_refresh": 0,
+   "Ksuccess": 288,
+   "L_full": 96,
+   "NAR_changes": 0,
+   "any_bad": 0,
+   "cause": null,
+   "clean_damaged": 0,
+   "final": 96,
+   "first_refresh": null,
+   "first_turn": null,
+   "footer": "561c71ffedff7211f0acf88301bf15338e46b8c3bd62b368d95429e79d0bd5b8",
+   "max_X_denied": 0,
+   "max_logic_denied": 0,
+   "max_resource_lost": 1,
+   "model": "T11",
+   "out": 0,
+   "ppm": 0,
+   "projection": null,
+   "rep": 1,
+   "repeat_grant": 0,
+   "scenario": "pair",
+   "seed": 401003001,
+   "skew": 0,
+   "success": 9600,
+   "ticket_errors": 0,
+   "ticket_first": 0,
+   "ticket_writes": 9600,
+   "wrong_refresh": 0
+  }
+ },
+ "45825828": {
+  "details": {
+   "K_pre": 2,
+   "Ksuccess": 2,
+   "first": 0,
+   "status": {
+    "1": 2,
+    "2": 3
+   },
+   "success": 2
+  },
+  "group": "data",
+  "label": "repeat0",
+  "track": null
+ },
+ "45835499": {
+  "details": {
+   "K_pre": 0,
+   "Ksuccess": 0,
+   "first": 0,
+   "status": {
+    "1": 1,
+    "2": 1
+   },
+   "success": 1
+  },
+  "group": "side",
+  "label": "local5",
+  "track": null
+ },
+ "46274120": {
+  "details": {
+   "K_pre": 71,
+   "Ksuccess": 71,
+   "first": 0,
+   "status": {
+    "1": 2604,
+    "2": 16799
+   },
+   "success": 2604
+  },
+  "group": "clean",
+  "label": 13,
+  "track": {
+   "C": 19403,
+   "D": 0,
+   "F": 0,
+   "H1_changes": 0,
+   "H2s_writes": 0,
+   "K_before_event": 71,
+   "K_pre": 71,
+   "K_refresh": 0,
+   "Ksuccess": 71,
+   "L_full": 96,
+   "NAR_changes": 0,
+   "any_bad": 0,
+   "cause": null,
+   "clean_damaged": 0,
+   "final": 96,
+   "first_refresh": null,
+   "first_turn": null,
+   "footer": "40fcc251f440abfb058d09edf1f54e7e0c0f558ad21f1b3c0e5078c12a6aa5d2",
+   "max_X_denied": 81,
+   "max_logic_denied": 81,
+   "max_resource_lost": 0,
+   "model": "NAR",
+   "out": 0,
+   "ppm": 0,
+   "projection": "21440a9006a81723ad7cacaf3d22506a88d1b6e52a1c224ead6c8ae145696c32",
+   "rep": 2,
+   "repeat_grant": 0,
+   "scenario": "hot",
+   "seed": 401103002,
+   "skew": 0,
+   "success": 2604,
+   "ticket_errors": 0,
+   "ticket_first": 0,
+   "ticket_writes": 0,
+   "wrong_refresh": 0
+  }
+ },
+ "46327812": {
+  "details": {
+   "K_pre": 0,
+   "Ksuccess": 0,
+   "first": 1,
+   "status": {
+    "2": 4,
+    "3": 1
+   },
+   "success": 0
+  },
+  "group": "data",
+  "label": "repeat8",
+  "track": null
+ },
+ "47057784": {
+  "details": {
+   "K_pre": 0,
+   "Ksuccess": 0,
+   "first": 0,
+   "status": {
+    "1": 5,
+    "2": 1
+   },
+   "success": 5
+  },
+  "group": "token",
+  "label": "two14",
+  "track": null
+ },
+ "47260506": {
+  "details": {
+   "K_pre": 0,
+   "Ksuccess": 0,
+   "first": 0,
+   "status": {
+    "1": 5,
+    "2": 1
+   },
+   "success": 5
+  },
+  "group": "token",
+  "label": "two8",
+  "track": null
+ },
+ "47671196": {
+  "details": {
+   "K_pre": 288,
+   "Ksuccess": 288,
+   "first": 0,
+   "status": {
+    "1": 9600
+   },
+   "success": 9600
+  },
+  "group": "clean",
+  "label": 41,
+  "track": {
+   "C": 9600,
+   "D": 0,
+   "F": 0,
+   "H1_changes": 0,
+   "H2s_writes": 0,
+   "K_before_event": 288,
+   "K_pre": 288,
+   "K_refresh": 0,
+   "Ksuccess": 288,
+   "L_full": 96,
+   "NAR_changes": 0,
+   "any_bad": 0,
+   "cause": null,
+   "clean_damaged": 0,
+   "final": 96,
+   "first_refresh": null,
+   "first_turn": null,
+   "footer": "561c71ffedff7211f0acf88301bf15338e46b8c3bd62b368d95429e79d0bd5b8",
+   "max_X_denied": 0,
+   "max_logic_denied": 0,
+   "max_resource_lost": 1,
+   "model": "T11+H1",
+   "out": 0,
+   "ppm": 0,
+   "projection": null,
+   "rep": 2,
+   "repeat_grant": 0,
+   "scenario": "pair",
+   "seed": 401003002,
+   "skew": 0,
+   "success": 9600,
+   "ticket_errors": 0,
+   "ticket_first": 0,
+   "ticket_writes": 9600,
+   "wrong_refresh": 0
+  }
+ },
+ "47859588": {
+  "details": {
+   "K_pre": 1,
+   "Ksuccess": 1,
+   "first": 0,
+   "status": {
+    "1": 2,
+    "3": 1
+   },
+   "success": 2
+  },
+  "group": "data",
+  "label": "mask1",
+  "track": null
+ },
+ "49298464": {
+  "details": {
+   "K_pre": 0,
+   "Ksuccess": 0,
+   "first": 0,
+   "status": {
+    "4": 3
+   },
+   "success": 0
+  },
+  "group": "side",
+  "label": "local8",
+  "track": null
+ },
+ "49324595": {
+  "details": {
+   "K_pre": 0,
+   "Ksuccess": 0,
+   "first": 1,
+   "status": {
+    "2": 5
+   },
+   "success": 0
+  },
+  "group": "data",
+  "label": "repeat5",
+  "track": null
+ },
+ "49688515": {
+  "details": {
+   "K_pre": 2,
+   "Ksuccess": 2,
+   "first": 0,
+   "status": {
+    "1": 2,
+    "3": 3
+   },
+   "success": 2
+  },
+  "group": "data",
+  "label": "repeat4",
+  "track": null
+ },
+ "50616049": {
+  "details": {
+   "K_pre": 288,
+   "Ksuccess": 288,
+   "first": 0,
+   "status": {
+    "1": 9600
+   },
+   "success": 9600
+  },
+  "group": "clean",
+  "label": 33,
+  "track": {
+   "C": 9600,
+   "D": 0,
+   "F": 0,
+   "H1_changes": 0,
+   "H2s_writes": 0,
+   "K_before_event": 288,
+   "K_pre": 288,
+   "K_refresh": 0,
+   "Ksuccess": 288,
+   "L_full": 96,
+   "NAR_changes": 0,
+   "any_bad": 0,
+   "cause": null,
+   "clean_damaged": 0,
+   "final": 96,
+   "first_refresh": null,
+   "first_turn": null,
+   "footer": "561c71ffedff7211f0acf88301bf15338e46b8c3bd62b368d95429e79d0bd5b8",
+   "max_X_denied": 0,
+   "max_logic_denied": 0,
+   "max_resource_lost": 1,
+   "model": "T11+both",
+   "out": 0,
+   "ppm": 0,
+   "projection": null,
+   "rep": 1,
+   "repeat_grant": 0,
+   "scenario": "pair",
+   "seed": 401003001,
+   "skew": 0,
+   "success": 9600,
+   "ticket_errors": 0,
+   "ticket_first": 0,
+   "ticket_writes": 9600,
+   "wrong_refresh": 0
+  }
+ },
+ "50958680": {
+  "details": {
+   "K_pre": 288,
+   "Ksuccess": 288,
+   "first": 0,
+   "status": {
+    "1": 9600
+   },
+   "success": 9600
+  },
+  "group": "clean",
+  "label": 43,
+  "track": {
+   "C": 9600,
+   "D": 0,
+   "F": 0,
+   "H1_changes": 0,
+   "H2s_writes": 0,
+   "K_before_event": 288,
+   "K_pre": 288,
+   "K_refresh": 0,
+   "Ksuccess": 288,
+   "L_full": 96,
+   "NAR_changes": 0,
+   "any_bad": 0,
+   "cause": null,
+   "clean_damaged": 0,
+   "final": 96,
+   "first_refresh": null,
+   "first_turn": null,
+   "footer": "561c71ffedff7211f0acf88301bf15338e46b8c3bd62b368d95429e79d0bd5b8",
+   "max_X_denied": 0,
+   "max_logic_denied": 0,
+   "max_resource_lost": 1,
+   "model": "T11+both",
+   "out": 0,
+   "ppm": 0,
+   "projection": null,
+   "rep": 2,
+   "repeat_grant": 0,
+   "scenario": "pair",
+   "seed": 401003002,
+   "skew": 0,
+   "success": 9600,
+   "ticket_errors": 0,
+   "ticket_first": 0,
+   "ticket_writes": 9600,
+   "wrong_refresh": 0
+  }
+ },
+ "51839193": {
+  "details": {
+   "K_pre": 0,
+   "Ksuccess": 0,
+   "first": 0,
+   "status": {
+    "1": 5,
+    "2": 1
+   },
+   "success": 5
+  },
+  "group": "token",
+  "label": "two15",
+  "track": null
+ },
+ "52215840": {
+  "details": {
+   "K_pre": 1,
+   "Ksuccess": 2,
+   "first": 2,
+   "status": {
+    "1": 2,
+    "5": 1,
+    "8": 1
+   },
+   "success": 2
+  },
+  "group": "side",
+  "label": "local3",
+  "track": null
+ },
+ "52438865": {
+  "details": {
+   "K_pre": 288,
+   "Ksuccess": 288,
+   "first": 0,
+   "status": {
+    "1": 9600
+   },
+   "success": 9600
+  },
+  "group": "noise",
+  "label": 17,
+  "track": {
+   "C": 9600,
+   "D": 0,
+   "F": 0,
+   "H1_changes": 0,
+   "H2s_writes": 0,
+   "K_before_event": 288,
+   "K_pre": 288,
+   "K_refresh": 0,
+   "Ksuccess": 288,
+   "L_full": 96,
+   "NAR_changes": 3633,
+   "any_bad": 0,
+   "cause": null,
+   "clean_damaged": 0,
+   "final": 96,
+   "first_refresh": null,
+   "first_turn": null,
+   "footer": null,
+   "max_X_denied": 0,
+   "max_logic_denied": 0,
+   "max_resource_lost": 1,
+   "model": "T11+NAR",
+   "out": 0,
+   "ppm": 26000,
+   "projection": null,
+   "rep": 17,
+   "repeat_grant": 0,
+   "scenario": "pair",
+   "seed": 401001017,
+   "skew": 0,
+   "success": 9600,
+   "ticket_errors": 0,
+   "ticket_first": 0,
+   "ticket_writes": 9600,
+   "wrong_refresh": 0
+  }
+ },
+ "52572749": {
+  "details": {
+   "K_pre": 2,
+   "Ksuccess": 2,
+   "first": 3,
+   "status": {
+    "1": 108,
+    "2": 45,
+    "4": 153
+   },
+   "success": 108
+  },
+  "group": "noise",
+  "label": 6,
+  "track": {
+   "C": 153,
+   "D": 0,
+   "F": 3,
+   "K_before_event": 2,
+   "K_pre": 2,
+   "Ksuccess": 2,
+   "L_full": 3,
+   "any_bad": 0,
+   "cause": "invalid",
+   "final": 3,
+   "out": 3,
+   "plan": "R25",
+   "ppm": 32000,
+   "rep": 17,
+   "seed": 400001017,
+   "success": 108
+  }
+ },
+ "52663145": {
+  "details": {
+   "K_pre": 41,
+   "Ksuccess": 41,
+   "first": 0,
+   "status": {
+    "1": 1604,
+    "2": 11872,
+    "3": 5922
+   },
+   "success": 1604
+  },
+  "group": "clean",
+  "label": 4,
+  "track": {
+   "C": 19398,
+   "D": 0,
+   "F": 0,
+   "H1_changes": 0,
+   "H2s_writes": 5922,
+   "K_before_event": 41,
+   "K_pre": 41,
+   "K_refresh": 0,
+   "Ksuccess": 41,
+   "L_full": 96,
+   "NAR_changes": 0,
+   "any_bad": 0,
+   "cause": null,
+   "clean_damaged": 0,
+   "final": 96,
+   "first_refresh": null,
+   "first_turn": null,
+   "footer": "03abd7384b5a2646489d56e9ca86eb9bd1d08f799cfaa5956b5c2ae403580cdb",
+   "max_X_denied": 90,
+   "max_logic_denied": 90,
+   "max_resource_lost": 0,
+   "model": "both",
+   "out": 0,
+   "ppm": 0,
+   "projection": null,
+   "rep": 0,
+   "repeat_grant": 0,
+   "scenario": "hot",
+   "seed": 401103000,
+   "skew": 0,
+   "success": 1604,
+   "ticket_errors": 0,
+   "ticket_first": 0,
+   "ticket_writes": 0,
+   "wrong_refresh": 0
+  }
+ },
+ "53379384": {
+  "details": {
+   "K_pre": 1,
+   "Ksuccess": 1,
+   "first": 0,
+   "status": {
+    "1": 2,
+    "3": 1
+   },
+   "success": 2
+  },
+  "group": "data",
+  "label": "mask6",
+  "track": null
+ },
+ "53443189": {
+  "details": {
+   "K_pre": 0,
+   "Ksuccess": 0,
+   "first": 0,
+   "status": {
+    "1": 5,
+    "2": 1
+   },
+   "success": 5
+  },
+  "group": "token",
+  "label": "two1",
+  "track": null
+ },
+ "54141099": {
+  "details": {
+   "K_pre": 4,
+   "Ksuccess": 4,
+   "first": 6,
+   "status": {
+    "1": 173,
+    "2": 8784,
+    "3": 643
+   },
+   "success": 173
+  },
+  "group": "noise",
+  "label": 13,
+  "track": {
+   "C": 9600,
+   "D": 0,
+   "F": 6,
+   "H1_changes": 3969,
+   "H2s_writes": 643,
+   "K_before_event": 4,
+   "K_pre": 4,
+   "K_refresh": 0,
+   "Ksuccess": 4,
+   "L_full": 6,
+   "NAR_changes": 0,
+   "any_bad": 10,
+   "cause": "invalid",
+   "clean_damaged": 7,
+   "final": 96,
+   "first_refresh": [
+    7,
+    [
+     -1,
+     3,
+     0
+    ],
+    5,
+    0,
+    45,
+    0
+   ],
+   "first_turn": null,
+   "footer": null,
+   "max_X_denied": 81,
+   "max_logic_denied": 91,
+   "max_resource_lost": 55,
+   "model": "H2s",
+   "out": 6,
+   "ppm": 26000,
+   "projection": null,
+   "rep": 17,
+   "repeat_grant": 0,
+   "scenario": "pair",
+   "seed": 401001017,
+   "skew": 0,
+   "success": 173,
+   "ticket_errors": 0,
+   "ticket_first": 0,
+   "ticket_writes": 0,
+   "wrong_refresh": 7
+  }
+ },
+ "54313494": {
+  "details": {
+   "K_pre": 25,
+   "Ksuccess": 25,
+   "first": 0,
+   "status": {
+    "1": 824,
+    "2": 8776
+   },
+   "success": 824
+  },
+  "group": "clean",
+  "label": 15,
+  "track": {
+   "C": 9600,
+   "D": 0,
+   "F": 0,
+   "H1_changes": 0,
+   "H2s_writes": 0,
+   "K_before_event": 25,
+   "K_pre": 25,
+   "K_refresh": 0,
+   "Ksuccess": 25,
+   "L_full": 96,
+   "NAR_changes": 0,
+   "any_bad": 0,
+   "cause": null,
+   "clean_damaged": 0,
+   "final": 96,
+   "first_refresh": null,
+   "first_turn": null,
+   "footer": "2e980f3df0b89837e0bc5b2c2bf16d7b98048c8cd042580fd20ccc1ebb0f86b5",
+   "max_X_denied": 33,
+   "max_logic_denied": 39,
+   "max_resource_lost": 43,
+   "model": "base",
+   "out": 0,
+   "ppm": 0,
+   "projection": null,
+   "rep": 0,
+   "repeat_grant": 0,
+   "scenario": "pair",
+   "seed": 401003000,
+   "skew": 0,
+   "success": 824,
+   "ticket_errors": 0,
+   "ticket_first": 0,
+   "ticket_writes": 0,
+   "wrong_refresh": 0
+  }
+ },
+ "58406924": {
+  "details": {
+   "K_pre": 0,
+   "Ksuccess": 0,
+   "first": 0,
+   "status": {
+    "1": 5,
+    "2": 1
+   },
+   "success": 5
+  },
+  "group": "token",
+  "label": "two13",
+  "track": null
+ },
+ "58422419": {
+  "details": {
+   "K_pre": 288,
+   "Ksuccess": 288,
+   "first": 0,
+   "status": {
+    "1": 9600
+   },
+   "success": 9600
+  },
+  "group": "clean",
+  "label": 22,
+  "track": {
+   "C": 9600,
+   "D": 0,
+   "F": 0,
+   "H1_changes": 0,
+   "H2s_writes": 0,
+   "K_before_event": 288,
+   "K_pre": 288,
+   "K_refresh": 0,
+   "Ksuccess": 288,
+   "L_full": 96,
+   "NAR_changes": 0,
+   "any_bad": 0,
+   "cause": null,
+   "clean_damaged": 0,
+   "final": 96,
+   "first_refresh": null,
+   "first_turn": null,
+   "footer": "561c71ffedff7211f0acf88301bf15338e46b8c3bd62b368d95429e79d0bd5b8",
+   "max_X_denied": 0,
+   "max_logic_denied": 0,
+   "max_resource_lost": 1,
+   "model": "T11+NAR",
+   "out": 0,
+   "ppm": 0,
+   "projection": null,
+   "rep": 0,
+   "repeat_grant": 0,
+   "scenario": "pair",
+   "seed": 401003000,
+   "skew": 0,
+   "success": 9600,
+   "ticket_errors": 0,
+   "ticket_first": 0,
+   "ticket_writes": 9600,
+   "wrong_refresh": 0
+  }
+ },
+ "58477126": {
+  "details": {
+   "K_pre": 1,
+   "Ksuccess": 1,
+   "first": 0,
+   "status": {
+    "1": 2,
+    "3": 1
+   },
+   "success": 2
+  },
+  "group": "data",
+  "label": "mask2",
+  "track": null
+ },
+ "59070783": {
+  "details": {
+   "K_pre": 0,
+   "Ksuccess": 0,
+   "first": 1,
+   "status": {
+    "2": 4,
+    "3": 1
+   },
+   "success": 0
+  },
+  "group": "data",
+  "label": "repeat9",
+  "track": null
+ },
+ "59307063": {
+  "details": {
+   "K_pre": 71,
+   "Ksuccess": 71,
+   "first": 0,
+   "status": {
+    "1": 2604,
+    "2": 11048,
+    "3": 5751
+   },
+   "success": 2604
+  },
+  "group": "clean",
+  "label": 12,
+  "track": {
+   "C": 19403,
+   "D": 0,
+   "F": 0,
+   "H1_changes": 0,
+   "H2s_writes": 5751,
+   "K_before_event": 71,
+   "K_pre": 71,
+   "K_refresh": 0,
+   "Ksuccess": 71,
+   "L_full": 96,
+   "NAR_changes": 0,
+   "any_bad": 0,
+   "cause": null,
+   "clean_damaged": 0,
+   "final": 96,
+   "first_refresh": null,
+   "first_turn": null,
+   "footer": "40fcc251f440abfb058d09edf1f54e7e0c0f558ad21f1b3c0e5078c12a6aa5d2",
+   "max_X_denied": 81,
+   "max_logic_denied": 81,
+   "max_resource_lost": 0,
+   "model": "H2s",
+   "out": 0,
+   "ppm": 0,
+   "projection": null,
+   "rep": 2,
+   "repeat_grant": 0,
+   "scenario": "hot",
+   "seed": 401103002,
+   "skew": 0,
+   "success": 2604,
+   "ticket_errors": 0,
+   "ticket_first": 0,
+   "ticket_writes": 0,
+   "wrong_refresh": 0
+  }
+ },
+ "59779050": {
+  "details": {
+   "K_pre": 1,
+   "Ksuccess": 1,
+   "first": 0,
+   "status": {
+    "1": 2,
+    "3": 1
+   },
+   "success": 2
+  },
+  "group": "data",
+  "label": "mask8",
+  "track": null
+ },
+ "60376647": {
+  "details": {
+   "K_pre": 2,
+   "Ksuccess": 2,
+   "first": 0,
+   "status": {
+    "1": 2,
+    "2": 3
+   },
+   "success": 2
+  },
+  "group": "data",
+  "label": "repeat1",
+  "track": null
+ },
+ "61720356": {
+  "details": {
+   "K_pre": 1,
+   "Ksuccess": 1,
+   "first": 0,
+   "status": {
+    "1": 1,
+    "2": 1,
+    "5": 1,
+    "7": 1
+   },
+   "success": 1
+  },
+  "group": "side",
+  "label": "local2",
+  "track": null
+ },
+ "63334251": {
+  "details": {
+   "K_pre": 0,
+   "Ksuccess": 0,
+   "first": 0,
+   "status": {
+    "1": 5,
+    "2": 1
+   },
+   "success": 5
+  },
+  "group": "token",
+  "label": "two12",
+  "track": null
+ },
+ "64692179": {
+  "details": {
+   "K_pre": 763,
+   "Ksuccess": 763,
+   "first": 0,
+   "status": {
+    "1": 25550,
+    "2": 12546,
+    "4": 38096
+   },
+   "success": 25550
+  },
+  "group": "clean",
+  "label": 52,
+  "track": {
+   "C": 38096,
+   "D": 0,
+   "F": 0,
+   "K_before_event": 763,
+   "K_pre": 763,
+   "Ksuccess": 763,
+   "L_full": 192,
+   "any_bad": 0,
+   "cause": null,
+   "final": 192,
+   "out": 0,
+   "plan": "P7",
+   "ppm": 0,
+   "rep": 0,
+   "seed": 400003000,
+   "success": 25550
+  }
+ },
+ "65437995": {
+  "details": {
+   "K_pre": 876,
+   "Ksuccess": 1152,
+   "first": 147,
+   "status": {
+    "1": 38400,
+    "4": 38400
+   },
+   "success": 38400
+  },
+  "group": "noise",
+  "label": 0,
+  "track": {
+   "C": 38400,
+   "D": 0,
+   "F": 0,
+   "K_before_event": 876,
+   "K_pre": 876,
+   "Ksuccess": 1152,
+   "L_full": 147,
+   "any_bad": 147,
+   "cause": null,
+   "final": 192,
+   "out": 0,
+   "plan": "D1",
+   "ppm": 32000,
+   "rep": 17,
+   "seed": 400001017,
+   "success": 38400
+  }
+ },
+ "66206253": {
+  "details": {
+   "K_pre": 384,
+   "Ksuccess": 384,
+   "first": 0,
+   "status": {
+    "1": 12800,
+    "4": 12800
+   },
+   "success": 12800
+  },
+  "group": "clean",
+  "label": 46,
+  "track": {
+   "C": 12800,
+   "D": 0,
+   "F": 0,
+   "K_before_event": 384,
+   "K_pre": 384,
+   "Ksuccess": 384,
+   "L_full": 192,
+   "any_bad": 0,
+   "cause": null,
+   "final": 192,
+   "out": 0,
+   "plan": "D3",
+   "ppm": 0,
+   "rep": 0,
+   "seed": 400003000,
+   "success": 12800
+  }
+ },
+ "66696043": {
+  "details": {
+   "K_pre": 96,
+   "Ksuccess": 96,
+   "first": 0,
+   "status": {
+    "1": 3215,
+    "2": 25525,
+    "4": 28740
+   },
+   "success": 3215
+  },
+  "group": "clean",
+  "label": 48,
+  "track": {
+   "C": 28740,
+   "D": 0,
+   "F": 0,
+   "K_before_event": 96,
+   "K_pre": 96,
+   "Ksuccess": 96,
+   "L_full": 192,
+   "any_bad": 0,
+   "cause": null,
+   "final": 192,
+   "out": 0,
+   "plan": "P2.5",
+   "ppm": 0,
+   "rep": 0,
+   "seed": 400003000,
+   "success": 3215
+  }
+ },
+ "66948145": {
+  "details": {
+   "K_pre": 41,
+   "Ksuccess": 41,
+   "first": 0,
+   "status": {
+    "1": 1604,
+    "2": 17794
+   },
+   "success": 1604
+  },
+  "group": "clean",
+  "label": 3,
+  "track": {
+   "C": 19398,
+   "D": 0,
+   "F": 0,
+   "H1_changes": 0,
+   "H2s_writes": 0,
+   "K_before_event": 41,
+   "K_pre": 41,
+   "K_refresh": 0,
+   "Ksuccess": 41,
+   "L_full": 96,
+   "NAR_changes": 0,
+   "any_bad": 0,
+   "cause": null,
+   "clean_damaged": 0,
+   "final": 96,
+   "first_refresh": null,
+   "first_turn": null,
+   "footer": "03abd7384b5a2646489d56e9ca86eb9bd1d08f799cfaa5956b5c2ae403580cdb",
+   "max_X_denied": 90,
+   "max_logic_denied": 90,
+   "max_resource_lost": 0,
+   "model": "NAR",
+   "out": 0,
+   "ppm": 0,
+   "projection": "35eb960b0ec1452739b7c16a4f2d52e7d3afce8dec7e588507a6906a80d13043",
+   "rep": 0,
+   "repeat_grant": 0,
+   "scenario": "hot",
+   "seed": 401103000,
+   "skew": 0,
+   "success": 1604,
+   "ticket_errors": 0,
+   "ticket_first": 0,
+   "ticket_writes": 0,
+   "wrong_refresh": 0
+  }
+ },
+ "67106950": {
+  "details": {
+   "K_pre": 71,
+   "Ksuccess": 71,
+   "first": 0,
+   "status": {
+    "1": 2604,
+    "2": 11048,
+    "3": 5751
+   },
+   "success": 2604
+  },
+  "group": "clean",
+  "label": 14,
+  "track": {
+   "C": 19403,
+   "D": 0,
+   "F": 0,
+   "H1_changes": 0,
+   "H2s_writes": 5751,
+   "K_before_event": 71,
+   "K_pre": 71,
+   "K_refresh": 0,
+   "Ksuccess": 71,
+   "L_full": 96,
+   "NAR_changes": 0,
+   "any_bad": 0,
+   "cause": null,
+   "clean_damaged": 0,
+   "final": 96,
+   "first_refresh": null,
+   "first_turn": null,
+   "footer": "40fcc251f440abfb058d09edf1f54e7e0c0f558ad21f1b3c0e5078c12a6aa5d2",
+   "max_X_denied": 81,
+   "max_logic_denied": 81,
+   "max_resource_lost": 0,
+   "model": "both",
+   "out": 0,
+   "ppm": 0,
+   "projection": null,
+   "rep": 2,
+   "repeat_grant": 0,
+   "scenario": "hot",
+   "seed": 401103002,
+   "skew": 0,
+   "success": 2604,
+   "ticket_errors": 0,
+   "ticket_first": 0,
+   "ticket_writes": 0,
+   "wrong_refresh": 0
+  }
+ },
+ "68008823": {
+  "details": {
+   "K_pre": 71,
+   "Ksuccess": 71,
+   "first": 0,
+   "status": {
+    "1": 2348,
+    "2": 7229,
+    "4": 9577
+   },
+   "success": 2348
+  },
+  "group": "clean",
+  "label": 47,
+  "track": {
+   "C": 9577,
+   "D": 0,
+   "F": 0,
+   "K_before_event": 71,
+   "K_pre": 71,
+   "Ksuccess": 71,
+   "L_full": 192,
+   "any_bad": 0,
+   "cause": null,
+   "final": 192,
+   "out": 0,
+   "plan": "R25",
+   "ppm": 0,
+   "rep": 0,
+   "seed": 400003000,
+   "success": 2348
+  }
+ },
+ "68169469": {
+  "details": {
+   "K_pre": 0,
+   "Ksuccess": 6,
+   "first": 3,
+   "status": {
+    "1": 155,
+    "2": 45,
+    "4": 200
+   },
+   "success": 155
+  },
+  "group": "noise",
+  "label": 1,
+  "track": {
+   "C": 200,
+   "D": 0,
+   "F": 3,
+   "K_before_event": 0,
+   "K_pre": 0,
+   "Ksuccess": 6,
+   "L_full": 3,
+   "any_bad": 0,
+   "cause": "invalid",
+   "final": 3,
+   "out": 3,
+   "plan": "D3",
+   "ppm": 32000,
+   "rep": 17,
+   "seed": 400001017,
+   "success": 155
+  }
+ },
+ "69033251": {
+  "details": {
+   "K_pre": 288,
+   "Ksuccess": 288,
+   "first": 0,
+   "status": {
+    "1": 9600
+   },
+   "success": 9600
+  },
+  "group": "clean",
+  "label": 23,
+  "track": {
+   "C": 9600,
+   "D": 0,
+   "F": 0,
+   "H1_changes": 0,
+   "H2s_writes": 0,
+   "K_before_event": 288,
+   "K_pre": 288,
+   "K_refresh": 0,
+   "Ksuccess": 288,
+   "L_full": 96,
+   "NAR_changes": 0,
+   "any_bad": 0,
+   "cause": null,
+   "clean_damaged": 0,
+   "final": 96,
+   "first_refresh": null,
+   "first_turn": null,
+   "footer": "561c71ffedff7211f0acf88301bf15338e46b8c3bd62b368d95429e79d0bd5b8",
+   "max_X_denied": 0,
+   "max_logic_denied": 0,
+   "max_resource_lost": 1,
+   "model": "T11+both",
+   "out": 0,
+   "ppm": 0,
+   "projection": null,
+   "rep": 0,
+   "repeat_grant": 0,
+   "scenario": "pair",
+   "seed": 401003000,
+   "skew": 0,
+   "success": 9600,
+   "ticket_errors": 0,
+   "ticket_first": 0,
+   "ticket_writes": 9600,
+   "wrong_refresh": 0
+  }
+ },
+ "69198359": {
+  "details": {
+   "K_pre": 714,
+   "Ksuccess": 714,
+   "first": 0,
+   "status": {
+    "1": 23904,
+    "2": 14049,
+    "4": 37953
+   },
+   "success": 23904
+  },
+  "group": "clean",
+  "label": 51,
+  "track": {
+   "C": 37953,
+   "D": 0,
+   "F": 0,
+   "K_before_event": 714,
+   "K_pre": 714,
+   "Ksuccess": 714,
+   "L_full": 192,
+   "any_bad": 0,
+   "cause": null,
+   "final": 192,
+   "out": 0,
+   "plan": "P6.5",
+   "ppm": 0,
+   "rep": 0,
+   "seed": 400003000,
+   "success": 23904
+  }
+ },
+ "70335803": {
+  "details": {
+   "K_pre": 83,
+   "Ksuccess": 83,
+   "first": 0,
+   "status": {
+    "1": 3004,
+    "2": 10762,
+    "3": 5639
+   },
+   "success": 3004
+  },
+  "group": "clean",
+  "label": 9,
+  "track": {
+   "C": 19405,
+   "D": 0,
+   "F": 0,
+   "H1_changes": 0,
+   "H2s_writes": 5639,
+   "K_before_event": 83,
+   "K_pre": 83,
+   "K_refresh": 0,
+   "Ksuccess": 83,
+   "L_full": 96,
+   "NAR_changes": 0,
+   "any_bad": 0,
+   "cause": null,
+   "clean_damaged": 0,
+   "final": 96,
+   "first_refresh": null,
+   "first_turn": null,
+   "footer": "824c5318afa9347d5e21400832a41159f02cb7e60cd9f79037515c3b25960bd3",
+   "max_X_denied": 54,
+   "max_logic_denied": 54,
+   "max_resource_lost": 0,
+   "model": "both",
+   "out": 0,
+   "ppm": 0,
+   "projection": null,
+   "rep": 1,
+   "repeat_grant": 0,
+   "scenario": "hot",
+   "seed": 401103001,
+   "skew": 0,
+   "success": 3004,
+   "ticket_errors": 0,
+   "ticket_first": 0,
+   "ticket_writes": 0,
+   "wrong_refresh": 0
+  }
+ },
+ "71332837": {
+  "details": {
+   "K_pre": 0,
+   "Ksuccess": 0,
+   "first": 0,
+   "status": {
+    "4": 1
+   },
+   "success": 0
+  },
+  "group": "side",
+  "label": "local6",
+  "track": null
+ },
+ "71820225": {
+  "details": {
+   "K_pre": 12,
+   "Ksuccess": 12,
+   "first": 6,
+   "status": {
+    "1": 400,
+    "4": 400
+   },
+   "success": 400
+  },
+  "group": "noise",
+  "label": 2,
+  "track": {
+   "C": 400,
+   "D": 0,
+   "F": 6,
+   "K_before_event": 12,
+   "K_pre": 12,
+   "Ksuccess": 12,
+   "L_full": 6,
+   "any_bad": 0,
+   "cause": "invalid",
+   "final": 6,
+   "out": 6,
+   "plan": "DOUBLE",
+   "ppm": 32000,
+   "rep": 17,
+   "seed": 400001017,
+   "success": 400
+  }
+ },
+ "74813272": {
+  "details": {
+   "K_pre": 288,
+   "Ksuccess": 288,
+   "first": 0,
+   "status": {
+    "1": 9600
+   },
+   "success": 9600
+  },
+  "group": "clean",
+  "label": 40,
+  "track": {
+   "C": 9600,
+   "D": 0,
+   "F": 0,
+   "H1_changes": 0,
+   "H2s_writes": 0,
+   "K_before_event": 288,
+   "K_pre": 288,
+   "K_refresh": 0,
+   "Ksuccess": 288,
+   "L_full": 96,
+   "NAR_changes": 0,
+   "any_bad": 0,
+   "cause": null,
+   "clean_damaged": 0,
+   "final": 96,
+   "first_refresh": null,
+   "first_turn": null,
+   "footer": "561c71ffedff7211f0acf88301bf15338e46b8c3bd62b368d95429e79d0bd5b8",
+   "max_X_denied": 0,
+   "max_logic_denied": 0,
+   "max_resource_lost": 1,
+   "model": "T11",
+   "out": 0,
+   "ppm": 0,
+   "projection": null,
+   "rep": 2,
+   "repeat_grant": 0,
+   "scenario": "pair",
+   "seed": 401003002,
+   "skew": 0,
+   "success": 9600,
+   "ticket_errors": 0,
+   "ticket_first": 0,
+   "ticket_writes": 9600,
+   "wrong_refresh": 0
+  }
+ },
+ "75286296": {
+  "details": {
+   "K_pre": 0,
+   "Ksuccess": 0,
+   "first": 0,
+   "status": {
+    "4": 1,
+    "5": 1,
+    "6": 1
+   },
+   "success": 0
+  },
+  "group": "side",
+  "label": "local10",
+  "track": null
+ },
+ "76170577": {
+  "details": {
+   "K_pre": 98,
+   "Ksuccess": 103,
+   "first": 34,
+   "status": {
+    "1": 3514,
+    "2": 6086
+   },
+   "success": 3514
+  },
+  "group": "noise",
+  "label": 15,
+  "track": {
+   "C": 9600,
+   "D": 0,
+   "F": 34,
+   "H1_changes": 0,
+   "H2s_writes": 0,
+   "K_before_event": 98,
+   "K_pre": 98,
+   "K_refresh": 0,
+   "Ksuccess": 103,
+   "L_full": 34,
+   "NAR_changes": 0,
+   "any_bad": 0,
+   "cause": "invalid",
+   "clean_damaged": 0,
+   "final": 96,
+   "first_refresh": null,
+   "first_turn": null,
+   "footer": null,
+   "max_X_denied": 31,
+   "max_logic_denied": 32,
+   "max_resource_lost": 1,
+   "model": "T11",
+   "out": 34,
+   "ppm": 26000,
+   "projection": null,
+   "rep": 17,
+   "repeat_grant": 0,
+   "scenario": "pair",
+   "seed": 401001017,
+   "skew": 0,
+   "success": 3514,
+   "ticket_errors": 0,
+   "ticket_first": 0,
+   "ticket_writes": 9600,
+   "wrong_refresh": 0
+  }
+ },
+ "78019360": {
+  "details": {
+   "K_pre": 0,
+   "Ksuccess": 0,
+   "first": 0,
+   "status": {
+    "1": 5,
+    "2": 1
+   },
+   "success": 5
+  },
+  "group": "token",
+  "label": "two10",
+  "track": null
+ },
+ "78835419": {
+  "details": {
+   "K_pre": 2,
+   "Ksuccess": 2,
+   "first": 0,
+   "status": {
+    "1": 2,
+    "3": 3
+   },
+   "success": 2
+  },
+  "group": "data",
+  "label": "repeat3",
+  "track": null
+ },
+ "79081252": {
+  "details": {
+   "K_pre": 83,
+   "Ksuccess": 83,
+   "first": 0,
+   "status": {
+    "1": 3004,
+    "2": 16401
+   },
+   "success": 3004
+  },
+  "group": "clean",
+  "label": 5,
+  "track": {
+   "C": 19405,
+   "D": 0,
+   "F": 0,
+   "H1_changes": 0,
+   "H2s_writes": 0,
+   "K_before_event": 83,
+   "K_pre": 83,
+   "K_refresh": 0,
+   "Ksuccess": 83,
+   "L_full": 96,
+   "NAR_changes": 0,
+   "any_bad": 0,
+   "cause": null,
+   "clean_damaged": 0,
+   "final": 96,
+   "first_refresh": null,
+   "first_turn": null,
+   "footer": "824c5318afa9347d5e21400832a41159f02cb7e60cd9f79037515c3b25960bd3",
+   "max_X_denied": 54,
+   "max_logic_denied": 54,
+   "max_resource_lost": 0,
+   "model": "base",
+   "out": 0,
+   "ppm": 0,
+   "projection": null,
+   "rep": 1,
+   "repeat_grant": 0,
+   "scenario": "hot",
+   "seed": 401103001,
+   "skew": 0,
+   "success": 3004,
+   "ticket_errors": 0,
+   "ticket_first": 0,
+   "ticket_writes": 0,
+   "wrong_refresh": 0
+  }
+ },
+ "79834175": {
+  "details": {
+   "K_pre": 83,
+   "Ksuccess": 83,
+   "first": 0,
+   "status": {
+    "1": 3004,
+    "2": 16401
+   },
+   "success": 3004
+  },
+  "group": "clean",
+  "label": 6,
+  "track": {
+   "C": 19405,
+   "D": 0,
+   "F": 0,
+   "H1_changes": 0,
+   "H2s_writes": 0,
+   "K_before_event": 83,
+   "K_pre": 83,
+   "K_refresh": 0,
+   "Ksuccess": 83,
+   "L_full": 96,
+   "NAR_changes": 0,
+   "any_bad": 0,
+   "cause": null,
+   "clean_damaged": 0,
+   "final": 96,
+   "first_refresh": null,
+   "first_turn": null,
+   "footer": "824c5318afa9347d5e21400832a41159f02cb7e60cd9f79037515c3b25960bd3",
+   "max_X_denied": 54,
+   "max_logic_denied": 54,
+   "max_resource_lost": 0,
+   "model": "H1",
+   "out": 0,
+   "ppm": 0,
+   "projection": null,
+   "rep": 1,
+   "repeat_grant": 0,
+   "scenario": "hot",
+   "seed": 401103001,
+   "skew": 0,
+   "success": 3004,
+   "ticket_errors": 0,
+   "ticket_first": 0,
+   "ticket_writes": 0,
+   "wrong_refresh": 0
+  }
+ },
+ "80967383": {
+  "details": {
+   "K_pre": 1152,
+   "Ksuccess": 1152,
+   "first": 0,
+   "status": {
+    "1": 38400,
+    "4": 38400
+   },
+   "success": 38400
+  },
+  "group": "clean",
+  "label": 45,
+  "track": {
+   "C": 38400,
+   "D": 0,
+   "F": 0,
+   "K_before_event": 1152,
+   "K_pre": 1152,
+   "Ksuccess": 1152,
+   "L_full": 192,
+   "any_bad": 0,
+   "cause": null,
+   "final": 192,
+   "out": 0,
+   "plan": "D1",
+   "ppm": 0,
+   "rep": 0,
+   "seed": 400003000,
+   "success": 38400
+  }
+ },
+ "81043197": {
+  "details": {
+   "K_pre": 98,
+   "Ksuccess": 103,
+   "first": 34,
+   "status": {
+    "1": 3514,
+    "2": 6086
+   },
+   "success": 3514
+  },
+  "group": "noise",
+  "label": 16,
+  "track": {
+   "C": 9600,
+   "D": 0,
+   "F": 34,
+   "H1_changes": 3705,
+   "H2s_writes": 0,
+   "K_before_event": 98,
+   "K_pre": 98,
+   "K_refresh": 0,
+   "Ksuccess": 103,
+   "L_full": 34,
+   "NAR_changes": 0,
+   "any_bad": 0,
+   "cause": "invalid",
+   "clean_damaged": 0,
+   "final": 96,
+   "first_refresh": null,
+   "first_turn": null,
+   "footer": null,
+   "max_X_denied": 31,
+   "max_logic_denied": 32,
+   "max_resource_lost": 1,
+   "model": "T11+H1",
+   "out": 34,
+   "ppm": 26000,
+   "projection": null,
+   "rep": 17,
+   "repeat_grant": 0,
+   "scenario": "pair",
+   "seed": 401001017,
+   "skew": 0,
+   "success": 3514,
+   "ticket_errors": 0,
+   "ticket_first": 0,
+   "ticket_writes": 9600,
+   "wrong_refresh": 0
+  }
+ },
+ "81879197": {
+  "details": {
+   "K_pre": 0,
+   "Ksuccess": 0,
+   "first": 1,
+   "status": {
+    "2": 5
+   },
+   "success": 0
+  },
+  "group": "data",
+  "label": "repeat7",
+  "track": null
+ },
+ "82208503": {
+  "details": {
+   "K_pre": 4,
+   "Ksuccess": 4,
+   "first": 6,
+   "status": {
+    "1": 173,
+    "2": 9427
+   },
+   "success": 173
+  },
+  "group": "noise",
+  "label": 12,
+  "track": {
+   "C": 9600,
+   "D": 0,
+   "F": 6,
+   "H1_changes": 3969,
+   "H2s_writes": 0,
+   "K_before_event": 4,
+   "K_pre": 4,
+   "K_refresh": 0,
+   "Ksuccess": 4,
+   "L_full": 6,
+   "NAR_changes": 0,
+   "any_bad": 7,
+   "cause": "invalid",
+   "clean_damaged": 0,
+   "final": 96,
+   "first_refresh": null,
+   "first_turn": null,
+   "footer": null,
+   "max_X_denied": 81,
+   "max_logic_denied": 91,
+   "max_resource_lost": 55,
+   "model": "H1",
+   "out": 6,
+   "ppm": 26000,
+   "projection": null,
+   "rep": 17,
+   "repeat_grant": 0,
+   "scenario": "pair",
+   "seed": 401001017,
+   "skew": 0,
+   "success": 173,
+   "ticket_errors": 0,
+   "ticket_first": 0,
+   "ticket_writes": 0,
+   "wrong_refresh": 0
+  }
+ },
+ "82439033": {
+  "details": {
+   "K_pre": 2,
+   "Ksuccess": 2,
+   "first": 0,
+   "status": {
+    "1": 2,
+    "2": 3
+   },
+   "success": 2
+  },
+  "group": "data",
+  "label": "repeat2",
+  "track": null
+ },
+ "82597152": {
+  "details": {
+   "K_pre": 0,
+   "Ksuccess": 0,
+   "first": 0,
+   "status": {
+    "1": 5,
+    "2": 1
+   },
+   "success": 5
+  },
+  "group": "token",
+  "label": "two5",
+  "track": null
+ },
+ "82617590": {
+  "details": {
+   "K_pre": 25,
+   "Ksuccess": 25,
+   "first": 0,
+   "status": {
+    "1": 849,
+    "2": 8751
+   },
+   "success": 849
+  },
+  "group": "clean",
+  "label": 36,
+  "track": {
+   "C": 9600,
+   "D": 0,
+   "F": 0,
+   "H1_changes": 0,
+   "H2s_writes": 0,
+   "K_before_event": 25,
+   "K_pre": 25,
+   "K_refresh": 0,
+   "Ksuccess": 25,
+   "L_full": 96,
+   "NAR_changes": 0,
+   "any_bad": 0,
+   "cause": null,
+   "clean_damaged": 0,
+   "final": 96,
+   "first_refresh": null,
+   "first_turn": null,
+   "footer": "fbc133bad0857d42fe28e6912a4f224b4fc4e59bcb064064c870fb0b04960a81",
+   "max_X_denied": 18,
+   "max_logic_denied": 55,
+   "max_resource_lost": 49,
+   "model": "H1",
+   "out": 0,
+   "ppm": 0,
+   "projection": null,
+   "rep": 2,
+   "repeat_grant": 0,
+   "scenario": "pair",
+   "seed": 401003002,
+   "skew": 0,
+   "success": 849,
+   "ticket_errors": 0,
+   "ticket_first": 0,
+   "ticket_writes": 0,
+   "wrong_refresh": 0
+  }
+ },
+ "84353828": {
+  "details": {
+   "K_pre": 1,
+   "Ksuccess": 1,
+   "first": 0,
+   "status": {
+    "1": 1,
+    "2": 2
+   },
+   "success": 1
+  },
+  "group": "data",
+  "label": "cut0",
+  "track": null
+ },
+ "84672990": {
+  "details": {
+   "K_pre": 4,
+   "Ksuccess": 21,
+   "first": 7,
+   "status": {
+    "1": 793,
+    "2": 5461,
+    "3": 3346
+   },
+   "success": 793
+  },
+  "group": "noise",
+  "label": 20,
+  "track": {
+   "C": 9600,
+   "D": 19,
+   "F": 0,
+   "H1_changes": 3330,
+   "H2s_writes": 3346,
+   "K_before_event": 4,
+   "K_pre": 4,
+   "K_refresh": 10,
+   "Ksuccess": 21,
+   "L_full": 7,
+   "NAR_changes": 3695,
+   "any_bad": 10,
+   "cause": null,
+   "clean_damaged": 7,
+   "final": 96,
+   "first_refresh": [
+    7,
+    [
+     -1,
+     3,
+     0
+    ],
+    5,
+    0,
+    45,
+    0
+   ],
+   "first_turn": null,
+   "footer": null,
+   "max_X_denied": 33,
+   "max_logic_denied": 44,
+   "max_resource_lost": 55,
+   "model": "both",
+   "out": 0,
+   "ppm": 26000,
+   "projection": null,
+   "rep": 17,
+   "repeat_grant": 0,
+   "scenario": "pair",
+   "seed": 401001017,
+   "skew": 0,
+   "success": 793,
+   "ticket_errors": 0,
+   "ticket_first": 0,
+   "ticket_writes": 0,
+   "wrong_refresh": 7
+  }
+ },
+ "85538978": {
+  "details": {
+   "K_pre": 0,
+   "Ksuccess": 0,
+   "first": 0,
+   "status": {
+    "1": 5,
+    "2": 1
+   },
+   "success": 5
+  },
+  "group": "token",
+  "label": "two2",
+  "track": null
+ },
+ "87237304": {
+  "details": {
+   "K_pre": 0,
+   "Ksuccess": 0,
+   "first": 2,
+   "status": {
+    "1": 1,
+    "2": 1
+   },
+   "success": 1
+  },
+  "group": "side",
+  "label": "local4",
+  "track": null
+ },
+ "88388726": {
+  "details": {
+   "K_pre": 83,
+   "Ksuccess": 83,
+   "first": 0,
+   "status": {
+    "1": 3004,
+    "2": 16401
+   },
+   "success": 3004
+  },
+  "group": "clean",
+  "label": 8,
+  "track": {
+   "C": 19405,
+   "D": 0,
+   "F": 0,
+   "H1_changes": 0,
+   "H2s_writes": 0,
+   "K_before_event": 83,
+   "K_pre": 83,
+   "K_refresh": 0,
+   "Ksuccess": 83,
+   "L_full": 96,
+   "NAR_changes": 0,
+   "any_bad": 0,
+   "cause": null,
+   "clean_damaged": 0,
+   "final": 96,
+   "first_refresh": null,
+   "first_turn": null,
+   "footer": "824c5318afa9347d5e21400832a41159f02cb7e60cd9f79037515c3b25960bd3",
+   "max_X_denied": 54,
+   "max_logic_denied": 54,
+   "max_resource_lost": 0,
+   "model": "NAR",
+   "out": 0,
+   "ppm": 0,
+   "projection": "18c69bea366003b1433bc46e78dcc1878562a4a9f3f30d96a9a6460c43ae2804",
+   "rep": 1,
+   "repeat_grant": 0,
+   "scenario": "hot",
+   "seed": 401103001,
+   "skew": 0,
+   "success": 3004,
+   "ticket_errors": 0,
+   "ticket_first": 0,
+   "ticket_writes": 0,
+   "wrong_refresh": 0
+  }
+ },
+ "90042338": {
+  "details": {
+   "K_pre": 1,
+   "Ksuccess": 1,
+   "first": 0,
+   "status": {
+    "1": 1,
+    "2": 2
+   },
+   "success": 1
+  },
+  "group": "data",
+  "label": "cut5",
+  "track": null
+ },
+ "90465939": {
+  "details": {
+   "K_pre": 1,
+   "Ksuccess": 1,
+   "first": 0,
+   "status": {
+    "1": 1,
+    "2": 2
+   },
+   "success": 1
+  },
+  "group": "data",
+  "label": "cut1",
+  "track": null
+ },
+ "90709681": {
+  "details": {
+   "K_pre": 42,
+   "Ksuccess": 42,
+   "first": 0,
+   "status": {
+    "1": 1400,
+    "4": 1400
+   },
+   "success": 1400
+  },
+  "group": "clean",
+  "label": 54,
+  "track": {
+   "C": 1400,
+   "D": 0,
+   "F": 0,
+   "K_before_event": 42,
+   "K_pre": 42,
+   "Ksuccess": 42,
+   "L_full": 192,
+   "any_bad": 0,
+   "cause": null,
+   "final": 192,
+   "out": 0,
+   "plan": "DOUBLE",
+   "ppm": 0,
+   "rep": 0,
+   "seed": 400003000,
+   "success": 1400
+  }
+ },
+ "90849981": {
+  "details": {
+   "K_pre": 4,
+   "Ksuccess": 21,
+   "first": 7,
+   "status": {
+    "1": 793,
+    "2": 8807
+   },
+   "success": 793
+  },
+  "group": "noise",
+  "label": 21,
+  "track": {
+   "C": 9600,
+   "D": 8,
+   "F": 0,
+   "H1_changes": 3330,
+   "H2s_writes": 0,
+   "K_before_event": 4,
+   "K_pre": 4,
+   "K_refresh": 0,
+   "Ksuccess": 21,
+   "L_full": 7,
+   "NAR_changes": 3695,
+   "any_bad": 7,
+   "cause": null,
+   "clean_damaged": 0,
+   "final": 96,
+   "first_refresh": null,
+   "first_turn": null,
+   "footer": null,
+   "max_X_denied": 33,
+   "max_logic_denied": 44,
+   "max_resource_lost": 55,
+   "model": "dummy",
+   "out": 0,
+   "ppm": 26000,
+   "projection": "776b2ea7846a4a10473cafee9d12130d02499d12ede060410584d411411b46fe",
+   "rep": 17,
+   "repeat_grant": 0,
+   "scenario": "pair",
+   "seed": 401001017,
+   "skew": 0,
+   "success": 793,
+   "ticket_errors": 0,
+   "ticket_first": 0,
+   "ticket_writes": 9600,
+   "wrong_refresh": 0
+  }
+ },
+ "92011331": {
+  "details": {
+   "K_pre": 0,
+   "Ksuccess": 0,
+   "first": 0,
+   "status": {
+    "4": 1,
+    "5": 1,
+    "7": 1
+   },
+   "success": 0
+  },
+  "group": "side",
+  "label": "local11",
+  "track": null
+ },
+ "93085050": {
+  "details": {
+   "K_pre": 23,
+   "Ksuccess": 23,
+   "first": 0,
+   "status": {
+    "1": 759,
+    "2": 8841
+   },
+   "success": 759
+  },
+  "group": "clean",
+  "label": 28,
+  "track": {
+   "C": 9600,
+   "D": 0,
+   "F": 0,
+   "H1_changes": 0,
+   "H2s_writes": 0,
+   "K_before_event": 23,
+   "K_pre": 23,
+   "K_refresh": 0,
+   "Ksuccess": 23,
+   "L_full": 96,
+   "NAR_changes": 0,
+   "any_bad": 0,
+   "cause": null,
+   "clean_damaged": 0,
+   "final": 96,
+   "first_refresh": null,
+   "first_turn": null,
+   "footer": "569a9e5920beed32e663185f5928d6937e66a906ada7928e3fa5cf9c9e43a153",
+   "max_X_denied": 31,
+   "max_logic_denied": 46,
+   "max_resource_lost": 59,
+   "model": "NAR",
+   "out": 0,
+   "ppm": 0,
+   "projection": "ea5bd812b4db2bfb080e80eb3e4b80636cf71d5dc0730c66fed00adeaf8036cd",
+   "rep": 1,
+   "repeat_grant": 0,
+   "scenario": "pair",
+   "seed": 401003001,
+   "skew": 0,
+   "success": 759,
+   "ticket_errors": 0,
+   "ticket_first": 0,
+   "ticket_writes": 0,
+   "wrong_refresh": 0
+  }
+ },
+ "93608030": {
+  "details": {
+   "K_pre": 3,
+   "Ksuccess": 4,
+   "first": 5,
+   "status": {
+    "1": 157,
+    "2": 9443
+   },
+   "success": 157
+  },
+  "group": "noise",
+  "label": 19,
+  "track": {
+   "C": 9600,
+   "D": 0,
+   "F": 5,
+   "H1_changes": 0,
+   "H2s_writes": 0,
+   "K_before_event": 3,
+   "K_pre": 3,
+   "K_refresh": 0,
+   "Ksuccess": 4,
+   "L_full": 5,
+   "NAR_changes": 0,
+   "any_bad": 7,
+   "cause": "invalid",
+   "clean_damaged": 0,
+   "final": 96,
+   "first_refresh": null,
+   "first_turn": null,
+   "footer": null,
+   "max_X_denied": 81,
+   "max_logic_denied": 91,
+   "max_resource_lost": 55,
+   "model": "base",
+   "out": 5,
+   "ppm": 26000,
+   "projection": null,
+   "rep": 17,
+   "repeat_grant": 0,
+   "scenario": "pair",
+   "seed": 401001017,
+   "skew": 0,
+   "success": 157,
+   "ticket_errors": 0,
+   "ticket_first": 0,
+   "ticket_writes": 0,
+   "wrong_refresh": 0
+  }
+ },
+ "93731611": {
+  "details": {
+   "K_pre": 5,
+   "Ksuccess": 52,
+   "first": 7,
+   "status": {
+    "1": 2003,
+    "2": 11542,
+    "3": 5860
+   },
+   "success": 2003
+  },
+  "group": "noise",
+  "label": 8,
+  "track": {
+   "C": 19405,
+   "D": 24,
+   "F": 55,
+   "H1_changes": 6486,
+   "H2s_writes": 5860,
+   "K_before_event": 5,
+   "K_pre": 5,
+   "K_refresh": 26,
+   "Ksuccess": 52,
+   "L_full": 7,
+   "NAR_changes": 0,
+   "any_bad": 12,
+   "cause": "invalid",
+   "clean_damaged": 18,
+   "final": 96,
+   "first_refresh": [
+    7,
+    [
+     3,
+     3,
+     0
+    ],
+    6,
+    8,
+    45,
+    0
+   ],
+   "first_turn": null,
+   "footer": null,
+   "max_X_denied": 135,
+   "max_logic_denied": 135,
+   "max_resource_lost": 0,
+   "model": "H2s",
+   "out": 55,
+   "ppm": 26000,
+   "projection": null,
+   "rep": 17,
+   "repeat_grant": 0,
+   "scenario": "hot",
+   "seed": 401101017,
+   "skew": 63,
+   "success": 2003,
+   "ticket_errors": 0,
+   "ticket_first": 0,
+   "ticket_writes": 0,
+   "wrong_refresh": 7
+  }
+ },
+ "94638503": {
+  "details": {
+   "K_pre": 1,
+   "Ksuccess": 1,
+   "first": 0,
+   "status": {
+    "1": 2,
+    "3": 1
+   },
+   "success": 2
+  },
+  "group": "data",
+  "label": "mask3",
+  "track": null
+ },
+ "94689632": {
+  "details": {
+   "K_pre": 445,
+   "Ksuccess": 445,
+   "first": 0,
+   "status": {
+    "1": 14909,
+    "2": 21545,
+    "4": 36454
+   },
+   "success": 14909
+  },
+  "group": "clean",
+  "label": 49,
+  "track": {
+   "C": 36454,
+   "D": 0,
+   "F": 0,
+   "K_before_event": 445,
+   "K_pre": 445,
+   "Ksuccess": 445,
+   "L_full": 192,
+   "any_bad": 0,
+   "cause": null,
+   "final": 192,
+   "out": 0,
+   "plan": "P4.5",
+   "ppm": 0,
+   "rep": 0,
+   "seed": 400003000,
+   "success": 14909
+  }
+ },
+ "96324587": {
+  "details": {
+   "K_pre": 25,
+   "Ksuccess": 25,
+   "first": 0,
+   "status": {
+    "1": 824,
+    "2": 8776
+   },
+   "success": 824
+  },
+  "group": "clean",
+  "label": 16,
+  "track": {
+   "C": 9600,
+   "D": 0,
+   "F": 0,
+   "H1_changes": 0,
+   "H2s_writes": 0,
+   "K_before_event": 25,
+   "K_pre": 25,
+   "K_refresh": 0,
+   "Ksuccess": 25,
+   "L_full": 96,
+   "NAR_changes": 0,
+   "any_bad": 0,
+   "cause": null,
+   "clean_damaged": 0,
+   "final": 96,
+   "first_refresh": null,
+   "first_turn": null,
+   "footer": "2e980f3df0b89837e0bc5b2c2bf16d7b98048c8cd042580fd20ccc1ebb0f86b5",
+   "max_X_denied": 33,
+   "max_logic_denied": 39,
+   "max_resource_lost": 43,
+   "model": "H1",
+   "out": 0,
+   "ppm": 0,
+   "projection": null,
+   "rep": 0,
+   "repeat_grant": 0,
+   "scenario": "pair",
+   "seed": 401003000,
+   "skew": 0,
+   "success": 824,
+   "ticket_errors": 0,
+   "ticket_first": 0,
+   "ticket_writes": 0,
+   "wrong_refresh": 0
+  }
+ },
+ "97633088": {
+  "details": {
+   "K_pre": 5,
+   "Ksuccess": 83,
+   "first": 12,
+   "status": {
+    "1": 3004,
+    "2": 16401
+   },
+   "success": 3004
+  },
+  "group": "noise",
+  "label": 9,
+  "track": {
+   "C": 19405,
+   "D": 12,
+   "F": 0,
+   "H1_changes": 3082,
+   "H2s_writes": 0,
+   "K_before_event": 5,
+   "K_pre": 5,
+   "K_refresh": 0,
+   "Ksuccess": 83,
+   "L_full": 12,
+   "NAR_changes": 3714,
+   "any_bad": 12,
+   "cause": null,
+   "clean_damaged": 0,
+   "final": 96,
+   "first_refresh": null,
+   "first_turn": null,
+   "footer": null,
+   "max_X_denied": 78,
+   "max_logic_denied": 78,
+   "max_resource_lost": 0,
+   "model": "NAR",
+   "out": 0,
+   "ppm": 26000,
+   "projection": "723722d06b0dffa079303abd447a77ae0f8bf09a01df3012446d548c02e144af",
+   "rep": 17,
+   "repeat_grant": 0,
+   "scenario": "hot",
+   "seed": 401101017,
+   "skew": 0,
+   "success": 3004,
+   "ticket_errors": 0,
+   "ticket_first": 0,
+   "ticket_writes": 0,
+   "wrong_refresh": 0
+  }
+ },
+ "98124894": {
+  "details": {
+   "K_pre": 0,
+   "Ksuccess": 0,
+   "first": 2,
+   "status": {
+    "4": 2
+   },
+   "success": 0
+  },
+  "group": "side",
+  "label": "local7",
+  "track": null
+ },
+ "99151170": {
+  "details": {
+   "K_pre": 18,
+   "Ksuccess": 679,
+   "first": 5,
+   "status": {
+    "1": 22744,
+    "2": 15196,
+    "4": 37940
+   },
+   "success": 22744
+  },
+  "group": "noise",
+  "label": 4,
+  "track": {
+   "C": 37940,
+   "D": 27,
+   "F": 0,
+   "K_before_event": 24,
+   "K_pre": 18,
+   "Ksuccess": 679,
+   "L_full": 5,
+   "any_bad": 5,
+   "cause": null,
+   "final": 192,
+   "out": 0,
+   "plan": "P6.5",
+   "ppm": 32000,
+   "rep": 17,
+   "seed": 400001017,
+   "success": 22744
+  }
+ }
+}

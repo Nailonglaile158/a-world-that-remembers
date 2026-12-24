@@ -1,0 +1,1362 @@
+[
+  {
+    "adjacent_g1": 2,
+    "anchor": [
+      15,
+      -2,
+      1
+    ],
+    "errors": 0,
+    "g1": 16,
+    "leading_g1": 111,
+    "mixed": 4,
+    "n": 110,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 4,
+    "transactions": 9604
+  },
+  {
+    "adjacent_g1": 6,
+    "anchor": [
+      7,
+      0,
+      0
+    ],
+    "errors": 0,
+    "g1": 18,
+    "leading_g1": 210,
+    "mixed": 4,
+    "n": 110,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 12,
+    "transactions": 9604
+  },
+  {
+    "adjacent_g1": 2,
+    "anchor": [
+      6,
+      -2,
+      1
+    ],
+    "errors": 0,
+    "g1": 16,
+    "leading_g1": 108,
+    "mixed": 4,
+    "n": 110,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 13,
+    "transactions": 9604
+  },
+  {
+    "adjacent_g1": 2,
+    "anchor": [
+      -5,
+      -2,
+      1
+    ],
+    "errors": 0,
+    "g1": 16,
+    "leading_g1": 110,
+    "mixed": 4,
+    "n": 110,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 24,
+    "transactions": 9604
+  },
+  {
+    "adjacent_g1": 2,
+    "anchor": [
+      15,
+      -2,
+      1
+    ],
+    "errors": 0,
+    "g1": 8,
+    "leading_g1": 121,
+    "mixed": 4,
+    "n": 113,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 4,
+    "transactions": 9604
+  },
+  {
+    "adjacent_g1": 2,
+    "anchor": [
+      7,
+      -2,
+      1
+    ],
+    "errors": 0,
+    "g1": 16,
+    "leading_g1": 122,
+    "mixed": 4,
+    "n": 113,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 12,
+    "transactions": 9604
+  },
+  {
+    "adjacent_g1": 2,
+    "anchor": [
+      6,
+      -2,
+      1
+    ],
+    "errors": 0,
+    "g1": 16,
+    "leading_g1": 102,
+    "mixed": 4,
+    "n": 113,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 13,
+    "transactions": 9604
+  },
+  {
+    "adjacent_g1": 2,
+    "anchor": [
+      -5,
+      -2,
+      1
+    ],
+    "errors": 0,
+    "g1": 16,
+    "leading_g1": 95,
+    "mixed": 4,
+    "n": 113,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 24,
+    "transactions": 9604
+  },
+  {
+    "adjacent_g1": 0,
+    "anchor": [
+      18,
+      0,
+      0
+    ],
+    "errors": 0,
+    "g1": 0,
+    "leading_g1": 0,
+    "mixed": 4,
+    "n": 139,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 7,
+    "transactions": 8316
+  },
+  {
+    "adjacent_g1": 0,
+    "anchor": [
+      18,
+      0,
+      0
+    ],
+    "errors": 0,
+    "g1": 0,
+    "leading_g1": 0,
+    "mixed": 4,
+    "n": 139,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 11,
+    "transactions": 8316
+  },
+  {
+    "adjacent_g1": 0,
+    "anchor": [
+      18,
+      0,
+      0
+    ],
+    "errors": 0,
+    "g1": 0,
+    "leading_g1": 0,
+    "mixed": 4,
+    "n": 139,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 15,
+    "transactions": 8316
+  },
+  {
+    "adjacent_g1": 0,
+    "anchor": [
+      18,
+      0,
+      0
+    ],
+    "errors": 0,
+    "g1": 0,
+    "leading_g1": 0,
+    "mixed": 4,
+    "n": 139,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 17,
+    "transactions": 8316
+  },
+  {
+    "adjacent_g1": 6,
+    "anchor": [
+      -1,
+      0,
+      0
+    ],
+    "errors": 0,
+    "g1": 16,
+    "leading_g1": 209,
+    "mixed": 4,
+    "n": 140,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 7,
+    "transactions": 8316
+  },
+  {
+    "adjacent_g1": 6,
+    "anchor": [
+      1,
+      0,
+      0
+    ],
+    "errors": 0,
+    "g1": 22,
+    "leading_g1": 211,
+    "mixed": 4,
+    "n": 140,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 11,
+    "transactions": 8316
+  },
+  {
+    "adjacent_g1": 2,
+    "anchor": [
+      0,
+      -2,
+      1
+    ],
+    "errors": 0,
+    "g1": 20,
+    "leading_g1": 101,
+    "mixed": 4,
+    "n": 140,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 15,
+    "transactions": 8316
+  },
+  {
+    "adjacent_g1": 6,
+    "anchor": [
+      -1,
+      0,
+      0
+    ],
+    "errors": 0,
+    "g1": 24,
+    "leading_g1": 217,
+    "mixed": 4,
+    "n": 140,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 17,
+    "transactions": 8316
+  },
+  {
+    "adjacent_g1": 2,
+    "anchor": [
+      -12,
+      0,
+      1
+    ],
+    "errors": 0,
+    "g1": 16,
+    "leading_g1": 111,
+    "mixed": 4,
+    "n": 189,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 4,
+    "transactions": 27972
+  },
+  {
+    "adjacent_g1": 2,
+    "anchor": [
+      2,
+      0,
+      1
+    ],
+    "errors": 0,
+    "g1": 16,
+    "leading_g1": 110,
+    "mixed": 4,
+    "n": 189,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 18,
+    "transactions": 27972
+  },
+  {
+    "adjacent_g1": 2,
+    "anchor": [
+      6,
+      1,
+      0
+    ],
+    "errors": 0,
+    "g1": 16,
+    "leading_g1": 99,
+    "mixed": 4,
+    "n": 189,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 20,
+    "transactions": 27972
+  },
+  {
+    "adjacent_g1": 2,
+    "anchor": [
+      15,
+      0,
+      1
+    ],
+    "errors": 0,
+    "g1": 16,
+    "leading_g1": 108,
+    "mixed": 4,
+    "n": 189,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 31,
+    "transactions": 27972
+  },
+  {
+    "adjacent_g1": 2,
+    "anchor": [
+      22,
+      0,
+      1
+    ],
+    "errors": 0,
+    "g1": 16,
+    "leading_g1": 111,
+    "mixed": 4,
+    "n": 189,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 38,
+    "transactions": 27972
+  },
+  {
+    "adjacent_g1": 2,
+    "anchor": [
+      25,
+      0,
+      1
+    ],
+    "errors": 0,
+    "g1": 16,
+    "leading_g1": 94,
+    "mixed": 4,
+    "n": 189,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 41,
+    "transactions": 27972
+  },
+  {
+    "adjacent_g1": 2,
+    "anchor": [
+      28,
+      0,
+      1
+    ],
+    "errors": 0,
+    "g1": 16,
+    "leading_g1": 108,
+    "mixed": 4,
+    "n": 189,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 44,
+    "transactions": 27972
+  },
+  {
+    "adjacent_g1": 2,
+    "anchor": [
+      39,
+      0,
+      1
+    ],
+    "errors": 0,
+    "g1": 16,
+    "leading_g1": 111,
+    "mixed": 4,
+    "n": 189,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 55,
+    "transactions": 27972
+  },
+  {
+    "adjacent_g1": 2,
+    "anchor": [
+      -12,
+      0,
+      1
+    ],
+    "errors": 0,
+    "g1": 24,
+    "leading_g1": 103,
+    "mixed": 4,
+    "n": 190,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 4,
+    "transactions": 27972
+  },
+  {
+    "adjacent_g1": 2,
+    "anchor": [
+      2,
+      0,
+      1
+    ],
+    "errors": 0,
+    "g1": 24,
+    "leading_g1": 94,
+    "mixed": 4,
+    "n": 190,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 18,
+    "transactions": 27972
+  },
+  {
+    "adjacent_g1": 2,
+    "anchor": [
+      6,
+      1,
+      0
+    ],
+    "errors": 0,
+    "g1": 24,
+    "leading_g1": 116,
+    "mixed": 4,
+    "n": 190,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 20,
+    "transactions": 27972
+  },
+  {
+    "adjacent_g1": 2,
+    "anchor": [
+      15,
+      0,
+      1
+    ],
+    "errors": 0,
+    "g1": 16,
+    "leading_g1": 113,
+    "mixed": 4,
+    "n": 190,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 31,
+    "transactions": 27972
+  },
+  {
+    "adjacent_g1": 2,
+    "anchor": [
+      22,
+      0,
+      1
+    ],
+    "errors": 0,
+    "g1": 24,
+    "leading_g1": 107,
+    "mixed": 4,
+    "n": 190,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 38,
+    "transactions": 27972
+  },
+  {
+    "adjacent_g1": 2,
+    "anchor": [
+      25,
+      0,
+      1
+    ],
+    "errors": 0,
+    "g1": 24,
+    "leading_g1": 123,
+    "mixed": 4,
+    "n": 190,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 41,
+    "transactions": 27972
+  },
+  {
+    "adjacent_g1": 2,
+    "anchor": [
+      28,
+      0,
+      1
+    ],
+    "errors": 0,
+    "g1": 20,
+    "leading_g1": 131,
+    "mixed": 4,
+    "n": 190,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 44,
+    "transactions": 27972
+  },
+  {
+    "adjacent_g1": 2,
+    "anchor": [
+      39,
+      0,
+      1
+    ],
+    "errors": 0,
+    "g1": 24,
+    "leading_g1": 113,
+    "mixed": 4,
+    "n": 190,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 55,
+    "transactions": 27972
+  },
+  {
+    "adjacent_g1": 2,
+    "anchor": [
+      -1,
+      -2,
+      1
+    ],
+    "errors": 0,
+    "g1": 24,
+    "leading_g1": 125,
+    "mixed": 4,
+    "n": 191,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 4,
+    "transactions": 27972
+  },
+  {
+    "adjacent_g1": 2,
+    "anchor": [
+      -15,
+      -2,
+      1
+    ],
+    "errors": 0,
+    "g1": 24,
+    "leading_g1": 111,
+    "mixed": 4,
+    "n": 191,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 18,
+    "transactions": 27972
+  },
+  {
+    "adjacent_g1": 2,
+    "anchor": [
+      6,
+      1,
+      0
+    ],
+    "errors": 0,
+    "g1": 24,
+    "leading_g1": 86,
+    "mixed": 4,
+    "n": 191,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 20,
+    "transactions": 27972
+  },
+  {
+    "adjacent_g1": 2,
+    "anchor": [
+      -28,
+      -2,
+      1
+    ],
+    "errors": 0,
+    "g1": 24,
+    "leading_g1": 124,
+    "mixed": 4,
+    "n": 191,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 31,
+    "transactions": 27972
+  },
+  {
+    "adjacent_g1": 2,
+    "anchor": [
+      -35,
+      -2,
+      1
+    ],
+    "errors": 0,
+    "g1": 24,
+    "leading_g1": 105,
+    "mixed": 4,
+    "n": 191,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 38,
+    "transactions": 27972
+  },
+  {
+    "adjacent_g1": 2,
+    "anchor": [
+      -38,
+      -2,
+      1
+    ],
+    "errors": 0,
+    "g1": 24,
+    "leading_g1": 95,
+    "mixed": 4,
+    "n": 191,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 41,
+    "transactions": 27972
+  },
+  {
+    "adjacent_g1": 2,
+    "anchor": [
+      -41,
+      -2,
+      1
+    ],
+    "errors": 0,
+    "g1": 24,
+    "leading_g1": 110,
+    "mixed": 4,
+    "n": 191,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 44,
+    "transactions": 27972
+  },
+  {
+    "adjacent_g1": 2,
+    "anchor": [
+      -52,
+      -2,
+      1
+    ],
+    "errors": 0,
+    "g1": 24,
+    "leading_g1": 111,
+    "mixed": 4,
+    "n": 191,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 55,
+    "transactions": 27972
+  },
+  {
+    "adjacent_g1": 2,
+    "anchor": [
+      -1,
+      -2,
+      1
+    ],
+    "errors": 0,
+    "g1": 32,
+    "leading_g1": 119,
+    "mixed": 4,
+    "n": 192,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 4,
+    "transactions": 27972
+  },
+  {
+    "adjacent_g1": 2,
+    "anchor": [
+      -15,
+      -2,
+      1
+    ],
+    "errors": 0,
+    "g1": 32,
+    "leading_g1": 110,
+    "mixed": 4,
+    "n": 192,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 18,
+    "transactions": 27972
+  },
+  {
+    "adjacent_g1": 2,
+    "anchor": [
+      6,
+      1,
+      0
+    ],
+    "errors": 0,
+    "g1": 32,
+    "leading_g1": 100,
+    "mixed": 4,
+    "n": 192,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 20,
+    "transactions": 27972
+  },
+  {
+    "adjacent_g1": 2,
+    "anchor": [
+      -28,
+      -2,
+      1
+    ],
+    "errors": 0,
+    "g1": 24,
+    "leading_g1": 102,
+    "mixed": 4,
+    "n": 192,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 31,
+    "transactions": 27972
+  },
+  {
+    "adjacent_g1": 2,
+    "anchor": [
+      -35,
+      -2,
+      1
+    ],
+    "errors": 0,
+    "g1": 32,
+    "leading_g1": 108,
+    "mixed": 4,
+    "n": 192,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 38,
+    "transactions": 27972
+  },
+  {
+    "adjacent_g1": 2,
+    "anchor": [
+      -38,
+      -2,
+      1
+    ],
+    "errors": 0,
+    "g1": 32,
+    "leading_g1": 106,
+    "mixed": 4,
+    "n": 192,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 41,
+    "transactions": 27972
+  },
+  {
+    "adjacent_g1": 2,
+    "anchor": [
+      -41,
+      -2,
+      1
+    ],
+    "errors": 0,
+    "g1": 28,
+    "leading_g1": 119,
+    "mixed": 4,
+    "n": 192,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 44,
+    "transactions": 27972
+  },
+  {
+    "adjacent_g1": 2,
+    "anchor": [
+      -52,
+      -2,
+      1
+    ],
+    "errors": 0,
+    "g1": 32,
+    "leading_g1": 111,
+    "mixed": 4,
+    "n": 192,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 55,
+    "transactions": 27972
+  },
+  {
+    "adjacent_g1": 2,
+    "anchor": [
+      -12,
+      0,
+      1
+    ],
+    "errors": 0,
+    "g1": 24,
+    "leading_g1": 101,
+    "mixed": 4,
+    "n": 193,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 4,
+    "transactions": 27972
+  },
+  {
+    "adjacent_g1": 2,
+    "anchor": [
+      2,
+      0,
+      1
+    ],
+    "errors": 0,
+    "g1": 24,
+    "leading_g1": 109,
+    "mixed": 4,
+    "n": 193,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 18,
+    "transactions": 27972
+  },
+  {
+    "adjacent_g1": 2,
+    "anchor": [
+      6,
+      1,
+      0
+    ],
+    "errors": 0,
+    "g1": 24,
+    "leading_g1": 110,
+    "mixed": 4,
+    "n": 193,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 20,
+    "transactions": 27972
+  },
+  {
+    "adjacent_g1": 2,
+    "anchor": [
+      15,
+      0,
+      1
+    ],
+    "errors": 0,
+    "g1": 24,
+    "leading_g1": 126,
+    "mixed": 4,
+    "n": 193,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 31,
+    "transactions": 27972
+  },
+  {
+    "adjacent_g1": 2,
+    "anchor": [
+      22,
+      0,
+      1
+    ],
+    "errors": 0,
+    "g1": 24,
+    "leading_g1": 113,
+    "mixed": 4,
+    "n": 193,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 38,
+    "transactions": 27972
+  },
+  {
+    "adjacent_g1": 2,
+    "anchor": [
+      25,
+      0,
+      1
+    ],
+    "errors": 0,
+    "g1": 24,
+    "leading_g1": 114,
+    "mixed": 4,
+    "n": 193,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 41,
+    "transactions": 27972
+  },
+  {
+    "adjacent_g1": 2,
+    "anchor": [
+      28,
+      0,
+      1
+    ],
+    "errors": 0,
+    "g1": 24,
+    "leading_g1": 123,
+    "mixed": 4,
+    "n": 193,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 44,
+    "transactions": 27972
+  },
+  {
+    "adjacent_g1": 2,
+    "anchor": [
+      39,
+      0,
+      1
+    ],
+    "errors": 0,
+    "g1": 24,
+    "leading_g1": 101,
+    "mixed": 4,
+    "n": 193,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 55,
+    "transactions": 27972
+  },
+  {
+    "adjacent_g1": 2,
+    "anchor": [
+      -12,
+      0,
+      1
+    ],
+    "errors": 0,
+    "g1": 32,
+    "leading_g1": 117,
+    "mixed": 4,
+    "n": 194,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 4,
+    "transactions": 27972
+  },
+  {
+    "adjacent_g1": 2,
+    "anchor": [
+      2,
+      0,
+      1
+    ],
+    "errors": 0,
+    "g1": 32,
+    "leading_g1": 106,
+    "mixed": 4,
+    "n": 194,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 18,
+    "transactions": 27972
+  },
+  {
+    "adjacent_g1": 2,
+    "anchor": [
+      6,
+      1,
+      0
+    ],
+    "errors": 0,
+    "g1": 32,
+    "leading_g1": 95,
+    "mixed": 4,
+    "n": 194,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 20,
+    "transactions": 27972
+  },
+  {
+    "adjacent_g1": 2,
+    "anchor": [
+      15,
+      0,
+      1
+    ],
+    "errors": 0,
+    "g1": 24,
+    "leading_g1": 112,
+    "mixed": 4,
+    "n": 194,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 31,
+    "transactions": 27972
+  },
+  {
+    "adjacent_g1": 2,
+    "anchor": [
+      22,
+      0,
+      1
+    ],
+    "errors": 0,
+    "g1": 32,
+    "leading_g1": 107,
+    "mixed": 4,
+    "n": 194,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 38,
+    "transactions": 27972
+  },
+  {
+    "adjacent_g1": 2,
+    "anchor": [
+      25,
+      0,
+      1
+    ],
+    "errors": 0,
+    "g1": 32,
+    "leading_g1": 111,
+    "mixed": 4,
+    "n": 194,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 41,
+    "transactions": 27972
+  },
+  {
+    "adjacent_g1": 2,
+    "anchor": [
+      28,
+      0,
+      1
+    ],
+    "errors": 0,
+    "g1": 28,
+    "leading_g1": 107,
+    "mixed": 4,
+    "n": 194,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 44,
+    "transactions": 27972
+  },
+  {
+    "adjacent_g1": 2,
+    "anchor": [
+      39,
+      0,
+      1
+    ],
+    "errors": 0,
+    "g1": 32,
+    "leading_g1": 120,
+    "mixed": 4,
+    "n": 194,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 55,
+    "transactions": 27972
+  },
+  {
+    "adjacent_g1": 6,
+    "anchor": [
+      -1,
+      0,
+      0
+    ],
+    "errors": 0,
+    "g1": 34,
+    "leading_g1": 209,
+    "mixed": 4,
+    "n": 195,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 4,
+    "transactions": 27972
+  },
+  {
+    "adjacent_g1": 2,
+    "anchor": [
+      -15,
+      -2,
+      1
+    ],
+    "errors": 0,
+    "g1": 32,
+    "leading_g1": 121,
+    "mixed": 4,
+    "n": 195,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 18,
+    "transactions": 27972
+  },
+  {
+    "adjacent_g1": 2,
+    "anchor": [
+      -17,
+      -2,
+      1
+    ],
+    "errors": 0,
+    "g1": 32,
+    "leading_g1": 103,
+    "mixed": 4,
+    "n": 195,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 20,
+    "transactions": 27972
+  },
+  {
+    "adjacent_g1": 4,
+    "anchor": [
+      -1,
+      1,
+      0
+    ],
+    "errors": 0,
+    "g1": 36,
+    "leading_g1": 166,
+    "mixed": 4,
+    "n": 195,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 31,
+    "transactions": 27972
+  },
+  {
+    "adjacent_g1": 2,
+    "anchor": [
+      -35,
+      -2,
+      1
+    ],
+    "errors": 0,
+    "g1": 32,
+    "leading_g1": 104,
+    "mixed": 4,
+    "n": 195,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 38,
+    "transactions": 27972
+  },
+  {
+    "adjacent_g1": 2,
+    "anchor": [
+      -38,
+      -2,
+      1
+    ],
+    "errors": 0,
+    "g1": 32,
+    "leading_g1": 110,
+    "mixed": 4,
+    "n": 195,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 41,
+    "transactions": 27972
+  },
+  {
+    "adjacent_g1": 2,
+    "anchor": [
+      -41,
+      -2,
+      1
+    ],
+    "errors": 0,
+    "g1": 32,
+    "leading_g1": 105,
+    "mixed": 4,
+    "n": 195,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 44,
+    "transactions": 27972
+  },
+  {
+    "adjacent_g1": 2,
+    "anchor": [
+      -52,
+      -2,
+      1
+    ],
+    "errors": 0,
+    "g1": 32,
+    "leading_g1": 100,
+    "mixed": 4,
+    "n": 195,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 55,
+    "transactions": 27972
+  },
+  {
+    "adjacent_g1": 6,
+    "anchor": [
+      -1,
+      0,
+      0
+    ],
+    "errors": 0,
+    "g1": 42,
+    "leading_g1": 213,
+    "mixed": 4,
+    "n": 196,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 4,
+    "transactions": 27972
+  },
+  {
+    "adjacent_g1": 2,
+    "anchor": [
+      -15,
+      -2,
+      1
+    ],
+    "errors": 0,
+    "g1": 40,
+    "leading_g1": 104,
+    "mixed": 4,
+    "n": 196,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 18,
+    "transactions": 27972
+  },
+  {
+    "adjacent_g1": 2,
+    "anchor": [
+      -17,
+      -2,
+      1
+    ],
+    "errors": 0,
+    "g1": 40,
+    "leading_g1": 99,
+    "mixed": 4,
+    "n": 196,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 20,
+    "transactions": 27972
+  },
+  {
+    "adjacent_g1": 4,
+    "anchor": [
+      -1,
+      1,
+      0
+    ],
+    "errors": 0,
+    "g1": 44,
+    "leading_g1": 147,
+    "mixed": 4,
+    "n": 196,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 31,
+    "transactions": 27972
+  },
+  {
+    "adjacent_g1": 4,
+    "anchor": [
+      0,
+      2,
+      0
+    ],
+    "errors": 0,
+    "g1": 44,
+    "leading_g1": 152,
+    "mixed": 4,
+    "n": 196,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 38,
+    "transactions": 27972
+  },
+  {
+    "adjacent_g1": 4,
+    "anchor": [
+      0,
+      2,
+      0
+    ],
+    "errors": 0,
+    "g1": 56,
+    "leading_g1": 159,
+    "mixed": 4,
+    "n": 196,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 41,
+    "transactions": 27972
+  },
+  {
+    "adjacent_g1": 2,
+    "anchor": [
+      -41,
+      -2,
+      1
+    ],
+    "errors": 0,
+    "g1": 60,
+    "leading_g1": 114,
+    "mixed": 4,
+    "n": 196,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 44,
+    "transactions": 27972
+  },
+  {
+    "adjacent_g1": 2,
+    "anchor": [
+      -52,
+      -2,
+      1
+    ],
+    "errors": 0,
+    "g1": 48,
+    "leading_g1": 101,
+    "mixed": 4,
+    "n": 196,
+    "raw_checks": 98,
+    "sweeps": 14,
+    "t": 55,
+    "transactions": 27972
+  }
+]

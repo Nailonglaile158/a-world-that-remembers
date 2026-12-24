@@ -1,3 +1,8 @@
 .DS_Store
 __pycache__/
 *.py[cod]
+
+# Round 50 raw simulations over 95 MB. Checksums remain in each directory.
+/atom/round50/r50_v3_results.json
+/atom/stage10_r50_v3/r50_v3_results.json
+/atom/audit_r50_v3_torture/torture_r50_v3_results.json
