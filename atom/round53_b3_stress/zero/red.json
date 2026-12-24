@@ -1,0 +1,469 @@
+{
+ "probes": [
+  [
+   6,
+   {
+    "hard": 41,
+    "with_hole": 120
+   }
+  ],
+  [
+   10,
+   {
+    "hard": 637,
+    "with_hole": 7560
+   }
+  ],
+  [
+   14,
+   {
+    "hard": 155,
+    "with_hole": 844,
+    "bad_hole": 8
+   }
+  ],
+  [
+   18,
+   {
+    "hard": 262,
+    "with_hole": 1792,
+    "bad_hole": 64
+   }
+  ]
+ ],
+ "witness": [
+  [
+   "cone14",
+   14,
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6
+   ],
+   [
+    13
+   ],
+   1337,
+   1337,
+   19
+  ],
+  [
+   "cone18",
+   18,
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   [
+    17
+   ],
+   2221,
+   2221,
+   35
+  ],
+  [
+   "width14",
+   14,
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6
+   ],
+   [
+    12
+   ],
+   1337,
+   1337,
+   19
+  ],
+  [
+   "width18",
+   18,
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ],
+   [
+    16
+   ],
+   2221,
+   2221,
+   35
+  ],
+  [
+   "order_min",
+   14,
+   [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6
+   ],
+   [
+    12
+   ],
+   1337,
+   809,
+   364
+  ]
+ ],
+ "cycles": [
+  {
+   "b": 14,
+   "n": 6,
+   "h": 4,
+   "mirror": 0,
+   "reverse": 0,
+   "counts": [
+    [
+     28,
+     28
+    ],
+    [
+     28,
+     28
+    ],
+    [
+     28,
+     28
+    ]
+   ],
+   "states": [
+    "881f73376ea2240483e81af830fb9f93a8491ab45cef78a3476a6c069ae742a4",
+    "881f73376ea2240483e81af830fb9f93a8491ab45cef78a3476a6c069ae742a4",
+    "881f73376ea2240483e81af830fb9f93a8491ab45cef78a3476a6c069ae742a4"
+   ],
+   "bad": {},
+   "active": 14
+  },
+  {
+   "b": 14,
+   "n": 6,
+   "h": 4,
+   "mirror": 0,
+   "reverse": 1,
+   "counts": [
+    [
+     28,
+     28
+    ],
+    [
+     28,
+     28
+    ],
+    [
+     28,
+     28
+    ]
+   ],
+   "states": [
+    "881f73376ea2240483e81af830fb9f93a8491ab45cef78a3476a6c069ae742a4",
+    "881f73376ea2240483e81af830fb9f93a8491ab45cef78a3476a6c069ae742a4",
+    "881f73376ea2240483e81af830fb9f93a8491ab45cef78a3476a6c069ae742a4"
+   ],
+   "bad": {},
+   "active": 14
+  },
+  {
+   "b": 14,
+   "n": 6,
+   "h": 4,
+   "mirror": 1,
+   "reverse": 0,
+   "counts": [
+    [
+     28,
+     28
+    ],
+    [
+     28,
+     28
+    ],
+    [
+     28,
+     28
+    ]
+   ],
+   "states": [
+    "d8676c79d9e641fe8de047596a2b4862ec8498da992394b04ab3a48734d5ed7c",
+    "d8676c79d9e641fe8de047596a2b4862ec8498da992394b04ab3a48734d5ed7c",
+    "d8676c79d9e641fe8de047596a2b4862ec8498da992394b04ab3a48734d5ed7c"
+   ],
+   "bad": {},
+   "active": 14
+  },
+  {
+   "b": 14,
+   "n": 6,
+   "h": 4,
+   "mirror": 1,
+   "reverse": 1,
+   "counts": [
+    [
+     28,
+     28
+    ],
+    [
+     28,
+     28
+    ],
+    [
+     28,
+     28
+    ]
+   ],
+   "states": [
+    "d8676c79d9e641fe8de047596a2b4862ec8498da992394b04ab3a48734d5ed7c",
+    "d8676c79d9e641fe8de047596a2b4862ec8498da992394b04ab3a48734d5ed7c",
+    "d8676c79d9e641fe8de047596a2b4862ec8498da992394b04ab3a48734d5ed7c"
+   ],
+   "bad": {},
+   "active": 14
+  },
+  {
+   "b": 18,
+   "n": 7,
+   "h": 5,
+   "mirror": 0,
+   "reverse": 0,
+   "counts": [
+    [
+     28,
+     28
+    ],
+    [
+     28,
+     28
+    ],
+    [
+     28,
+     28
+    ]
+   ],
+   "states": [
+    "54b641d5e666b34178d16248c5d9bfe5c7b6be32c8f78a1cebf7a56e65dda683",
+    "54b641d5e666b34178d16248c5d9bfe5c7b6be32c8f78a1cebf7a56e65dda683",
+    "54b641d5e666b34178d16248c5d9bfe5c7b6be32c8f78a1cebf7a56e65dda683"
+   ],
+   "bad": {},
+   "active": 17
+  },
+  {
+   "b": 18,
+   "n": 7,
+   "h": 5,
+   "mirror": 0,
+   "reverse": 1,
+   "counts": [
+    [
+     28,
+     28
+    ],
+    [
+     28,
+     28
+    ],
+    [
+     28,
+     28
+    ]
+   ],
+   "states": [
+    "54b641d5e666b34178d16248c5d9bfe5c7b6be32c8f78a1cebf7a56e65dda683",
+    "54b641d5e666b34178d16248c5d9bfe5c7b6be32c8f78a1cebf7a56e65dda683",
+    "54b641d5e666b34178d16248c5d9bfe5c7b6be32c8f78a1cebf7a56e65dda683"
+   ],
+   "bad": {},
+   "active": 17
+  },
+  {
+   "b": 18,
+   "n": 7,
+   "h": 5,
+   "mirror": 1,
+   "reverse": 0,
+   "counts": [
+    [
+     28,
+     28
+    ],
+    [
+     28,
+     28
+    ],
+    [
+     28,
+     28
+    ]
+   ],
+   "states": [
+    "5ea5064d0c24a2f2a5b3ea92a4c11c7189fec7f7850263c6b826d56312c3f625",
+    "5ea5064d0c24a2f2a5b3ea92a4c11c7189fec7f7850263c6b826d56312c3f625",
+    "5ea5064d0c24a2f2a5b3ea92a4c11c7189fec7f7850263c6b826d56312c3f625"
+   ],
+   "bad": {},
+   "active": 17
+  },
+  {
+   "b": 18,
+   "n": 7,
+   "h": 5,
+   "mirror": 1,
+   "reverse": 1,
+   "counts": [
+    [
+     28,
+     28
+    ],
+    [
+     28,
+     28
+    ],
+    [
+     28,
+     28
+    ]
+   ],
+   "states": [
+    "5ea5064d0c24a2f2a5b3ea92a4c11c7189fec7f7850263c6b826d56312c3f625",
+    "5ea5064d0c24a2f2a5b3ea92a4c11c7189fec7f7850263c6b826d56312c3f625",
+    "5ea5064d0c24a2f2a5b3ea92a4c11c7189fec7f7850263c6b826d56312c3f625"
+   ],
+   "bad": {},
+   "active": 17
+  },
+  {
+   "b": 18,
+   "n": 8,
+   "h": 6,
+   "mirror": 0,
+   "reverse": 0,
+   "counts": [
+    [
+     28,
+     28
+    ],
+    [
+     28,
+     28
+    ],
+    [
+     28,
+     28
+    ]
+   ],
+   "states": [
+    "438e1ae60eff521ad6dfe2c2c6c5de504b7c109de9297bcf2168993116fefcf4",
+    "438e1ae60eff521ad6dfe2c2c6c5de504b7c109de9297bcf2168993116fefcf4",
+    "438e1ae60eff521ad6dfe2c2c6c5de504b7c109de9297bcf2168993116fefcf4"
+   ],
+   "bad": {},
+   "active": 16
+  },
+  {
+   "b": 18,
+   "n": 8,
+   "h": 6,
+   "mirror": 0,
+   "reverse": 1,
+   "counts": [
+    [
+     28,
+     28
+    ],
+    [
+     28,
+     28
+    ],
+    [
+     28,
+     28
+    ]
+   ],
+   "states": [
+    "438e1ae60eff521ad6dfe2c2c6c5de504b7c109de9297bcf2168993116fefcf4",
+    "438e1ae60eff521ad6dfe2c2c6c5de504b7c109de9297bcf2168993116fefcf4",
+    "438e1ae60eff521ad6dfe2c2c6c5de504b7c109de9297bcf2168993116fefcf4"
+   ],
+   "bad": {},
+   "active": 16
+  },
+  {
+   "b": 18,
+   "n": 8,
+   "h": 6,
+   "mirror": 1,
+   "reverse": 0,
+   "counts": [
+    [
+     28,
+     28
+    ],
+    [
+     28,
+     28
+    ],
+    [
+     28,
+     28
+    ]
+   ],
+   "states": [
+    "ccec38d3774e17672fb9b07a3db61c6a3143323e7a667413c5dfcc1fc75e1b71",
+    "ccec38d3774e17672fb9b07a3db61c6a3143323e7a667413c5dfcc1fc75e1b71",
+    "ccec38d3774e17672fb9b07a3db61c6a3143323e7a667413c5dfcc1fc75e1b71"
+   ],
+   "bad": {},
+   "active": 16
+  },
+  {
+   "b": 18,
+   "n": 8,
+   "h": 6,
+   "mirror": 1,
+   "reverse": 1,
+   "counts": [
+    [
+     28,
+     28
+    ],
+    [
+     28,
+     28
+    ],
+    [
+     28,
+     28
+    ]
+   ],
+   "states": [
+    "ccec38d3774e17672fb9b07a3db61c6a3143323e7a667413c5dfcc1fc75e1b71",
+    "ccec38d3774e17672fb9b07a3db61c6a3143323e7a667413c5dfcc1fc75e1b71",
+    "ccec38d3774e17672fb9b07a3db61c6a3143323e7a667413c5dfcc1fc75e1b71"
+   ],
+   "bad": {},
+   "active": 16
+  }
+ ],
+ "seconds": 11.721386333
+}

@@ -1,0 +1,4 @@
+4096 words, d_min = 6 shells = [8, 96, 528, 3464] accepted = 632
+139968 EDGE projections, 16 veto combinations, 128 masks
+161280 ordered projections with adjacency; named histograms = 4272048
+1024 uniform shortcut cases; 40960 action/word pairs; KEEP(E) witness OK

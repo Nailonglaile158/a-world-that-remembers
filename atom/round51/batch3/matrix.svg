@@ -1,0 +1,171 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1210" height="670" viewBox="0 0 1210 670" role="img">
+<title>固定空间失速，双主口均 K 和 48 项同时带判定</title><rect width="1210" height="670" fill="#fafbfc"/>
+<g font-family="PingFang SC,Noto Sans CJK SC,sans-serif">
+<text x="38" y="48" fill="#142e42" font-size="27" font-weight="700" text-anchor="start">Round 51   /   固定空间失速</text>
+<text x="38" y="80" fill="#142e42" font-size="16" font-weight="400" text-anchor="start">每格为 B = 18 的受限均 K（P2m / P3m）。色条对应双主口的判定，空白间隙不作插值。</text>
+<text x="38" y="125" fill="#142e42" font-size="16" font-weight="600" text-anchor="start">格局 / 时窗</text>
+<text x="300" y="125" fill="#142e42" font-size="16" font-weight="600" text-anchor="middle">s = 1</text>
+<text x="454" y="125" fill="#142e42" font-size="16" font-weight="600" text-anchor="middle">s = 1.5</text>
+<text x="608" y="125" fill="#142e42" font-size="16" font-weight="600" text-anchor="middle">s = 2</text>
+<text x="762" y="125" fill="#142e42" font-size="16" font-weight="600" text-anchor="middle">s = 2.5</text>
+<text x="916" y="125" fill="#142e42" font-size="16" font-weight="600" text-anchor="middle">s = 3</text>
+<text x="1070" y="125" fill="#142e42" font-size="16" font-weight="600" text-anchor="middle">s = 5</text>
+<text x="38" y="168" fill="#142e42" font-size="16" font-weight="600" text-anchor="start">内部单格 · 永久</text>
+<text x="38" y="191" fill="#142e42" font-size="13" font-weight="400" text-anchor="start">半宽 3.604 圈</text>
+<rect x="228" y="141" width="144" height="64" rx="3" fill="#eaf0f4"/>
+<rect x="228" y="141" width="144" height="5" rx="3" fill="#00736b"/>
+<text x="300" y="171" fill="#142e42" font-size="16" font-weight="600" text-anchor="middle">21.18 / 22.36</text>
+<text x="300" y="193" fill="#00736b" font-size="13" font-weight="500" text-anchor="middle">保住反转</text>
+<rect x="382" y="141" width="144" height="64" rx="3" fill="#eaf0f4"/>
+<rect x="382" y="141" width="144" height="5" rx="3" fill="#00736b"/>
+<text x="454" y="171" fill="#142e42" font-size="16" font-weight="600" text-anchor="middle">22.23 / 22.73</text>
+<text x="454" y="193" fill="#00736b" font-size="13" font-weight="500" text-anchor="middle">保住反转</text>
+<rect x="536" y="141" width="144" height="64" rx="3" fill="#eaf0f4"/>
+<rect x="536" y="141" width="144" height="5" rx="3" fill="#00736b"/>
+<text x="608" y="171" fill="#142e42" font-size="16" font-weight="600" text-anchor="middle">22.72 / 22.91</text>
+<text x="608" y="193" fill="#00736b" font-size="13" font-weight="500" text-anchor="middle">保住反转</text>
+<rect x="690" y="141" width="144" height="64" rx="3" fill="#eaf0f4"/>
+<rect x="690" y="141" width="144" height="5" rx="3" fill="#00736b"/>
+<text x="762" y="171" fill="#142e42" font-size="16" font-weight="600" text-anchor="middle">22.08 / 21.64</text>
+<text x="762" y="193" fill="#00736b" font-size="13" font-weight="500" text-anchor="middle">保住反转</text>
+<rect x="844" y="141" width="144" height="64" rx="3" fill="#eaf0f4"/>
+<rect x="844" y="141" width="144" height="5" rx="3" fill="#506372"/>
+<text x="916" y="171" fill="#142e42" font-size="16" font-weight="600" text-anchor="middle">22.08 / 21.23</text>
+<text x="916" y="193" fill="#506372" font-size="13" font-weight="500" text-anchor="middle">未决</text>
+<rect x="998" y="141" width="144" height="64" rx="3" fill="#eaf0f4"/>
+<rect x="998" y="141" width="144" height="5" rx="3" fill="#506372"/>
+<text x="1070" y="171" fill="#142e42" font-size="16" font-weight="600" text-anchor="middle">22.02 / 23.07</text>
+<text x="1070" y="193" fill="#506372" font-size="13" font-weight="500" text-anchor="middle">未决</text>
+<text x="38" y="240" fill="#142e42" font-size="16" font-weight="600" text-anchor="start">内部方块 · 永久</text>
+<text x="38" y="263" fill="#142e42" font-size="13" font-weight="400" text-anchor="start">半宽 3.562 圈</text>
+<rect x="228" y="213" width="144" height="64" rx="3" fill="#eaf0f4"/>
+<rect x="228" y="213" width="144" height="5" rx="3" fill="#00736b"/>
+<text x="300" y="243" fill="#142e42" font-size="16" font-weight="600" text-anchor="middle">21.18 / 22.36</text>
+<text x="300" y="265" fill="#00736b" font-size="13" font-weight="500" text-anchor="middle">保住反转</text>
+<rect x="382" y="213" width="144" height="64" rx="3" fill="#eaf0f4"/>
+<rect x="382" y="213" width="144" height="5" rx="3" fill="#506372"/>
+<text x="454" y="243" fill="#142e42" font-size="16" font-weight="600" text-anchor="middle">20.26 / 22.09</text>
+<text x="454" y="265" fill="#506372" font-size="13" font-weight="500" text-anchor="middle">未决</text>
+<rect x="536" y="213" width="144" height="64" rx="3" fill="#eaf0f4"/>
+<rect x="536" y="213" width="144" height="5" rx="3" fill="#506372"/>
+<text x="608" y="243" fill="#142e42" font-size="16" font-weight="600" text-anchor="middle">22.56 / 22.86</text>
+<text x="608" y="265" fill="#506372" font-size="13" font-weight="500" text-anchor="middle">未决</text>
+<rect x="690" y="213" width="144" height="64" rx="3" fill="#eaf0f4"/>
+<rect x="690" y="213" width="144" height="5" rx="3" fill="#506372"/>
+<text x="762" y="243" fill="#142e42" font-size="16" font-weight="600" text-anchor="middle">21.89 / 22.15</text>
+<text x="762" y="265" fill="#506372" font-size="13" font-weight="500" text-anchor="middle">未决</text>
+<rect x="844" y="213" width="144" height="64" rx="3" fill="#eaf0f4"/>
+<rect x="844" y="213" width="144" height="5" rx="3" fill="#506372"/>
+<text x="916" y="243" fill="#142e42" font-size="16" font-weight="600" text-anchor="middle">21.59 / 20.76</text>
+<text x="916" y="265" fill="#506372" font-size="13" font-weight="500" text-anchor="middle">未决</text>
+<rect x="998" y="213" width="144" height="64" rx="3" fill="#eaf0f4"/>
+<rect x="998" y="213" width="144" height="5" rx="3" fill="#506372"/>
+<text x="1070" y="243" fill="#142e42" font-size="16" font-weight="600" text-anchor="middle">17.85 / 18.07</text>
+<text x="1070" y="265" fill="#506372" font-size="13" font-weight="500" text-anchor="middle">未决</text>
+<text x="38" y="312" fill="#142e42" font-size="16" font-weight="600" text-anchor="start">西列 · 永久</text>
+<text x="38" y="335" fill="#142e42" font-size="13" font-weight="400" text-anchor="start">半宽 3.276 圈</text>
+<rect x="228" y="285" width="144" height="64" rx="3" fill="#eaf0f4"/>
+<rect x="228" y="285" width="144" height="5" rx="3" fill="#00736b"/>
+<text x="300" y="315" fill="#142e42" font-size="16" font-weight="600" text-anchor="middle">21.18 / 22.36</text>
+<text x="300" y="337" fill="#00736b" font-size="13" font-weight="500" text-anchor="middle">保住反转</text>
+<rect x="382" y="285" width="144" height="64" rx="3" fill="#eaf0f4"/>
+<rect x="382" y="285" width="144" height="5" rx="3" fill="#506372"/>
+<text x="454" y="315" fill="#142e42" font-size="16" font-weight="600" text-anchor="middle">21.77 / 21.38</text>
+<text x="454" y="337" fill="#506372" font-size="13" font-weight="500" text-anchor="middle">未决</text>
+<rect x="536" y="285" width="144" height="64" rx="3" fill="#eaf0f4"/>
+<rect x="536" y="285" width="144" height="5" rx="3" fill="#506372"/>
+<text x="608" y="315" fill="#142e42" font-size="16" font-weight="600" text-anchor="middle">15.58 / 14.96</text>
+<text x="608" y="337" fill="#506372" font-size="13" font-weight="500" text-anchor="middle">未决</text>
+<rect x="690" y="285" width="144" height="64" rx="3" fill="#eaf0f4"/>
+<rect x="690" y="285" width="144" height="5" rx="3" fill="#506372"/>
+<text x="762" y="315" fill="#142e42" font-size="16" font-weight="600" text-anchor="middle">3.84 / 3.91</text>
+<text x="762" y="337" fill="#506372" font-size="13" font-weight="500" text-anchor="middle">未决</text>
+<rect x="844" y="285" width="144" height="64" rx="3" fill="#eaf0f4"/>
+<rect x="844" y="285" width="144" height="5" rx="3" fill="#506372"/>
+<text x="916" y="315" fill="#142e42" font-size="16" font-weight="600" text-anchor="middle">1.39 / 1.21</text>
+<text x="916" y="337" fill="#506372" font-size="13" font-weight="500" text-anchor="middle">未决</text>
+<rect x="998" y="285" width="144" height="64" rx="3" fill="#eaf0f4"/>
+<rect x="998" y="285" width="144" height="5" rx="3" fill="#926011"/>
+<text x="1070" y="315" fill="#142e42" font-size="16" font-weight="600" text-anchor="middle">0.00 / 0.01</text>
+<text x="1070" y="337" fill="#926011" font-size="13" font-weight="500" text-anchor="middle">样本低产</text>
+<text x="38" y="384" fill="#142e42" font-size="16" font-weight="600" text-anchor="start">H2 边带 · 永久</text>
+<text x="38" y="407" fill="#142e42" font-size="13" font-weight="400" text-anchor="start">半宽 3.578 圈</text>
+<rect x="228" y="357" width="144" height="64" rx="3" fill="#eaf0f4"/>
+<rect x="228" y="357" width="144" height="5" rx="3" fill="#00736b"/>
+<text x="300" y="387" fill="#142e42" font-size="16" font-weight="600" text-anchor="middle">21.18 / 22.36</text>
+<text x="300" y="409" fill="#00736b" font-size="13" font-weight="500" text-anchor="middle">保住反转</text>
+<rect x="382" y="357" width="144" height="64" rx="3" fill="#eaf0f4"/>
+<rect x="382" y="357" width="144" height="5" rx="3" fill="#506372"/>
+<text x="454" y="387" fill="#142e42" font-size="16" font-weight="600" text-anchor="middle">22.41 / 22.40</text>
+<text x="454" y="409" fill="#506372" font-size="13" font-weight="500" text-anchor="middle">未决</text>
+<rect x="536" y="357" width="144" height="64" rx="3" fill="#eaf0f4"/>
+<rect x="536" y="357" width="144" height="5" rx="3" fill="#506372"/>
+<text x="608" y="387" fill="#142e42" font-size="16" font-weight="600" text-anchor="middle">17.01 / 16.69</text>
+<text x="608" y="409" fill="#506372" font-size="13" font-weight="500" text-anchor="middle">未决</text>
+<rect x="690" y="357" width="144" height="64" rx="3" fill="#eaf0f4"/>
+<rect x="690" y="357" width="144" height="5" rx="3" fill="#506372"/>
+<text x="762" y="387" fill="#142e42" font-size="16" font-weight="600" text-anchor="middle">9.17 / 8.09</text>
+<text x="762" y="409" fill="#506372" font-size="13" font-weight="500" text-anchor="middle">未决</text>
+<rect x="844" y="357" width="144" height="64" rx="3" fill="#eaf0f4"/>
+<rect x="844" y="357" width="144" height="5" rx="3" fill="#506372"/>
+<text x="916" y="387" fill="#142e42" font-size="16" font-weight="600" text-anchor="middle">2.02 / 1.77</text>
+<text x="916" y="409" fill="#506372" font-size="13" font-weight="500" text-anchor="middle">未决</text>
+<rect x="998" y="357" width="144" height="64" rx="3" fill="#eaf0f4"/>
+<rect x="998" y="357" width="144" height="5" rx="3" fill="#926011"/>
+<text x="1070" y="387" fill="#142e42" font-size="16" font-weight="600" text-anchor="middle">0.01 / 0.01</text>
+<text x="1070" y="409" fill="#926011" font-size="13" font-weight="500" text-anchor="middle">样本低产</text>
+<text x="38" y="456" fill="#142e42" font-size="16" font-weight="600" text-anchor="start">内部方块 · 有限窗</text>
+<text x="38" y="479" fill="#142e42" font-size="13" font-weight="400" text-anchor="start">半宽 3.646 圈</text>
+<rect x="228" y="429" width="144" height="64" rx="3" fill="#eaf0f4"/>
+<rect x="228" y="429" width="144" height="5" rx="3" fill="#00736b"/>
+<text x="300" y="459" fill="#142e42" font-size="16" font-weight="600" text-anchor="middle">21.18 / 22.36</text>
+<text x="300" y="481" fill="#00736b" font-size="13" font-weight="500" text-anchor="middle">保住反转</text>
+<rect x="382" y="429" width="144" height="64" rx="3" fill="#eaf0f4"/>
+<rect x="382" y="429" width="144" height="5" rx="3" fill="#00736b"/>
+<text x="454" y="459" fill="#142e42" font-size="16" font-weight="600" text-anchor="middle">22.00 / 22.80</text>
+<text x="454" y="481" fill="#00736b" font-size="13" font-weight="500" text-anchor="middle">保住反转</text>
+<rect x="536" y="429" width="144" height="64" rx="3" fill="#eaf0f4"/>
+<rect x="536" y="429" width="144" height="5" rx="3" fill="#506372"/>
+<text x="608" y="459" fill="#142e42" font-size="16" font-weight="600" text-anchor="middle">21.34 / 22.49</text>
+<text x="608" y="481" fill="#506372" font-size="13" font-weight="500" text-anchor="middle">未决</text>
+<rect x="690" y="429" width="144" height="64" rx="3" fill="#eaf0f4"/>
+<rect x="690" y="429" width="144" height="5" rx="3" fill="#506372"/>
+<text x="762" y="459" fill="#142e42" font-size="16" font-weight="600" text-anchor="middle">21.02 / 22.22</text>
+<text x="762" y="481" fill="#506372" font-size="13" font-weight="500" text-anchor="middle">未决</text>
+<rect x="844" y="429" width="144" height="64" rx="3" fill="#eaf0f4"/>
+<rect x="844" y="429" width="144" height="5" rx="3" fill="#506372"/>
+<text x="916" y="459" fill="#142e42" font-size="16" font-weight="600" text-anchor="middle">22.03 / 22.88</text>
+<text x="916" y="481" fill="#506372" font-size="13" font-weight="500" text-anchor="middle">未决</text>
+<rect x="998" y="429" width="144" height="64" rx="3" fill="#eaf0f4"/>
+<rect x="998" y="429" width="144" height="5" rx="3" fill="#506372"/>
+<text x="1070" y="459" fill="#142e42" font-size="16" font-weight="600" text-anchor="middle">21.28 / 22.09</text>
+<text x="1070" y="481" fill="#506372" font-size="13" font-weight="500" text-anchor="middle">未决</text>
+<text x="38" y="528" fill="#142e42" font-size="16" font-weight="600" text-anchor="start">H2 边带 · 有限窗</text>
+<text x="38" y="551" fill="#142e42" font-size="13" font-weight="400" text-anchor="start">半宽 4.042 圈</text>
+<rect x="228" y="501" width="144" height="64" rx="3" fill="#eaf0f4"/>
+<rect x="228" y="501" width="144" height="5" rx="3" fill="#506372"/>
+<text x="300" y="531" fill="#142e42" font-size="16" font-weight="600" text-anchor="middle">21.18 / 22.36</text>
+<text x="300" y="553" fill="#506372" font-size="13" font-weight="500" text-anchor="middle">未决</text>
+<rect x="382" y="501" width="144" height="64" rx="3" fill="#eaf0f4"/>
+<rect x="382" y="501" width="144" height="5" rx="3" fill="#506372"/>
+<text x="454" y="531" fill="#142e42" font-size="16" font-weight="600" text-anchor="middle">21.42 / 21.89</text>
+<text x="454" y="553" fill="#506372" font-size="13" font-weight="500" text-anchor="middle">未决</text>
+<rect x="536" y="501" width="144" height="64" rx="3" fill="#eaf0f4"/>
+<rect x="536" y="501" width="144" height="5" rx="3" fill="#506372"/>
+<text x="608" y="531" fill="#142e42" font-size="16" font-weight="600" text-anchor="middle">20.75 / 22.27</text>
+<text x="608" y="553" fill="#506372" font-size="13" font-weight="500" text-anchor="middle">未决</text>
+<rect x="690" y="501" width="144" height="64" rx="3" fill="#eaf0f4"/>
+<rect x="690" y="501" width="144" height="5" rx="3" fill="#506372"/>
+<text x="762" y="531" fill="#142e42" font-size="16" font-weight="600" text-anchor="middle">20.99 / 20.55</text>
+<text x="762" y="553" fill="#506372" font-size="13" font-weight="500" text-anchor="middle">未决</text>
+<rect x="844" y="501" width="144" height="64" rx="3" fill="#eaf0f4"/>
+<rect x="844" y="501" width="144" height="5" rx="3" fill="#506372"/>
+<text x="916" y="531" fill="#142e42" font-size="16" font-weight="600" text-anchor="middle">17.65 / 18.22</text>
+<text x="916" y="553" fill="#506372" font-size="13" font-weight="500" text-anchor="middle">未决</text>
+<rect x="998" y="501" width="144" height="64" rx="3" fill="#eaf0f4"/>
+<rect x="998" y="501" width="144" height="5" rx="3" fill="#506372"/>
+<text x="1070" y="531" fill="#142e42" font-size="16" font-weight="600" text-anchor="middle">1.90 / 1.11</text>
+<text x="1070" y="553" fill="#506372" font-size="13" font-weight="500" text-anchor="middle">未决</text>
+<text x="38" y="606" fill="#142e42" font-size="15" font-weight="400" text-anchor="start">每行单独校正 48 项。均匀对照共用同一批数据，半宽随行变化。多重标记详见报告。</text>
+<text x="38" y="637" fill="#142e42" font-size="15" font-weight="400" text-anchor="start">有限窗为 300D &lt; A ≤ 600D。样本低产只要求两口均值不超过 1 圈，确认低产还要求同时上限不超过 1。</text>
+</g></svg>

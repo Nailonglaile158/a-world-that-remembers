@@ -1,0 +1,566 @@
+{
+ "seconds": 39.928616375,
+ "workers": [
+  {
+   "i": 0,
+   "pid": 49118,
+   "G": {
+    "key": "hands/6/P2s/island",
+    "prefix": "745b5d32823b81953a968ef062e689ba84f086a80d6a0a4e8030e20eebffa6f9",
+    "end": "44c0bbef45424d8263b3a3ac99ca947c4a70254954759570956e43636b7c4917",
+    "edges": 96,
+    "services": 7600,
+    "diff": 0
+   },
+   "R": [
+    {
+     "case": [
+      "S",
+      6,
+      0
+     ],
+     "events": 46623,
+     "seed": 760000006000,
+     "packet": "907d17f5cc15ccf4098459b6508cf755ae088615c37ad075f3982d3d5f80ef0f",
+     "rows": "cfed17046f118f277093948a342c5022d34ec6a055add797864e600e748d76e4",
+     "diff": 0,
+     "four": "9ea712a9a3b7afcee783ae0c94cfb656d10cdcec20fa3cc51e2f8c8ca192cd30",
+     "E4": 46623
+    },
+    {
+     "case": [
+      "B",
+      6,
+      0
+     ],
+     "events": 1196837,
+     "seed": 760000006000,
+     "packet": "599171feb5d19977c75fda581135cbe3bb7f9e10467aea73524baeafa5f2974a",
+     "rows": "0fcca87308c24d94eeb1427b994dcc4eaccd3943a1f3ef3a6adc36a174c035e9",
+     "diff": 0,
+     "four": "cd31783bf8366944b72366e93523894f5085722ac5b83501c5858395c824bb90",
+     "E4": 1196837
+    },
+    {
+     "case": [
+      "N",
+      6,
+      0
+     ],
+     "events": 1196837,
+     "seed": 760000006000,
+     "packet": "0b1c8204c4bae444692204a5e5ffdddbbb1fd09d535538eb6724bcbeff03ab74",
+     "rows": "4fe304fff000201cffc87a9c1f3cf4593a6738ac614ce6d0259a73bf0071bbf1",
+     "diff": 0,
+     "four": "b7dc55562c178bd934df7f25cfab7d41a4ebbace72baa7345cc55ef357b666a4",
+     "E4": 1196837
+    },
+    {
+     "case": [
+      "X",
+      6,
+      0
+     ],
+     "events": 69582,
+     "seed": 761000006000,
+     "packet": "6a85248e548ba4a8c81baf8f32ec72a62a4f6a6bed0e9d6f977c0cef3ca04e98",
+     "rows": "ac6066939b6bca9cb409b816470df888b92025e0a3c4760f72d20afa1d02bb6d",
+     "diff": 0,
+     "four": "3cf7b03c6fb46a4bb2c177c15a420d14f4ba5a72ba010a90fb1a10d0c9ecec50",
+     "E4": 69582
+    }
+   ]
+  },
+  {
+   "i": 1,
+   "pid": 49122,
+   "G": {
+    "key": "hands/18/P3s/minus17",
+    "prefix": "96ce8188269119a21b443c4015920ffde4ad80a4499e5fe0c77ba43b4932f03f",
+    "end": "30e6c69b7b8d6d017741efe38293a92efa1727a72a573eee5bd206968d2caa69",
+    "edges": 192,
+    "services": 71224,
+    "diff": 0
+   },
+   "R": [
+    {
+     "case": [
+      "S",
+      6,
+      1
+     ],
+     "events": 219874,
+     "seed": 760000006010,
+     "packet": "f52f5cde30956df1069e20fa6fdbde99664a221150e5b91b4e593faf30ab295f",
+     "rows": "a23328322edc4bfc0ab74a3f166524a9d0d05f44a7443bd185a1f914b928e592",
+     "diff": 0,
+     "four": "cfb1fc2e9fe4afa3346b7bfd8636c7069d011387a3fbf8de9210226e89d855cd",
+     "E4": 219874
+    },
+    {
+     "case": [
+      "B",
+      6,
+      1
+     ],
+     "events": 1195924,
+     "seed": 760000006010,
+     "packet": "c3273324b4e1692fe97315c6d605a17981d69475bb9487656db4f92d0c84fc44",
+     "rows": "9629405adacc39d1fa729f32c6c2e16312f0d70edf4f67398ebce3c9adcf70d6",
+     "diff": 0,
+     "four": "93b1fc7590835d02d03ac23cdd8dfd7638b9bc793d651f93b86550d3ddf0ae39",
+     "E4": 1195924
+    },
+    {
+     "case": [
+      "N",
+      6,
+      1
+     ],
+     "events": 1195924,
+     "seed": 760000006010,
+     "packet": "537d0f60886007bd92b242bdfad1e8d72f609c557c229eb586f402e28685b141",
+     "rows": "efacaab6da559df87007c01cc47cd01c554e35da1b7bcc7d2aff111a451a9315",
+     "diff": 0,
+     "four": "41c905bda0d80ec66e862bf5440363351731e7af5713385d0dbb5a6add9fd396",
+     "E4": 1195924
+    },
+    {
+     "case": [
+      "X",
+      6,
+      1
+     ],
+     "events": 66821,
+     "seed": 761000006010,
+     "packet": "364272ec24acf58a9a1b00a471bb2e5b6664e24f08f7d223221c7e06bb215258",
+     "rows": "564801df03f3862c5ae3b0ebd063e5bc2b067761e3a1fca0d1d113651be09095",
+     "diff": 0,
+     "four": "224dfe143782e95ac539a62c424b17498ca697bd52fcad95913b9a76c930121c",
+     "E4": 66821
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "pid": 49121,
+   "G": {
+    "key": "case/6/0",
+    "prefix": "5b19962a834d3ca30c7b5369d174c83ce2312d5cd6d3f712ce36e329d2885708",
+    "end": "e3caf2ca3a3ae91a0da25d8b2c5bffc5a079cfa385c9b4c514a02b4a487fd6e6",
+    "edges": 192,
+    "services": 7608,
+    "diff": 0
+   },
+   "R": [
+    {
+     "case": [
+      "S",
+      10,
+      0
+     ],
+     "events": 9487243,
+     "seed": 760000010000,
+     "packet": "9fd1da07db65292d0ab7ae5d9e5dd58d6cc39cd32698e8e53dbd76ecd22eebe7",
+     "rows": "ad06a28a20ff0da47a5655a9f5d4c2f27b1138e2b7ad0c6853beffcb6777742c",
+     "diff": 0,
+     "four": "403a19271b0f5e38f366b7a94e4423c02942ddd5f1a7b96eff95061477e72f92",
+     "E4": 9487243
+    },
+    {
+     "case": [
+      "B",
+      10,
+      0
+     ],
+     "events": 3328201,
+     "seed": 760000010000,
+     "packet": "9d5dbf087543963c46e36389d961340d4697ef8f054b79cb8e88d39f943a53a1",
+     "rows": "ff029a2b7953bb4d56911555f1cbbf0135ba331915e84ff3008f9b78ed8d2a0f",
+     "diff": 0,
+     "four": "aecbd01a20817cb3a54eb54bf1797906b0dfb6192195e16292962b2b8501357a",
+     "E4": 3328201
+    },
+    {
+     "case": [
+      "N",
+      10,
+      0
+     ],
+     "events": 3328201,
+     "seed": 760000010000,
+     "packet": "ccf010d116a7e9904ef9508f705123de5c4b17e565eddbc66767e5cb2ce5c1cd",
+     "rows": "b23cc02b2b0472e947b714fe0d1eeb26e7bf817686356122c5a82350a72d6515",
+     "diff": 0,
+     "four": "4a759aea20e20da7dbe465904fd85646dd4412579444b83dff3aee2af0ebbe46",
+     "E4": 3328201
+    },
+    {
+     "case": [
+      "X",
+      10,
+      0
+     ],
+     "events": 4501496,
+     "seed": 761000010000,
+     "packet": "a0063cbc284644b822bb029642bcc748b5ceda667cc72866fe970e5642adc64f",
+     "rows": "8f277696f62ea812f0f842bf2c22c28232c7644406fc42aafb8bdb26166c6de5",
+     "diff": 0,
+     "four": "d4473a78120e8205e75f8c3e25082b5f8fbe6f1fc692e9d106a06eeaa980d305",
+     "E4": 4501496
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "pid": 49119,
+   "G": {
+    "key": "case/6/1035",
+    "prefix": "1d153e313f7b8a0e48e6b283720998c9b72bf82317fbe249faa1a54c3295b6cd",
+    "end": "47139fd1107980df8be6142a406d4f350f38aa21142322d3ed99a150f09f86e0",
+    "edges": 192,
+    "services": 7608,
+    "diff": 0
+   },
+   "R": [
+    {
+     "case": [
+      "S",
+      10,
+      1
+     ],
+     "events": 1021815,
+     "seed": 760000010010,
+     "packet": "23452cd889f33e11821b309bd8e179628e6747cc7963d37935d5a508cc9f6167",
+     "rows": "e6af6d06e421119c8ab8153f4b6195a115183b29e1b7d5e41595addb6d811c61",
+     "diff": 0,
+     "four": "e184ab2531426b5451b02ec48a274ee3c813c07eb7c82d607686d6b615f5dd59",
+     "E4": 1021815
+    },
+    {
+     "case": [
+      "B",
+      10,
+      1
+     ],
+     "events": 3350053,
+     "seed": 760000010010,
+     "packet": "79918cb3c234e12655b055e0bba934d8e24abdc69f0a471d6d4356adaf050f62",
+     "rows": "f639f988e4b2dcb08dc5c7a419331b59dc9313c88a82f1f0e042f34a9e17d2fa",
+     "diff": 0,
+     "four": "0cf07d83428870ac87ef5e91d784ee7cdf969cee1938668a3507d065a298e67d",
+     "E4": 3350053
+    },
+    {
+     "case": [
+      "N",
+      10,
+      1
+     ],
+     "events": 3326453,
+     "seed": 760000010010,
+     "packet": "19d8da8a61994cd99e0e08ec118c299f7443b1baf457fab8f09acad305edadf2",
+     "rows": "73ebe2b32fe5ea9f2c161be7ad73b4b01741dbd2f43128c085a58ffb824085b2",
+     "diff": 0,
+     "four": "d2183f3e927e57c8aba905546f8ed42269499d10adf5f7ea0c23e12ab052c88c",
+     "E4": 3322774
+    },
+    {
+     "case": [
+      "X",
+      10,
+      1
+     ],
+     "events": 7095109,
+     "seed": 761000010010,
+     "packet": "b7ede51dbfd3e695a5af08ba653d88c62f2cb2da532acd17b6e0336cb4d4fb1f",
+     "rows": "7d70514763241a225129da17d6e3ce01b7c7e7248065a6f4667d689f3f586e0b",
+     "diff": 0,
+     "four": "249571b021d8b83b50a60dd6969f077abec4262b323d06589f508553d93c7ded",
+     "E4": 7095109
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "pid": 49120,
+   "G": {
+    "key": "case/10/0",
+    "prefix": "0c3351621fc4a1ecf982cc44226d79cf7487565fc829a445bc13b1018f898aae",
+    "end": "555b78b2fb0c1f5f49336e370011961140fbad5a06790886966a0053836d0ba0",
+    "edges": 192,
+    "services": 21496,
+    "diff": 0
+   },
+   "R": [
+    {
+     "case": [
+      "S",
+      14,
+      0
+     ],
+     "events": 49885901,
+     "seed": 760000014000,
+     "packet": "af7eb341872055599921e4e38df2b84428d59a8eb61a10e6143957109b673201",
+     "rows": "e67dc4a10e7e72aaf5af2766a1c1ee66b5438060e71e80b0241b4f2207c43faf",
+     "diff": 0,
+     "four": "d2fa5781942d0ac47eeb7489552caaa9d413419c10fa6c948af043f11f4bfed8",
+     "E4": 49885901
+    },
+    {
+     "case": [
+      "B",
+      14,
+      0
+     ],
+     "events": 6525017,
+     "seed": 760000014000,
+     "packet": "002f3447a0d0195ccebb441176e246a4baacad09cf2d7dde65340e11a2e80d39",
+     "rows": "e9b160d0068ab32119fc0aa4b8865608ddef007d4d696cfe30bfe9cbdf576244",
+     "diff": 0,
+     "four": "5ab0c6b81f20ec8f5c43fb6816931c8d55f052c2cc823ac6ae06f95cc98535b4",
+     "E4": 6525017
+    },
+    {
+     "case": [
+      "N",
+      14,
+      0
+     ],
+     "events": 6525017,
+     "seed": 760000014000,
+     "packet": "65a2ebefff7e0cb9fd94a731766cce0981dff12edf0042755242067554987f36",
+     "rows": "9acce832c8898040f9e5bc440806c9012067b5883fd727c609e9e1e5af96f8f0",
+     "diff": 0,
+     "four": "8218e9ea5e6f7cafaf04f99662167b99dcd95b37a5519d67351bcc34f0909746",
+     "E4": 6525017
+    },
+    {
+     "case": [
+      "X",
+      14,
+      0
+     ],
+     "events": 30119403,
+     "seed": 761000014000,
+     "packet": "da88cfbbffeda4f72f939f65ee5239e621e0655222ed89e3bf7a0f9c9b630f76",
+     "rows": "3ceddd7ae37dbfbca2f1ab576f098dede4b218cc682b50e0bfcfc38ad9a04b01",
+     "diff": 0,
+     "four": "88c307a80fceaf346a693d558608dc6f490bf3c623f691bfe44821b606339599",
+     "E4": 30119403
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "pid": 49123,
+   "G": {
+    "key": "case/14/0",
+    "prefix": "650afa5cd66b50e5527b5bf11595485ea54a801acabf43bd97d36cb55d5c307a",
+    "end": "7ba6b67e34c05b11d4a95e494afde14e586a97c5bfe998f20f570284dc8397de",
+    "edges": 192,
+    "services": 42552,
+    "diff": 0
+   },
+   "R": [
+    {
+     "case": [
+      "S",
+      14,
+      1
+     ],
+     "events": 49579868,
+     "seed": 760000014010,
+     "packet": "1f704442f4c22910cb56469406d67a6efa681270e962f821c445aebe402dda2f",
+     "rows": "0d068d169c0ac17fd9a65660180e96d6521462c0041fcc779b02e157b14b294c",
+     "diff": 0,
+     "four": "000e4264905f6ffbf9877a5a17125c05231984a560614e4033f9dd766c17537b",
+     "E4": 49579868
+    },
+    {
+     "case": [
+      "B",
+      14,
+      1
+     ],
+     "events": 6527555,
+     "seed": 760000014010,
+     "packet": "8b38f1415301bd077f3b46fecdf472b1a40740b96d282d4ca005ad80e247f88a",
+     "rows": "296069c6a50591855c4f2b8c55ada3dc3a8f7b084697f284cbcc82fe318f5294",
+     "diff": 0,
+     "four": "f716436b89e226aed9995aaf461f531e2e0dae3a2346db803f4ae9fdb01c903b",
+     "E4": 6527555
+    },
+    {
+     "case": [
+      "N",
+      14,
+      1
+     ],
+     "events": 6527555,
+     "seed": 760000014010,
+     "packet": "668b113f7ac200ef82adf90a1ca21b9cd0b5d88d40ac0e15644044ef02eac9a3",
+     "rows": "db86b7248b8268b0910346a5484863a0ed74e3a223e7ab41999391987bc3bce9",
+     "diff": 0,
+     "four": "7972f7d28fb85b378ca912491b3e312c120a519fc3f067dc3c8bb2659e40e13b",
+     "E4": 6527555
+    },
+    {
+     "case": [
+      "X",
+      14,
+      1
+     ],
+     "events": 31832053,
+     "seed": 761000014010,
+     "packet": "fc43fc37774106491c7ecb55faa45ffe0d6596444f17ec0fb0009e454f5f029c",
+     "rows": "07e19e744efcb5869fddfc224b0b62dde3fa0b9c955709e15eb1719f6a5eedd6",
+     "diff": 0,
+     "four": "983e0d056cc4148e93e89507bb25be05187477feb67f28e3159e01b8d87b67b9",
+     "E4": 31832053
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "pid": 49124,
+   "G": {
+    "key": "case/18/0",
+    "prefix": "bf2a98f65f99f2218056bba7e17bf97aa3a3c9c9d98a757b136e4b48ecde9c8c",
+    "end": "5e5c12096006cb6085a8218bdcb5e9a64837cc6040760ddda99194e011da9dd7",
+    "edges": 96,
+    "services": 70776,
+    "diff": 0
+   },
+   "R": [
+    {
+     "case": [
+      "S",
+      18,
+      0
+     ],
+     "events": 110298780,
+     "seed": 760000018000,
+     "packet": "cf4a6bdc85a863824fd2b1b28b7e4f76cd397a27755f48fdfcec4c5a23b7821d",
+     "rows": "8a52ef7fe6f4b4899d9e67edfffd9440ac97d06584a35d4e906f92effdaca414",
+     "diff": 0,
+     "four": "d0d0cab63558b332c0b5c18343997324d5e0df0a6bc3977e46393a71cb510a53",
+     "E4": 110298780
+    },
+    {
+     "case": [
+      "B",
+      18,
+      0
+     ],
+     "events": 10789296,
+     "seed": 760000018000,
+     "packet": "9b06bf6eb9a2534288bdcadc0794047e0e04af210d50fd9b6c85ee7270aec308",
+     "rows": "742ad6c4f6c5ff79234bdfe0722877fc684bd80e839b074b7389a5492d3e9b2f",
+     "diff": 0,
+     "four": "f16941473040a0d5347f2506a795105861b45b38546800eb71a1e683bd71e5f8",
+     "E4": 10776387
+    },
+    {
+     "case": [
+      "N",
+      18,
+      0
+     ],
+     "events": 10789296,
+     "seed": 760000018000,
+     "packet": "fcba3d0fd7f6f73c7343923d20199af723e9f56f65c63ec69285901eda39ab83",
+     "rows": "20391c21bf389602fce2fc11683973e4c20b288bf9d841cf183a6453ef4fecfc",
+     "diff": 0,
+     "four": "0ac775661e66a04dcda53c28c77e7538c530b10a9c1b16b5c41f19d235e92d97",
+     "E4": 10789296
+    },
+    {
+     "case": [
+      "X",
+      18,
+      0
+     ],
+     "events": 87520794,
+     "seed": 761000018000,
+     "packet": "345d859fabef041aa9bb7ac2cdfd9e7f42121a868a664857995ad1a739969946",
+     "rows": "826cc33a6aa5de89175ccf63cca659460e549503defd242c7733daca4a0ae0b8",
+     "diff": 0,
+     "four": "d8fcc911add9e243c6c6e66ac23e0dd95205bea3e14e2980bfb53eb0af0b6cae",
+     "E4": 87520794
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "pid": 49125,
+   "G": {
+    "key": "case/18/2047",
+    "prefix": "5509eb346beaeccfa5e36cc83b681867e9193eff645469fe1c8e8e3cde1f6978",
+    "end": "1684037f5bba79dff0e501f8cae4c98483cec4c4860d453494f8ef420a9cd44c",
+    "edges": 96,
+    "services": 63961,
+    "diff": 0
+   },
+   "R": [
+    {
+     "case": [
+      "S",
+      18,
+      1
+     ],
+     "events": 111393135,
+     "seed": 760000018010,
+     "packet": "516e8c666f6c962fc2a45efbebdbf84672c2a0fff2103d5038a12584636f4c82",
+     "rows": "d633635b506163046f3d39cda8b347812cebf756b3563fd6330278114e903414",
+     "diff": 0,
+     "four": "75b346179c3ad9ee6299a30745826d019856adafd9538797b41d7d755bf78bc6",
+     "E4": 111393135
+    },
+    {
+     "case": [
+      "B",
+      18,
+      1
+     ],
+     "events": 10777966,
+     "seed": 760000018010,
+     "packet": "f42d64e32bfa7cefa72eb0e83eba077b6b0d502c3d14e11d6f0afdc13adf781d",
+     "rows": "8773e0ef5da39ef7651becc3e150856b7d1d245de07485596d2e5444e278e707",
+     "diff": 0,
+     "four": "984506928e57d4d3bb9a39879302869d2a3c2adef5093c359c51472fc535135b",
+     "E4": 10777966
+    },
+    {
+     "case": [
+      "N",
+      18,
+      1
+     ],
+     "events": 10777966,
+     "seed": 760000018010,
+     "packet": "94499e8a7d9ed44294de68884fa04bebc078509e3c2cb4d9c7ae01938bc942b8",
+     "rows": "98eb98b334066cbf126e2dc6d6762ad45409cd0b5e94a8686fdec2677047ce68",
+     "diff": 0,
+     "four": "452f1375f824cdf8f2a1f4d26f736063724087bbedd47820663ac9fed9e8f383",
+     "E4": 10777966
+    },
+    {
+     "case": [
+      "X",
+      18,
+      1
+     ],
+     "events": 87538988,
+     "seed": 761000018010,
+     "packet": "9c834cd2b88d16684c88cf4c0496df7cdcdc7ab041acfdc984e716aa6a7b853c",
+     "rows": "c0f60be57dd776cfbd4fba8f2a68532f05d50c184a0bdab88cbc87c2bca51e9e",
+     "diff": 0,
+     "four": "720400b31b26dd5783542565cbda7a4922937c4b600e188c33ac8bfd2e7d2e7e",
+     "E4": 87538988
+    }
+   ]
+  }
+ ],
+ "archive": "913e786a5f553e926928317ff1feb34c0f83b15ee168ea0f3f2eb5edbfd1b723"
+}

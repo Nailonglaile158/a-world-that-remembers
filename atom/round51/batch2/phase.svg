@@ -1,0 +1,2380 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1424 1020" width="1424" height="1020" role="img" aria-labelledby="name desc">
+<title id="name">Round 51 · 标准均匀噪声相图</title><desc id="desc">1A 和 1B 四宽受限均 K，及 1B 同时带符号。网格间断处不外推。</desc>
+<defs><pattern id="blank" width="6" height="6" patternUnits="userSpaceOnUse"><rect width="6" height="6" fill="#f6f8fa"/><path d="M0 6L6 0" stroke="#d9e2e7"/></pattern></defs>
+<rect width="1424" height="1020" fill="white"/>
+<g font-family="PingFang SC, Noto Sans CJK SC, sans-serif" style="font-variant-numeric:tabular-nums">
+<text x="42" y="42" font-size="26" font-weight="700" fill="#122d3d" text-anchor="start">Round 51   /   均匀噪声下的有限尺寸相图</text>
+<text x="42" y="73" font-size="15" font-weight="400" fill="#3e5b69" text-anchor="start">上帝原子 1.0    ·    S    /    25 圈右截尾    /    横轴为 p（千 ppm）    /    仅显示两主口</text>
+<text x="846" y="40" font-size="14" font-weight="600" fill="#122d3d" text-anchor="start">受限均 K</text>
+<rect x="933" y="24" width="11" height="16" rx="2" fill="#f6e7bc"></rect>
+<rect x="943" y="24" width="11" height="16" rx="2" fill="#ede1b9"></rect>
+<rect x="953" y="24" width="11" height="16" rx="2" fill="#e3dbb6"></rect>
+<rect x="963" y="24" width="11" height="16" rx="2" fill="#dad5b3"></rect>
+<rect x="973" y="24" width="11" height="16" rx="2" fill="#d1cfb0"></rect>
+<rect x="983" y="24" width="11" height="16" rx="2" fill="#c7c9ac"></rect>
+<rect x="993" y="24" width="11" height="16" rx="2" fill="#bec3a9"></rect>
+<rect x="1003" y="24" width="11" height="16" rx="2" fill="#b5bda6"></rect>
+<rect x="1013" y="24" width="11" height="16" rx="2" fill="#abb7a3"></rect>
+<rect x="1023" y="24" width="11" height="16" rx="2" fill="#a2b1a0"></rect>
+<rect x="1033" y="24" width="11" height="16" rx="2" fill="#99ab9d"></rect>
+<rect x="1043" y="24" width="11" height="16" rx="2" fill="#8fa59a"></rect>
+<rect x="1053" y="24" width="11" height="16" rx="2" fill="#869f97"></rect>
+<rect x="1063" y="24" width="11" height="16" rx="2" fill="#7d9993"></rect>
+<rect x="1073" y="24" width="11" height="16" rx="2" fill="#749390"></rect>
+<rect x="1083" y="24" width="11" height="16" rx="2" fill="#6a8d8d"></rect>
+<rect x="1093" y="24" width="11" height="16" rx="2" fill="#61878a"></rect>
+<rect x="1103" y="24" width="11" height="16" rx="2" fill="#588187"></rect>
+<rect x="1113" y="24" width="11" height="16" rx="2" fill="#4e7b84"></rect>
+<rect x="1123" y="24" width="11" height="16" rx="2" fill="#457581"></rect>
+<rect x="1133" y="24" width="11" height="16" rx="2" fill="#3c6f7e"></rect>
+<rect x="1143" y="24" width="11" height="16" rx="2" fill="#32697a"></rect>
+<rect x="1153" y="24" width="11" height="16" rx="2" fill="#296377"></rect>
+<rect x="1163" y="24" width="11" height="16" rx="2" fill="#205d74"></rect>
+<rect x="1173" y="24" width="11" height="16" rx="2" fill="#165771"></rect>
+<rect x="1183" y="24" width="11" height="16" rx="2" fill="#0d516e"></rect>
+<text x="939" y="58" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">0</text>
+<text x="989" y="58" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">5</text>
+<text x="1039" y="58" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">10</text>
+<text x="1089" y="58" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">15</text>
+<text x="1139" y="58" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">20</text>
+<text x="1189" y="58" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">25</text>
+<rect x="1236" y="23" width="35" height="22" rx="2" fill="url(#blank)"></rect>
+<text x="1283" y="40" font-size="14" font-weight="600" fill="#122d3d" text-anchor="start">未测</text>
+<text x="42" y="116" font-size="18" font-weight="700" fill="#122d3d" text-anchor="start">1A    粗扫    /    每宽 24 环境</text>
+<text x="1372" y="116" font-size="13" font-weight="400" fill="#3e5b69" text-anchor="end">格内为均 K，四舍五入到一位小数</text>
+<text x="206" y="143" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">30</text>
+<text x="238" y="143" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">35</text>
+<text x="270" y="143" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">40</text>
+<text x="302" y="143" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">45</text>
+<text x="334" y="143" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">50</text>
+<text x="366" y="143" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">55</text>
+<text x="398" y="143" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">60</text>
+<text x="430" y="143" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">65</text>
+<text x="462" y="143" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">70</text>
+<text x="494" y="143" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">75</text>
+<text x="526" y="143" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">80</text>
+<text x="558" y="143" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">85</text>
+<text x="590" y="143" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">90</text>
+<text x="622" y="143" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">95</text>
+<text x="654" y="143" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">100</text>
+<text x="686" y="143" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">105</text>
+<text x="718" y="143" font-size="12" font-weight="700" fill="#122d3d" text-anchor="middle">110</text>
+<text x="750" y="143" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">115</text>
+<text x="782" y="143" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">120</text>
+<text x="814" y="143" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">125</text>
+<text x="846" y="143" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">130</text>
+<text x="878" y="143" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">135</text>
+<text x="910" y="143" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">140</text>
+<text x="942" y="143" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">145</text>
+<text x="974" y="143" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">150</text>
+<text x="1006" y="143" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">155</text>
+<text x="1038" y="143" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">160</text>
+<text x="1070" y="143" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">165</text>
+<text x="1102" y="143" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">170</text>
+<text x="1134" y="143" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">175</text>
+<text x="1166" y="143" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">180</text>
+<text x="1198" y="143" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">185</text>
+<text x="1230" y="143" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">190</text>
+<text x="1262" y="143" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">195</text>
+<text x="1294" y="143" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">200</text>
+<text x="1326" y="143" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">205</text>
+<text x="1358" y="143" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">210</text>
+<text x="42" y="211" font-size="17" font-weight="700" fill="#122d3d" text-anchor="start">P2m</text>
+<text x="174" y="170" font-size="14" font-weight="500" fill="#3e5b69" text-anchor="end">B = 6</text>
+<g><title>1A P2m 30000 ppm  B=6  K=20.041667  λ=0.0203666</title>
+<rect x="191" y="151" width="30" height="27" rx="2" fill="#3b6f7d"></rect>
+<text x="206" y="169" font-size="11" font-weight="600" fill="white" text-anchor="middle">20.0</text>
+</g>
+<rect x="223" y="151" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="255" y="151" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="287" y="151" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1A P2m 50000 ppm  B=6  K=6.875000  λ=0.1200000</title>
+<rect x="319" y="151" width="30" height="27" rx="2" fill="#b6bea7"></rect>
+<text x="334" y="169" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">6.9</text>
+</g>
+<rect x="351" y="151" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="383" y="151" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="415" y="151" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1A P2m 70000 ppm  B=6  K=2.708333  λ=0.2696629</title>
+<rect x="447" y="151" width="30" height="27" rx="2" fill="#ddd7b4"></rect>
+<text x="462" y="169" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">2.7</text>
+</g>
+<rect x="479" y="151" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="511" y="151" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="543" y="151" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1A P2m 90000 ppm  B=6  K=0.947917  λ=0.5133690</title>
+<rect x="575" y="151" width="30" height="27" rx="2" fill="#ede1b9"></rect>
+<text x="590" y="169" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.9</text>
+</g>
+<rect x="607" y="151" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="639" y="151" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="671" y="151" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1A P2m 110000 ppm  B=6  K=0.125000  λ=0.8888889</title>
+<rect x="703" y="151" width="30" height="27" rx="2" fill="#f5e6bc"></rect>
+<text x="718" y="169" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.1</text>
+</g>
+<rect x="735" y="151" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="767" y="151" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="799" y="151" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1A P2m 130000 ppm  B=6  K=0.010417  λ=0.9896907</title>
+<rect x="831" y="151" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="846" y="169" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<rect x="863" y="151" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="895" y="151" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="927" y="151" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1A P2m 150000 ppm  B=6  K=0.062500  λ=0.9411765</title>
+<rect x="959" y="151" width="30" height="27" rx="2" fill="#f5e7bc"></rect>
+<text x="974" y="169" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.1</text>
+</g>
+<rect x="991" y="151" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="1023" y="151" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="1055" y="151" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1A P2m 170000 ppm  B=6  K=0.000000  λ=1.0000000</title>
+<rect x="1087" y="151" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1102" y="169" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<rect x="1119" y="151" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="1151" y="151" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="1183" y="151" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1A P2m 190000 ppm  B=6  K=0.000000  λ=1.0000000</title>
+<rect x="1215" y="151" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1230" y="169" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<rect x="1247" y="151" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="1279" y="151" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="1311" y="151" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1A P2m 210000 ppm  B=6  K=0.010417  λ=0.9896907</title>
+<rect x="1343" y="151" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1358" y="169" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<text x="174" y="199" font-size="14" font-weight="500" fill="#3e5b69" text-anchor="end">B = 10</text>
+<g><title>1A P2m 30000 ppm  B=10  K=25.000000  λ=0.0000000</title>
+<rect x="191" y="180" width="30" height="27" rx="2" fill="#0d516e"></rect>
+<text x="206" y="198" font-size="11" font-weight="600" fill="white" text-anchor="middle">25.0</text>
+</g>
+<rect x="223" y="180" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="255" y="180" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="287" y="180" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1A P2m 50000 ppm  B=10  K=24.895833  λ=0.0004182</title>
+<rect x="319" y="180" width="30" height="27" rx="2" fill="#0e526e"></rect>
+<text x="334" y="198" font-size="11" font-weight="600" fill="white" text-anchor="middle">24.9</text>
+</g>
+<rect x="351" y="180" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="383" y="180" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="415" y="180" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1A P2m 70000 ppm  B=10  K=23.979167  λ=0.0047557</title>
+<rect x="447" y="180" width="30" height="27" rx="2" fill="#175771"></rect>
+<text x="462" y="198" font-size="11" font-weight="600" fill="white" text-anchor="middle">24.0</text>
+</g>
+<rect x="479" y="180" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="511" y="180" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="543" y="180" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1A P2m 90000 ppm  B=10  K=14.291667  λ=0.0439024</title>
+<rect x="575" y="180" width="30" height="27" rx="2" fill="#71918f"></rect>
+<text x="590" y="198" font-size="11" font-weight="600" fill="white" text-anchor="middle">14.3</text>
+</g>
+<rect x="607" y="180" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="639" y="180" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="671" y="180" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1A P2m 110000 ppm  B=10  K=3.260417  λ=0.2347188</title>
+<rect x="703" y="180" width="30" height="27" rx="2" fill="#d8d3b2"></rect>
+<text x="718" y="198" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">3.3</text>
+</g>
+<rect x="735" y="180" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="767" y="180" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="799" y="180" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1A P2m 130000 ppm  B=10  K=0.708333  λ=0.5853659</title>
+<rect x="831" y="180" width="30" height="27" rx="2" fill="#efe3ba"></rect>
+<text x="846" y="198" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.7</text>
+</g>
+<rect x="863" y="180" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="895" y="180" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="927" y="180" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1A P2m 150000 ppm  B=10  K=0.104167  λ=0.9056604</title>
+<rect x="959" y="180" width="30" height="27" rx="2" fill="#f5e6bc"></rect>
+<text x="974" y="198" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.1</text>
+</g>
+<rect x="991" y="180" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="1023" y="180" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="1055" y="180" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1A P2m 170000 ppm  B=10  K=0.000000  λ=1.0000000</title>
+<rect x="1087" y="180" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1102" y="198" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<rect x="1119" y="180" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="1151" y="180" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="1183" y="180" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1A P2m 190000 ppm  B=10  K=0.000000  λ=1.0000000</title>
+<rect x="1215" y="180" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1230" y="198" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<rect x="1247" y="180" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="1279" y="180" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="1311" y="180" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1A P2m 210000 ppm  B=10  K=0.000000  λ=1.0000000</title>
+<rect x="1343" y="180" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1358" y="198" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<text x="174" y="228" font-size="14" font-weight="500" fill="#3e5b69" text-anchor="end">B = 14</text>
+<g><title>1A P2m 30000 ppm  B=14  K=25.000000  λ=0.0000000</title>
+<rect x="191" y="209" width="30" height="27" rx="2" fill="#0d516e"></rect>
+<text x="206" y="227" font-size="11" font-weight="600" fill="white" text-anchor="middle">25.0</text>
+</g>
+<rect x="223" y="209" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="255" y="209" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="287" y="209" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1A P2m 50000 ppm  B=14  K=25.000000  λ=0.0000000</title>
+<rect x="319" y="209" width="30" height="27" rx="2" fill="#0d516e"></rect>
+<text x="334" y="227" font-size="11" font-weight="600" fill="white" text-anchor="middle">25.0</text>
+</g>
+<rect x="351" y="209" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="383" y="209" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="415" y="209" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1A P2m 70000 ppm  B=14  K=24.000000  λ=0.0025974</title>
+<rect x="447" y="209" width="30" height="27" rx="2" fill="#165771"></rect>
+<text x="462" y="227" font-size="11" font-weight="600" fill="white" text-anchor="middle">24.0</text>
+</g>
+<rect x="479" y="209" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="511" y="209" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="543" y="209" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1A P2m 90000 ppm  B=14  K=23.885417  λ=0.0039096</title>
+<rect x="575" y="209" width="30" height="27" rx="2" fill="#175871"></rect>
+<text x="590" y="227" font-size="11" font-weight="600" fill="white" text-anchor="middle">23.9</text>
+</g>
+<rect x="607" y="209" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="639" y="209" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="671" y="209" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1A P2m 110000 ppm  B=14  K=15.062500  λ=0.0417495</title>
+<rect x="703" y="209" width="30" height="27" rx="2" fill="#6a8d8d"></rect>
+<text x="718" y="227" font-size="11" font-weight="600" fill="white" text-anchor="middle">15.1</text>
+</g>
+<rect x="735" y="209" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="767" y="209" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="799" y="209" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1A P2m 130000 ppm  B=14  K=3.500000  λ=0.2222222</title>
+<rect x="831" y="209" width="30" height="27" rx="2" fill="#d5d2b1"></rect>
+<text x="846" y="227" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">3.5</text>
+</g>
+<rect x="863" y="209" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="895" y="209" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="927" y="209" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1A P2m 150000 ppm  B=14  K=0.250000  λ=0.8000000</title>
+<rect x="959" y="209" width="30" height="27" rx="2" fill="#f4e6bb"></rect>
+<text x="974" y="227" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.2</text>
+</g>
+<rect x="991" y="209" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="1023" y="209" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="1055" y="209" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1A P2m 170000 ppm  B=14  K=0.010417  λ=0.9896907</title>
+<rect x="1087" y="209" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1102" y="227" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<rect x="1119" y="209" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="1151" y="209" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="1183" y="209" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1A P2m 190000 ppm  B=14  K=0.020833  λ=0.9795918</title>
+<rect x="1215" y="209" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1230" y="227" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<rect x="1247" y="209" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="1279" y="209" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="1311" y="209" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1A P2m 210000 ppm  B=14  K=0.010417  λ=0.9896907</title>
+<rect x="1343" y="209" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1358" y="227" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<text x="174" y="257" font-size="14" font-weight="500" fill="#3e5b69" text-anchor="end">B = 18</text>
+<g><title>1A P2m 30000 ppm  B=18  K=25.000000  λ=0.0000000</title>
+<rect x="191" y="238" width="30" height="27" rx="2" fill="#0d516e"></rect>
+<text x="206" y="256" font-size="11" font-weight="600" fill="white" text-anchor="middle">25.0</text>
+</g>
+<rect x="223" y="238" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="255" y="238" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="287" y="238" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1A P2m 50000 ppm  B=18  K=25.000000  λ=0.0000000</title>
+<rect x="319" y="238" width="30" height="27" rx="2" fill="#0d516e"></rect>
+<text x="334" y="256" font-size="11" font-weight="600" fill="white" text-anchor="middle">25.0</text>
+</g>
+<rect x="351" y="238" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="383" y="238" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="415" y="238" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1A P2m 70000 ppm  B=18  K=25.000000  λ=0.0000000</title>
+<rect x="447" y="238" width="30" height="27" rx="2" fill="#0d516e"></rect>
+<text x="462" y="256" font-size="11" font-weight="600" fill="white" text-anchor="middle">25.0</text>
+</g>
+<rect x="479" y="238" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="511" y="238" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="543" y="238" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1A P2m 90000 ppm  B=18  K=23.979167  λ=0.0025997</title>
+<rect x="575" y="238" width="30" height="27" rx="2" fill="#175771"></rect>
+<text x="590" y="256" font-size="11" font-weight="600" fill="white" text-anchor="middle">24.0</text>
+</g>
+<rect x="607" y="238" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="639" y="238" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="671" y="238" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1A P2m 110000 ppm  B=18  K=22.593750  λ=0.0064132</title>
+<rect x="703" y="238" width="30" height="27" rx="2" fill="#235f76"></rect>
+<text x="718" y="256" font-size="11" font-weight="600" fill="white" text-anchor="middle">22.6</text>
+</g>
+<rect x="735" y="238" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="767" y="238" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="799" y="238" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1A P2m 130000 ppm  B=18  K=7.875000  λ=0.1116334</title>
+<rect x="831" y="238" width="30" height="27" rx="2" fill="#adb8a3"></rect>
+<text x="846" y="256" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">7.9</text>
+</g>
+<rect x="863" y="238" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="895" y="238" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="927" y="238" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1A P2m 150000 ppm  B=18  K=0.552083  λ=0.6442953</title>
+<rect x="959" y="238" width="30" height="27" rx="2" fill="#f1e4ba"></rect>
+<text x="974" y="256" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.6</text>
+</g>
+<rect x="991" y="238" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="1023" y="238" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="1055" y="238" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1A P2m 170000 ppm  B=18  K=0.000000  λ=1.0000000</title>
+<rect x="1087" y="238" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1102" y="256" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<rect x="1119" y="238" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="1151" y="238" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="1183" y="238" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1A P2m 190000 ppm  B=18  K=0.000000  λ=1.0000000</title>
+<rect x="1215" y="238" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1230" y="256" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<rect x="1247" y="238" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="1279" y="238" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="1311" y="238" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1A P2m 210000 ppm  B=18  K=0.010417  λ=0.9896907</title>
+<rect x="1343" y="238" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1358" y="256" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<text x="42" y="336" font-size="17" font-weight="700" fill="#122d3d" text-anchor="start">P3m</text>
+<text x="174" y="295" font-size="14" font-weight="500" fill="#3e5b69" text-anchor="end">B = 6</text>
+<g><title>1A P3m 30000 ppm  B=6  K=19.770833  λ=0.0221535</title>
+<rect x="191" y="276" width="30" height="27" rx="2" fill="#3e707e"></rect>
+<text x="206" y="294" font-size="11" font-weight="600" fill="white" text-anchor="middle">19.8</text>
+</g>
+<rect x="223" y="276" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="255" y="276" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="287" y="276" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1A P3m 50000 ppm  B=6  K=8.041667  λ=0.1023256</title>
+<rect x="319" y="276" width="30" height="27" rx="2" fill="#abb7a3"></rect>
+<text x="334" y="294" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">8.0</text>
+</g>
+<rect x="351" y="276" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="383" y="276" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="415" y="276" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1A P3m 70000 ppm  B=6  K=2.572917  λ=0.2798834</title>
+<rect x="447" y="276" width="30" height="27" rx="2" fill="#ded8b4"></rect>
+<text x="462" y="294" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">2.6</text>
+</g>
+<rect x="479" y="276" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="511" y="276" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="543" y="276" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1A P3m 90000 ppm  B=6  K=0.510417  λ=0.6620690</title>
+<rect x="575" y="276" width="30" height="27" rx="2" fill="#f1e4ba"></rect>
+<text x="590" y="294" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.5</text>
+</g>
+<rect x="607" y="276" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="639" y="276" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="671" y="276" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1A P3m 110000 ppm  B=6  K=0.125000  λ=0.8888889</title>
+<rect x="703" y="276" width="30" height="27" rx="2" fill="#f5e6bc"></rect>
+<text x="718" y="294" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.1</text>
+</g>
+<rect x="735" y="276" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="767" y="276" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="799" y="276" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1A P3m 130000 ppm  B=6  K=0.000000  λ=1.0000000</title>
+<rect x="831" y="276" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="846" y="294" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<rect x="863" y="276" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="895" y="276" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="927" y="276" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1A P3m 150000 ppm  B=6  K=0.000000  λ=1.0000000</title>
+<rect x="959" y="276" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="974" y="294" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<rect x="991" y="276" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="1023" y="276" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="1055" y="276" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1A P3m 170000 ppm  B=6  K=0.000000  λ=1.0000000</title>
+<rect x="1087" y="276" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1102" y="294" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<rect x="1119" y="276" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="1151" y="276" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="1183" y="276" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1A P3m 190000 ppm  B=6  K=0.000000  λ=1.0000000</title>
+<rect x="1215" y="276" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1230" y="294" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<rect x="1247" y="276" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="1279" y="276" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="1311" y="276" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1A P3m 210000 ppm  B=6  K=0.000000  λ=1.0000000</title>
+<rect x="1343" y="276" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1358" y="294" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<text x="174" y="324" font-size="14" font-weight="500" fill="#3e5b69" text-anchor="end">B = 10</text>
+<g><title>1A P3m 30000 ppm  B=10  K=25.000000  λ=0.0000000</title>
+<rect x="191" y="305" width="30" height="27" rx="2" fill="#0d516e"></rect>
+<text x="206" y="323" font-size="11" font-weight="600" fill="white" text-anchor="middle">25.0</text>
+</g>
+<rect x="223" y="305" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="255" y="305" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="287" y="305" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1A P3m 50000 ppm  B=10  K=24.625000  λ=0.0016892</title>
+<rect x="319" y="305" width="30" height="27" rx="2" fill="#10536f"></rect>
+<text x="334" y="323" font-size="11" font-weight="600" fill="white" text-anchor="middle">24.6</text>
+</g>
+<rect x="351" y="305" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="383" y="305" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="415" y="305" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1A P3m 70000 ppm  B=10  K=21.302083  λ=0.0135070</title>
+<rect x="447" y="305" width="30" height="27" rx="2" fill="#2f677a"></rect>
+<text x="462" y="323" font-size="11" font-weight="600" fill="white" text-anchor="middle">21.3</text>
+</g>
+<rect x="479" y="305" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="511" y="305" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="543" y="305" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1A P3m 90000 ppm  B=10  K=11.958333  λ=0.0613246</title>
+<rect x="575" y="305" width="30" height="27" rx="2" fill="#879f97"></rect>
+<text x="590" y="323" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">12.0</text>
+</g>
+<rect x="607" y="305" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="639" y="305" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="671" y="305" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1A P3m 110000 ppm  B=10  K=3.375000  λ=0.2285714</title>
+<rect x="703" y="305" width="30" height="27" rx="2" fill="#d7d3b1"></rect>
+<text x="718" y="323" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">3.4</text>
+</g>
+<rect x="735" y="305" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="767" y="305" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="799" y="305" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1A P3m 130000 ppm  B=10  K=0.718750  λ=0.5818182</title>
+<rect x="831" y="305" width="30" height="27" rx="2" fill="#efe3ba"></rect>
+<text x="846" y="323" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.7</text>
+</g>
+<rect x="863" y="305" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="895" y="305" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="927" y="305" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1A P3m 150000 ppm  B=10  K=0.093750  λ=0.9142857</title>
+<rect x="959" y="305" width="30" height="27" rx="2" fill="#f5e6bc"></rect>
+<text x="974" y="323" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.1</text>
+</g>
+<rect x="991" y="305" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="1023" y="305" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="1055" y="305" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1A P3m 170000 ppm  B=10  K=0.000000  λ=1.0000000</title>
+<rect x="1087" y="305" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1102" y="323" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<rect x="1119" y="305" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="1151" y="305" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="1183" y="305" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1A P3m 190000 ppm  B=10  K=0.000000  λ=1.0000000</title>
+<rect x="1215" y="305" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1230" y="323" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<rect x="1247" y="305" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="1279" y="305" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="1311" y="305" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1A P3m 210000 ppm  B=10  K=0.010417  λ=0.9896907</title>
+<rect x="1343" y="305" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1358" y="323" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<text x="174" y="353" font-size="14" font-weight="500" fill="#3e5b69" text-anchor="end">B = 14</text>
+<g><title>1A P3m 30000 ppm  B=14  K=25.000000  λ=0.0000000</title>
+<rect x="191" y="334" width="30" height="27" rx="2" fill="#0d516e"></rect>
+<text x="206" y="352" font-size="11" font-weight="600" fill="white" text-anchor="middle">25.0</text>
+</g>
+<rect x="223" y="334" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="255" y="334" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="287" y="334" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1A P3m 50000 ppm  B=14  K=25.000000  λ=0.0000000</title>
+<rect x="319" y="334" width="30" height="27" rx="2" fill="#0d516e"></rect>
+<text x="334" y="352" font-size="11" font-weight="600" fill="white" text-anchor="middle">25.0</text>
+</g>
+<rect x="351" y="334" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="383" y="334" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="415" y="334" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1A P3m 70000 ppm  B=14  K=24.614583  λ=0.0021115</title>
+<rect x="447" y="334" width="30" height="27" rx="2" fill="#11536f"></rect>
+<text x="462" y="352" font-size="11" font-weight="600" fill="white" text-anchor="middle">24.6</text>
+</g>
+<rect x="479" y="334" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="511" y="334" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="543" y="334" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1A P3m 90000 ppm  B=14  K=23.375000  λ=0.0053191</title>
+<rect x="575" y="334" width="30" height="27" rx="2" fill="#1c5b73"></rect>
+<text x="590" y="352" font-size="11" font-weight="600" fill="white" text-anchor="middle">23.4</text>
+</g>
+<rect x="607" y="334" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="639" y="334" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="671" y="334" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1A P3m 110000 ppm  B=14  K=14.302083  λ=0.0485100</title>
+<rect x="703" y="334" width="30" height="27" rx="2" fill="#71918f"></rect>
+<text x="718" y="352" font-size="11" font-weight="600" fill="white" text-anchor="middle">14.3</text>
+</g>
+<rect x="735" y="334" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="767" y="334" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="799" y="334" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1A P3m 130000 ppm  B=14  K=3.166667  λ=0.2400000</title>
+<rect x="831" y="334" width="30" height="27" rx="2" fill="#d8d4b2"></rect>
+<text x="846" y="352" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">3.2</text>
+</g>
+<rect x="863" y="334" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="895" y="334" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="927" y="334" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1A P3m 150000 ppm  B=14  K=0.177083  λ=0.8495575</title>
+<rect x="959" y="334" width="30" height="27" rx="2" fill="#f4e6bb"></rect>
+<text x="974" y="352" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.2</text>
+</g>
+<rect x="991" y="334" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="1023" y="334" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="1055" y="334" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1A P3m 170000 ppm  B=14  K=0.000000  λ=1.0000000</title>
+<rect x="1087" y="334" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1102" y="352" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<rect x="1119" y="334" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="1151" y="334" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="1183" y="334" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1A P3m 190000 ppm  B=14  K=0.000000  λ=1.0000000</title>
+<rect x="1215" y="334" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1230" y="352" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<rect x="1247" y="334" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="1279" y="334" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="1311" y="334" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1A P3m 210000 ppm  B=14  K=0.000000  λ=1.0000000</title>
+<rect x="1343" y="334" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1358" y="352" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<text x="174" y="382" font-size="14" font-weight="500" fill="#3e5b69" text-anchor="end">B = 18</text>
+<g><title>1A P3m 30000 ppm  B=18  K=25.000000  λ=0.0000000</title>
+<rect x="191" y="363" width="30" height="27" rx="2" fill="#0d516e"></rect>
+<text x="206" y="381" font-size="11" font-weight="600" fill="white" text-anchor="middle">25.0</text>
+</g>
+<rect x="223" y="363" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="255" y="363" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="287" y="363" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1A P3m 50000 ppm  B=18  K=25.000000  λ=0.0000000</title>
+<rect x="319" y="363" width="30" height="27" rx="2" fill="#0d516e"></rect>
+<text x="334" y="381" font-size="11" font-weight="600" fill="white" text-anchor="middle">25.0</text>
+</g>
+<rect x="351" y="363" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="383" y="363" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="415" y="363" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1A P3m 70000 ppm  B=18  K=25.000000  λ=0.0000000</title>
+<rect x="447" y="363" width="30" height="27" rx="2" fill="#0d516e"></rect>
+<text x="462" y="381" font-size="11" font-weight="600" fill="white" text-anchor="middle">25.0</text>
+</g>
+<rect x="479" y="363" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="511" y="363" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="543" y="363" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1A P3m 90000 ppm  B=18  K=24.812500  λ=0.0004196</title>
+<rect x="575" y="363" width="30" height="27" rx="2" fill="#0f526f"></rect>
+<text x="590" y="381" font-size="11" font-weight="600" fill="white" text-anchor="middle">24.8</text>
+</g>
+<rect x="607" y="363" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="639" y="363" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="671" y="363" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1A P3m 110000 ppm  B=18  K=22.718750  λ=0.0072827</title>
+<rect x="703" y="363" width="30" height="27" rx="2" fill="#225f75"></rect>
+<text x="718" y="381" font-size="11" font-weight="600" fill="white" text-anchor="middle">22.7</text>
+</g>
+<rect x="735" y="363" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="767" y="363" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="799" y="363" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1A P3m 130000 ppm  B=18  K=9.302083  λ=0.0878447</title>
+<rect x="831" y="363" width="30" height="27" rx="2" fill="#9faf9f"></rect>
+<text x="846" y="381" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">9.3</text>
+</g>
+<rect x="863" y="363" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="895" y="363" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="927" y="363" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1A P3m 150000 ppm  B=18  K=0.427083  λ=0.7007299</title>
+<rect x="959" y="363" width="30" height="27" rx="2" fill="#f2e4bb"></rect>
+<text x="974" y="381" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.4</text>
+</g>
+<rect x="991" y="363" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="1023" y="363" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="1055" y="363" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1A P3m 170000 ppm  B=18  K=0.000000  λ=1.0000000</title>
+<rect x="1087" y="363" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1102" y="381" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<rect x="1119" y="363" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="1151" y="363" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="1183" y="363" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1A P3m 190000 ppm  B=18  K=0.000000  λ=1.0000000</title>
+<rect x="1215" y="363" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1230" y="381" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<rect x="1247" y="363" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="1279" y="363" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="1311" y="363" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1A P3m 210000 ppm  B=18  K=0.000000  λ=1.0000000</title>
+<rect x="1343" y="363" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1358" y="381" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<text x="42" y="434" font-size="18" font-weight="700" fill="#122d3d" text-anchor="start">1B    加密确认    /    每宽 32 个新环境</text>
+<text x="1372" y="434" font-size="13" font-weight="400" fill="#3e5b69" text-anchor="end">格内为均 K，四舍五入到一位小数</text>
+<text x="206" y="461" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">30</text>
+<text x="238" y="461" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">35</text>
+<text x="270" y="461" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">40</text>
+<text x="302" y="461" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">45</text>
+<text x="334" y="461" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">50</text>
+<text x="366" y="461" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">55</text>
+<text x="398" y="461" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">60</text>
+<text x="430" y="461" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">65</text>
+<text x="462" y="461" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">70</text>
+<text x="494" y="461" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">75</text>
+<text x="526" y="461" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">80</text>
+<text x="558" y="461" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">85</text>
+<text x="590" y="461" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">90</text>
+<text x="622" y="461" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">95</text>
+<text x="654" y="461" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">100</text>
+<text x="686" y="461" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">105</text>
+<text x="718" y="461" font-size="12" font-weight="700" fill="#122d3d" text-anchor="middle">110</text>
+<text x="750" y="461" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">115</text>
+<text x="782" y="461" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">120</text>
+<text x="814" y="461" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">125</text>
+<text x="846" y="461" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">130</text>
+<text x="878" y="461" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">135</text>
+<text x="910" y="461" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">140</text>
+<text x="942" y="461" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">145</text>
+<text x="974" y="461" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">150</text>
+<text x="1006" y="461" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">155</text>
+<text x="1038" y="461" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">160</text>
+<text x="1070" y="461" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">165</text>
+<text x="1102" y="461" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">170</text>
+<text x="1134" y="461" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">175</text>
+<text x="1166" y="461" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">180</text>
+<text x="1198" y="461" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">185</text>
+<text x="1230" y="461" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">190</text>
+<text x="1262" y="461" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">195</text>
+<text x="1294" y="461" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">200</text>
+<text x="1326" y="461" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">205</text>
+<text x="1358" y="461" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">210</text>
+<text x="42" y="529" font-size="17" font-weight="700" fill="#122d3d" text-anchor="start">P2m</text>
+<text x="174" y="488" font-size="14" font-weight="500" fill="#3e5b69" text-anchor="end">B = 6</text>
+<g><title>1B P2m 30000 ppm  B=6  K=19.421875  λ=0.0235664</title>
+<rect x="191" y="469" width="30" height="27" rx="2" fill="#41727f"></rect>
+<text x="206" y="487" font-size="11" font-weight="600" fill="white" text-anchor="middle">19.4</text>
+</g>
+<g><title>1B P2m 35000 ppm  B=6  K=15.937500  λ=0.0345480</title>
+<rect x="223" y="469" width="30" height="27" rx="2" fill="#61878a"></rect>
+<text x="238" y="487" font-size="11" font-weight="600" fill="white" text-anchor="middle">15.9</text>
+</g>
+<g><title>1B P2m 40000 ppm  B=6  K=14.703125  λ=0.0446701</title>
+<rect x="255" y="469" width="30" height="27" rx="2" fill="#6d8f8e"></rect>
+<text x="270" y="487" font-size="11" font-weight="600" fill="white" text-anchor="middle">14.7</text>
+</g>
+<g><title>1B P2m 45000 ppm  B=6  K=9.257812  λ=0.0828173</title>
+<rect x="287" y="469" width="30" height="27" rx="2" fill="#a0af9f"></rect>
+<text x="302" y="487" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">9.3</text>
+</g>
+<g><title>1B P2m 50000 ppm  B=6  K=9.273438  λ=0.0911179</title>
+<rect x="319" y="469" width="30" height="27" rx="2" fill="#a0af9f"></rect>
+<text x="334" y="487" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">9.3</text>
+</g>
+<g><title>1B P2m 55000 ppm  B=6  K=6.984375  λ=0.1218075</title>
+<rect x="351" y="469" width="30" height="27" rx="2" fill="#b5bda6"></rect>
+<text x="366" y="487" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">7.0</text>
+</g>
+<g><title>1B P2m 60000 ppm  B=6  K=4.734375  λ=0.1721311</title>
+<rect x="383" y="469" width="30" height="27" rx="2" fill="#cacbad"></rect>
+<text x="398" y="487" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">4.7</text>
+</g>
+<g><title>1B P2m 65000 ppm  B=6  K=2.953125  λ=0.2529644</title>
+<rect x="415" y="469" width="30" height="27" rx="2" fill="#dad5b3"></rect>
+<text x="430" y="487" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">3.0</text>
+</g>
+<g><title>1B P2m 70000 ppm  B=6  K=2.656250  λ=0.2735043</title>
+<rect x="447" y="469" width="30" height="27" rx="2" fill="#ddd7b4"></rect>
+<text x="462" y="487" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">2.7</text>
+</g>
+<rect x="479" y="469" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="511" y="469" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="543" y="469" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="575" y="469" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="607" y="469" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="639" y="469" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="671" y="469" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1B P2m 110000 ppm  B=6  K=0.398438  λ=0.7150838</title>
+<rect x="703" y="469" width="30" height="27" rx="2" fill="#f2e5bb"></rect>
+<text x="718" y="487" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.4</text>
+</g>
+<rect x="735" y="469" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="767" y="469" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="799" y="469" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1B P2m 130000 ppm  B=6  K=0.054688  λ=0.9481481</title>
+<rect x="831" y="469" width="30" height="27" rx="2" fill="#f5e7bc"></rect>
+<text x="846" y="487" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.1</text>
+</g>
+<g><title>1B P2m 135000 ppm  B=6  K=0.070312  λ=0.9343066</title>
+<rect x="863" y="469" width="30" height="27" rx="2" fill="#f5e7bc"></rect>
+<text x="878" y="487" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.1</text>
+</g>
+<g><title>1B P2m 140000 ppm  B=6  K=0.015625  λ=0.9846154</title>
+<rect x="895" y="469" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="910" y="487" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P2m 145000 ppm  B=6  K=0.054688  λ=0.9481481</title>
+<rect x="927" y="469" width="30" height="27" rx="2" fill="#f5e7bc"></rect>
+<text x="942" y="487" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.1</text>
+</g>
+<g><title>1B P2m 150000 ppm  B=6  K=0.000000  λ=1.0000000</title>
+<rect x="959" y="469" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="974" y="487" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P2m 155000 ppm  B=6  K=0.015625  λ=0.9846154</title>
+<rect x="991" y="469" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1006" y="487" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P2m 160000 ppm  B=6  K=0.000000  λ=1.0000000</title>
+<rect x="1023" y="469" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1038" y="487" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P2m 165000 ppm  B=6  K=0.007812  λ=0.9922481</title>
+<rect x="1055" y="469" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1070" y="487" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P2m 170000 ppm  B=6  K=0.000000  λ=1.0000000</title>
+<rect x="1087" y="469" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1102" y="487" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P2m 175000 ppm  B=6  K=0.000000  λ=1.0000000</title>
+<rect x="1119" y="469" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1134" y="487" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P2m 180000 ppm  B=6  K=0.000000  λ=1.0000000</title>
+<rect x="1151" y="469" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1166" y="487" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P2m 185000 ppm  B=6  K=0.000000  λ=1.0000000</title>
+<rect x="1183" y="469" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1198" y="487" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P2m 190000 ppm  B=6  K=0.000000  λ=1.0000000</title>
+<rect x="1215" y="469" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1230" y="487" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P2m 195000 ppm  B=6  K=0.000000  λ=1.0000000</title>
+<rect x="1247" y="469" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1262" y="487" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P2m 200000 ppm  B=6  K=0.000000  λ=1.0000000</title>
+<rect x="1279" y="469" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1294" y="487" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P2m 205000 ppm  B=6  K=0.015625  λ=0.9846154</title>
+<rect x="1311" y="469" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1326" y="487" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P2m 210000 ppm  B=6  K=0.000000  λ=1.0000000</title>
+<rect x="1343" y="469" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1358" y="487" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<text x="174" y="517" font-size="14" font-weight="500" fill="#3e5b69" text-anchor="end">B = 10</text>
+<g><title>1B P2m 30000 ppm  B=10  K=25.000000  λ=0.0000000</title>
+<rect x="191" y="498" width="30" height="27" rx="2" fill="#0d516e"></rect>
+<text x="206" y="516" font-size="11" font-weight="600" fill="white" text-anchor="middle">25.0</text>
+</g>
+<g><title>1B P2m 35000 ppm  B=10  K=25.000000  λ=0.0000000</title>
+<rect x="223" y="498" width="30" height="27" rx="2" fill="#0d516e"></rect>
+<text x="238" y="516" font-size="11" font-weight="600" fill="white" text-anchor="middle">25.0</text>
+</g>
+<g><title>1B P2m 40000 ppm  B=10  K=24.437500  λ=0.0012771</title>
+<rect x="255" y="498" width="30" height="27" rx="2" fill="#125470"></rect>
+<text x="270" y="516" font-size="11" font-weight="600" fill="white" text-anchor="middle">24.4</text>
+</g>
+<g><title>1B P2m 45000 ppm  B=10  K=25.000000  λ=0.0000000</title>
+<rect x="287" y="498" width="30" height="27" rx="2" fill="#0d516e"></rect>
+<text x="302" y="516" font-size="11" font-weight="600" fill="white" text-anchor="middle">25.0</text>
+</g>
+<g><title>1B P2m 50000 ppm  B=10  K=24.242188  λ=0.0028920</title>
+<rect x="319" y="498" width="30" height="27" rx="2" fill="#145670"></rect>
+<text x="334" y="516" font-size="11" font-weight="600" fill="white" text-anchor="middle">24.2</text>
+</g>
+<g><title>1B P2m 55000 ppm  B=10  K=24.132812  λ=0.0029051</title>
+<rect x="351" y="498" width="30" height="27" rx="2" fill="#155671"></rect>
+<text x="366" y="516" font-size="11" font-weight="600" fill="white" text-anchor="middle">24.1</text>
+</g>
+<g><title>1B P2m 60000 ppm  B=10  K=23.882812  λ=0.0048828</title>
+<rect x="383" y="498" width="30" height="27" rx="2" fill="#175871"></rect>
+<text x="398" y="516" font-size="11" font-weight="600" fill="white" text-anchor="middle">23.9</text>
+</g>
+<g><title>1B P2m 65000 ppm  B=10  K=22.085938  λ=0.0091132</title>
+<rect x="415" y="498" width="30" height="27" rx="2" fill="#286277"></rect>
+<text x="430" y="516" font-size="11" font-weight="600" fill="white" text-anchor="middle">22.1</text>
+</g>
+<g><title>1B P2m 70000 ppm  B=10  K=21.460938  λ=0.0136445</title>
+<rect x="447" y="498" width="30" height="27" rx="2" fill="#2e6679"></rect>
+<text x="462" y="516" font-size="11" font-weight="600" fill="white" text-anchor="middle">21.5</text>
+</g>
+<rect x="479" y="498" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="511" y="498" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="543" y="498" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="575" y="498" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="607" y="498" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="639" y="498" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="671" y="498" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1B P2m 110000 ppm  B=10  K=3.085938  λ=0.2447419</title>
+<rect x="703" y="498" width="30" height="27" rx="2" fill="#d9d4b2"></rect>
+<text x="718" y="516" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">3.1</text>
+</g>
+<rect x="735" y="498" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="767" y="498" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="799" y="498" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1B P2m 130000 ppm  B=10  K=0.921875  λ=0.5203252</title>
+<rect x="831" y="498" width="30" height="27" rx="2" fill="#ede1b9"></rect>
+<text x="846" y="516" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.9</text>
+</g>
+<g><title>1B P2m 135000 ppm  B=10  K=0.343750  λ=0.7441860</title>
+<rect x="863" y="498" width="30" height="27" rx="2" fill="#f3e5bb"></rect>
+<text x="878" y="516" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.3</text>
+</g>
+<g><title>1B P2m 140000 ppm  B=10  K=0.250000  λ=0.8000000</title>
+<rect x="895" y="498" width="30" height="27" rx="2" fill="#f4e6bb"></rect>
+<text x="910" y="516" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.2</text>
+</g>
+<g><title>1B P2m 145000 ppm  B=10  K=0.203125  λ=0.8311688</title>
+<rect x="927" y="498" width="30" height="27" rx="2" fill="#f4e6bb"></rect>
+<text x="942" y="516" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.2</text>
+</g>
+<g><title>1B P2m 150000 ppm  B=10  K=0.210938  λ=0.8258065</title>
+<rect x="959" y="498" width="30" height="27" rx="2" fill="#f4e6bb"></rect>
+<text x="974" y="516" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.2</text>
+</g>
+<g><title>1B P2m 155000 ppm  B=10  K=0.031250  λ=0.9696970</title>
+<rect x="991" y="498" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1006" y="516" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P2m 160000 ppm  B=10  K=0.039062  λ=0.9624060</title>
+<rect x="1023" y="498" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1038" y="516" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P2m 165000 ppm  B=10  K=0.015625  λ=0.9846154</title>
+<rect x="1055" y="498" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1070" y="516" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P2m 170000 ppm  B=10  K=0.007812  λ=0.9922481</title>
+<rect x="1087" y="498" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1102" y="516" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P2m 175000 ppm  B=10  K=0.000000  λ=1.0000000</title>
+<rect x="1119" y="498" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1134" y="516" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P2m 180000 ppm  B=10  K=0.000000  λ=1.0000000</title>
+<rect x="1151" y="498" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1166" y="516" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P2m 185000 ppm  B=10  K=0.000000  λ=1.0000000</title>
+<rect x="1183" y="498" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1198" y="516" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P2m 190000 ppm  B=10  K=0.007812  λ=0.9922481</title>
+<rect x="1215" y="498" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1230" y="516" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P2m 195000 ppm  B=10  K=0.015625  λ=0.9846154</title>
+<rect x="1247" y="498" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1262" y="516" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P2m 200000 ppm  B=10  K=0.000000  λ=1.0000000</title>
+<rect x="1279" y="498" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1294" y="516" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P2m 205000 ppm  B=10  K=0.007812  λ=0.9922481</title>
+<rect x="1311" y="498" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1326" y="516" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P2m 210000 ppm  B=10  K=0.007812  λ=0.9922481</title>
+<rect x="1343" y="498" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1358" y="516" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<text x="174" y="546" font-size="14" font-weight="500" fill="#3e5b69" text-anchor="end">B = 14</text>
+<g><title>1B P2m 30000 ppm  B=14  K=25.000000  λ=0.0000000</title>
+<rect x="191" y="527" width="30" height="27" rx="2" fill="#0d516e"></rect>
+<text x="206" y="545" font-size="11" font-weight="600" fill="white" text-anchor="middle">25.0</text>
+</g>
+<g><title>1B P2m 35000 ppm  B=14  K=25.000000  λ=0.0000000</title>
+<rect x="223" y="527" width="30" height="27" rx="2" fill="#0d516e"></rect>
+<text x="238" y="545" font-size="11" font-weight="600" fill="white" text-anchor="middle">25.0</text>
+</g>
+<g><title>1B P2m 40000 ppm  B=14  K=25.000000  λ=0.0000000</title>
+<rect x="255" y="527" width="30" height="27" rx="2" fill="#0d516e"></rect>
+<text x="270" y="545" font-size="11" font-weight="600" fill="white" text-anchor="middle">25.0</text>
+</g>
+<g><title>1B P2m 45000 ppm  B=14  K=25.000000  λ=0.0000000</title>
+<rect x="287" y="527" width="30" height="27" rx="2" fill="#0d516e"></rect>
+<text x="302" y="545" font-size="11" font-weight="600" fill="white" text-anchor="middle">25.0</text>
+</g>
+<g><title>1B P2m 50000 ppm  B=14  K=25.000000  λ=0.0000000</title>
+<rect x="319" y="527" width="30" height="27" rx="2" fill="#0d516e"></rect>
+<text x="334" y="545" font-size="11" font-weight="600" fill="white" text-anchor="middle">25.0</text>
+</g>
+<g><title>1B P2m 55000 ppm  B=14  K=25.000000  λ=0.0000000</title>
+<rect x="351" y="527" width="30" height="27" rx="2" fill="#0d516e"></rect>
+<text x="366" y="545" font-size="11" font-weight="600" fill="white" text-anchor="middle">25.0</text>
+</g>
+<g><title>1B P2m 60000 ppm  B=14  K=24.953125  λ=0.0003130</title>
+<rect x="383" y="527" width="30" height="27" rx="2" fill="#0d516e"></rect>
+<text x="398" y="545" font-size="11" font-weight="600" fill="white" text-anchor="middle">25.0</text>
+</g>
+<g><title>1B P2m 65000 ppm  B=14  K=25.000000  λ=0.0000000</title>
+<rect x="415" y="527" width="30" height="27" rx="2" fill="#0d516e"></rect>
+<text x="430" y="545" font-size="11" font-weight="600" fill="white" text-anchor="middle">25.0</text>
+</g>
+<g><title>1B P2m 70000 ppm  B=14  K=24.890625  λ=0.0003138</title>
+<rect x="447" y="527" width="30" height="27" rx="2" fill="#0e526e"></rect>
+<text x="462" y="545" font-size="11" font-weight="600" fill="white" text-anchor="middle">24.9</text>
+</g>
+<rect x="479" y="527" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="511" y="527" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="543" y="527" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="575" y="527" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="607" y="527" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="639" y="527" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="671" y="527" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1B P2m 110000 ppm  B=14  K=13.906250  λ=0.0460879</title>
+<rect x="703" y="527" width="30" height="27" rx="2" fill="#749491"></rect>
+<text x="718" y="545" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">13.9</text>
+</g>
+<rect x="735" y="527" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="767" y="527" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="799" y="527" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1B P2m 130000 ppm  B=14  K=3.281250  λ=0.2335766</title>
+<rect x="831" y="527" width="30" height="27" rx="2" fill="#d7d3b2"></rect>
+<text x="846" y="545" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">3.3</text>
+</g>
+<g><title>1B P2m 135000 ppm  B=14  K=1.617188  λ=0.3820896</title>
+<rect x="863" y="527" width="30" height="27" rx="2" fill="#e7ddb7"></rect>
+<text x="878" y="545" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">1.6</text>
+</g>
+<g><title>1B P2m 140000 ppm  B=14  K=1.039062  λ=0.4904215</title>
+<rect x="895" y="527" width="30" height="27" rx="2" fill="#ece1b9"></rect>
+<text x="910" y="545" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">1.0</text>
+</g>
+<g><title>1B P2m 145000 ppm  B=14  K=0.585938  λ=0.6305419</title>
+<rect x="927" y="527" width="30" height="27" rx="2" fill="#f1e3ba"></rect>
+<text x="942" y="545" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.6</text>
+</g>
+<g><title>1B P2m 150000 ppm  B=14  K=0.296875  λ=0.7710843</title>
+<rect x="959" y="527" width="30" height="27" rx="2" fill="#f3e5bb"></rect>
+<text x="974" y="545" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.3</text>
+</g>
+<g><title>1B P2m 155000 ppm  B=14  K=0.093750  λ=0.9142857</title>
+<rect x="991" y="527" width="30" height="27" rx="2" fill="#f5e6bc"></rect>
+<text x="1006" y="545" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.1</text>
+</g>
+<g><title>1B P2m 160000 ppm  B=14  K=0.062500  λ=0.9411765</title>
+<rect x="1023" y="527" width="30" height="27" rx="2" fill="#f5e7bc"></rect>
+<text x="1038" y="545" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.1</text>
+</g>
+<g><title>1B P2m 165000 ppm  B=14  K=0.015625  λ=0.9846154</title>
+<rect x="1055" y="527" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1070" y="545" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P2m 170000 ppm  B=14  K=0.000000  λ=1.0000000</title>
+<rect x="1087" y="527" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1102" y="545" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P2m 175000 ppm  B=14  K=0.007812  λ=0.9922481</title>
+<rect x="1119" y="527" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1134" y="545" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P2m 180000 ppm  B=14  K=0.000000  λ=1.0000000</title>
+<rect x="1151" y="527" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1166" y="545" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P2m 185000 ppm  B=14  K=0.007812  λ=0.9922481</title>
+<rect x="1183" y="527" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1198" y="545" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P2m 190000 ppm  B=14  K=0.000000  λ=1.0000000</title>
+<rect x="1215" y="527" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1230" y="545" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P2m 195000 ppm  B=14  K=0.015625  λ=0.9846154</title>
+<rect x="1247" y="527" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1262" y="545" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P2m 200000 ppm  B=14  K=0.039062  λ=0.9624060</title>
+<rect x="1279" y="527" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1294" y="545" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P2m 205000 ppm  B=14  K=0.007812  λ=0.9922481</title>
+<rect x="1311" y="527" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1326" y="545" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P2m 210000 ppm  B=14  K=0.007812  λ=0.9922481</title>
+<rect x="1343" y="527" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1358" y="545" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<text x="174" y="575" font-size="14" font-weight="500" fill="#3e5b69" text-anchor="end">B = 18</text>
+<g><title>1B P2m 30000 ppm  B=18  K=25.000000  λ=0.0000000</title>
+<rect x="191" y="556" width="30" height="27" rx="2" fill="#0d516e"></rect>
+<text x="206" y="574" font-size="11" font-weight="600" fill="white" text-anchor="middle">25.0</text>
+</g>
+<g><title>1B P2m 35000 ppm  B=18  K=25.000000  λ=0.0000000</title>
+<rect x="223" y="556" width="30" height="27" rx="2" fill="#0d516e"></rect>
+<text x="238" y="574" font-size="11" font-weight="600" fill="white" text-anchor="middle">25.0</text>
+</g>
+<g><title>1B P2m 40000 ppm  B=18  K=25.000000  λ=0.0000000</title>
+<rect x="255" y="556" width="30" height="27" rx="2" fill="#0d516e"></rect>
+<text x="270" y="574" font-size="11" font-weight="600" fill="white" text-anchor="middle">25.0</text>
+</g>
+<g><title>1B P2m 45000 ppm  B=18  K=25.000000  λ=0.0000000</title>
+<rect x="287" y="556" width="30" height="27" rx="2" fill="#0d516e"></rect>
+<text x="302" y="574" font-size="11" font-weight="600" fill="white" text-anchor="middle">25.0</text>
+</g>
+<g><title>1B P2m 50000 ppm  B=18  K=25.000000  λ=0.0000000</title>
+<rect x="319" y="556" width="30" height="27" rx="2" fill="#0d516e"></rect>
+<text x="334" y="574" font-size="11" font-weight="600" fill="white" text-anchor="middle">25.0</text>
+</g>
+<g><title>1B P2m 55000 ppm  B=18  K=25.000000  λ=0.0000000</title>
+<rect x="351" y="556" width="30" height="27" rx="2" fill="#0d516e"></rect>
+<text x="366" y="574" font-size="11" font-weight="600" fill="white" text-anchor="middle">25.0</text>
+</g>
+<g><title>1B P2m 60000 ppm  B=18  K=25.000000  λ=0.0000000</title>
+<rect x="383" y="556" width="30" height="27" rx="2" fill="#0d516e"></rect>
+<text x="398" y="574" font-size="11" font-weight="600" fill="white" text-anchor="middle">25.0</text>
+</g>
+<g><title>1B P2m 65000 ppm  B=18  K=25.000000  λ=0.0000000</title>
+<rect x="415" y="556" width="30" height="27" rx="2" fill="#0d516e"></rect>
+<text x="430" y="574" font-size="11" font-weight="600" fill="white" text-anchor="middle">25.0</text>
+</g>
+<g><title>1B P2m 70000 ppm  B=18  K=25.000000  λ=0.0000000</title>
+<rect x="447" y="556" width="30" height="27" rx="2" fill="#0d516e"></rect>
+<text x="462" y="574" font-size="11" font-weight="600" fill="white" text-anchor="middle">25.0</text>
+</g>
+<rect x="479" y="556" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="511" y="556" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="543" y="556" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="575" y="556" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="607" y="556" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="639" y="556" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="671" y="556" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1B P2m 110000 ppm  B=18  K=22.382812  λ=0.0096785</title>
+<rect x="703" y="556" width="30" height="27" rx="2" fill="#256176"></rect>
+<text x="718" y="574" font-size="11" font-weight="600" fill="white" text-anchor="middle">22.4</text>
+</g>
+<rect x="735" y="556" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="767" y="556" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="799" y="556" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1B P2m 130000 ppm  B=18  K=10.000000  λ=0.0817791</title>
+<rect x="831" y="556" width="30" height="27" rx="2" fill="#99ab9d"></rect>
+<text x="846" y="574" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">10.0</text>
+</g>
+<g><title>1B P2m 135000 ppm  B=18  K=5.851562  λ=0.1449772</title>
+<rect x="863" y="556" width="30" height="27" rx="2" fill="#bfc4aa"></rect>
+<text x="878" y="574" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">5.9</text>
+</g>
+<g><title>1B P2m 140000 ppm  B=18  K=2.406250  λ=0.2935780</title>
+<rect x="895" y="556" width="30" height="27" rx="2" fill="#e0d9b4"></rect>
+<text x="910" y="574" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">2.4</text>
+</g>
+<g><title>1B P2m 145000 ppm  B=18  K=1.234375  λ=0.4475524</title>
+<rect x="927" y="556" width="30" height="27" rx="2" fill="#eae0b8"></rect>
+<text x="942" y="574" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">1.2</text>
+</g>
+<g><title>1B P2m 150000 ppm  B=18  K=0.375000  λ=0.7272727</title>
+<rect x="959" y="556" width="30" height="27" rx="2" fill="#f3e5bb"></rect>
+<text x="974" y="574" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.4</text>
+</g>
+<g><title>1B P2m 155000 ppm  B=18  K=0.164062  λ=0.8590604</title>
+<rect x="991" y="556" width="30" height="27" rx="2" fill="#f4e6bb"></rect>
+<text x="1006" y="574" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.2</text>
+</g>
+<g><title>1B P2m 160000 ppm  B=18  K=0.070312  λ=0.9343066</title>
+<rect x="1023" y="556" width="30" height="27" rx="2" fill="#f5e7bc"></rect>
+<text x="1038" y="574" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.1</text>
+</g>
+<g><title>1B P2m 165000 ppm  B=18  K=0.000000  λ=1.0000000</title>
+<rect x="1055" y="556" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1070" y="574" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P2m 170000 ppm  B=18  K=0.039062  λ=0.9624060</title>
+<rect x="1087" y="556" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1102" y="574" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P2m 175000 ppm  B=18  K=0.007812  λ=0.9922481</title>
+<rect x="1119" y="556" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1134" y="574" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P2m 180000 ppm  B=18  K=0.000000  λ=1.0000000</title>
+<rect x="1151" y="556" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1166" y="574" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P2m 185000 ppm  B=18  K=0.007812  λ=0.9922481</title>
+<rect x="1183" y="556" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1198" y="574" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P2m 190000 ppm  B=18  K=0.007812  λ=0.9922481</title>
+<rect x="1215" y="556" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1230" y="574" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P2m 195000 ppm  B=18  K=0.000000  λ=1.0000000</title>
+<rect x="1247" y="556" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1262" y="574" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P2m 200000 ppm  B=18  K=0.000000  λ=1.0000000</title>
+<rect x="1279" y="556" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1294" y="574" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P2m 205000 ppm  B=18  K=0.007812  λ=0.9922481</title>
+<rect x="1311" y="556" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1326" y="574" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P2m 210000 ppm  B=18  K=0.000000  λ=1.0000000</title>
+<rect x="1343" y="556" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1358" y="574" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<text x="42" y="654" font-size="17" font-weight="700" fill="#122d3d" text-anchor="start">P3m</text>
+<text x="174" y="613" font-size="14" font-weight="500" fill="#3e5b69" text-anchor="end">B = 6</text>
+<g><title>1B P3m 30000 ppm  B=6  K=19.429688  λ=0.0231736</title>
+<rect x="191" y="594" width="30" height="27" rx="2" fill="#41727f"></rect>
+<text x="206" y="612" font-size="11" font-weight="600" fill="white" text-anchor="middle">19.4</text>
+</g>
+<g><title>1B P3m 35000 ppm  B=6  K=15.687500  λ=0.0410697</title>
+<rect x="223" y="594" width="30" height="27" rx="2" fill="#64898b"></rect>
+<text x="238" y="612" font-size="11" font-weight="600" fill="white" text-anchor="middle">15.7</text>
+</g>
+<g><title>1B P3m 40000 ppm  B=6  K=11.859375  λ=0.0641184</title>
+<rect x="255" y="594" width="30" height="27" rx="2" fill="#87a097"></rect>
+<text x="270" y="612" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">11.9</text>
+</g>
+<g><title>1B P3m 45000 ppm  B=6  K=10.328125  λ=0.0761705</title>
+<rect x="287" y="594" width="30" height="27" rx="2" fill="#96a99c"></rect>
+<text x="302" y="612" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">10.3</text>
+</g>
+<g><title>1B P3m 50000 ppm  B=6  K=9.359375  λ=0.0910470</title>
+<rect x="319" y="594" width="30" height="27" rx="2" fill="#9faf9f"></rect>
+<text x="334" y="612" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">9.4</text>
+</g>
+<g><title>1B P3m 55000 ppm  B=6  K=6.578125  λ=0.1274611</title>
+<rect x="351" y="594" width="30" height="27" rx="2" fill="#b9c0a7"></rect>
+<text x="366" y="612" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">6.6</text>
+</g>
+<g><title>1B P3m 60000 ppm  B=6  K=4.164062  λ=0.1936460</title>
+<rect x="383" y="594" width="30" height="27" rx="2" fill="#cfceaf"></rect>
+<text x="398" y="612" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">4.2</text>
+</g>
+<g><title>1B P3m 65000 ppm  B=6  K=2.796875  λ=0.2633745</title>
+<rect x="415" y="594" width="30" height="27" rx="2" fill="#dcd6b3"></rect>
+<text x="430" y="612" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">2.8</text>
+</g>
+<g><title>1B P3m 70000 ppm  B=6  K=3.351562  λ=0.2284173</title>
+<rect x="447" y="594" width="30" height="27" rx="2" fill="#d7d3b2"></rect>
+<text x="462" y="612" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">3.4</text>
+</g>
+<rect x="479" y="594" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="511" y="594" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="543" y="594" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="575" y="594" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="607" y="594" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="639" y="594" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="671" y="594" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1B P3m 110000 ppm  B=6  K=0.101562  λ=0.9078014</title>
+<rect x="703" y="594" width="30" height="27" rx="2" fill="#f5e6bc"></rect>
+<text x="718" y="612" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.1</text>
+</g>
+<rect x="735" y="594" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="767" y="594" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="799" y="594" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1B P3m 130000 ppm  B=6  K=0.109375  λ=0.9014085</title>
+<rect x="831" y="594" width="30" height="27" rx="2" fill="#f5e6bc"></rect>
+<text x="846" y="612" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.1</text>
+</g>
+<g><title>1B P3m 135000 ppm  B=6  K=0.031250  λ=0.9696970</title>
+<rect x="863" y="594" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="878" y="612" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P3m 140000 ppm  B=6  K=0.062500  λ=0.9411765</title>
+<rect x="895" y="594" width="30" height="27" rx="2" fill="#f5e7bc"></rect>
+<text x="910" y="612" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.1</text>
+</g>
+<g><title>1B P3m 145000 ppm  B=6  K=0.007812  λ=0.9922481</title>
+<rect x="927" y="594" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="942" y="612" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P3m 150000 ppm  B=6  K=0.000000  λ=1.0000000</title>
+<rect x="959" y="594" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="974" y="612" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P3m 155000 ppm  B=6  K=0.000000  λ=1.0000000</title>
+<rect x="991" y="594" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1006" y="612" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P3m 160000 ppm  B=6  K=0.000000  λ=1.0000000</title>
+<rect x="1023" y="594" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1038" y="612" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P3m 165000 ppm  B=6  K=0.000000  λ=1.0000000</title>
+<rect x="1055" y="594" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1070" y="612" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P3m 170000 ppm  B=6  K=0.000000  λ=1.0000000</title>
+<rect x="1087" y="594" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1102" y="612" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P3m 175000 ppm  B=6  K=0.000000  λ=1.0000000</title>
+<rect x="1119" y="594" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1134" y="612" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P3m 180000 ppm  B=6  K=0.000000  λ=1.0000000</title>
+<rect x="1151" y="594" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1166" y="612" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P3m 185000 ppm  B=6  K=0.000000  λ=1.0000000</title>
+<rect x="1183" y="594" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1198" y="612" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P3m 190000 ppm  B=6  K=0.000000  λ=1.0000000</title>
+<rect x="1215" y="594" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1230" y="612" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P3m 195000 ppm  B=6  K=0.000000  λ=1.0000000</title>
+<rect x="1247" y="594" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1262" y="612" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P3m 200000 ppm  B=6  K=0.000000  λ=1.0000000</title>
+<rect x="1279" y="594" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1294" y="612" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P3m 205000 ppm  B=6  K=0.000000  λ=1.0000000</title>
+<rect x="1311" y="594" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1326" y="612" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P3m 210000 ppm  B=6  K=0.000000  λ=1.0000000</title>
+<rect x="1343" y="594" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1358" y="612" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<text x="174" y="642" font-size="14" font-weight="500" fill="#3e5b69" text-anchor="end">B = 10</text>
+<g><title>1B P3m 30000 ppm  B=10  K=25.000000  λ=0.0000000</title>
+<rect x="191" y="623" width="30" height="27" rx="2" fill="#0d516e"></rect>
+<text x="206" y="641" font-size="11" font-weight="600" fill="white" text-anchor="middle">25.0</text>
+</g>
+<g><title>1B P3m 35000 ppm  B=10  K=24.968750  λ=0.0003128</title>
+<rect x="223" y="623" width="30" height="27" rx="2" fill="#0d516e"></rect>
+<text x="238" y="641" font-size="11" font-weight="600" fill="white" text-anchor="middle">25.0</text>
+</g>
+<g><title>1B P3m 40000 ppm  B=10  K=24.437500  λ=0.0012771</title>
+<rect x="255" y="623" width="30" height="27" rx="2" fill="#125470"></rect>
+<text x="270" y="641" font-size="11" font-weight="600" fill="white" text-anchor="middle">24.4</text>
+</g>
+<g><title>1B P3m 45000 ppm  B=10  K=24.960938  λ=0.0003129</title>
+<rect x="287" y="623" width="30" height="27" rx="2" fill="#0d516e"></rect>
+<text x="302" y="641" font-size="11" font-weight="600" fill="white" text-anchor="middle">25.0</text>
+</g>
+<g><title>1B P3m 50000 ppm  B=10  K=24.281250  λ=0.0025674</title>
+<rect x="319" y="623" width="30" height="27" rx="2" fill="#145570"></rect>
+<text x="334" y="641" font-size="11" font-weight="600" fill="white" text-anchor="middle">24.3</text>
+</g>
+<g><title>1B P3m 55000 ppm  B=10  K=24.632812  λ=0.0015833</title>
+<rect x="351" y="623" width="30" height="27" rx="2" fill="#10536f"></rect>
+<text x="366" y="641" font-size="11" font-weight="600" fill="white" text-anchor="middle">24.6</text>
+</g>
+<g><title>1B P3m 60000 ppm  B=10  K=24.484375  λ=0.0022286</title>
+<rect x="383" y="623" width="30" height="27" rx="2" fill="#125470"></rect>
+<text x="398" y="641" font-size="11" font-weight="600" fill="white" text-anchor="middle">24.5</text>
+</g>
+<g><title>1B P3m 65000 ppm  B=10  K=23.445312  λ=0.0062914</title>
+<rect x="415" y="623" width="30" height="27" rx="2" fill="#1b5a73"></rect>
+<text x="430" y="641" font-size="11" font-weight="600" fill="white" text-anchor="middle">23.4</text>
+</g>
+<g><title>1B P3m 70000 ppm  B=10  K=21.265625  λ=0.0119782</title>
+<rect x="447" y="623" width="30" height="27" rx="2" fill="#30677a"></rect>
+<text x="462" y="641" font-size="11" font-weight="600" fill="white" text-anchor="middle">21.3</text>
+</g>
+<rect x="479" y="623" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="511" y="623" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="543" y="623" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="575" y="623" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="607" y="623" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="639" y="623" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="671" y="623" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1B P3m 110000 ppm  B=10  K=3.023438  λ=0.2485437</title>
+<rect x="703" y="623" width="30" height="27" rx="2" fill="#dad5b3"></rect>
+<text x="718" y="641" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">3.0</text>
+</g>
+<rect x="735" y="623" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="767" y="623" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="799" y="623" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1B P3m 130000 ppm  B=10  K=0.773438  λ=0.5638767</title>
+<rect x="831" y="623" width="30" height="27" rx="2" fill="#efe2ba"></rect>
+<text x="846" y="641" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.8</text>
+</g>
+<g><title>1B P3m 135000 ppm  B=10  K=0.304688  λ=0.7664671</title>
+<rect x="863" y="623" width="30" height="27" rx="2" fill="#f3e5bb"></rect>
+<text x="878" y="641" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.3</text>
+</g>
+<g><title>1B P3m 140000 ppm  B=10  K=0.218750  λ=0.8205128</title>
+<rect x="895" y="623" width="30" height="27" rx="2" fill="#f4e6bb"></rect>
+<text x="910" y="641" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.2</text>
+</g>
+<g><title>1B P3m 145000 ppm  B=10  K=0.070312  λ=0.9343066</title>
+<rect x="927" y="623" width="30" height="27" rx="2" fill="#f5e7bc"></rect>
+<text x="942" y="641" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.1</text>
+</g>
+<g><title>1B P3m 150000 ppm  B=10  K=0.148438  λ=0.8707483</title>
+<rect x="959" y="623" width="30" height="27" rx="2" fill="#f5e6bc"></rect>
+<text x="974" y="641" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.1</text>
+</g>
+<g><title>1B P3m 155000 ppm  B=10  K=0.007812  λ=0.9922481</title>
+<rect x="991" y="623" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1006" y="641" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P3m 160000 ppm  B=10  K=0.023438  λ=0.9770992</title>
+<rect x="1023" y="623" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1038" y="641" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P3m 165000 ppm  B=10  K=0.000000  λ=1.0000000</title>
+<rect x="1055" y="623" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1070" y="641" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P3m 170000 ppm  B=10  K=0.000000  λ=1.0000000</title>
+<rect x="1087" y="623" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1102" y="641" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P3m 175000 ppm  B=10  K=0.007812  λ=0.9922481</title>
+<rect x="1119" y="623" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1134" y="641" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P3m 180000 ppm  B=10  K=0.000000  λ=1.0000000</title>
+<rect x="1151" y="623" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1166" y="641" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P3m 185000 ppm  B=10  K=0.000000  λ=1.0000000</title>
+<rect x="1183" y="623" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1198" y="641" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P3m 190000 ppm  B=10  K=0.000000  λ=1.0000000</title>
+<rect x="1215" y="623" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1230" y="641" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P3m 195000 ppm  B=10  K=0.000000  λ=1.0000000</title>
+<rect x="1247" y="623" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1262" y="641" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P3m 200000 ppm  B=10  K=0.000000  λ=1.0000000</title>
+<rect x="1279" y="623" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1294" y="641" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P3m 205000 ppm  B=10  K=0.000000  λ=1.0000000</title>
+<rect x="1311" y="623" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1326" y="641" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P3m 210000 ppm  B=10  K=0.000000  λ=1.0000000</title>
+<rect x="1343" y="623" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1358" y="641" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<text x="174" y="671" font-size="14" font-weight="500" fill="#3e5b69" text-anchor="end">B = 14</text>
+<g><title>1B P3m 30000 ppm  B=14  K=24.929688  λ=0.0003133</title>
+<rect x="191" y="652" width="30" height="27" rx="2" fill="#0e516e"></rect>
+<text x="206" y="670" font-size="11" font-weight="600" fill="white" text-anchor="middle">24.9</text>
+</g>
+<g><title>1B P3m 35000 ppm  B=14  K=25.000000  λ=0.0000000</title>
+<rect x="223" y="652" width="30" height="27" rx="2" fill="#0d516e"></rect>
+<text x="238" y="670" font-size="11" font-weight="600" fill="white" text-anchor="middle">25.0</text>
+</g>
+<g><title>1B P3m 40000 ppm  B=14  K=25.000000  λ=0.0000000</title>
+<rect x="255" y="652" width="30" height="27" rx="2" fill="#0d516e"></rect>
+<text x="270" y="670" font-size="11" font-weight="600" fill="white" text-anchor="middle">25.0</text>
+</g>
+<g><title>1B P3m 45000 ppm  B=14  K=24.843750  λ=0.0006285</title>
+<rect x="287" y="652" width="30" height="27" rx="2" fill="#0e526e"></rect>
+<text x="302" y="670" font-size="11" font-weight="600" fill="white" text-anchor="middle">24.8</text>
+</g>
+<g><title>1B P3m 50000 ppm  B=14  K=25.000000  λ=0.0000000</title>
+<rect x="319" y="652" width="30" height="27" rx="2" fill="#0d516e"></rect>
+<text x="334" y="670" font-size="11" font-weight="600" fill="white" text-anchor="middle">25.0</text>
+</g>
+<g><title>1B P3m 55000 ppm  B=14  K=25.000000  λ=0.0000000</title>
+<rect x="351" y="652" width="30" height="27" rx="2" fill="#0d516e"></rect>
+<text x="366" y="670" font-size="11" font-weight="600" fill="white" text-anchor="middle">25.0</text>
+</g>
+<g><title>1B P3m 60000 ppm  B=14  K=25.000000  λ=0.0000000</title>
+<rect x="383" y="652" width="30" height="27" rx="2" fill="#0d516e"></rect>
+<text x="398" y="670" font-size="11" font-weight="600" fill="white" text-anchor="middle">25.0</text>
+</g>
+<g><title>1B P3m 65000 ppm  B=14  K=25.000000  λ=0.0000000</title>
+<rect x="415" y="652" width="30" height="27" rx="2" fill="#0d516e"></rect>
+<text x="430" y="670" font-size="11" font-weight="600" fill="white" text-anchor="middle">25.0</text>
+</g>
+<g><title>1B P3m 70000 ppm  B=14  K=24.828125  λ=0.0006289</title>
+<rect x="447" y="652" width="30" height="27" rx="2" fill="#0f526f"></rect>
+<text x="462" y="670" font-size="11" font-weight="600" fill="white" text-anchor="middle">24.8</text>
+</g>
+<rect x="479" y="652" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="511" y="652" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="543" y="652" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="575" y="652" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="607" y="652" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="639" y="652" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="671" y="652" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1B P3m 110000 ppm  B=14  K=16.148438  λ=0.0327562</title>
+<rect x="703" y="652" width="30" height="27" rx="2" fill="#5f868a"></rect>
+<text x="718" y="670" font-size="11" font-weight="600" fill="white" text-anchor="middle">16.1</text>
+</g>
+<rect x="735" y="652" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="767" y="652" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="799" y="652" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1B P3m 130000 ppm  B=14  K=3.289062  λ=0.2303473</title>
+<rect x="831" y="652" width="30" height="27" rx="2" fill="#d7d3b2"></rect>
+<text x="846" y="670" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">3.3</text>
+</g>
+<g><title>1B P3m 135000 ppm  B=14  K=1.406250  λ=0.4155844</title>
+<rect x="863" y="652" width="30" height="27" rx="2" fill="#e9dfb8"></rect>
+<text x="878" y="670" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">1.4</text>
+</g>
+<g><title>1B P3m 140000 ppm  B=14  K=0.882812  λ=0.5311203</title>
+<rect x="895" y="652" width="30" height="27" rx="2" fill="#eee2b9"></rect>
+<text x="910" y="670" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.9</text>
+</g>
+<g><title>1B P3m 145000 ppm  B=14  K=0.343750  λ=0.7441860</title>
+<rect x="927" y="652" width="30" height="27" rx="2" fill="#f3e5bb"></rect>
+<text x="942" y="670" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.3</text>
+</g>
+<g><title>1B P3m 150000 ppm  B=14  K=0.125000  λ=0.8888889</title>
+<rect x="959" y="652" width="30" height="27" rx="2" fill="#f5e6bc"></rect>
+<text x="974" y="670" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.1</text>
+</g>
+<g><title>1B P3m 155000 ppm  B=14  K=0.070312  λ=0.9343066</title>
+<rect x="991" y="652" width="30" height="27" rx="2" fill="#f5e7bc"></rect>
+<text x="1006" y="670" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.1</text>
+</g>
+<g><title>1B P3m 160000 ppm  B=14  K=0.007812  λ=0.9922481</title>
+<rect x="1023" y="652" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1038" y="670" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P3m 165000 ppm  B=14  K=0.007812  λ=0.9922481</title>
+<rect x="1055" y="652" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1070" y="670" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P3m 170000 ppm  B=14  K=0.000000  λ=1.0000000</title>
+<rect x="1087" y="652" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1102" y="670" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P3m 175000 ppm  B=14  K=0.007812  λ=0.9922481</title>
+<rect x="1119" y="652" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1134" y="670" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P3m 180000 ppm  B=14  K=0.000000  λ=1.0000000</title>
+<rect x="1151" y="652" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1166" y="670" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P3m 185000 ppm  B=14  K=0.000000  λ=1.0000000</title>
+<rect x="1183" y="652" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1198" y="670" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P3m 190000 ppm  B=14  K=0.007812  λ=0.9922481</title>
+<rect x="1215" y="652" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1230" y="670" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P3m 195000 ppm  B=14  K=0.007812  λ=0.9922481</title>
+<rect x="1247" y="652" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1262" y="670" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P3m 200000 ppm  B=14  K=0.000000  λ=1.0000000</title>
+<rect x="1279" y="652" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1294" y="670" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P3m 205000 ppm  B=14  K=0.000000  λ=1.0000000</title>
+<rect x="1311" y="652" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1326" y="670" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P3m 210000 ppm  B=14  K=0.000000  λ=1.0000000</title>
+<rect x="1343" y="652" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1358" y="670" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<text x="174" y="700" font-size="14" font-weight="500" fill="#3e5b69" text-anchor="end">B = 18</text>
+<g><title>1B P3m 30000 ppm  B=18  K=25.000000  λ=0.0000000</title>
+<rect x="191" y="681" width="30" height="27" rx="2" fill="#0d516e"></rect>
+<text x="206" y="699" font-size="11" font-weight="600" fill="white" text-anchor="middle">25.0</text>
+</g>
+<g><title>1B P3m 35000 ppm  B=18  K=25.000000  λ=0.0000000</title>
+<rect x="223" y="681" width="30" height="27" rx="2" fill="#0d516e"></rect>
+<text x="238" y="699" font-size="11" font-weight="600" fill="white" text-anchor="middle">25.0</text>
+</g>
+<g><title>1B P3m 40000 ppm  B=18  K=25.000000  λ=0.0000000</title>
+<rect x="255" y="681" width="30" height="27" rx="2" fill="#0d516e"></rect>
+<text x="270" y="699" font-size="11" font-weight="600" fill="white" text-anchor="middle">25.0</text>
+</g>
+<g><title>1B P3m 45000 ppm  B=18  K=25.000000  λ=0.0000000</title>
+<rect x="287" y="681" width="30" height="27" rx="2" fill="#0d516e"></rect>
+<text x="302" y="699" font-size="11" font-weight="600" fill="white" text-anchor="middle">25.0</text>
+</g>
+<g><title>1B P3m 50000 ppm  B=18  K=25.000000  λ=0.0000000</title>
+<rect x="319" y="681" width="30" height="27" rx="2" fill="#0d516e"></rect>
+<text x="334" y="699" font-size="11" font-weight="600" fill="white" text-anchor="middle">25.0</text>
+</g>
+<g><title>1B P3m 55000 ppm  B=18  K=25.000000  λ=0.0000000</title>
+<rect x="351" y="681" width="30" height="27" rx="2" fill="#0d516e"></rect>
+<text x="366" y="699" font-size="11" font-weight="600" fill="white" text-anchor="middle">25.0</text>
+</g>
+<g><title>1B P3m 60000 ppm  B=18  K=25.000000  λ=0.0000000</title>
+<rect x="383" y="681" width="30" height="27" rx="2" fill="#0d516e"></rect>
+<text x="398" y="699" font-size="11" font-weight="600" fill="white" text-anchor="middle">25.0</text>
+</g>
+<g><title>1B P3m 65000 ppm  B=18  K=25.000000  λ=0.0000000</title>
+<rect x="415" y="681" width="30" height="27" rx="2" fill="#0d516e"></rect>
+<text x="430" y="699" font-size="11" font-weight="600" fill="white" text-anchor="middle">25.0</text>
+</g>
+<g><title>1B P3m 70000 ppm  B=18  K=25.000000  λ=0.0000000</title>
+<rect x="447" y="681" width="30" height="27" rx="2" fill="#0d516e"></rect>
+<text x="462" y="699" font-size="11" font-weight="600" fill="white" text-anchor="middle">25.0</text>
+</g>
+<rect x="479" y="681" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="511" y="681" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="543" y="681" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="575" y="681" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="607" y="681" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="639" y="681" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="671" y="681" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1B P3m 110000 ppm  B=18  K=23.585938  λ=0.0039591</title>
+<rect x="703" y="681" width="30" height="27" rx="2" fill="#1a5972"></rect>
+<text x="718" y="699" font-size="11" font-weight="600" fill="white" text-anchor="middle">23.6</text>
+</g>
+<rect x="735" y="681" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="767" y="681" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="799" y="681" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1B P3m 130000 ppm  B=18  K=9.617188  λ=0.0888231</title>
+<rect x="831" y="681" width="30" height="27" rx="2" fill="#9cad9e"></rect>
+<text x="846" y="699" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">9.6</text>
+</g>
+<g><title>1B P3m 135000 ppm  B=18  K=5.742188  λ=0.1463415</title>
+<rect x="863" y="681" width="30" height="27" rx="2" fill="#c0c5aa"></rect>
+<text x="878" y="699" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">5.7</text>
+</g>
+<g><title>1B P3m 140000 ppm  B=18  K=2.601562  λ=0.2776573</title>
+<rect x="895" y="681" width="30" height="27" rx="2" fill="#ded7b4"></rect>
+<text x="910" y="699" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">2.6</text>
+</g>
+<g><title>1B P3m 145000 ppm  B=18  K=0.789062  λ=0.5589520</title>
+<rect x="927" y="681" width="30" height="27" rx="2" fill="#efe2ba"></rect>
+<text x="942" y="699" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.8</text>
+</g>
+<g><title>1B P3m 150000 ppm  B=18  K=0.398438  λ=0.7150838</title>
+<rect x="959" y="681" width="30" height="27" rx="2" fill="#f2e5bb"></rect>
+<text x="974" y="699" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.4</text>
+</g>
+<g><title>1B P3m 155000 ppm  B=18  K=0.093750  λ=0.9142857</title>
+<rect x="991" y="681" width="30" height="27" rx="2" fill="#f5e6bc"></rect>
+<text x="1006" y="699" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.1</text>
+</g>
+<g><title>1B P3m 160000 ppm  B=18  K=0.007812  λ=0.9922481</title>
+<rect x="1023" y="681" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1038" y="699" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P3m 165000 ppm  B=18  K=0.000000  λ=1.0000000</title>
+<rect x="1055" y="681" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1070" y="699" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P3m 170000 ppm  B=18  K=0.007812  λ=0.9922481</title>
+<rect x="1087" y="681" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1102" y="699" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P3m 175000 ppm  B=18  K=0.007812  λ=0.9922481</title>
+<rect x="1119" y="681" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1134" y="699" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P3m 180000 ppm  B=18  K=0.000000  λ=1.0000000</title>
+<rect x="1151" y="681" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1166" y="699" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P3m 185000 ppm  B=18  K=0.000000  λ=1.0000000</title>
+<rect x="1183" y="681" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1198" y="699" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P3m 190000 ppm  B=18  K=0.000000  λ=1.0000000</title>
+<rect x="1215" y="681" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1230" y="699" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P3m 195000 ppm  B=18  K=0.000000  λ=1.0000000</title>
+<rect x="1247" y="681" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1262" y="699" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P3m 200000 ppm  B=18  K=0.000000  λ=1.0000000</title>
+<rect x="1279" y="681" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1294" y="699" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P3m 205000 ppm  B=18  K=0.000000  λ=1.0000000</title>
+<rect x="1311" y="681" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1326" y="699" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<g><title>1B P3m 210000 ppm  B=18  K=0.000000  λ=1.0000000</title>
+<rect x="1343" y="681" width="30" height="27" rx="2" fill="#f6e7bc"></rect>
+<text x="1358" y="699" font-size="11" font-weight="600" fill="#122d3d" text-anchor="middle">0.0</text>
+</g>
+<text x="42" y="753" font-size="18" font-weight="700" fill="#122d3d" text-anchor="start">1B    ΔK 同时带    /    大宽减小宽</text>
+<text x="620" y="751" font-size="15" font-weight="700" fill="#006a62" text-anchor="start">＋ 全带为正</text>
+<text x="775" y="751" font-size="15" font-weight="700" fill="#ad3927" text-anchor="start">− 全带为负</text>
+<text x="926" y="751" font-size="15" font-weight="600" fill="#3e5b69" text-anchor="start">? 含零，未决</text>
+<text x="1372" y="751" font-size="14" font-weight="500" fill="#122d3d" text-anchor="end">162 项同族  /  半宽 4.1719</text>
+<text x="206" y="780" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">30</text>
+<text x="238" y="780" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">35</text>
+<text x="270" y="780" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">40</text>
+<text x="302" y="780" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">45</text>
+<text x="334" y="780" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">50</text>
+<text x="366" y="780" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">55</text>
+<text x="398" y="780" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">60</text>
+<text x="430" y="780" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">65</text>
+<text x="462" y="780" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">70</text>
+<text x="494" y="780" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">75</text>
+<text x="526" y="780" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">80</text>
+<text x="558" y="780" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">85</text>
+<text x="590" y="780" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">90</text>
+<text x="622" y="780" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">95</text>
+<text x="654" y="780" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">100</text>
+<text x="686" y="780" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">105</text>
+<text x="718" y="780" font-size="12" font-weight="700" fill="#122d3d" text-anchor="middle">110</text>
+<text x="750" y="780" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">115</text>
+<text x="782" y="780" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">120</text>
+<text x="814" y="780" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">125</text>
+<text x="846" y="780" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">130</text>
+<text x="878" y="780" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">135</text>
+<text x="910" y="780" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">140</text>
+<text x="942" y="780" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">145</text>
+<text x="974" y="780" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">150</text>
+<text x="1006" y="780" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">155</text>
+<text x="1038" y="780" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">160</text>
+<text x="1070" y="780" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">165</text>
+<text x="1102" y="780" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">170</text>
+<text x="1134" y="780" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">175</text>
+<text x="1166" y="780" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">180</text>
+<text x="1198" y="780" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">185</text>
+<text x="1230" y="780" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">190</text>
+<text x="1262" y="780" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">195</text>
+<text x="1294" y="780" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">200</text>
+<text x="1326" y="780" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">205</text>
+<text x="1358" y="780" font-size="12" font-weight="400" fill="#3e5b69" text-anchor="middle">210</text>
+<text x="42" y="834" font-size="17" font-weight="700" fill="#122d3d" text-anchor="start">P2m</text>
+<text x="174" y="807" font-size="14" font-weight="500" fill="#3e5b69" text-anchor="end">6 → 10</text>
+<g><title>1B P2m 30000 ppm  ΔK = 5.578125 [1.406250, 9.750000]</title>
+<rect x="191" y="788" width="30" height="27" rx="2" fill="#006a62"></rect>
+<text x="206" y="806" font-size="16" font-weight="600" fill="white" text-anchor="middle">+</text>
+</g>
+<g><title>1B P2m 35000 ppm  ΔK = 9.062500 [4.890625, 13.234375]</title>
+<rect x="223" y="788" width="30" height="27" rx="2" fill="#006a62"></rect>
+<text x="238" y="806" font-size="16" font-weight="600" fill="white" text-anchor="middle">+</text>
+</g>
+<g><title>1B P2m 40000 ppm  ΔK = 9.734375 [5.562500, 13.906250]</title>
+<rect x="255" y="788" width="30" height="27" rx="2" fill="#006a62"></rect>
+<text x="270" y="806" font-size="16" font-weight="600" fill="white" text-anchor="middle">+</text>
+</g>
+<g><title>1B P2m 45000 ppm  ΔK = 15.742188 [11.570312, 19.914062]</title>
+<rect x="287" y="788" width="30" height="27" rx="2" fill="#006a62"></rect>
+<text x="302" y="806" font-size="16" font-weight="600" fill="white" text-anchor="middle">+</text>
+</g>
+<g><title>1B P2m 50000 ppm  ΔK = 14.968750 [10.796875, 19.140625]</title>
+<rect x="319" y="788" width="30" height="27" rx="2" fill="#006a62"></rect>
+<text x="334" y="806" font-size="16" font-weight="600" fill="white" text-anchor="middle">+</text>
+</g>
+<g><title>1B P2m 55000 ppm  ΔK = 17.148438 [12.976562, 21.320312]</title>
+<rect x="351" y="788" width="30" height="27" rx="2" fill="#006a62"></rect>
+<text x="366" y="806" font-size="16" font-weight="600" fill="white" text-anchor="middle">+</text>
+</g>
+<g><title>1B P2m 60000 ppm  ΔK = 19.148438 [14.976562, 23.320312]</title>
+<rect x="383" y="788" width="30" height="27" rx="2" fill="#006a62"></rect>
+<text x="398" y="806" font-size="16" font-weight="600" fill="white" text-anchor="middle">+</text>
+</g>
+<g><title>1B P2m 65000 ppm  ΔK = 19.132812 [14.960938, 23.304688]</title>
+<rect x="415" y="788" width="30" height="27" rx="2" fill="#006a62"></rect>
+<text x="430" y="806" font-size="16" font-weight="600" fill="white" text-anchor="middle">+</text>
+</g>
+<g><title>1B P2m 70000 ppm  ΔK = 18.804688 [14.632812, 22.976562]</title>
+<rect x="447" y="788" width="30" height="27" rx="2" fill="#006a62"></rect>
+<text x="462" y="806" font-size="16" font-weight="600" fill="white" text-anchor="middle">+</text>
+</g>
+<rect x="479" y="788" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="511" y="788" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="543" y="788" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="575" y="788" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="607" y="788" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="639" y="788" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="671" y="788" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1B P2m 110000 ppm  ΔK = 2.687500 [-1.484375, 6.859375]</title>
+<rect x="703" y="788" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="718" y="806" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<rect x="735" y="788" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="767" y="788" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="799" y="788" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1B P2m 130000 ppm  ΔK = 0.867188 [-3.304688, 5.039062]</title>
+<rect x="831" y="788" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="846" y="806" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P2m 135000 ppm  ΔK = 0.273438 [-3.898438, 4.445312]</title>
+<rect x="863" y="788" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="878" y="806" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P2m 140000 ppm  ΔK = 0.234375 [-3.937500, 4.406250]</title>
+<rect x="895" y="788" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="910" y="806" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P2m 145000 ppm  ΔK = 0.148438 [-4.023438, 4.320312]</title>
+<rect x="927" y="788" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="942" y="806" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P2m 150000 ppm  ΔK = 0.210938 [-3.960938, 4.382812]</title>
+<rect x="959" y="788" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="974" y="806" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P2m 155000 ppm  ΔK = 0.015625 [-4.156250, 4.187500]</title>
+<rect x="991" y="788" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="1006" y="806" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P2m 160000 ppm  ΔK = 0.039062 [-4.132812, 4.210938]</title>
+<rect x="1023" y="788" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="1038" y="806" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P2m 165000 ppm  ΔK = 0.007812 [-4.164062, 4.179688]</title>
+<rect x="1055" y="788" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="1070" y="806" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P2m 170000 ppm  ΔK = 0.007812 [-4.164062, 4.179688]</title>
+<rect x="1087" y="788" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="1102" y="806" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P2m 175000 ppm  ΔK = 0.000000 [-4.171875, 4.171875]</title>
+<rect x="1119" y="788" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="1134" y="806" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P2m 180000 ppm  ΔK = 0.000000 [-4.171875, 4.171875]</title>
+<rect x="1151" y="788" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="1166" y="806" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P2m 185000 ppm  ΔK = 0.000000 [-4.171875, 4.171875]</title>
+<rect x="1183" y="788" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="1198" y="806" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P2m 190000 ppm  ΔK = 0.007812 [-4.164062, 4.179688]</title>
+<rect x="1215" y="788" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="1230" y="806" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P2m 195000 ppm  ΔK = 0.015625 [-4.156250, 4.187500]</title>
+<rect x="1247" y="788" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="1262" y="806" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P2m 200000 ppm  ΔK = 0.000000 [-4.171875, 4.171875]</title>
+<rect x="1279" y="788" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="1294" y="806" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P2m 205000 ppm  ΔK = -0.007812 [-4.179688, 4.164062]</title>
+<rect x="1311" y="788" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="1326" y="806" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P2m 210000 ppm  ΔK = 0.007812 [-4.164062, 4.179688]</title>
+<rect x="1343" y="788" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="1358" y="806" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<text x="174" y="836" font-size="14" font-weight="500" fill="#3e5b69" text-anchor="end">10 → 14</text>
+<g><title>1B P2m 30000 ppm  ΔK = 0.000000 [-4.171875, 4.171875]</title>
+<rect x="191" y="817" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="206" y="835" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P2m 35000 ppm  ΔK = 0.000000 [-4.171875, 4.171875]</title>
+<rect x="223" y="817" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="238" y="835" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P2m 40000 ppm  ΔK = 0.562500 [-3.609375, 4.734375]</title>
+<rect x="255" y="817" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="270" y="835" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P2m 45000 ppm  ΔK = 0.000000 [-4.171875, 4.171875]</title>
+<rect x="287" y="817" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="302" y="835" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P2m 50000 ppm  ΔK = 0.757812 [-3.414062, 4.929688]</title>
+<rect x="319" y="817" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="334" y="835" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P2m 55000 ppm  ΔK = 0.867188 [-3.304688, 5.039062]</title>
+<rect x="351" y="817" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="366" y="835" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P2m 60000 ppm  ΔK = 1.070312 [-3.101562, 5.242188]</title>
+<rect x="383" y="817" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="398" y="835" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P2m 65000 ppm  ΔK = 2.914062 [-1.257812, 7.085938]</title>
+<rect x="415" y="817" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="430" y="835" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P2m 70000 ppm  ΔK = 3.429688 [-0.742188, 7.601562]</title>
+<rect x="447" y="817" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="462" y="835" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<rect x="479" y="817" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="511" y="817" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="543" y="817" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="575" y="817" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="607" y="817" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="639" y="817" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="671" y="817" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1B P2m 110000 ppm  ΔK = 10.820312 [6.648438, 14.992188]</title>
+<rect x="703" y="817" width="30" height="27" rx="2" fill="#006a62"></rect>
+<text x="718" y="835" font-size="16" font-weight="600" fill="white" text-anchor="middle">+</text>
+</g>
+<rect x="735" y="817" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="767" y="817" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="799" y="817" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1B P2m 130000 ppm  ΔK = 2.359375 [-1.812500, 6.531250]</title>
+<rect x="831" y="817" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="846" y="835" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P2m 135000 ppm  ΔK = 1.273438 [-2.898438, 5.445312]</title>
+<rect x="863" y="817" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="878" y="835" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P2m 140000 ppm  ΔK = 0.789062 [-3.382812, 4.960938]</title>
+<rect x="895" y="817" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="910" y="835" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P2m 145000 ppm  ΔK = 0.382812 [-3.789062, 4.554688]</title>
+<rect x="927" y="817" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="942" y="835" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P2m 150000 ppm  ΔK = 0.085938 [-4.085938, 4.257812]</title>
+<rect x="959" y="817" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="974" y="835" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P2m 155000 ppm  ΔK = 0.062500 [-4.109375, 4.234375]</title>
+<rect x="991" y="817" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="1006" y="835" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P2m 160000 ppm  ΔK = 0.023438 [-4.148438, 4.195312]</title>
+<rect x="1023" y="817" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="1038" y="835" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P2m 165000 ppm  ΔK = 0.000000 [-4.171875, 4.171875]</title>
+<rect x="1055" y="817" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="1070" y="835" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P2m 170000 ppm  ΔK = -0.007812 [-4.179688, 4.164062]</title>
+<rect x="1087" y="817" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="1102" y="835" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P2m 175000 ppm  ΔK = 0.007812 [-4.164062, 4.179688]</title>
+<rect x="1119" y="817" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="1134" y="835" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P2m 180000 ppm  ΔK = 0.000000 [-4.171875, 4.171875]</title>
+<rect x="1151" y="817" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="1166" y="835" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P2m 185000 ppm  ΔK = 0.007812 [-4.164062, 4.179688]</title>
+<rect x="1183" y="817" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="1198" y="835" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P2m 190000 ppm  ΔK = -0.007812 [-4.179688, 4.164062]</title>
+<rect x="1215" y="817" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="1230" y="835" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P2m 195000 ppm  ΔK = 0.000000 [-4.171875, 4.171875]</title>
+<rect x="1247" y="817" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="1262" y="835" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P2m 200000 ppm  ΔK = 0.039062 [-4.132812, 4.210938]</title>
+<rect x="1279" y="817" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="1294" y="835" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P2m 205000 ppm  ΔK = 0.000000 [-4.171875, 4.171875]</title>
+<rect x="1311" y="817" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="1326" y="835" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P2m 210000 ppm  ΔK = 0.000000 [-4.171875, 4.171875]</title>
+<rect x="1343" y="817" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="1358" y="835" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<text x="174" y="865" font-size="14" font-weight="500" fill="#3e5b69" text-anchor="end">14 → 18</text>
+<g><title>1B P2m 30000 ppm  ΔK = 0.000000 [-4.171875, 4.171875]</title>
+<rect x="191" y="846" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="206" y="864" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P2m 35000 ppm  ΔK = 0.000000 [-4.171875, 4.171875]</title>
+<rect x="223" y="846" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="238" y="864" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P2m 40000 ppm  ΔK = 0.000000 [-4.171875, 4.171875]</title>
+<rect x="255" y="846" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="270" y="864" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P2m 45000 ppm  ΔK = 0.000000 [-4.171875, 4.171875]</title>
+<rect x="287" y="846" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="302" y="864" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P2m 50000 ppm  ΔK = 0.000000 [-4.171875, 4.171875]</title>
+<rect x="319" y="846" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="334" y="864" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P2m 55000 ppm  ΔK = 0.000000 [-4.171875, 4.171875]</title>
+<rect x="351" y="846" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="366" y="864" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P2m 60000 ppm  ΔK = 0.046875 [-4.125000, 4.218750]</title>
+<rect x="383" y="846" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="398" y="864" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P2m 65000 ppm  ΔK = 0.000000 [-4.171875, 4.171875]</title>
+<rect x="415" y="846" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="430" y="864" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P2m 70000 ppm  ΔK = 0.109375 [-4.062500, 4.281250]</title>
+<rect x="447" y="846" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="462" y="864" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<rect x="479" y="846" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="511" y="846" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="543" y="846" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="575" y="846" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="607" y="846" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="639" y="846" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="671" y="846" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1B P2m 110000 ppm  ΔK = 8.476562 [4.304688, 12.648438]</title>
+<rect x="703" y="846" width="30" height="27" rx="2" fill="#006a62"></rect>
+<text x="718" y="864" font-size="16" font-weight="600" fill="white" text-anchor="middle">+</text>
+</g>
+<rect x="735" y="846" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="767" y="846" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="799" y="846" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1B P2m 130000 ppm  ΔK = 6.718750 [2.546875, 10.890625]</title>
+<rect x="831" y="846" width="30" height="27" rx="2" fill="#006a62"></rect>
+<text x="846" y="864" font-size="16" font-weight="600" fill="white" text-anchor="middle">+</text>
+</g>
+<g><title>1B P2m 135000 ppm  ΔK = 4.234375 [0.062500, 8.406250]</title>
+<rect x="863" y="846" width="30" height="27" rx="2" fill="#006a62"></rect>
+<text x="878" y="864" font-size="16" font-weight="600" fill="white" text-anchor="middle">+</text>
+</g>
+<g><title>1B P2m 140000 ppm  ΔK = 1.367188 [-2.804688, 5.539062]</title>
+<rect x="895" y="846" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="910" y="864" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P2m 145000 ppm  ΔK = 0.648438 [-3.523438, 4.820312]</title>
+<rect x="927" y="846" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="942" y="864" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P2m 150000 ppm  ΔK = 0.078125 [-4.093750, 4.250000]</title>
+<rect x="959" y="846" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="974" y="864" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P2m 155000 ppm  ΔK = 0.070312 [-4.101562, 4.242188]</title>
+<rect x="991" y="846" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="1006" y="864" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P2m 160000 ppm  ΔK = 0.007812 [-4.164062, 4.179688]</title>
+<rect x="1023" y="846" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="1038" y="864" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P2m 165000 ppm  ΔK = -0.015625 [-4.187500, 4.156250]</title>
+<rect x="1055" y="846" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="1070" y="864" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P2m 170000 ppm  ΔK = 0.039062 [-4.132812, 4.210938]</title>
+<rect x="1087" y="846" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="1102" y="864" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P2m 175000 ppm  ΔK = 0.000000 [-4.171875, 4.171875]</title>
+<rect x="1119" y="846" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="1134" y="864" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P2m 180000 ppm  ΔK = 0.000000 [-4.171875, 4.171875]</title>
+<rect x="1151" y="846" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="1166" y="864" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P2m 185000 ppm  ΔK = 0.000000 [-4.171875, 4.171875]</title>
+<rect x="1183" y="846" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="1198" y="864" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P2m 190000 ppm  ΔK = 0.007812 [-4.164062, 4.179688]</title>
+<rect x="1215" y="846" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="1230" y="864" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P2m 195000 ppm  ΔK = -0.015625 [-4.187500, 4.156250]</title>
+<rect x="1247" y="846" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="1262" y="864" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P2m 200000 ppm  ΔK = -0.039062 [-4.210938, 4.132812]</title>
+<rect x="1279" y="846" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="1294" y="864" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P2m 205000 ppm  ΔK = 0.000000 [-4.171875, 4.171875]</title>
+<rect x="1311" y="846" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="1326" y="864" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P2m 210000 ppm  ΔK = -0.007812 [-4.179688, 4.164062]</title>
+<rect x="1343" y="846" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="1358" y="864" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<text x="42" y="930" font-size="17" font-weight="700" fill="#122d3d" text-anchor="start">P3m</text>
+<text x="174" y="903" font-size="14" font-weight="500" fill="#3e5b69" text-anchor="end">6 → 10</text>
+<g><title>1B P3m 30000 ppm  ΔK = 5.570312 [1.398438, 9.742188]</title>
+<rect x="191" y="884" width="30" height="27" rx="2" fill="#006a62"></rect>
+<text x="206" y="902" font-size="16" font-weight="600" fill="white" text-anchor="middle">+</text>
+</g>
+<g><title>1B P3m 35000 ppm  ΔK = 9.281250 [5.109375, 13.453125]</title>
+<rect x="223" y="884" width="30" height="27" rx="2" fill="#006a62"></rect>
+<text x="238" y="902" font-size="16" font-weight="600" fill="white" text-anchor="middle">+</text>
+</g>
+<g><title>1B P3m 40000 ppm  ΔK = 12.578125 [8.406250, 16.750000]</title>
+<rect x="255" y="884" width="30" height="27" rx="2" fill="#006a62"></rect>
+<text x="270" y="902" font-size="16" font-weight="600" fill="white" text-anchor="middle">+</text>
+</g>
+<g><title>1B P3m 45000 ppm  ΔK = 14.632812 [10.460938, 18.804688]</title>
+<rect x="287" y="884" width="30" height="27" rx="2" fill="#006a62"></rect>
+<text x="302" y="902" font-size="16" font-weight="600" fill="white" text-anchor="middle">+</text>
+</g>
+<g><title>1B P3m 50000 ppm  ΔK = 14.921875 [10.750000, 19.093750]</title>
+<rect x="319" y="884" width="30" height="27" rx="2" fill="#006a62"></rect>
+<text x="334" y="902" font-size="16" font-weight="600" fill="white" text-anchor="middle">+</text>
+</g>
+<g><title>1B P3m 55000 ppm  ΔK = 18.054688 [13.882812, 22.226562]</title>
+<rect x="351" y="884" width="30" height="27" rx="2" fill="#006a62"></rect>
+<text x="366" y="902" font-size="16" font-weight="600" fill="white" text-anchor="middle">+</text>
+</g>
+<g><title>1B P3m 60000 ppm  ΔK = 20.320312 [16.148438, 24.492188]</title>
+<rect x="383" y="884" width="30" height="27" rx="2" fill="#006a62"></rect>
+<text x="398" y="902" font-size="16" font-weight="600" fill="white" text-anchor="middle">+</text>
+</g>
+<g><title>1B P3m 65000 ppm  ΔK = 20.648438 [16.476562, 24.820312]</title>
+<rect x="415" y="884" width="30" height="27" rx="2" fill="#006a62"></rect>
+<text x="430" y="902" font-size="16" font-weight="600" fill="white" text-anchor="middle">+</text>
+</g>
+<g><title>1B P3m 70000 ppm  ΔK = 17.914062 [13.742188, 22.085938]</title>
+<rect x="447" y="884" width="30" height="27" rx="2" fill="#006a62"></rect>
+<text x="462" y="902" font-size="16" font-weight="600" fill="white" text-anchor="middle">+</text>
+</g>
+<rect x="479" y="884" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="511" y="884" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="543" y="884" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="575" y="884" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="607" y="884" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="639" y="884" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="671" y="884" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1B P3m 110000 ppm  ΔK = 2.921875 [-1.250000, 7.093750]</title>
+<rect x="703" y="884" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="718" y="902" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<rect x="735" y="884" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="767" y="884" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="799" y="884" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1B P3m 130000 ppm  ΔK = 0.664062 [-3.507812, 4.835938]</title>
+<rect x="831" y="884" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="846" y="902" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P3m 135000 ppm  ΔK = 0.273438 [-3.898438, 4.445312]</title>
+<rect x="863" y="884" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="878" y="902" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P3m 140000 ppm  ΔK = 0.156250 [-4.015625, 4.328125]</title>
+<rect x="895" y="884" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="910" y="902" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P3m 145000 ppm  ΔK = 0.062500 [-4.109375, 4.234375]</title>
+<rect x="927" y="884" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="942" y="902" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P3m 150000 ppm  ΔK = 0.148438 [-4.023438, 4.320312]</title>
+<rect x="959" y="884" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="974" y="902" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P3m 155000 ppm  ΔK = 0.007812 [-4.164062, 4.179688]</title>
+<rect x="991" y="884" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="1006" y="902" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P3m 160000 ppm  ΔK = 0.023438 [-4.148438, 4.195312]</title>
+<rect x="1023" y="884" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="1038" y="902" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P3m 165000 ppm  ΔK = 0.000000 [-4.171875, 4.171875]</title>
+<rect x="1055" y="884" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="1070" y="902" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P3m 170000 ppm  ΔK = 0.000000 [-4.171875, 4.171875]</title>
+<rect x="1087" y="884" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="1102" y="902" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P3m 175000 ppm  ΔK = 0.007812 [-4.164062, 4.179688]</title>
+<rect x="1119" y="884" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="1134" y="902" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P3m 180000 ppm  ΔK = 0.000000 [-4.171875, 4.171875]</title>
+<rect x="1151" y="884" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="1166" y="902" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P3m 185000 ppm  ΔK = 0.000000 [-4.171875, 4.171875]</title>
+<rect x="1183" y="884" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="1198" y="902" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P3m 190000 ppm  ΔK = 0.000000 [-4.171875, 4.171875]</title>
+<rect x="1215" y="884" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="1230" y="902" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P3m 195000 ppm  ΔK = 0.000000 [-4.171875, 4.171875]</title>
+<rect x="1247" y="884" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="1262" y="902" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P3m 200000 ppm  ΔK = 0.000000 [-4.171875, 4.171875]</title>
+<rect x="1279" y="884" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="1294" y="902" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P3m 205000 ppm  ΔK = 0.000000 [-4.171875, 4.171875]</title>
+<rect x="1311" y="884" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="1326" y="902" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P3m 210000 ppm  ΔK = 0.000000 [-4.171875, 4.171875]</title>
+<rect x="1343" y="884" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="1358" y="902" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<text x="174" y="932" font-size="14" font-weight="500" fill="#3e5b69" text-anchor="end">10 → 14</text>
+<g><title>1B P3m 30000 ppm  ΔK = -0.070312 [-4.242188, 4.101562]</title>
+<rect x="191" y="913" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="206" y="931" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P3m 35000 ppm  ΔK = 0.031250 [-4.140625, 4.203125]</title>
+<rect x="223" y="913" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="238" y="931" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P3m 40000 ppm  ΔK = 0.562500 [-3.609375, 4.734375]</title>
+<rect x="255" y="913" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="270" y="931" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P3m 45000 ppm  ΔK = -0.117188 [-4.289062, 4.054688]</title>
+<rect x="287" y="913" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="302" y="931" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P3m 50000 ppm  ΔK = 0.718750 [-3.453125, 4.890625]</title>
+<rect x="319" y="913" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="334" y="931" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P3m 55000 ppm  ΔK = 0.367188 [-3.804688, 4.539062]</title>
+<rect x="351" y="913" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="366" y="931" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P3m 60000 ppm  ΔK = 0.515625 [-3.656250, 4.687500]</title>
+<rect x="383" y="913" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="398" y="931" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P3m 65000 ppm  ΔK = 1.554688 [-2.617188, 5.726562]</title>
+<rect x="415" y="913" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="430" y="931" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P3m 70000 ppm  ΔK = 3.562500 [-0.609375, 7.734375]</title>
+<rect x="447" y="913" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="462" y="931" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<rect x="479" y="913" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="511" y="913" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="543" y="913" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="575" y="913" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="607" y="913" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="639" y="913" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="671" y="913" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1B P3m 110000 ppm  ΔK = 13.125000 [8.953125, 17.296875]</title>
+<rect x="703" y="913" width="30" height="27" rx="2" fill="#006a62"></rect>
+<text x="718" y="931" font-size="16" font-weight="600" fill="white" text-anchor="middle">+</text>
+</g>
+<rect x="735" y="913" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="767" y="913" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="799" y="913" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1B P3m 130000 ppm  ΔK = 2.515625 [-1.656250, 6.687500]</title>
+<rect x="831" y="913" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="846" y="931" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P3m 135000 ppm  ΔK = 1.101562 [-3.070312, 5.273438]</title>
+<rect x="863" y="913" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="878" y="931" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P3m 140000 ppm  ΔK = 0.664062 [-3.507812, 4.835938]</title>
+<rect x="895" y="913" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="910" y="931" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P3m 145000 ppm  ΔK = 0.273438 [-3.898438, 4.445312]</title>
+<rect x="927" y="913" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="942" y="931" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P3m 150000 ppm  ΔK = -0.023438 [-4.195312, 4.148438]</title>
+<rect x="959" y="913" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="974" y="931" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P3m 155000 ppm  ΔK = 0.062500 [-4.109375, 4.234375]</title>
+<rect x="991" y="913" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="1006" y="931" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P3m 160000 ppm  ΔK = -0.015625 [-4.187500, 4.156250]</title>
+<rect x="1023" y="913" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="1038" y="931" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P3m 165000 ppm  ΔK = 0.007812 [-4.164062, 4.179688]</title>
+<rect x="1055" y="913" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="1070" y="931" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P3m 170000 ppm  ΔK = 0.000000 [-4.171875, 4.171875]</title>
+<rect x="1087" y="913" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="1102" y="931" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P3m 175000 ppm  ΔK = 0.000000 [-4.171875, 4.171875]</title>
+<rect x="1119" y="913" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="1134" y="931" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P3m 180000 ppm  ΔK = 0.000000 [-4.171875, 4.171875]</title>
+<rect x="1151" y="913" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="1166" y="931" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P3m 185000 ppm  ΔK = 0.000000 [-4.171875, 4.171875]</title>
+<rect x="1183" y="913" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="1198" y="931" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P3m 190000 ppm  ΔK = 0.007812 [-4.164062, 4.179688]</title>
+<rect x="1215" y="913" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="1230" y="931" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P3m 195000 ppm  ΔK = 0.007812 [-4.164062, 4.179688]</title>
+<rect x="1247" y="913" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="1262" y="931" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P3m 200000 ppm  ΔK = 0.000000 [-4.171875, 4.171875]</title>
+<rect x="1279" y="913" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="1294" y="931" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P3m 205000 ppm  ΔK = 0.000000 [-4.171875, 4.171875]</title>
+<rect x="1311" y="913" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="1326" y="931" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P3m 210000 ppm  ΔK = 0.000000 [-4.171875, 4.171875]</title>
+<rect x="1343" y="913" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="1358" y="931" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<text x="174" y="961" font-size="14" font-weight="500" fill="#3e5b69" text-anchor="end">14 → 18</text>
+<g><title>1B P3m 30000 ppm  ΔK = 0.070312 [-4.101562, 4.242188]</title>
+<rect x="191" y="942" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="206" y="960" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P3m 35000 ppm  ΔK = 0.000000 [-4.171875, 4.171875]</title>
+<rect x="223" y="942" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="238" y="960" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P3m 40000 ppm  ΔK = 0.000000 [-4.171875, 4.171875]</title>
+<rect x="255" y="942" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="270" y="960" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P3m 45000 ppm  ΔK = 0.156250 [-4.015625, 4.328125]</title>
+<rect x="287" y="942" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="302" y="960" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P3m 50000 ppm  ΔK = 0.000000 [-4.171875, 4.171875]</title>
+<rect x="319" y="942" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="334" y="960" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P3m 55000 ppm  ΔK = 0.000000 [-4.171875, 4.171875]</title>
+<rect x="351" y="942" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="366" y="960" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P3m 60000 ppm  ΔK = 0.000000 [-4.171875, 4.171875]</title>
+<rect x="383" y="942" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="398" y="960" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P3m 65000 ppm  ΔK = 0.000000 [-4.171875, 4.171875]</title>
+<rect x="415" y="942" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="430" y="960" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P3m 70000 ppm  ΔK = 0.171875 [-4.000000, 4.343750]</title>
+<rect x="447" y="942" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="462" y="960" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<rect x="479" y="942" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="511" y="942" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="543" y="942" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="575" y="942" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="607" y="942" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="639" y="942" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="671" y="942" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1B P3m 110000 ppm  ΔK = 7.437500 [3.265625, 11.609375]</title>
+<rect x="703" y="942" width="30" height="27" rx="2" fill="#006a62"></rect>
+<text x="718" y="960" font-size="16" font-weight="600" fill="white" text-anchor="middle">+</text>
+</g>
+<rect x="735" y="942" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="767" y="942" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<rect x="799" y="942" width="30" height="27" rx="2" fill="url(#blank)"></rect>
+<g><title>1B P3m 130000 ppm  ΔK = 6.328125 [2.156250, 10.500000]</title>
+<rect x="831" y="942" width="30" height="27" rx="2" fill="#006a62"></rect>
+<text x="846" y="960" font-size="16" font-weight="600" fill="white" text-anchor="middle">+</text>
+</g>
+<g><title>1B P3m 135000 ppm  ΔK = 4.335938 [0.164062, 8.507812]</title>
+<rect x="863" y="942" width="30" height="27" rx="2" fill="#006a62"></rect>
+<text x="878" y="960" font-size="16" font-weight="600" fill="white" text-anchor="middle">+</text>
+</g>
+<g><title>1B P3m 140000 ppm  ΔK = 1.718750 [-2.453125, 5.890625]</title>
+<rect x="895" y="942" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="910" y="960" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P3m 145000 ppm  ΔK = 0.445312 [-3.726562, 4.617188]</title>
+<rect x="927" y="942" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="942" y="960" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P3m 150000 ppm  ΔK = 0.273438 [-3.898438, 4.445312]</title>
+<rect x="959" y="942" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="974" y="960" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P3m 155000 ppm  ΔK = 0.023438 [-4.148438, 4.195312]</title>
+<rect x="991" y="942" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="1006" y="960" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P3m 160000 ppm  ΔK = 0.000000 [-4.171875, 4.171875]</title>
+<rect x="1023" y="942" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="1038" y="960" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P3m 165000 ppm  ΔK = -0.007812 [-4.179688, 4.164062]</title>
+<rect x="1055" y="942" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="1070" y="960" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P3m 170000 ppm  ΔK = 0.007812 [-4.164062, 4.179688]</title>
+<rect x="1087" y="942" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="1102" y="960" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P3m 175000 ppm  ΔK = 0.000000 [-4.171875, 4.171875]</title>
+<rect x="1119" y="942" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="1134" y="960" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P3m 180000 ppm  ΔK = 0.000000 [-4.171875, 4.171875]</title>
+<rect x="1151" y="942" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="1166" y="960" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P3m 185000 ppm  ΔK = 0.000000 [-4.171875, 4.171875]</title>
+<rect x="1183" y="942" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="1198" y="960" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P3m 190000 ppm  ΔK = -0.007812 [-4.179688, 4.164062]</title>
+<rect x="1215" y="942" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="1230" y="960" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P3m 195000 ppm  ΔK = -0.007812 [-4.179688, 4.164062]</title>
+<rect x="1247" y="942" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="1262" y="960" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P3m 200000 ppm  ΔK = 0.000000 [-4.171875, 4.171875]</title>
+<rect x="1279" y="942" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="1294" y="960" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P3m 205000 ppm  ΔK = 0.000000 [-4.171875, 4.171875]</title>
+<rect x="1311" y="942" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="1326" y="960" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<g><title>1B P3m 210000 ppm  ΔK = 0.000000 [-4.171875, 4.171875]</title>
+<rect x="1343" y="942" width="30" height="27" rx="2" fill="#e4e9ec"></rect>
+<text x="1358" y="960" font-size="16" font-weight="600" fill="#3e5b69" text-anchor="middle">?</text>
+</g>
+<text x="42" y="1002" font-size="14" font-weight="400" fill="#3e5b69" text-anchor="start">同一连续区段内，相邻已定号点异号才构成交叉括区。图上 0.0 可能为舍入，判定使用未舍入值。</text>
+</g></svg>

@@ -1,0 +1,6 @@
+{
+ "prior": 600,
+ "prior_basis": "Gate start through S1 checksum + 24 seconds for first final verification, rounded up",
+ "preflight": 0,
+ "start": 1798126705
+}

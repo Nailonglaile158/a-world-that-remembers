@@ -1,0 +1,19 @@
+{
+  "flags": [
+    "-O3",
+    "-std=c99",
+    "-fno-math-errno",
+    "-ffp-contract=off",
+    "-DVERSION=3"
+  ],
+  "compiler": "Apple clang version 21.0.0 (clang-2100.4.1.1)\nTarget: arm64-apple-darwin27.2.0\nThread model: posix\nInstalledDir: /Library/Developer/CommandLineTools/usr/bin\n",
+  "python": "3.9.6 (default, Oct 19 2026, 19:18:13) \n[Clang 21.0.0 (clang-2100.4.1.1)]",
+  "machine": "machdep.cpu.brand_string: Apple M4\nhw.ncpu: 10\nhw.memsize: 25769803776\n",
+  "binary": {
+    "r.c": "f0485214e482cd03c61cf35e1887e82d66c47de817ee32efe3ee42ea3b6cad34",
+    "physics.i": "b524c5c82b6885fb5b222a6c33daaf736924bfc118e165d29dc1ca90ea1823c9",
+    "balls.inc": "1039cfeaf5436cbd8d82702edb340c9bcc13a2a4c9d1c8bcc6b9aac6fabf699b",
+    "pool": "675866f3b8d76b54d5a9d2993c5226856ec0e39e4c69483928a0cc9b636c255c",
+    "check.dylib": "3a1700eb9f5bf98d6fad0735386bbfada74b56cd281059017505f151e93e3fed"
+  }
+}

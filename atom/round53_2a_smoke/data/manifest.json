@@ -1,0 +1,314 @@
+{
+ "lock": "ba3e0e3a7c75c6b452bcb7c0d15b5a6abaa570eefefe90c2f132dfc1f47716c7",
+ "seconds": 168.09554487499997,
+ "blocks": [
+  {
+   "file": "g2-B18-r0.bin",
+   "worker": 0,
+   "seconds": 77.682644125,
+   "sha": "abb8e8aeaec376c7e16ab6479704a124599b3b626b0fad9f92c464c6c85d0d71",
+   "size": 1859368
+  },
+  {
+   "file": "g0-B18-r2.bin",
+   "worker": 0,
+   "seconds": 50.22937666699998,
+   "sha": "17a9a50cf6b63ade257aad9006780e168d58722829224f1226ed076f52fa1e46",
+   "size": 1023988
+  },
+  {
+   "file": "g4-B18-r2.bin",
+   "worker": 0,
+   "seconds": 13.273288917000002,
+   "sha": "d6caaf23610f6167bdfbdc410b070189e1e96d0f150c220f1b937c999bd7eac6",
+   "size": 1421224
+  },
+  {
+   "file": "g0-B14-r3.bin",
+   "worker": 0,
+   "seconds": 26.140925541,
+   "sha": "a983d54825c0339cd1dd95a953590aa9faaa1e20df986f5214f6d3a5d8b60a5d",
+   "size": 698804
+  },
+  {
+   "file": "g2-B18-r2.bin",
+   "worker": 1,
+   "seconds": 76.996957792,
+   "sha": "f9a5fd8de6055473a06f0d89622af87f4fedabe22678cbee44fe80317d7f9d25",
+   "size": 1860040
+  },
+  {
+   "file": "g0-B18-r1.bin",
+   "worker": 1,
+   "seconds": 48.705218042,
+   "sha": "f8a43512624c1d52bfdd4fe3c0b6544e664b8c26ad661b5a33065ab35abc2c01",
+   "size": 986468
+  },
+  {
+   "file": "g4-B18-r1.bin",
+   "worker": 1,
+   "seconds": 14.599467165999997,
+   "sha": "a1f1b852596fbe96808d3e3ad16d83a8e639697af2f2d433f7e18210e22a6d53",
+   "size": 1425144
+  },
+  {
+   "file": "g0-B14-r1.bin",
+   "worker": 1,
+   "seconds": 9.377989417000009,
+   "sha": "e2bf322e1fcc99b83864ff2f91dd52104168ae9b09e8d89b827ba67c4b4369e5",
+   "size": 537748
+  },
+  {
+   "file": "g5-B18-r2.bin",
+   "worker": 1,
+   "seconds": 8.043568915999998,
+   "sha": "fb6b416b7c219d2c96a54e3f0a16dafd37e79630e62d2ed483a0450c1aeec155",
+   "size": 1344616
+  },
+  {
+   "file": "g5-B14-r2.bin",
+   "worker": 1,
+   "seconds": 3.8007898330000103,
+   "sha": "d7fdabbbdcbd25ecd4372d357994bb34e812881d3d0f534b5555a11f9173b2ea",
+   "size": 826520
+  },
+  {
+   "file": "g5-B06-r0.bin",
+   "worker": 1,
+   "seconds": 0.7543517080000015,
+   "sha": "08e82d4f4eb45049f8213e840890fddc01bef2ae4277310a84a8cb20240323d9",
+   "size": 175624
+  },
+  {
+   "file": "g5-B06-r3.bin",
+   "worker": 1,
+   "seconds": 0.5638313750000066,
+   "sha": "5b81bd9445330e753fbd990465fa4c43a7baec11065f69c65daf2f6df47db211",
+   "size": 172488
+  },
+  {
+   "file": "g2-B18-r1.bin",
+   "worker": 2,
+   "seconds": 74.320094667,
+   "sha": "cd61ed466703ba0f11844d7d23f95b32b7a4909b33698a70a992426389bb2192",
+   "size": 1759352
+  },
+  {
+   "file": "g0-B18-r0.bin",
+   "worker": 2,
+   "seconds": 47.443088667,
+   "sha": "9ec3f647a6d1ceae31f67c5258e767792d0b49df1efb06985a6818f504ca11bc",
+   "size": 995204
+  },
+  {
+   "file": "g4-B18-r0.bin",
+   "worker": 2,
+   "seconds": 25.071232124999995,
+   "sha": "7694ea0eb2c8c8c5a0e84b87bd123b93079add74abfae1bacdce1f49ead9827b",
+   "size": 1459864
+  },
+  {
+   "file": "g0-B10-r3.bin",
+   "worker": 2,
+   "seconds": 3.139713333000003,
+   "sha": "591b35f97694bca30bb1db1ee26c42242797b6da14cfbd81c81dbfd87c7d59df",
+   "size": 319396
+  },
+  {
+   "file": "g5-B18-r3.bin",
+   "worker": 2,
+   "seconds": 7.989578125000008,
+   "sha": "3b934d8c616b6c8e4f56540169c6b79ac2811cf945bc80307fbf57b1c23fb8b7",
+   "size": 1344840
+  },
+  {
+   "file": "g5-B14-r3.bin",
+   "worker": 2,
+   "seconds": 3.6932067909999944,
+   "sha": "341026a751181bab3bb98f1946afad21f40cbc589953bad8c9fb59a8e27bf519",
+   "size": 822824
+  },
+  {
+   "file": "g5-B06-r1.bin",
+   "worker": 2,
+   "seconds": 0.6663022500000011,
+   "sha": "1b425ba1bccae6b7a509b19176a71b3c3a88601d4d86846a9e4dcc0f1a860dfd",
+   "size": 178536
+  },
+  {
+   "file": "g2-B18-r3.bin",
+   "worker": 3,
+   "seconds": 78.546292125,
+   "sha": "bad3facbfefef62635fb890d47f6ec08c2b57f378b1478decd344fe857afcbce",
+   "size": 1850296
+  },
+  {
+   "file": "g0-B18-r3.bin",
+   "worker": 3,
+   "seconds": 50.922068583,
+   "sha": "18729df7059bb033f9f4aa155d2cb9bb68008028666c0ca27babfa5fa8fddfce",
+   "size": 1013236
+  },
+  {
+   "file": "g4-B18-r3.bin",
+   "worker": 3,
+   "seconds": 14.052658500000007,
+   "sha": "86f1e4ea6738f7e172b9d083ae79f8932fbaab0405ad8f885d37bac297cfcc98",
+   "size": 1424248
+  },
+  {
+   "file": "g0-B10-r0.bin",
+   "worker": 3,
+   "seconds": 4.741861374999985,
+   "sha": "512bc64430cdc404da4a9cf035d56b6e247845cabc609d790082726fb970fda6",
+   "size": 311108
+  },
+  {
+   "file": "g5-B18-r1.bin",
+   "worker": 3,
+   "seconds": 7.927316334000011,
+   "sha": "1d7f2469c2c191ab9edd0867907597c113a963f8d5ad3c2dc60e09ccc34eafb6",
+   "size": 1342152
+  },
+  {
+   "file": "g5-B14-r1.bin",
+   "worker": 3,
+   "seconds": 3.7303583749999802,
+   "sha": "64e370f0278885ab0ef89ec0455926079949f30662891550d1efa740a282aadb",
+   "size": 824616
+  },
+  {
+   "file": "g5-B10-r1.bin",
+   "worker": 3,
+   "seconds": 1.880367917000001,
+   "sha": "e527e0a9e07a7327e0a7a0b9feb67971e6bb761d8f848d64f8180306360a0fe8",
+   "size": 436408
+  },
+  {
+   "file": "g5-B06-r2.bin",
+   "worker": 3,
+   "seconds": 0.7109250409999959,
+   "sha": "61a81770cfc96256e9a5f72d5b7f0fce3b72e869d761cfc14ce8ee1a779025c9",
+   "size": 175960
+  },
+  {
+   "file": "g3-B18-r1.bin",
+   "worker": 4,
+   "seconds": 94.120711708,
+   "sha": "0f301ecb8ff2fdab9a62326ca39799f14a9b042d4604fc68b697df447e968c40",
+   "size": 1873368
+  },
+  {
+   "file": "g1-B18-r0.bin",
+   "worker": 4,
+   "seconds": 44.28197145899999,
+   "sha": "d9958708423f1446bd7fbcccb5da222272aefe172b0a8b7293f01130b30f8e90",
+   "size": 1068340
+  },
+  {
+   "file": "g0-B14-r0.bin",
+   "worker": 4,
+   "seconds": 22.369588082999996,
+   "sha": "0b27ae9825aa8a955e9db2ee88adca252f5c557c42fcdc03f3049e65ad77387b",
+   "size": 614020
+  },
+  {
+   "file": "g5-B10-r2.bin",
+   "worker": 4,
+   "seconds": 1.7876427079999928,
+   "sha": "fb437d68e708ef1c8b10eb87adb7149ae8e7c78f7199a86e7a6429ec4957df3a",
+   "size": 434952
+  },
+  {
+   "file": "g3-B18-r0.bin",
+   "worker": 5,
+   "seconds": 96.978132458,
+   "sha": "f56e96d88d39409507933e94256b2e01c71b5f2349dc33e27baab557b7965e1c",
+   "size": 1808632
+  },
+  {
+   "file": "g1-B18-r1.bin",
+   "worker": 5,
+   "seconds": 43.493752500000014,
+   "sha": "3e7b56098062936bccc0aa7a53fc5c94010b0b74dcbc3c873f5e99fd83f4f96c",
+   "size": 1016372
+  },
+  {
+   "file": "g0-B14-r2.bin",
+   "worker": 5,
+   "seconds": 27.61203120799999,
+   "sha": "0e35ad61d67ea5d19478a2cc60b0ca160d96c2bbe2f311eb757232827b9e1636",
+   "size": 732516
+  },
+  {
+   "file": "g3-B18-r2.bin",
+   "worker": 6,
+   "seconds": 100.56435929199999,
+   "sha": "28d7749b863452508968ac87af50d3618083bf3e348ee7a6e21ba31a61ac9cec",
+   "size": 1867096
+  },
+  {
+   "file": "g1-B18-r2.bin",
+   "worker": 6,
+   "seconds": 43.59247133299999,
+   "sha": "6bc0a76049156aa70b6e534b1baeb17ea39d4c6659f29ac9cc30e4b6fec423cd",
+   "size": 1074164
+  },
+  {
+   "file": "g0-B10-r1.bin",
+   "worker": 6,
+   "seconds": 0.9774897080000073,
+   "sha": "dc782836b12085a1133de7de32ebeb335498a34de6f7c0476f6533594a56d334",
+   "size": 256900
+  },
+  {
+   "file": "g0-B10-r2.bin",
+   "worker": 6,
+   "seconds": 2.4569837079999957,
+   "sha": "5c79c7edc312b45e2707ba97a4bd2fd6b8b27ef58541e4679e6f66a37766357f",
+   "size": 290612
+  },
+  {
+   "file": "g5-B18-r0.bin",
+   "worker": 6,
+   "seconds": 8.019880166999997,
+   "sha": "1afb5bcc24b2e5963594bfbebf054e557a5ec47478b8a568f775559e4daafde6",
+   "size": 1347304
+  },
+  {
+   "file": "g5-B14-r0.bin",
+   "worker": 6,
+   "seconds": 3.8512248330000034,
+   "sha": "d0b3f8f7d5ddd086db5f8d08b9cfce9d17f2a45a912702a4763ddd4ac3209917",
+   "size": 825176
+  },
+  {
+   "file": "g5-B10-r0.bin",
+   "worker": 6,
+   "seconds": 1.9029716670000028,
+   "sha": "0f5e8b803e2aa83ce27931e611c41f39ae7efc01f1ccc2ca68a4a91bc963149e",
+   "size": 433384
+  },
+  {
+   "file": "g5-B10-r3.bin",
+   "worker": 6,
+   "seconds": 1.6439865830000144,
+   "sha": "969f0b71402ed01c000aa7dcb8bca9ad42c0b2ae1d6586c572d707e0743532d2",
+   "size": 431592
+  },
+  {
+   "file": "g3-B18-r3.bin",
+   "worker": 7,
+   "seconds": 116.554351875,
+   "sha": "ff775b8c744281ac048571c6fa9563a3f6ca6dc73fc0d7218675b66a5db8fc7a",
+   "size": 1956808
+  },
+  {
+   "file": "g1-B18-r3.bin",
+   "worker": 7,
+   "seconds": 51.504064416999995,
+   "sha": "2a620f3d3c12230c2c7e3243c702b8b0fc0cbde27c33e21f2c8865522dc032c4",
+   "size": 1033956
+  }
+ ]
+}

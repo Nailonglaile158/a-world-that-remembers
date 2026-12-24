@@ -1,0 +1,119 @@
+{
+ "rows": [
+  {
+   "g": 0,
+   "b": 18,
+   "seed": 5330000180000,
+   "input": "00",
+   "E": 159073996,
+   "edges": [
+    201,
+    201,
+    201,
+    201
+   ],
+   "board_sha": [
+    "d3c1190373f7b2036edd0f90d3cb0df65be834ee3d8ac1b5fa7bba2d681842d4",
+    "f0d34e782afcb7e1862a83d5f474634572add1036ac4ed7757605f26edb4c6e1",
+    "14ffb5dc0eafa53d635101be8a5f7e89ab5305f225e1342d788d2316ed143e8b",
+    "945e3bc73f567220bd8d8b30c99ff19218464e0b42e7e3ad5b79fdd2618bff5b"
+   ]
+  },
+  {
+   "g": 4,
+   "b": 18,
+   "seed": 5330040180000,
+   "input": "00",
+   "E": 43500265,
+   "edges": [
+    1,
+    2,
+    51,
+    51
+   ],
+   "board_sha": [
+    "c8ee29ad7ba6b9d8aff45b83ed4fc72caaae3413ac12a8d4c2a6098f87b4fc6d",
+    "aabbf031cb978a484ea8463dbd9258c21c8d71873c6b685dcfc339a163c02c6b",
+    "d2061195cdd8bcc77ebead83386a07eea7e4b7c8bc7093596649b7bfd7220d92",
+    "724a1d84eeaccb7e848454c6057f9da90ff048323a9be86437b6de89aefaab5c"
+   ]
+  },
+  {
+   "g": 5,
+   "b": 18,
+   "seed": 5330050180000,
+   "input": "00",
+   "E": 41287692,
+   "edges": [
+    1,
+    2,
+    51,
+    51
+   ],
+   "board_sha": [
+    "7023f44b4ba0de9306d8b5050ae67165444adb59eec6ecd5c027ea8b61a71421",
+    "8f26643a867cf087ff9d085a5defdc17e999c9e718976f0859a0dad460a826d8",
+    "3d7572339ae791723e1079369e5a69ae594718e58a306d76e35ac699ec058603",
+    "5132c08766dbce18b37f10385a471f212396af641d57d826b1aa9dcc33e2f708"
+   ]
+  },
+  {
+   "g": 10,
+   "b": 18,
+   "seed": 5330100180000,
+   "input": "00",
+   "E": 48927563,
+   "edges": [
+    51,
+    51,
+    51,
+    51
+   ],
+   "board_sha": [
+    "1602e37c2f9d03786775b8adf56e0734f777ca60ea4812406ff7e322e82afc97",
+    "a70cbb8ae9cbd1c557b53e95e4a19fa4a26bef8fac1accd9ca8fb6a1966a71e0",
+    "3bee40351c39d45cf220cfefe6e5c06b95b70de96bb326cdf0c1942691b5c923",
+    "971cf482855a55f6a119f110f306ca21f0af8624370e16910b58d5b2a63f3de3"
+   ]
+  },
+  {
+   "g": 50,
+   "b": 18,
+   "seed": 5330500180000,
+   "input": "00",
+   "E": 45293191,
+   "edges": [
+    1,
+    2,
+    34,
+    34
+   ],
+   "board_sha": [
+    "b5e2258056f4098c97b2cbdae60d44488c64e06be4c604670a16369b738150a6",
+    "3d7ad1c936f7b6b511c29e1dc98b552f246f630c3c9ba085a9849ec901c24202",
+    "cd48e1eab1060c972e2d79b8f286bad15a81c0487955ff08b3cf8e8a4a549069",
+    "d99da91a7ff64625191228dc5197fae4e9538d67770c418c1b623db037ea8472"
+   ]
+  },
+  {
+   "g": 60,
+   "b": 18,
+   "seed": 5330600180000,
+   "input": "00",
+   "E": 29720457,
+   "edges": [
+    0,
+    1,
+    10,
+    10
+   ],
+   "board_sha": [
+    "08636f2e8f275411feebcad2b4b087e4f800b9cc0338ca010f69d7d20adb8137",
+    "2205282e77621317643645e14d7e1ec41e82450b3fbae6fcedebdc75cb5a433b",
+    "1a8941ae03e9cea95bd17c23304e9b5e3d94447dd643a16e7fbec136725d6660",
+    "21f2b33c85524e93913f6f396c971edc4a9c98ee4ca3284852a5c35ba2b07cba"
+   ]
+  }
+ ],
+ "seconds": 8.723018249999999
+}

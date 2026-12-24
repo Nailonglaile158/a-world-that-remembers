@@ -1,0 +1,1047 @@
+{
+ "seconds": 132.657320375,
+ "lock": "633f5762083325135f41dc36894bc971b4d78a6d837e0c9946dade7965737286",
+ "extra": true,
+ "files": [
+  {
+   "g": 0,
+   "b": 18,
+   "r": 0,
+   "worker": 0,
+   "file": "00-18-0.bin",
+   "sha": "16e1f90cfd04de70ded20a5e55b88df32b8d81c5aad514a524fb17765bf25231",
+   "bytes": 1022264,
+   "seconds": 81.842238834
+  },
+  {
+   "g": 4,
+   "b": 18,
+   "r": 2,
+   "worker": 0,
+   "file": "04-18-2.bin",
+   "sha": "42e25ce0c39f1c759e63a9d5d3c9875f1179240fbf5b274d26388dfb49ec5f45",
+   "bytes": 506728,
+   "seconds": 8.850972999999996
+  },
+  {
+   "g": 5,
+   "b": 18,
+   "r": 2,
+   "worker": 0,
+   "file": "05-18-2.bin",
+   "sha": "53633fa0ab0b916fadaa5fb68703a15cd9e739c8f1df69f1e167aae375d19a8b",
+   "bytes": 507176,
+   "seconds": 8.297801833000008
+  },
+  {
+   "g": 7,
+   "b": 18,
+   "r": 2,
+   "worker": 0,
+   "file": "07-18-2.bin",
+   "sha": "36135e6a12375445d48dd67798a4c1030cea79797829ff47f8624fe3d8e2a58a",
+   "bytes": 556120,
+   "seconds": 8.147027374999993
+  },
+  {
+   "g": 9,
+   "b": 18,
+   "r": 1,
+   "worker": 0,
+   "file": "09-18-1.bin",
+   "sha": "44c0c42b7b15f32db272d535ab1e60dd1ab58c4ccebfa641c5836c50b0f8ec45",
+   "bytes": 550744,
+   "seconds": 8.130776833999988
+  },
+  {
+   "g": 7,
+   "b": 14,
+   "r": 2,
+   "worker": 0,
+   "file": "07-14-2.bin",
+   "sha": "3063b2a116ae48f0f28d4bfdba2a6019c1c3b00147e4ba684b45904283f417c0",
+   "bytes": 379352,
+   "seconds": 3.5824392919999895
+  },
+  {
+   "g": 9,
+   "b": 14,
+   "r": 2,
+   "worker": 0,
+   "file": "09-14-2.bin",
+   "sha": "15303ea911c1b54f0800ac9cc6fb3182cad41224dd7ce7eb4b21fc24c46174fd",
+   "bytes": 377336,
+   "seconds": 3.4055010419999974
+  },
+  {
+   "g": 8,
+   "b": 10,
+   "r": 1,
+   "worker": 0,
+   "file": "08-10-1.bin",
+   "sha": "e059409fd822a4be077f4cfbb8b3501dec3112fd1d20747696567d1d1be1237b",
+   "bytes": 246888,
+   "seconds": 1.293581040999996
+  },
+  {
+   "g": 6,
+   "b": 6,
+   "r": 1,
+   "worker": 0,
+   "file": "06-06-1.bin",
+   "sha": "af1349bb36c7b7544a17c18db2af1219e0f2c00bacc423b217b290b58a328a4e",
+   "bytes": 161528,
+   "seconds": 0.25513483400000325
+  },
+  {
+   "g": 6,
+   "b": 6,
+   "r": 3,
+   "worker": 0,
+   "file": "06-06-3.bin",
+   "sha": "4e40db511b07037a176dab05502171d48a650c352c439bba90378636438db326",
+   "bytes": 160184,
+   "seconds": 0.25033487499999296
+  },
+  {
+   "g": 7,
+   "b": 6,
+   "r": 3,
+   "worker": 0,
+   "file": "07-06-3.bin",
+   "sha": "90897ceb08d449e6fa2adde3d4a9996221fb2156aee4029fe5c96ca54f4594a9",
+   "bytes": 160184,
+   "seconds": 0.24964975000000322
+  },
+  {
+   "g": 9,
+   "b": 6,
+   "r": 0,
+   "worker": 0,
+   "file": "09-06-0.bin",
+   "sha": "902f487c165e6e95e9cbfc1d87ad52f780fe71522a2c78852316cdddf4b59cec",
+   "bytes": 160184,
+   "seconds": 0.22815862500000605
+  },
+  {
+   "g": 0,
+   "b": 18,
+   "r": 1,
+   "worker": 1,
+   "file": "00-18-1.bin",
+   "sha": "687ce6570ecc75c0e02df03d334611a7666c557cbebea0c33ecf06a4e8731c25",
+   "bytes": 1194408,
+   "seconds": 82.169156667
+  },
+  {
+   "g": 4,
+   "b": 18,
+   "r": 3,
+   "worker": 1,
+   "file": "04-18-3.bin",
+   "sha": "cef99b8e9d3fe729c406056f5e62a3eb447c79ad8ad27a5df3eadd469448bfdd",
+   "bytes": 507736,
+   "seconds": 8.973340707999995
+  },
+  {
+   "g": 6,
+   "b": 18,
+   "r": 0,
+   "worker": 1,
+   "file": "06-18-0.bin",
+   "sha": "eb1aaab6cbc4f202cdad91882b9738aef1195c80d4a4eeeb1d8ca0ea6d536c76",
+   "bytes": 559928,
+   "seconds": 9.064297584000002
+  },
+  {
+   "g": 8,
+   "b": 18,
+   "r": 0,
+   "worker": 1,
+   "file": "08-18-0.bin",
+   "sha": "ecb73e4d336ea4bf3770478f6f137cf27078cb8f648551b1df6681129bb8bc0d",
+   "bytes": 551976,
+   "seconds": 7.499503750000002
+  },
+  {
+   "g": 9,
+   "b": 18,
+   "r": 3,
+   "worker": 1,
+   "file": "09-18-3.bin",
+   "sha": "d2cd354c2d7f3d222cfd2db429a65df905b8cd004f7525bd1b0b48f05fc70785",
+   "bytes": 550632,
+   "seconds": 7.09185633300001
+  },
+  {
+   "g": 7,
+   "b": 14,
+   "r": 0,
+   "worker": 1,
+   "file": "07-14-0.bin",
+   "sha": "8c5e1519029038d35297bd181bd909831df3c6911e71ed75be2157246c1e9d40",
+   "bytes": 380920,
+   "seconds": 3.816331875000003
+  },
+  {
+   "g": 8,
+   "b": 14,
+   "r": 3,
+   "worker": 1,
+   "file": "08-14-3.bin",
+   "sha": "34aaf72f5d8b1b7be4e3bb965e5bf22b2006f0a5e73fa66c698f91fac1aa8ed8",
+   "bytes": 377112,
+   "seconds": 3.3730289160000098
+  },
+  {
+   "g": 7,
+   "b": 10,
+   "r": 2,
+   "worker": 1,
+   "file": "07-10-2.bin",
+   "sha": "f58773bf22e6301cc6617e8d2fe5e02234b407d7756e82feab2d21a6db07c352",
+   "bytes": 248232,
+   "seconds": 1.2838045000000022
+  },
+  {
+   "g": 9,
+   "b": 10,
+   "r": 2,
+   "worker": 1,
+   "file": "09-10-2.bin",
+   "sha": "8c8415a651c675143648c1c2de64de119e12c53fcdd2739266280b0d66ad2524",
+   "bytes": 246552,
+   "seconds": 1.2586415000000102
+  },
+  {
+   "g": 0,
+   "b": 18,
+   "r": 2,
+   "worker": 2,
+   "file": "00-18-2.bin",
+   "sha": "6ca9f4b2833267bdcc1739e8fc44030d50d19c2d63f92ed8d855c56f36c846ff",
+   "bytes": 1073896,
+   "seconds": 75.60406512499999
+  },
+  {
+   "g": 4,
+   "b": 18,
+   "r": 0,
+   "worker": 2,
+   "file": "04-18-0.bin",
+   "sha": "74dd2601d810005dc2197b5da0d883f5ddf81bfefbe296570ab2ab40dde63071",
+   "bytes": 506840,
+   "seconds": 8.598619875000011
+  },
+  {
+   "g": 5,
+   "b": 18,
+   "r": 0,
+   "worker": 2,
+   "file": "05-18-0.bin",
+   "sha": "7580a7e6fc3fee7813b2a36bdb1e45f59c32a11b1c0c5cfbb72a195023b5d304",
+   "bytes": 506280,
+   "seconds": 8.432869041999993
+  },
+  {
+   "g": 6,
+   "b": 18,
+   "r": 1,
+   "worker": 2,
+   "file": "06-18-1.bin",
+   "sha": "2a5fee3fe3a21a9f840126ff7421d80680bfa185c20b07a90a7f25b2d0c345c5",
+   "bytes": 577848,
+   "seconds": 14.469242209
+  },
+  {
+   "g": 9,
+   "b": 18,
+   "r": 0,
+   "worker": 2,
+   "file": "09-18-0.bin",
+   "sha": "e783fc8e5e5ec1111af5e4dd6c580be4f83717393f27394be38741beacd54d28",
+   "bytes": 550968,
+   "seconds": 8.060783165999993
+  },
+  {
+   "g": 7,
+   "b": 14,
+   "r": 1,
+   "worker": 2,
+   "file": "07-14-1.bin",
+   "sha": "321f45be6fc87ee5717086e42dcb0c3e80245e87132c15522dc599a64f0ac1f9",
+   "bytes": 377784,
+   "seconds": 3.5070864169999965
+  },
+  {
+   "g": 9,
+   "b": 14,
+   "r": 1,
+   "worker": 2,
+   "file": "09-14-1.bin",
+   "sha": "43a73a66cf935f9b70331bde7b53471325f646ed36662250abdbe2d793a3528e",
+   "bytes": 377336,
+   "seconds": 3.347824290999995
+  },
+  {
+   "g": 7,
+   "b": 10,
+   "r": 3,
+   "worker": 2,
+   "file": "07-10-3.bin",
+   "sha": "ac8bd2fed679d90ac3bbcd90fd0a900f52be36fd0d7b0f779f5f6ca1e67811a9",
+   "bytes": 247224,
+   "seconds": 1.2864753329999985
+  },
+  {
+   "g": 9,
+   "b": 10,
+   "r": 3,
+   "worker": 2,
+   "file": "09-10-3.bin",
+   "sha": "2e9b9456162aaab06a30f882cbffa40948d78cee3e958eace20426586630676b",
+   "bytes": 246216,
+   "seconds": 1.189741374999997
+  },
+  {
+   "g": 0,
+   "b": 18,
+   "r": 3,
+   "worker": 3,
+   "file": "00-18-3.bin",
+   "sha": "79d5a6d96369d7cbacccc489287db0b4af89219a45a82fe2fae7c7527b887455",
+   "bytes": 1092152,
+   "seconds": 80.02387295899999
+  },
+  {
+   "g": 4,
+   "b": 18,
+   "r": 1,
+   "worker": 3,
+   "file": "04-18-1.bin",
+   "sha": "f89d74122ae4aa57008b71c177c485a7f23efe5e04d7848b5bf1916942ca03b0",
+   "bytes": 507512,
+   "seconds": 8.633735875
+  },
+  {
+   "g": 5,
+   "b": 18,
+   "r": 1,
+   "worker": 3,
+   "file": "05-18-1.bin",
+   "sha": "21d6503d9913af06f6a078e919535c470d0d151c4d6a83b146ccc8016c1fcece",
+   "bytes": 508408,
+   "seconds": 8.392169666000001
+  },
+  {
+   "g": 7,
+   "b": 18,
+   "r": 1,
+   "worker": 3,
+   "file": "07-18-1.bin",
+   "sha": "cfdf1069318edf8f7c67b7509c5283a184d0edfd78afe1478c3f11bb63541c73",
+   "bytes": 556792,
+   "seconds": 8.516004874999993
+  },
+  {
+   "g": 8,
+   "b": 18,
+   "r": 2,
+   "worker": 3,
+   "file": "08-18-2.bin",
+   "sha": "af8163c55bcad9a8564926c06a60e69b9d68389393e357d09311bfb1af7a3ef8",
+   "bytes": 551416,
+   "seconds": 7.849198250000001
+  },
+  {
+   "g": 6,
+   "b": 14,
+   "r": 1,
+   "worker": 3,
+   "file": "06-14-1.bin",
+   "sha": "409f01323a9ab1f74d57fbeac19b437c3efa588b458efd3c15991acd2d111511",
+   "bytes": 389544,
+   "seconds": 4.5576777500000105
+  },
+  {
+   "g": 8,
+   "b": 14,
+   "r": 2,
+   "worker": 3,
+   "file": "08-14-2.bin",
+   "sha": "0cfb2ef1c97ce9a37703c713e7dd9a3a79464b07436b8d9826b5bb41e9ce8ce6",
+   "bytes": 377560,
+   "seconds": 3.4203963749999957
+  },
+  {
+   "g": 6,
+   "b": 10,
+   "r": 2,
+   "worker": 3,
+   "file": "06-10-2.bin",
+   "sha": "6521a4751322e6a629a8aa1d672ec7f860e3aab66ea5ce31d5b1de89ed129bcc",
+   "bytes": 248232,
+   "seconds": 1.3132436250000126
+  },
+  {
+   "g": 8,
+   "b": 10,
+   "r": 2,
+   "worker": 3,
+   "file": "08-10-2.bin",
+   "sha": "6adcbe8a17aa99ad8e2ad8f3bf9df7d4965c64b1a87ab4e5b9f82593c1645e70",
+   "bytes": 245880,
+   "seconds": 1.2259237920000032
+  },
+  {
+   "g": 7,
+   "b": 6,
+   "r": 0,
+   "worker": 3,
+   "file": "07-06-0.bin",
+   "sha": "24d581d3469fecb527c8b3fb1debe3e6033a0835fe3439b55619ae9c14cbf88b",
+   "bytes": 158840,
+   "seconds": 0.2558690420000005
+  },
+  {
+   "g": 8,
+   "b": 6,
+   "r": 1,
+   "worker": 3,
+   "file": "08-06-1.bin",
+   "sha": "48d0e2704b89a30c3da17026ea1c6aca127b036c782a902e1f2817fec3fe85e2",
+   "bytes": 125800,
+   "seconds": 0.2704583339999971
+  },
+  {
+   "g": 9,
+   "b": 6,
+   "r": 3,
+   "worker": 3,
+   "file": "09-06-3.bin",
+   "sha": "c97b85f745dbe64c9e9a31f6b9b180a2c02622fc72de6b549c9eadad980772a2",
+   "bytes": 158840,
+   "seconds": 0.21487308400000416
+  },
+  {
+   "g": 1,
+   "b": 18,
+   "r": 0,
+   "worker": 4,
+   "file": "01-18-0.bin",
+   "sha": "2c3c6197db25ae82a5a8ec5b5edd86f91f00cf89b613b2b07530aa899db005d7",
+   "bytes": 819320,
+   "seconds": 27.287308875
+  },
+  {
+   "g": 2,
+   "b": 18,
+   "r": 1,
+   "worker": 4,
+   "file": "02-18-1.bin",
+   "sha": "1abedede4e95238ad95e6ef9494471a3512878e1f35b4ac7b66e4e701a8e7117",
+   "bytes": 646392,
+   "seconds": 30.697520625000003
+  },
+  {
+   "g": 3,
+   "b": 18,
+   "r": 0,
+   "worker": 4,
+   "file": "03-18-0.bin",
+   "sha": "9dc7a9092c9977b26557bb31a2f024d77a15d60478c49829cf995cb86622f5a5",
+   "bytes": 662744,
+   "seconds": 34.864929334
+  },
+  {
+   "g": 6,
+   "b": 18,
+   "r": 2,
+   "worker": 4,
+   "file": "06-18-2.bin",
+   "sha": "32859719ed6ef224fa2798e2d8a43b5f161741393b10265cad7414afe31e88f8",
+   "bytes": 582216,
+   "seconds": 13.436087917000009
+  },
+  {
+   "g": 8,
+   "b": 18,
+   "r": 3,
+   "worker": 4,
+   "file": "08-18-3.bin",
+   "sha": "79ce3f9d5901f773773672ff4194991ab39d33edf45ea806a14286a2963be566",
+   "bytes": 551640,
+   "seconds": 7.794807291999987
+  },
+  {
+   "g": 6,
+   "b": 14,
+   "r": 2,
+   "worker": 4,
+   "file": "06-14-2.bin",
+   "sha": "2ecaaf5d4ccf380e0ae41009b7f2ead05ab5879e855a556addd9986254b99c0a",
+   "bytes": 381816,
+   "seconds": 3.8724810840000004
+  },
+  {
+   "g": 8,
+   "b": 14,
+   "r": 1,
+   "worker": 4,
+   "file": "08-14-1.bin",
+   "sha": "3f693a39558ea461fa679ac34970a96e82323258bb430b03af5c9d05e5c2a931",
+   "bytes": 377896,
+   "seconds": 3.4857925840000092
+  },
+  {
+   "g": 6,
+   "b": 10,
+   "r": 3,
+   "worker": 4,
+   "file": "06-10-3.bin",
+   "sha": "9823c4a2f5a52308270370411f3cb09366f7a7252efaeed51334acb8d8731217",
+   "bytes": 248568,
+   "seconds": 1.2769630000000092
+  },
+  {
+   "g": 8,
+   "b": 10,
+   "r": 3,
+   "worker": 4,
+   "file": "08-10-3.bin",
+   "sha": "a07467a8704f7767a96dd944d2a71ccfbda962698959756965fdec611414d185",
+   "bytes": 247224,
+   "seconds": 1.3008643329999927
+  },
+  {
+   "g": 7,
+   "b": 6,
+   "r": 2,
+   "worker": 4,
+   "file": "07-06-2.bin",
+   "sha": "977f7dce7c69c135aa9be4a3befe41f1c9e42497a11655d051b8348c460a2a0d",
+   "bytes": 160184,
+   "seconds": 0.25499954100000366
+  },
+  {
+   "g": 8,
+   "b": 6,
+   "r": 2,
+   "worker": 4,
+   "file": "08-06-2.bin",
+   "sha": "cdaf5ece5cb9ba30f8171f3b0e8b1127a21c41b8271a167056a44c353160f7b8",
+   "bytes": 151672,
+   "seconds": 0.2630090420000073
+  },
+  {
+   "g": 1,
+   "b": 18,
+   "r": 1,
+   "worker": 5,
+   "file": "01-18-1.bin",
+   "sha": "a7a59cb27634b510746d11aeddce35c0be64a0a32e7ed239eb9e35c8dee5ba95",
+   "bytes": 820552,
+   "seconds": 27.589238499999997
+  },
+  {
+   "g": 2,
+   "b": 18,
+   "r": 2,
+   "worker": 5,
+   "file": "02-18-2.bin",
+   "sha": "38918df53dd4ad12d9ad8de5a983adcaf9ad1c9f521a636c1dfee5a7b7d51941",
+   "bytes": 647848,
+   "seconds": 31.565057375000002
+  },
+  {
+   "g": 3,
+   "b": 18,
+   "r": 2,
+   "worker": 5,
+   "file": "03-18-2.bin",
+   "sha": "0c1ddcebd56a0c40fd14c2e3440a82ae16b2d9b124c1ce198b24702ea0955670",
+   "bytes": 652664,
+   "seconds": 31.847081000000003
+  },
+  {
+   "g": 5,
+   "b": 18,
+   "r": 3,
+   "worker": 5,
+   "file": "05-18-3.bin",
+   "sha": "2bb3b9b0016a87706b72f57b1f82350401ca916ab526dfcddaea32de5e728c39",
+   "bytes": 507624,
+   "seconds": 8.264183625000001
+  },
+  {
+   "g": 7,
+   "b": 18,
+   "r": 3,
+   "worker": 5,
+   "file": "07-18-3.bin",
+   "sha": "a0d4331be27d98e5754b318035b430f30e891884764d8ec568763a46ac43fe67",
+   "bytes": 553208,
+   "seconds": 8.334513041999998
+  },
+  {
+   "g": 9,
+   "b": 18,
+   "r": 2,
+   "worker": 5,
+   "file": "09-18-2.bin",
+   "sha": "90b5f8e4609d0afbb56aa8d79b53c49862a6142188886b562a863ac0ac9da13f",
+   "bytes": 550520,
+   "seconds": 7.683910375000011
+  },
+  {
+   "g": 7,
+   "b": 14,
+   "r": 3,
+   "worker": 5,
+   "file": "07-14-3.bin",
+   "sha": "393c7864438d723986e7a5911773ce9795b41fd0e2a31a05d3256da4a8079799",
+   "bytes": 378456,
+   "seconds": 3.5944720000000103
+  },
+  {
+   "g": 9,
+   "b": 14,
+   "r": 3,
+   "worker": 5,
+   "file": "09-14-3.bin",
+   "sha": "6f753c98d66c044fd3e903ef92840e67da61c374e8a07a2859f8139f89750a81",
+   "bytes": 377224,
+   "seconds": 3.3066793339999947
+  },
+  {
+   "g": 8,
+   "b": 10,
+   "r": 0,
+   "worker": 5,
+   "file": "08-10-0.bin",
+   "sha": "83456c88429e7b41aa0bd067c04d0f95f62287049e774b6d317188fb9a51eccb",
+   "bytes": 246216,
+   "seconds": 1.274380249999993
+  },
+  {
+   "g": 6,
+   "b": 6,
+   "r": 0,
+   "worker": 5,
+   "file": "06-06-0.bin",
+   "sha": "6b04d92621e8ab5c30b7763a44d3ce7a46f7ba9f2fda0afb37b9e8329749e376",
+   "bytes": 160184,
+   "seconds": 0.2772451670000038
+  },
+  {
+   "g": 6,
+   "b": 6,
+   "r": 2,
+   "worker": 5,
+   "file": "06-06-2.bin",
+   "sha": "722b8f98160ae524240a43df931bd674b7eb9c640fa8327cbe853efea5babed9",
+   "bytes": 161192,
+   "seconds": 0.2749739159999933
+  },
+  {
+   "g": 7,
+   "b": 6,
+   "r": 1,
+   "worker": 5,
+   "file": "07-06-1.bin",
+   "sha": "7447c63fc87ea178e9e842826d3f87f2b5399e68ec4d44852ba55748b1e229b1",
+   "bytes": 160184,
+   "seconds": 0.26010645799999565
+  },
+  {
+   "g": 8,
+   "b": 6,
+   "r": 3,
+   "worker": 5,
+   "file": "08-06-3.bin",
+   "sha": "c2e1bbb6a4535673292ad63cc106574a2cf1b88b83242642e393a13fc8dcde76",
+   "bytes": 161528,
+   "seconds": 0.2821995000000044
+  },
+  {
+   "g": 1,
+   "b": 18,
+   "r": 2,
+   "worker": 6,
+   "file": "01-18-2.bin",
+   "sha": "655140ce385766ca885719a42e132c96a392f6c9886aa8c5afdf3485cae93507",
+   "bytes": 819544,
+   "seconds": 27.271744542
+  },
+  {
+   "g": 2,
+   "b": 18,
+   "r": 0,
+   "worker": 6,
+   "file": "02-18-0.bin",
+   "sha": "bc0f85fff09c8c0f8ca8a800648900b38c2e388701f9f92d3f44a50369ce093c",
+   "bytes": 658600,
+   "seconds": 32.960280333
+  },
+  {
+   "g": 3,
+   "b": 18,
+   "r": 3,
+   "worker": 6,
+   "file": "03-18-3.bin",
+   "sha": "1eb3ce9751a2cfdeefc31cacaf6696d9df8068284e0d906462a23ec36249b80d",
+   "bytes": 656696,
+   "seconds": 36.0400675
+  },
+  {
+   "g": 7,
+   "b": 18,
+   "r": 0,
+   "worker": 6,
+   "file": "07-18-0.bin",
+   "sha": "ddd9ba3d7ef9412531b6129685d646925a3af92d14687553dbf0ca26065cbeab",
+   "bytes": 553992,
+   "seconds": 7.9832526249999916
+  },
+  {
+   "g": 8,
+   "b": 18,
+   "r": 1,
+   "worker": 6,
+   "file": "08-18-1.bin",
+   "sha": "b308ae7c8f49b61966d3e5fdb04dfed0939988abf9b5621368e4acc77c1492cd",
+   "bytes": 551752,
+   "seconds": 7.505734207999993
+  },
+  {
+   "g": 6,
+   "b": 14,
+   "r": 0,
+   "worker": 6,
+   "file": "06-14-0.bin",
+   "sha": "e6261510f9a3e9506831fb02f99a5285db9caa3d9b3b22eb7d6db31166863dd4",
+   "bytes": 382264,
+   "seconds": 3.6943443340000073
+  },
+  {
+   "g": 8,
+   "b": 14,
+   "r": 0,
+   "worker": 6,
+   "file": "08-14-0.bin",
+   "sha": "12a1ea7ed2a08d19743dbfcb2f9ec8bd93cef167e7b17b43e93fb514701d62fd",
+   "bytes": 377784,
+   "seconds": 3.4937096670000045
+  },
+  {
+   "g": 6,
+   "b": 10,
+   "r": 0,
+   "worker": 6,
+   "file": "06-10-0.bin",
+   "sha": "d5189fc3fe8c5e31cb7097bc2b778582a670386ba0069d71107f985e537c7689",
+   "bytes": 248456,
+   "seconds": 1.3041047089999864
+  },
+  {
+   "g": 6,
+   "b": 10,
+   "r": 1,
+   "worker": 6,
+   "file": "06-10-1.bin",
+   "sha": "24a577046ddff76636274338b84c58500816d6e81dd457d3fe7f67852d633f8a",
+   "bytes": 253272,
+   "seconds": 1.3487220000000093
+  },
+  {
+   "g": 7,
+   "b": 10,
+   "r": 0,
+   "worker": 6,
+   "file": "07-10-0.bin",
+   "sha": "2d893298c86d38656270ab36741483964969c735944a98d1527ae6d5bc3e5760",
+   "bytes": 246216,
+   "seconds": 1.2859919999999931
+  },
+  {
+   "g": 9,
+   "b": 10,
+   "r": 0,
+   "worker": 6,
+   "file": "09-10-0.bin",
+   "sha": "41cc9a74e5241cff4488c482fdd426204fad3aa08e958779e56e877ff52baeac",
+   "bytes": 245880,
+   "seconds": 1.2339782079999964
+  },
+  {
+   "g": 8,
+   "b": 6,
+   "r": 0,
+   "worker": 6,
+   "file": "08-06-0.bin",
+   "sha": "2a7f1ed856494dcf5ff7ba6ee3cf772d68bc19ed8f3c4731289149cd17f77465",
+   "bytes": 160184,
+   "seconds": 0.25772324999999796
+  },
+  {
+   "g": 9,
+   "b": 6,
+   "r": 1,
+   "worker": 6,
+   "file": "09-06-1.bin",
+   "sha": "56538ab71ffce38858995c246d796bb19b1fc25cb7c040be3fc1cda069812919",
+   "bytes": 159176,
+   "seconds": 0.24549758300000235
+  },
+  {
+   "g": 1,
+   "b": 18,
+   "r": 3,
+   "worker": 7,
+   "file": "01-18-3.bin",
+   "sha": "4498aab78ad2c0bfdc13454d5c62facc94da1ff7e41641bccb36b423d979dd5c",
+   "bytes": 820776,
+   "seconds": 27.690299749999998
+  },
+  {
+   "g": 2,
+   "b": 18,
+   "r": 3,
+   "worker": 7,
+   "file": "02-18-3.bin",
+   "sha": "ffb473efb41163d9fb3cf4e48e7d94c8661d38afb785783dd1b5f6b775d04241",
+   "bytes": 644600,
+   "seconds": 30.715503832999996
+  },
+  {
+   "g": 3,
+   "b": 18,
+   "r": 1,
+   "worker": 7,
+   "file": "03-18-1.bin",
+   "sha": "4a334fc6fa123fd8e1933e59e5bd3ad315c51a04b47993f9989fcf4e5139fcaa",
+   "bytes": 666104,
+   "seconds": 37.834620083000004
+  },
+  {
+   "g": 6,
+   "b": 18,
+   "r": 3,
+   "worker": 7,
+   "file": "06-18-3.bin",
+   "sha": "f5bc7c729390747f5c7cb64effbd328ecb86b22c50c4c4d57e3006238c935f05",
+   "bytes": 583336,
+   "seconds": 18.276558417000004
+  },
+  {
+   "g": 6,
+   "b": 14,
+   "r": 3,
+   "worker": 7,
+   "file": "06-14-3.bin",
+   "sha": "a91da6fbd92a930993effa929c84dcd9dfc2d80cb8a233b0513e7d219ed076c4",
+   "bytes": 382152,
+   "seconds": 4.122027958000004
+  },
+  {
+   "g": 9,
+   "b": 14,
+   "r": 0,
+   "worker": 7,
+   "file": "09-14-0.bin",
+   "sha": "ed8f0a743198080d048abb24139770ef85974a17e818e8e4fdd02557394db287",
+   "bytes": 376440,
+   "seconds": 3.2242163750000117
+  },
+  {
+   "g": 7,
+   "b": 10,
+   "r": 1,
+   "worker": 7,
+   "file": "07-10-1.bin",
+   "sha": "bd73f99ce85297796c2ab14b88b9736a746830d5fbefe0d9e6c8845a9eb62b35",
+   "bytes": 253384,
+   "seconds": 1.3828051670000008
+  },
+  {
+   "g": 9,
+   "b": 10,
+   "r": 1,
+   "worker": 7,
+   "file": "09-10-1.bin",
+   "sha": "8a4349e3c24798a9f48c2b9ebb3adabf83465bfa2319fa17de621477ca10cd64",
+   "bytes": 247224,
+   "seconds": 1.1711390410000035
+  },
+  {
+   "g": 9,
+   "b": 6,
+   "r": 2,
+   "worker": 7,
+   "file": "09-06-2.bin",
+   "sha": "bafd6b84ec10de72dd1094f83ab27a0927b57d34292c60d582e779f8379fc13a",
+   "bytes": 160184,
+   "seconds": 0.22062845899999672
+  },
+  {
+   "g": 10,
+   "b": 18,
+   "r": 0,
+   "worker": 0,
+   "file": "10-18-0.bin",
+   "sha": "6c57478516fac499bc914bdb6d8284e1893b77d41c311f3a1cd5d10e485407cf",
+   "bytes": 549736,
+   "seconds": 7.972710333999984
+  },
+  {
+   "g": 10,
+   "b": 18,
+   "r": 1,
+   "worker": 1,
+   "file": "10-18-1.bin",
+   "sha": "ce0e9a6ffb257a4aaeab7854607e83ad3e9ae42796bd0b74aa2bea13da73b0ee",
+   "bytes": 549288,
+   "seconds": 7.739707584000001
+  },
+  {
+   "g": 10,
+   "b": 18,
+   "r": 2,
+   "worker": 2,
+   "file": "10-18-2.bin",
+   "sha": "7e6424d0ccdf124ff50a17b6c262db6a7d0c4224c58f006884aaf327f6fd23fd",
+   "bytes": 549512,
+   "seconds": 7.757993625000012
+  },
+  {
+   "g": 10,
+   "b": 18,
+   "r": 3,
+   "worker": 3,
+   "file": "10-18-3.bin",
+   "sha": "acf087dad344068d6910f6c69f6d2c73edfeb6544d7aaf334a7a117f567e45e6",
+   "bytes": 549176,
+   "seconds": 7.686429042
+  },
+  {
+   "g": 10,
+   "b": 14,
+   "r": 0,
+   "worker": 4,
+   "file": "10-14-0.bin",
+   "sha": "2d54e003b5a7bb6edee81b2f5c9abdfe81750b7d3cfd269d7873ea726439402f",
+   "bytes": 376328,
+   "seconds": 3.685194958999986
+  },
+  {
+   "g": 10,
+   "b": 10,
+   "r": 1,
+   "worker": 4,
+   "file": "10-10-1.bin",
+   "sha": "d70827473607ac7c2398dfc7a858a44c00ddb60a7b1c6c0d9b60f5752b8b1fb9",
+   "bytes": 246440,
+   "seconds": 1.2358116249999966
+  },
+  {
+   "g": 10,
+   "b": 6,
+   "r": 3,
+   "worker": 4,
+   "file": "10-06-3.bin",
+   "sha": "ceb0fd9965bb41b730a4a361aab984d5910331ee48afc9f3e9fcc178a9a16587",
+   "bytes": 159064,
+   "seconds": 0.23490387500001475
+  },
+  {
+   "g": 10,
+   "b": 14,
+   "r": 1,
+   "worker": 5,
+   "file": "10-14-1.bin",
+   "sha": "21b53960e8d693b8bc4ff5c1df9b1f80c05f9137e6ae4dc2625dbd139343b76c",
+   "bytes": 376440,
+   "seconds": 3.7652252919999967
+  },
+  {
+   "g": 10,
+   "b": 10,
+   "r": 2,
+   "worker": 5,
+   "file": "10-10-2.bin",
+   "sha": "6d4048584fe2e30d459d4a028d6d0d01ec7cab6c6092b63e4cacbf2e484d5fa2",
+   "bytes": 245880,
+   "seconds": 1.1553116659999887
+  },
+  {
+   "g": 10,
+   "b": 6,
+   "r": 2,
+   "worker": 5,
+   "file": "10-06-2.bin",
+   "sha": "dbb4ff9d20fb7e7f0daeb45bc0709f6dc7b07b67143e7bcc426be948eaa19fca",
+   "bytes": 158840,
+   "seconds": 0.24683129099997814
+  },
+  {
+   "g": 10,
+   "b": 14,
+   "r": 2,
+   "worker": 6,
+   "file": "10-14-2.bin",
+   "sha": "cbabba953522aa859486e7e93862f43f400e4a77fabeeb4de572cac3dfdfae7a",
+   "bytes": 376440,
+   "seconds": 3.213500458999988
+  },
+  {
+   "g": 10,
+   "b": 10,
+   "r": 0,
+   "worker": 6,
+   "file": "10-10-0.bin",
+   "sha": "ab3da5c5d16d0fd5b3cf2bd9c056040499aebef1ddd0c9a0f4626842eff87b85",
+   "bytes": 246328,
+   "seconds": 1.2007925420000163
+  },
+  {
+   "g": 10,
+   "b": 6,
+   "r": 0,
+   "worker": 6,
+   "file": "10-06-0.bin",
+   "sha": "e7e801f9734be50900280d52b4d2be661506b4356e663298e0aa986c9d79aac1",
+   "bytes": 158840,
+   "seconds": 0.25759854200001087
+  },
+  {
+   "g": 10,
+   "b": 6,
+   "r": 1,
+   "worker": 6,
+   "file": "10-06-1.bin",
+   "sha": "563b6250917d52ca5e393c00ccc8426009147613068e10eb782e1bb8b3e706d1",
+   "bytes": 159848,
+   "seconds": 0.25814649999998096
+  },
+  {
+   "g": 10,
+   "b": 14,
+   "r": 3,
+   "worker": 7,
+   "file": "10-14-3.bin",
+   "sha": "0d37fc0751bdcba4bf3f3a014439bb15c61d77e03c4cac17dac460040ec3dd63",
+   "bytes": 376216,
+   "seconds": 3.875686083000005
+  },
+  {
+   "g": 10,
+   "b": 10,
+   "r": 3,
+   "worker": 7,
+   "file": "10-10-3.bin",
+   "sha": "77ee4710e8a8a0cd8506fdbb2076be2506915abaf9a98256883431107498de4e",
+   "bytes": 246328,
+   "seconds": 1.2060279579999929
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+{
+  "start": "2026-12-24T19:44:52+08:00",
+  "seal": "2026-12-24T20:03:45+08:00",
+  "elapsed": 1133.98,
+  "cpu": "Apple M4",
+  "cores": 10,
+  "ram": 25769803776,
+  "arch": "arm64",
+  "os": "ProductName:\t\tmacOS\nProductVersion:\t\t27.2\nBuildVersion:\t\t26B123",
+  "python": "3.9.6 (default, Oct 19 2026, 19:18:13) \n[Clang 21.0.0 (clang-2100.4.1.1)]",
+  "cc": "Apple clang version 21.0.0 (clang-2100.4.1.1)\nTarget: arm64-apple-darwin27.2.0\nThread model: posix\nInstalledDir: /Library/Developer/CommandLineTools/usr/bin",
+  "flags": [
+    "-O3",
+    "-std=c99",
+    "-fno-math-errno",
+    "-ffp-contract=off"
+  ],
+  "kernel": "5f3ec12add63e8529202bf700af3f1724b3c214cef27aaf907bdf864f6b03642",
+  "final": "a96b9dc98dc9463d966af3645e262b43ab702418ce203a87dcbbdd34e73b6ac2",
+  "reference": "6fd1439131749b999753a1d1452ed61636f1336d00f00118cf797dd2da8d66e3",
+  "archive": "913e786a5f553e926928317ff1feb34c0f83b15ee168ea0f3f2eb5edbfd1b723",
+  "r50": "7a4b45ddb4115e42d95ff0d1b790358af5b8fb159f2b2515832b149c2b3460af",
+  "R32_emitted_source": "aa51c0ec47c4ac95f139e268fd0acfa7dcd3e79d729bf3d32d72419d00c8dfae"
+}

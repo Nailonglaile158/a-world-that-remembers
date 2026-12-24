@@ -1,0 +1,57 @@
+[
+  {
+    "seed": 5320100180000,
+    "input": 0,
+    "cond": "S",
+    "port": "P2d",
+    "K": 25,
+    "events": 39978001,
+    "edges": 51,
+    "terminal": "8f1d1c9fd09078112e6ba4b3f16473a6a5d26a0686ede5a72f9710e3a0485f29",
+    "diff": 0
+  },
+  {
+    "seed": 5320104180010,
+    "input": 2,
+    "cond": "H3",
+    "port": "P3d",
+    "K": 25,
+    "events": 40038006,
+    "edges": 51,
+    "terminal": "73c73c7160f5cc4fbc7efbd42748b081776eebe20af916cd705ee0fca355c25a",
+    "diff": 0
+  },
+  {
+    "seed": 5320104180000,
+    "input": 3,
+    "cond": "W3",
+    "port": "P2d",
+    "K": 25,
+    "events": 41322114,
+    "edges": 51,
+    "terminal": "b7b266c4301248ac45a39810616afcb10fa258e38697099f927967a3a2530e8b",
+    "diff": 0
+  },
+  {
+    "seed": 5320208060040,
+    "input": 0,
+    "cond": "NegB",
+    "port": "P3d",
+    "K": 1,
+    "events": 434772,
+    "edges": 4,
+    "terminal": "5d7730c88f80ad8d5b8a2b7049be1e35039d0eea4be19b5463d87868bf75a68c",
+    "diff": 0
+  },
+  {
+    "seed": 5320400060980,
+    "input": 3,
+    "cond": "NegB",
+    "port": "P3d",
+    "K": 3,
+    "events": 457687,
+    "edges": 8,
+    "terminal": "b2f52cc1c0c6f1fdfbf7e0e213a889e8dada6183ac333f364eb2697af5331c58",
+    "diff": 0
+  }
+]

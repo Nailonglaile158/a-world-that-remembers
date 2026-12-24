@@ -6,3 +6,36 @@ __pycache__/
 /atom/round50/r50_v3_results.json
 /atom/stage10_r50_v3/r50_v3_results.json
 /atom/audit_r50_v3_torture/torture_r50_v3_results.json
+
+# v2.0 release: keep local builds, raw shards and temporary files off Git.
+build/
+.build/
+**/stage2/bin/
+**/stage2/tmp/
+.lake/
+*.olean
+*.dylib
+*.o
+*.so
+*.a
+*.zip
+*.bin
+*.bin.gz
+/atom/round51/**/edges/*.jsonl.gz
+/atom/round51/batch[23]/worker
+/atom/round5[34]_run/stage1/witness
+/atom/round5[34]_run/stage2/anonymous/*
+!/atom/round5[34]_run/stage2/anonymous/input.json
+/atom/round5[34]_run/stage2/cells.csv
+/atom/round5[34]_run/stage2/mechanisms.csv
+/atom/audit_r50_v2/audit_r50_v2_results.json
+
+# Only public custody commitments are released. Keep opening maps local.
+*.key
+*.pem
+/atom/round5[34]_run/custody/*
+!/atom/round5[34]_run/custody/*.commit
+/atom/round5[34]_run/stage*/opened.json
+
+# Local post-push receipt refers to the final commit.
+/atom/HANDOVER_V2_RELEASE.md

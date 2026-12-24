@@ -1,0 +1,189 @@
+{
+  "counts": {
+    "ports": 6528,
+    "safe": 0,
+    "boards": 1088,
+    "jobs": 272
+  },
+  "hard": {
+    "R/NegB/m": 128,
+    "R/NegB/d": 128,
+    "B/NegB/m": 128,
+    "B/NegB/d": 128,
+    "R/NegN/m": 128,
+    "R/NegN/d": 128,
+    "B/NegN/m": 128,
+    "B/NegN/d": 128
+  },
+  "single_edges": {
+    "R/NegB/m": 10,
+    "R/NegB/d": 22,
+    "B/NegB/m": 61,
+    "B/NegB/d": 51,
+    "R/NegN/m": 24,
+    "R/NegN/d": 36,
+    "B/NegN/m": 48,
+    "B/NegN/d": 65
+  },
+  "edges": {
+    "R/NegB/m": 46,
+    "R/NegB/d": 70,
+    "B/NegB/m": 106,
+    "B/NegB/d": 176,
+    "R/NegN/m": 24,
+    "R/NegN/d": 36,
+    "B/NegN/m": 48,
+    "B/NegN/d": 65
+  },
+  "violations": [
+    {
+      "arm": "B",
+      "cond": "NegB",
+      "B": 6,
+      "seed": 5221060060010,
+      "inp": "01",
+      "port": "P3d",
+      "K": 2,
+      "stop": "data",
+      "E": 802995
+    },
+    {
+      "arm": "B",
+      "cond": "NegB",
+      "B": 6,
+      "seed": 5221060060010,
+      "inp": "10",
+      "port": "P2d",
+      "K": 1,
+      "stop": "order",
+      "E": 214968
+    }
+  ],
+  "screening": [
+    {
+      "cond": "S",
+      "port": "P2d",
+      "B18": 0.0,
+      "R18": 23.0,
+      "dK": -23.0,
+      "positive": 0,
+      "B6": 0.0,
+      "level": false,
+      "contrast": false,
+      "increase": false,
+      "passed": false
+    },
+    {
+      "cond": "S",
+      "port": "P3d",
+      "B18": 0.0,
+      "R18": 18.875,
+      "dK": -18.875,
+      "positive": 0,
+      "B6": 0.0,
+      "level": false,
+      "contrast": false,
+      "increase": false,
+      "passed": false
+    },
+    {
+      "cond": "X",
+      "port": "P2d",
+      "B18": 0.0,
+      "R18": 25.0,
+      "dK": -25.0,
+      "positive": 0,
+      "B6": 0.0,
+      "level": false,
+      "contrast": false,
+      "increase": false,
+      "passed": false
+    },
+    {
+      "cond": "X",
+      "port": "P3d",
+      "B18": 0.0,
+      "R18": 23.375,
+      "dK": -23.375,
+      "positive": 0,
+      "B6": 0.0,
+      "level": false,
+      "contrast": false,
+      "increase": false,
+      "passed": false
+    },
+    {
+      "cond": "E",
+      "port": "P2d",
+      "B18": 0.0,
+      "R18": 0.0,
+      "dK": 0.0,
+      "positive": 0,
+      "passed": false
+    },
+    {
+      "cond": "E",
+      "port": "P3d",
+      "B18": 0.0,
+      "R18": 0.0,
+      "dK": 0.0,
+      "positive": 0,
+      "passed": false
+    },
+    {
+      "cond": "IE",
+      "port": "P2d",
+      "B18": 0.0,
+      "R18": 0.0,
+      "dK": 0.0,
+      "positive": 0,
+      "passed": false
+    },
+    {
+      "cond": "IE",
+      "port": "P3d",
+      "B18": 0.0,
+      "R18": 0.0,
+      "dK": 0.0,
+      "positive": 0,
+      "passed": false
+    },
+    {
+      "cond": "W3",
+      "port": "P2d",
+      "B18": 0.0,
+      "R18": 0.5625,
+      "dK": -0.5625,
+      "positive": 0,
+      "passed": false
+    },
+    {
+      "cond": "W3",
+      "port": "P3d",
+      "B18": 0.0,
+      "R18": 0.8125,
+      "dK": -0.8125,
+      "positive": 0,
+      "passed": false
+    },
+    {
+      "cond": "H3",
+      "port": "P2d",
+      "B18": 0.0,
+      "R18": 2.5,
+      "dK": -2.5,
+      "positive": 0,
+      "passed": false
+    },
+    {
+      "cond": "H3",
+      "port": "P3d",
+      "B18": 0.0,
+      "R18": 2.6875,
+      "dK": -2.6875,
+      "positive": 0,
+      "passed": false
+    }
+  ],
+  "verdict": "FAIL"
+}
